@@ -38,7 +38,11 @@ def publicar_release(tag: str, nome: str, texto: str, arquivos: list[Path]) -> s
     r = requests.post(f"{API}/repos/{_repo()}/releases", headers=_h(), timeout=60,
                       json={"tag_name": tag, "name": nome, "body": texto[:20000], "prerelease": True,
                             "target_commitish": os.environ.get("GITHUB_SHA", "main")})
-    r.raise_for_status()
+    if not r.ok:
+        log(f"Não consegui criar a Release ({r.status_code}): {r.text[:300]}\n"
+            "Confira em Settings > Actions > General > Workflow permissions: 'Read and write permissions'. "
+            "O vídeo continua disponível como 'artifact' da execução no GitHub Actions.")
+        return None
     rel = r.json()
     for a in arquivos:
         if not a or not Path(a).exists():
@@ -51,9 +55,35 @@ def publicar_release(tag: str, nome: str, texto: str, arquivos: list[Path]) -> s
     return rel["html_url"]
 
 
+def baixar_artifact(nome: str, pasta: Path) -> list[Path]:
+    """Reserva: baixa o vídeo guardado como artifact da execução do GitHub Actions."""
+    import io
+    import zipfile
+    r = requests.get(f"{API}/repos/{_repo()}/actions/artifacts", params={"name": nome, "per_page": 5},
+                     headers=_h(), timeout=60)
+    r.raise_for_status()
+    arts = [a for a in r.json().get("artifacts", []) if not a.get("expired")]
+    if not arts:
+        raise RuntimeError(f"Não achei o vídeo ({nome}) nem em Releases nem em artifacts.")
+    z = requests.get(arts[0]["archive_download_url"], headers=_h(), timeout=1800)
+    z.raise_for_status()
+    pasta.mkdir(parents=True, exist_ok=True)
+    saida = []
+    with zipfile.ZipFile(io.BytesIO(z.content)) as zf:
+        for info in zf.infolist():
+            if info.is_dir():
+                continue
+            destino = pasta / Path(info.filename).name
+            destino.write_bytes(zf.read(info))
+            saida.append(destino)
+    return saida
+
+
 def baixar_release(tag: str, pasta: Path) -> list[Path]:
     r = requests.get(f"{API}/repos/{_repo()}/releases/tags/{tag}", headers=_h(), timeout=60)
-    r.raise_for_status()
+    if not r.ok:
+        log(f"Release {tag} não encontrada; usando o artifact.")
+        return baixar_artifact(tag, pasta)
     pasta.mkdir(parents=True, exist_ok=True)
     saida = []
     for a in r.json()["assets"]:
