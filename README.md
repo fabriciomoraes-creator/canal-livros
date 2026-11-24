@@ -59,6 +59,11 @@ repositório → **Settings → Secrets and variables → Actions → New reposi
 > 💡 Nenhuma destas contas pede cartão. **Não cadastre cartão em nenhuma delas**: sem cartão,
 > não existe jeito de ser cobrado. No pior caso, a cota grátis acaba e o robô usa a reserva.
 
+### 0. Permissão do robô para guardar os vídeos
+No GitHub: seu repositório → **Settings → Actions → General → Workflow permissions** → marque
+**Read and write permissions** → **Save**. Sem isso o robô não consegue criar a página "Releases"
+com o vídeo (ele ainda guarda o vídeo como "artifact" dentro da execução, em Actions, por 14 dias).
+
 ### 1. Bot do Telegram → `TELEGRAM_TOKEN` e `TELEGRAM_CHAT_ID`
 1. No Telegram, procure **@BotFather** → `/newbot` → escolha um nome e um usuário terminado em `bot`.
 2. Ele responde com um token tipo `123456:ABC-...` → Secret **`TELEGRAM_TOKEN`**.
