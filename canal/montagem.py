@@ -98,6 +98,9 @@ def cartao_titulo(linhas: list[tuple[str, int, tuple]], destino: Path, fundo: Pa
     y = (H - total) / 2
     for texto, tam, cor in linhas:
         f = ImageFont.truetype(FONTE, tam)
+        while d.textlength(texto, font=f) > W * 0.86 and tam > 24:   # encolhe títulos longos
+            tam -= 4
+            f = ImageFont.truetype(FONTE, tam)
         d.text((W / 2, y + tam / 2), texto, font=f, fill=cor, anchor="mm")
         y += tam + 30
     im.save(destino, quality=94)
@@ -140,6 +143,25 @@ def _ass_tempo(s: float) -> str:
     h, r = divmod(max(0, s), 3600)
     m, s = divmod(r, 60)
     return f"{int(h)}:{int(m):02d}:{s:05.2f}"
+
+
+def pontuar(palavras: list[dict], texto: str) -> list[dict]:
+    """A voz devolve as palavras sem pontuação; recoloca a pontuação do roteiro (para a legenda quebrar certo)."""
+    import re as _re
+    tokens = texto.split()
+    limpa = lambda t: _re.sub(r"[^\w]", "", t.lower())
+    out, j = [], 0
+    for p in palavras:
+        alvo = limpa(p["p"])
+        k = j
+        while k < len(tokens) and k < j + 4 and not limpa(tokens[k]).startswith(alvo[:4] or "#"):
+            k += 1
+        if k < len(tokens) and k < j + 4:
+            out.append({**p, "p": tokens[k]})
+            j = k + 1
+        else:
+            out.append(p)
+    return out
 
 
 def _blocos(palavras: list[dict], max_chars=40, max_pal=8) -> list[tuple[float, float, str]]:
@@ -263,7 +285,7 @@ def montar(roteiro: dict, pasta_aud: Path, pasta_img: Path, manifesto: dict, pas
         a = _ler_audio(pasta_aud / f"{obj['id']}.mp3")
         i0 = int(t0 * SR)
         voz[i0:i0 + len(a)] += a[: len(voz) - i0]
-        itens.append({"offset": t0, "palavras": meta["palavras"]})
+        itens.append({"offset": t0, "palavras": pontuar(meta["palavras"], obj["narracao"])})
         if manifesto.get(obj["id"], {}).get("tipo") == "ia":
             rotulos.append((t0, t0 + dur))
     trilha = musica.escolher(total + 2, tmp / "trilha.wav", semente=sum(map(ord, livro["titulo"])))

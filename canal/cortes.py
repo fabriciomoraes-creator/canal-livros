@@ -56,7 +56,8 @@ def gerar(roteiro: dict, corte: dict, n: int, pasta_aud: Path, pasta_img: Path, 
         clipes.append(destino)
         a = montagem._ler_audio(pasta_aud / f"{cid}.mp3")
         voz.append(np.concatenate([a, np.zeros(int(0.2 * montagem.SR), dtype=np.float32)]))
-        itens.append({"offset": t, "palavras": meta["palavras"]})
+        cena = next(x for p in roteiro["partes"] for x in p["cenas"] if x["id"] == cid)
+        itens.append({"offset": t, "palavras": montagem.pontuar(meta["palavras"], cena["narracao"])})
         if manifesto.get(cid, {}).get("tipo") == "ia":
             rotulos.append((t, t + dur))
         t += dur
