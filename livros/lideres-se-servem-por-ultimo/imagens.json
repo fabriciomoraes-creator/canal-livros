@@ -1,0 +1,243 @@
+{
+  "c01": {
+    "tipo": "ia",
+    "provedor": "cloudflare",
+    "seed": 1739671992,
+    "prompt": "wide shot of a dark mountain valley at night, thick low clouds, tiny flashes of gunfire far below, small group of soldiers crouched behind rocks, seen from distance. setting: rugged mountains of Afghanistan at night, dust, very low clouds, moonless sky. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark"
+  },
+  "c02": {
+    "tipo": "ia",
+    "provedor": "cloudflare",
+    "seed": 1144201,
+    "prompt": "inside a military jet cockpit at night, pilot seen from behind, green instrument glow, dark clouds rushing past the canopy. The pilot: a military pilot in an olive green flight suit with a dark grey helmet and lowered dark visor, US Air Force patches, face never clearly visible. setting: rugged mountains of Afghanistan at night, dust, very low clouds, moonless sky. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark"
+  },
+  "c03": {
+    "tipo": "ia",
+    "provedor": "cloudflare",
+    "seed": 1144201,
+    "prompt": "silhouette of the pilot standing next to his jet on a runway at dawn, helmet under his arm, mist, warm orange horizon. The pilot: a military pilot in an olive green flight suit with a dark grey helmet and lowered dark visor, US Air Force patches, face never clearly visible. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark"
+  },
+  "c04": {
+    "tipo": "ia",
+    "provedor": "cloudflare",
+    "seed": 5521873,
+    "prompt": "a modern open-plan office at night, employees sitting far apart at desks, cold blue light, one worried manager standing in the middle looking around. Ana: a 38-year-old Brazilian woman with shoulder-length curly dark brown hair, warm brown skin, mustard-yellow blazer over a white blouse, small gold hoop earrings. setting: modern open-plan corporate office in São Paulo, glass walls, city lights through large windows, wooden desks. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark"
+  },
+  "c05": {
+    "tipo": "ia",
+    "provedor": "cloudflare",
+    "seed": 362762811,
+    "prompt": "prehistoric human tribe sitting around a campfire at dusk on an African savanna, one figure standing guard with a spear looking at the dark horizon. setting: prehistoric African savanna at dusk, acacia trees, campfire, vast dark horizon. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark"
+  },
+  "c06": {
+    "tipo": "ia",
+    "provedor": "cloudflare",
+    "seed": 1562759476,
+    "prompt": "top-down cinematic view of a circle of warm firelight in the middle of a vast dark landscape, people inside the circle, shadows of wolves at the edge. setting: prehistoric African savanna at dusk, acacia trees, campfire, vast dark horizon. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark"
+  },
+  "c07": {
+    "tipo": "ia",
+    "provedor": "cloudflare",
+    "seed": 5521873,
+    "prompt": "Ana standing in the office with arms open, gathering her team around her, warm light behind them, darker empty desks at the edges. Ana: a 38-year-old Brazilian woman with shoulder-length curly dark brown hair, warm brown skin, mustard-yellow blazer over a white blouse, small gold hoop earrings. setting: modern open-plan corporate office in São Paulo, glass walls, city lights through large windows, wooden desks. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark"
+  },
+  "c08": {
+    "tipo": "ia",
+    "provedor": "cloudflare",
+    "seed": 5521873,
+    "prompt": "two coworkers late at night in an office, one helping the other at a desk, a single warm lamp, rest of the office dark. Ana: a 38-year-old Brazilian woman with shoulder-length curly dark brown hair, warm brown skin, mustard-yellow blazer over a white blouse, small gold hoop earrings. setting: modern open-plan corporate office in São Paulo, glass walls, city lights through large windows, wooden desks. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark"
+  },
+  "c09": {
+    "tipo": "ia",
+    "provedor": "cloudflare",
+    "seed": 1246687912,
+    "prompt": "a tense meeting room, a faceless executive silhouette standing over a table, employees with heads down, harsh cold overhead light. setting: modern open-plan corporate office in São Paulo, glass walls, city lights through large windows, wooden desks. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark"
+  },
+  "c10": {
+    "tipo": "ia",
+    "provedor": "cloudflare",
+    "seed": 1131882443,
+    "prompt": "a huge quiet industrial factory floor in the American Midwest, machines stopped, a few workers standing in silence, grey winter light through high windows. setting: large American industrial machinery factory floor in 2008, steel machines, high windows, concrete floor. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark"
+  },
+  "c11": {
+    "tipo": "ia",
+    "provedor": "cloudflare",
+    "seed": 8842210,
+    "prompt": "an older executive with neat white hair and rimless glasses, seen from behind, addressing a crowd of factory workers on the factory floor. Bob Chapman: a 63-year-old man with neat short white hair, rimless glasses, charcoal grey suit, white shirt, dark red tie, calm posture. setting: large American industrial machinery factory floor in 2008, steel machines, high windows, concrete floor. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark"
+  },
+  "c12": {
+    "tipo": "ia",
+    "provedor": "cloudflare",
+    "seed": 1210797978,
+    "prompt": "two factory workers in work clothes shaking hands next to a machine, warm sunlight, a sense of solidarity. setting: large American industrial machinery factory floor in 2008, steel machines, high windows, concrete floor. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark"
+  },
+  "c13": {
+    "tipo": "ia",
+    "provedor": "cloudflare",
+    "seed": 190166629,
+    "prompt": "the same factory floor now busy and bright, machines running, workers smiling, warm golden light. setting: large American industrial machinery factory floor in 2008, steel machines, high windows, concrete floor. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark"
+  },
+  "c14": {
+    "tipo": "ia",
+    "provedor": "cloudflare",
+    "seed": 1426499836,
+    "prompt": "a military mess hall, young soldiers in line receiving food, an officer standing at the end of the line waiting patiently, soft window light. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark"
+  },
+  "c15": {
+    "tipo": "ia",
+    "provedor": "cloudflare",
+    "seed": 5521873,
+    "prompt": "Ana alone in the empty office late at night, jacket on the chair, looking out the window over the city lights, thoughtful. Ana: a 38-year-old Brazilian woman with shoulder-length curly dark brown hair, warm brown skin, mustard-yellow blazer over a white blouse, small gold hoop earrings. setting: modern open-plan corporate office in São Paulo, glass walls, city lights through large windows, wooden desks. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark"
+  },
+  "c16": {
+    "tipo": "ia",
+    "provedor": "cloudflare",
+    "seed": 5521873,
+    "prompt": "Ana sitting with a young employee at a small table in a cafe-like corner of the office, listening attentively, morning light. Ana: a 38-year-old Brazilian woman with shoulder-length curly dark brown hair, warm brown skin, mustard-yellow blazer over a white blouse, small gold hoop earrings. setting: modern open-plan corporate office in São Paulo, glass walls, city lights through large windows, wooden desks. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark"
+  },
+  "c17": {
+    "tipo": "ia",
+    "provedor": "cloudflare",
+    "seed": 5521873,
+    "prompt": "Ana standing in front of her team in the office, everyone gathered close, determined faces, warm dramatic backlight. Ana: a 38-year-old Brazilian woman with shoulder-length curly dark brown hair, warm brown skin, mustard-yellow blazer over a white blouse, small gold hoop earrings. setting: modern open-plan corporate office in São Paulo, glass walls, city lights through large windows, wooden desks. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark"
+  },
+  "c18": {
+    "tipo": "ia",
+    "provedor": "cloudflare",
+    "seed": 897832683,
+    "prompt": "a lone wooden sailing ship surrounded by endless white pack ice under a dark stormy sky, wide shot, ominous mood. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark"
+  },
+  "c19": {
+    "tipo": "foto",
+    "arquivo": "File:Endurance under full sail Frank Hurley State Library NSW a090012h.jpg",
+    "autor": "Frank Hurley",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Endurance_under_full_sail_Frank_Hurley_State_Library_NSW_a090012h.jpg"
+  },
+  "c20": {
+    "tipo": "foto",
+    "arquivo": "File:Ernest Shackleton before 1909.jpg",
+    "autor": "George Charles Beresford / Adam Cuerden",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ernest_Shackleton_before_1909.jpg"
+  },
+  "c21": {
+    "tipo": "foto",
+    "arquivo": "File:TryingToCutAWayForTheShip.jpg",
+    "autor": "Frank Hurley",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:TryingToCutAWayForTheShip.jpg"
+  },
+  "c22": {
+    "tipo": "foto",
+    "arquivo": "File:Endurance night 1915 SLNSW.jpg",
+    "autor": "Frank Hurley",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Endurance_night_1915_SLNSW.jpg"
+  },
+  "c23": {
+    "tipo": "foto",
+    "arquivo": "File:WildAndShackletonInTheHeavyPressure.jpg",
+    "autor": "Frank Hurley",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:WildAndShackletonInTheHeavyPressure.jpg"
+  },
+  "c24": {
+    "tipo": "foto",
+    "arquivo": "File:Hurley and Shackleton, Antarctic Ice Flow, 1914-1915 State Library NSW a423023h.jpg",
+    "autor": "Unknown authorUnknown author",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Hurley_and_Shackleton,_Antarctic_Ice_Flow,_1914-1915_State_Library_NSW_a423023h.jpg"
+  },
+  "c25": {
+    "tipo": "foto",
+    "arquivo": "File:Endurance Final Sinking.jpg",
+    "autor": "Frank Hurley",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Endurance_Final_Sinking.jpg"
+  },
+  "c26": {
+    "tipo": "foto",
+    "arquivo": "File:Endurance trapped in pack ice.jpg",
+    "autor": "Frank Hurley",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Endurance_trapped_in_pack_ice.jpg"
+  },
+  "c27": {
+    "tipo": "foto",
+    "arquivo": "File:Elephant island party (cropped).jpg",
+    "autor": "Frank Hurley",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Elephant_island_party_(cropped).jpg"
+  },
+  "c28": {
+    "tipo": "foto",
+    "arquivo": "File:LaunchingTheJamesCaird2.jpg",
+    "autor": "Probably Frank Hurley, the expedition's photographer",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:LaunchingTheJamesCaird2.jpg"
+  },
+  "c29": {
+    "tipo": "foto",
+    "arquivo": "File:Elephant Island party waving goodbye to James Caird state library nsw a423041h.jpg",
+    "autor": "Frank Hurley",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Elephant_Island_party_waving_goodbye_to_James_Caird_state_library_nsw_a423041h.jpg"
+  },
+  "c30": {
+    "tipo": "foto",
+    "arquivo": "File:Worsley, 1917.jpg",
+    "autor": "Unknown authorUnknown author",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Worsley,_1917.jpg"
+  },
+  "c31": {
+    "tipo": "foto",
+    "arquivo": "File:PanoramaOfSouthGeorgia.jpg",
+    "autor": "Frank Hurley",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:PanoramaOfSouthGeorgia.jpg"
+  },
+  "c32": {
+    "tipo": "foto",
+    "arquivo": "File:Elephant Isle party being rescued by the tug Yelcho.jpg",
+    "autor": "Frank Hurley",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Elephant_Isle_party_being_rescued_by_the_tug_Yelcho.jpg"
+  },
+  "c33": {
+    "tipo": "foto",
+    "arquivo": "File:AllSafeAllWell.jpg",
+    "autor": "Frank Hurley",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:AllSafeAllWell.jpg"
+  },
+  "c34": {
+    "tipo": "foto",
+    "arquivo": "File:The Weddell Sea Party.jpg",
+    "autor": "Frank Hurley",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:The_Weddell_Sea_Party.jpg"
+  },
+  "c35": {
+    "tipo": "foto",
+    "arquivo": "File:Frank Hurley photographing under the bows of the 'Endurance', 1915 (3523860471).jpg",
+    "autor": "Frank Hurley",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Frank_Hurley_photographing_under_the_bows_of_the_%27Endurance%27,_1915_(3523860471).jpg"
+  },
+  "c36": {
+    "tipo": "foto",
+    "arquivo": "File:Endurance Final Sinking.jpg",
+    "autor": "Frank Hurley",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Endurance_Final_Sinking.jpg"
+  },
+  "c37": {
+    "tipo": "foto",
+    "arquivo": "File:Endurance night 1915 SLNSW.jpg",
+    "autor": "Frank Hurley",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Endurance_night_1915_SLNSW.jpg"
+  }
+}

@@ -55,7 +55,7 @@ jobs:
           FORCAR_PRODUCAO: ${{ (github.event.schedule == '10 5 * * *' || inputs.acao == 'produzir-agora') && '1' || '0' }}
         run: python -m canal.painel tick
       - name: Salvar estado
-        run: bash scripts/salvar.sh "robô: atualiza agenda"
+        run: bash scripts/salvar.sh "robô - atualiza agenda"
 
   produzir:
     needs: tick
@@ -75,7 +75,7 @@ jobs:
       - run: python -m canal.painel produzir "${{ needs.tick.outputs.produzir }}"
       - name: Salvar estado
         if: always()
-        run: bash scripts/salvar.sh "robô: produção ${{ needs.tick.outputs.produzir }}"
+        run: bash scripts/salvar.sh "robô - produção ${{ needs.tick.outputs.produzir }}"
 
   publicar:
     needs: tick
@@ -90,4 +90,4 @@ jobs:
       - run: python -m canal.painel publicar "${{ needs.tick.outputs.publicar }}"
       - name: Salvar estado
         if: always()
-        run: bash scripts/salvar.sh "robô: publicação ${{ needs.tick.outputs.publicar }}"
+        run: bash scripts/salvar.sh "robô - publicação ${{ needs.tick.outputs.publicar }}"
