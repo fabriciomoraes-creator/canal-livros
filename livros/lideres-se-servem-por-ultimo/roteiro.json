@@ -1,0 +1,314 @@
+{
+  "livro": {
+    "titulo": "Líderes se Servem por Último",
+    "autor": "Simon Sinek",
+    "ano": "2014"
+  },
+  "titulo": "Por que os melhores líderes comem por último | Líderes se Servem por Último",
+  "chamada_miniatura": "O líder come por último",
+  "descricao": "Por que algumas equipes se protegem como uma família, enquanto outras vivem com medo umas das outras? Neste vídeo, contamos como um filme as ideias de Líderes se Servem por Último, de Simon Sinek: o Círculo de Segurança, a química da confiança e o dono de fábrica que preferiu cortar o próprio bolso a cortar pessoas.\n\nNa segunda parte, a história real de Ernest Shackleton e da expedição Endurance: um navio esmagado pelo gelo, 28 homens presos na Antártida por quase dois anos — e um líder que fez questão de servir por último.\n\nAssista até o fim e conte nos comentários: você já trabalhou com um líder assim?",
+  "tags": [
+    "Líderes se Servem por Último",
+    "Simon Sinek",
+    "liderança",
+    "resumo de livro",
+    "Shackleton",
+    "Endurance",
+    "gestão de equipes",
+    "livros de liderança",
+    "círculo de segurança",
+    "cultura organizacional",
+    "audiobook resumo",
+    "desenvolvimento pessoal"
+  ],
+  "partes": [
+    {
+      "tipo": "livro",
+      "nome": "O livro",
+      "cenas": [
+        {
+          "capitulo": "A noite no Afeganistão",
+          "narracao": "Afeganistão. Uma noite sem lua. Num vale cercado de montanhas, um grupo de soldados está encurralado. O rádio chia. Eles pedem ajuda ao céu. Mas o céu está fechado por uma camada grossa de nuvens, e nenhum avião enxerga nada lá embaixo.",
+          "visual": "wide shot of a dark mountain valley at night, thick low clouds, tiny flashes of gunfire far below, small group of soldiers crouched behind rocks, seen from distance",
+          "personagens": [],
+          "cenario": "s1",
+          "id": "c01"
+        },
+        {
+          "narracao": "Lá em cima, um piloto ouve o pedido. As regras permitiam que ele desse meia-volta. Em vez disso, ele mergulha o avião através das nuvens, às cegas, voando baixo entre as montanhas, só para que seus companheiros não ficassem sozinhos.",
+          "visual": "inside a military jet cockpit at night, pilot seen from behind, green instrument glow, dark clouds rushing past the canopy",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s1",
+          "id": "c02"
+        },
+        {
+          "narracao": "Mais tarde, perguntaram por que ele arriscou a vida. A resposta foi simples: porque eles fariam o mesmo por mim. É com essa ideia que Simon Sinek abre o livro Líderes se Servem por Último.",
+          "visual": "silhouette of the pilot standing next to his jet on a runway at dawn, helmet under his arm, mist, warm orange horizon",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "",
+          "id": "c03"
+        },
+        {
+          "capitulo": "A pergunta do livro",
+          "narracao": "E a pergunta do livro é esta: por que algumas equipes se arriscam umas pelas outras, enquanto em outras cada um protege a própria cadeira? Para responder, Sinek, o mesmo autor de Comece pelo Porquê, vai buscar pistas na biologia, no quartel e no chão de fábrica.",
+          "visual": "a modern open-plan office at night, employees sitting far apart at desks, cold blue light, one worried manager standing in the middle looking around",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s4",
+          "id": "c04"
+        },
+        {
+          "capitulo": "O Círculo de Segurança",
+          "narracao": "Volte cinquenta mil anos no tempo. Lá fora, há predadores, frio e fome. Sozinho, um ser humano não dura uma semana. Em grupo, alguém vigia enquanto os outros dormem. A nossa espécie sobreviveu porque aprendeu a confiar.",
+          "visual": "prehistoric human tribe sitting around a campfire at dusk on an African savanna, one figure standing guard with a spear looking at the dark horizon",
+          "personagens": [],
+          "cenario": "s3",
+          "id": "c05"
+        },
+        {
+          "narracao": "Sinek chama isso de Círculo de Segurança. Do lado de fora, o mundo é perigoso: concorrentes, crises, mudanças. Mas do lado de dentro, as pessoas precisam sentir que ninguém vai puxar o tapete delas. Quando o perigo vem de fora, a equipe se une. Quando vem de dentro, cada um corre para se salvar.",
+          "visual": "top-down cinematic view of a circle of warm firelight in the middle of a vast dark landscape, people inside the circle, shadows of wolves at the edge",
+          "personagens": [],
+          "cenario": "s3",
+          "id": "c06"
+        },
+        {
+          "narracao": "E quem decide o tamanho desse círculo é o líder. Um bom líder inclui todo mundo, do estagiário ao diretor. Quem fica de fora passa a gastar energia se defendendo, em vez de trabalhando.",
+          "visual": "Ana standing in the office with arms open, gathering her team around her, warm light behind them, darker empty desks at the edges",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s4",
+          "id": "c07"
+        },
+        {
+          "capitulo": "A química da confiança",
+          "narracao": "O livro também entra no corpo. Segundo Sinek, a dopamina nos recompensa por bater metas. Mas são a serotonina e a ocitocina que aparecem quando nos sentimos reconhecidos e confiamos em alguém. São elas que fazem uma pessoa ficar até mais tarde para ajudar um colega, sem ninguém pedir.",
+          "visual": "two coworkers late at night in an office, one helping the other at a desk, a single warm lamp, rest of the office dark",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s4",
+          "id": "c08"
+        },
+        {
+          "narracao": "E existe a vilã: o cortisol, o hormônio do estresse. Num ambiente de medo, de demissões surpresa e de chefes que humilham, ele fica ligado o tempo todo e corrói a confiança, a criatividade e até a saúde.",
+          "visual": "a tense meeting room, a faceless executive silhouette standing over a table, employees with heads down, harsh cold overhead light",
+          "personagens": [],
+          "cenario": "s4",
+          "id": "c09"
+        },
+        {
+          "capitulo": "A fábrica que não demitiu",
+          "narracao": "Agora, a história que talvez seja o coração do livro. Dois mil e oito. A crise financeira atinge os Estados Unidos. Numa fabricante de máquinas do Meio-Oeste americano, os pedidos despencam. Para fechar as contas, seria preciso demitir cerca de duzentas pessoas.",
+          "visual": "a huge quiet industrial factory floor in the American Midwest, machines stopped, a few workers standing in silence, grey winter light through high windows",
+          "personagens": [],
+          "cenario": "s2",
+          "id": "c10"
+        },
+        {
+          "narracao": "O presidente da empresa, Bob Chapman, se recusou. Para ele, funcionários não eram números numa planilha. Então propôs outra saída: todos, do chão de fábrica à diretoria, tirariam quatro semanas de licença sem salário.",
+          "visual": "an older executive with neat white hair and rimless glasses, seen from behind, addressing a crowd of factory workers on the factory floor",
+          "personagens": [
+            "p2"
+          ],
+          "cenario": "s2",
+          "id": "c11"
+        },
+        {
+          "narracao": "A lógica era simples: é melhor que todos percam um pouco do que alguns percam tudo. E aconteceu algo que nenhuma planilha previa. Quem tinha mais folga financeira passou a tirar semanas extras, para que um colega apertado não precisasse tirar nenhuma.",
+          "visual": "two factory workers in work clothes shaking hands next to a machine, warm sunlight, a sense of solidarity",
+          "personagens": [],
+          "cenario": "s2",
+          "id": "c12"
+        },
+        {
+          "narracao": "A empresa atravessou a crise sem demissões. E quando a economia voltou, aquelas pessoas trabalharam como quem defende a própria casa. Quando o líder protege a equipe, a equipe protege o líder.",
+          "visual": "the same factory floor now busy and bright, machines running, workers smiling, warm golden light",
+          "personagens": [],
+          "cenario": "s2",
+          "id": "c13"
+        },
+        {
+          "capitulo": "Por que o líder come por último",
+          "narracao": "E de onde vem o título? Dos fuzileiros navais americanos. Nos refeitórios, os soldados mais novos comem primeiro e os oficiais entram por último na fila. Não há regra escrita. É simplesmente o que se espera de quem lidera.",
+          "visual": "a military mess hall, young soldiers in line receiving food, an officer standing at the end of the line waiting patiently, soft window light",
+          "personagens": [],
+          "cenario": "",
+          "id": "c14"
+        },
+        {
+          "narracao": "Para Sinek, liderança não é posição, é escolha. O líder ganha privilégios: salário maior, mais poder. Mas o preço desses privilégios é abrir mão do próprio conforto quando a equipe precisa. Quem quer só o privilégio é apenas alguém com um cargo.",
+          "visual": "Ana alone in the empty office late at night, jacket on the chair, looking out the window over the city lights, thoughtful",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s4",
+          "id": "c15"
+        },
+        {
+          "capitulo": "As lições",
+          "narracao": "O que levar para segunda-feira? Primeiro: segurança vem antes de desempenho, porque pessoas com medo escondem erros. Segundo: dê confiança antes de exigir confiança. Terceiro: chegue perto, saiba o nome e a história de quem trabalha com você.",
+          "visual": "Ana sitting with a young employee at a small table in a cafe-like corner of the office, listening attentively, morning light",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s4",
+          "id": "c16"
+        },
+        {
+          "narracao": "Quarto: proteja a equipe dos perigos de dentro, como fofoca e humilhação. E quinto: na crise, seja o primeiro a pagar o preço e o último a receber a recompensa.",
+          "visual": "Ana standing in front of her team in the office, everyone gathered close, determined faces, warm dramatic backlight",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s4",
+          "id": "c17"
+        },
+        {
+          "narracao": "Parece bonito no papel. Mas será que funciona quando o perigo é a própria morte? Cem anos antes deste livro, um homem colocou essa ideia à prova no lugar mais hostil do planeta.",
+          "visual": "a lone wooden sailing ship surrounded by endless white pack ice under a dark stormy sky, wide shot, ominous mood",
+          "personagens": [],
+          "cenario": "",
+          "id": "c18"
+        }
+      ]
+    },
+    {
+      "tipo": "historia",
+      "nome": "Shackleton e a expedição Endurance",
+      "titulo_cartao": "Shackleton e o Endurance",
+      "fontes": [
+        "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition",
+        "https://en.wikipedia.org/wiki/Endurance_(1912_ship)",
+        "https://en.wikipedia.org/wiki/James_Caird_(boat)"
+      ],
+      "cenas": [
+        {
+          "capitulo": "O Endurance",
+          "narracao": "Dezembro de mil novecentos e catorze. O navio de madeira Endurance parte rumo à Antártida com vinte e oito homens. O plano do explorador britânico Ernest Shackleton era ousado: atravessar o continente gelado inteiro, a pé.",
+          "foto": "File:Endurance under full sail Frank Hurley State Library NSW a090012h.jpg",
+          "id": "c19"
+        },
+        {
+          "narracao": "Anos antes, Shackleton tinha chegado mais perto do Polo Sul do que qualquer pessoa, e decidiu voltar atrás para não matar os companheiros de fome. Essa decisão diz muito sobre o que viria a seguir.",
+          "foto": "File:Ernest Shackleton before 1909.jpg",
+          "id": "c20"
+        },
+        {
+          "capitulo": "Preso no gelo",
+          "narracao": "Em janeiro de mil novecentos e quinze, no mar de Weddell, o gelo se fecha em volta do navio. Os homens tentam abrir caminho com picaretas e serrotes. Inútil. O Endurance fica preso, derivando com o gelo.",
+          "foto": "File:TryingToCutAWayForTheShip.jpg",
+          "id": "c21"
+        },
+        {
+          "narracao": "Foram meses de escuridão no inverno polar. Shackleton manteve rotinas, festas e até jogos de futebol no gelo. Sabia que, ali, o desânimo podia matar mais rápido que o frio.",
+          "foto": "File:Endurance night 1915 SLNSW.jpg",
+          "id": "c22"
+        },
+        {
+          "narracao": "A pressão do gelo foi esmagando o casco. Em outubro, Shackleton deu a ordem de abandonar o navio. Os homens acamparam sobre o mar congelado, com três botes, barracas e poucos sacos de dormir.",
+          "foto": "File:WildAndShackletonInTheHeavyPressure.jpg",
+          "id": "c23"
+        },
+        {
+          "capitulo": "Servir por último",
+          "narracao": "Os melhores sacos, de pele de rena, eram muito mais quentes que os de lã. Shackleton fez um sorteio. Mas, segundo os relatos da expedição, ele arranjou tudo para que os oficiais, inclusive ele mesmo, ficassem com os piores.",
+          "foto": "File:Hurley and Shackleton, Antarctic Ice Flow, 1914-1915 State Library NSW a423023h.jpg",
+          "id": "c24"
+        },
+        {
+          "narracao": "Em novembro, o Endurance afundou diante de todos. Sem rádio, sem navio, sem que ninguém soubesse onde estavam. Shackleton reuniu os homens e disse, com calma, que o trabalho agora era um só: voltar para casa. Todos.",
+          "foto": "File:Endurance Final Sinking.jpg",
+          "id": "c25"
+        },
+        {
+          "capitulo": "A ilha Elefante",
+          "narracao": "Em abril de mil novecentos e dezesseis, o gelo se partiu e eles remaram por dias nos botes, encharcados. Contam que, na travessia, Shackleton deu as próprias luvas ao fotógrafo Frank Hurley, e ficou com os dedos queimados pelo frio.",
+          "foto": "File:Endurance trapped in pack ice.jpg",
+          "id": "c26"
+        },
+        {
+          "narracao": "Chegaram à ilha Elefante, um rochedo deserto. Era a primeira vez em quase quinhentos dias que pisavam em terra firme. Mas ninguém iria procurá-los ali.",
+          "foto": "File:Elephant island party (cropped).jpg",
+          "id": "c27"
+        },
+        {
+          "capitulo": "A viagem do James Caird",
+          "narracao": "Shackleton escolheu cinco homens e partiu num bote de menos de sete metros, o James Caird, rumo à Geórgia do Sul, a mais de mil e trezentos quilômetros, por um dos mares mais violentos do mundo.",
+          "foto": "File:LaunchingTheJamesCaird2.jpg",
+          "id": "c28"
+        },
+        {
+          "narracao": "Na praia, vinte e dois homens acenaram, sem saber se veriam aquele bote outra vez. Ficaram sob o comando de Frank Wild, abrigados embaixo dos dois botes que restaram.",
+          "foto": "File:Elephant Island party waving goodbye to James Caird state library nsw a423041h.jpg",
+          "id": "c29"
+        },
+        {
+          "narracao": "Foram quinze dias de ondas gigantes e frio extremo. O navegador Frank Worsley se guiava pelo sol nas raras vezes em que ele aparecia. Um erro, e passariam direto pela ilha. Eles acertaram.",
+          "foto": "File:Worsley, 1917.jpg",
+          "id": "c30"
+        },
+        {
+          "narracao": "Mas chegaram do lado errado. Shackleton, Worsley e Tom Crean atravessaram montanhas e geleiras nunca cruzadas, cerca de trinta e seis horas de caminhada, até ouvirem o apito da estação baleeira de Stromness.",
+          "foto": "File:PanoramaOfSouthGeorgia.jpg",
+          "id": "c31"
+        },
+        {
+          "capitulo": "Todos vivos",
+          "narracao": "Shackleton não descansou. Tentou o resgate uma, duas, três vezes. O gelo bloqueava o caminho. Só na quarta tentativa, a bordo do rebocador chileno Yelcho, chegou à ilha Elefante, em agosto de mil novecentos e dezesseis.",
+          "foto": "File:Elephant Isle party being rescued by the tug Yelcho.jpg",
+          "id": "c32"
+        },
+        {
+          "narracao": "Da praia, os homens viram o barco se aproximar. Todos estavam lá. Depois de quase dois anos no fim do mundo, nenhum dos vinte e oito homens do Endurance morreu.",
+          "foto": "File:AllSafeAllWell.jpg",
+          "id": "c33"
+        },
+        {
+          "capitulo": "O que Shackleton nos ensina",
+          "narracao": "Agora, olhe essa história com as lentes do livro. Shackleton criou um Círculo de Segurança no lugar mais perigoso da Terra. O perigo estava todo do lado de fora. Do lado de dentro, ninguém tinha medo de ser abandonado.",
+          "foto": "File:The Weddell Sea Party.jpg",
+          "id": "c34"
+        },
+        {
+          "narracao": "Ele ficou com o pior saco de dormir. Deu as próprias luvas. Arriscou a vida no bote e voltou quatro vezes. Pagou o preço primeiro e recebeu o conforto por último. Exatamente o que Sinek descreve, quase cem anos depois.",
+          "foto": "File:Frank Hurley photographing under the bows of the 'Endurance', 1915 (3523860471).jpg",
+          "id": "c35"
+        },
+        {
+          "narracao": "A expedição fracassou no seu objetivo. Mas é lembrada como uma das maiores lições de liderança da história. Porque o que fica de um líder não é a meta que ele bateu. É quem ele trouxe de volta para casa.",
+          "foto": "File:Endurance Final Sinking.jpg",
+          "id": "c36"
+        },
+        {
+          "narracao": "E você? Já trabalhou com um líder que serviu por último? Conte nos comentários. E se inscreva: toda semana tem um novo livro contado como um filme.",
+          "foto": "File:Endurance night 1915 SLNSW.jpg",
+          "id": "c37"
+        }
+      ]
+    }
+  ],
+  "cortes": [
+    {
+      "de": "c01",
+      "ate": "c03",
+      "gancho": "Ele voou às cegas por eles"
+    },
+    {
+      "de": "c11",
+      "ate": "c12",
+      "gancho": "O chefe que se recusou a demitir"
+    },
+    {
+      "de": "c24",
+      "ate": "c25",
+      "gancho": "O líder ficou com o pior"
+    }
+  ]
+}

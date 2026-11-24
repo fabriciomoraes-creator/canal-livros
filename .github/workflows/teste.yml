@@ -1,0 +1,45 @@
+# Gera um vídeo a partir de um roteiro pronto (pasta livros/<nome>/roteiro.json).
+# Usado para o vídeo de teste. Não publica nada no YouTube.
+name: Vídeo de teste
+
+on:
+  workflow_dispatch:
+    inputs:
+      livro:
+        description: "Pasta do livro em livros/"
+        default: "lideres-se-servem-por-ultimo"
+  push:
+    branches: ["claude/**"]
+    paths: ["livros/*/roteiro.json", ".github/workflows/teste.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      POLLINATIONS_KEY: ${{ secrets.POLLINATIONS_KEY }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null
+          pip install -r requirements.txt
+      - run: python -m canal.painel teste "${{ inputs.livro || 'lideres-se-servem-por-ultimo' }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-teste
+          path: |
+            saida/*/video.mp4
+            saida/*/corte*.mp4
+            saida/*/miniatura.jpg
+            saida/*/publicacao.json
+          retention-days: 7

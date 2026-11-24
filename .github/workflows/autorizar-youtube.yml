@@ -1,0 +1,19 @@
+# Rode UMA VEZ (Actions > Autorizar YouTube > Run workflow) depois de criar
+# YOUTUBE_CLIENT_ID e YOUTUBE_CLIENT_SECRET. O código chega no seu Telegram.
+name: Autorizar YouTube
+on: workflow_dispatch
+jobs:
+  autorizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+      YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - run: python -m canal.painel autorizar

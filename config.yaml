@@ -1,0 +1,66 @@
+# ============================================================
+#  CONFIGURAÇÃO DO CANAL  (pode editar pelo celular no GitHub)
+# ============================================================
+
+canal:
+  nome: "Livros em Cena"          # troque pelo nome do seu canal
+  idioma: "pt-BR"
+  fuso: "America/Sao_Paulo"
+
+# Grade semanal: dia da semana do vídeo -> tema
+# (0=segunda ... 6=domingo)
+grade:
+  0: { tema: "Liderança e gestão para executivos", publico: "líderes, gestores e executivos" }
+  2: { tema: "Mente, hábitos e produtividade",     publico: "adultos que querem melhorar a vida" }
+  4: { tema: "História, estratégia e grandes ideias", publico: "curiosos por história e estratégia" }
+
+# Horários (horário de Brasília)
+horarios:
+  publicar_as: "12:00"            # hora que o vídeo fica público no dia do vídeo
+  limite_escolha: "20:00"         # até que horas você pode escolher o livro (no dia anterior à produção)
+
+video:
+  minutos_min: 10
+  minutos_max: 25
+  minutos_alvo: 12                # duração mirada no começo
+  largura: 1920
+  altura: 1080
+  fps: 30
+  legenda: true
+  creditos_no_final: true
+  rotulo_ia: "Recriação ilustrativa"   # aparece pequeno no canto das cenas feitas por IA
+
+cortes:
+  quantidade: 3
+  segundos_max: 58
+
+narracao:
+  motor: "edge"                   # "edge" (grátis, sem conta) ou "gemini" (voz Orus, usa a chave do Gemini)
+  voz_edge: "pt-BR-AntonioNeural"
+  velocidade_edge: "+0%"
+  voz_gemini: "Orus"
+
+visual:
+  # "ia"  = imagens cinematográficas geradas por IA (Cloudflare -> Pollinations -> reserva)
+  # "svg" = personagens desenhados (animação própria, 100% offline)
+  estilo: "ia"
+  provedores_ia: ["cloudflare", "pollinations"]
+  prompt_mestre: >-
+    cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting,
+    muted teal and amber color grade, volumetric light, shallow depth of field, film grain,
+    photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark
+  prompt_negativo: "text, letters, watermark, logo, cartoon, deformed hands, extra fingers, blurry"
+
+musica:
+  volume: 0.12                    # trilha bem baixinha por trás da voz
+  pasta: "musica"                 # coloque aqui mp3 livres de direitos (ex.: Biblioteca de Áudio do YouTube)
+  gerar_trilha_propria: true      # se a pasta estiver vazia, o sistema compõe uma trilha ambiente própria
+
+roteiro:
+  modelo_gemini: "gemini-2.5-flash"
+  modelo_groq: "llama-3.3-70b-versatile"
+
+youtube:
+  categoria: "27"                 # 27 = Educação
+  privacidade_ate_publicar: "private"
+  conteudo_sintetico: true        # marca "conteúdo alterado ou sintético" (exigência do YouTube)

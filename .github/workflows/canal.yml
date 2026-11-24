@@ -1,0 +1,93 @@
+# Robô do canal. Roda sozinho nos horários abaixo (horário de Brasília = UTC-3).
+#  - "tick": lê o Telegram, manda opções de livro, escolhe se passou do horário, vê aprovações (~1 min)
+#  - "produzir": de madrugada, faz o vídeo escolhido e manda para você aprovar (~25 min)
+#  - "publicar": depois do seu OK, agenda no YouTube (~3 min)
+# Estimativa: ~600 minutos/mês dos 2.000 grátis.
+name: Canal
+
+on:
+  schedule:
+    - cron: "5 10,12,14,16,18,20,22 * * *"   # 07h, 09h, 11h, 13h, 15h, 17h, 19h
+    - cron: "5 23,0,2 * * *"                  # 20h05 (limite da escolha), 21h, 23h
+    - cron: "10 5 * * *"                      # 02h10: produção da madrugada
+  workflow_dispatch:
+    inputs:
+      acao:
+        description: "O que fazer"
+        type: choice
+        options: [tick, produzir-agora]
+        default: tick
+
+permissions:
+  contents: write
+
+concurrency:
+  group: canal
+  cancel-in-progress: false
+
+env:
+  TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+  TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+  GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+  GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+  CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+  CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+  POLLINATIONS_KEY: ${{ secrets.POLLINATIONS_KEY }}
+  YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+  YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+  YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+  GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      produzir: ${{ steps.t.outputs.produzir }}
+      publicar: ${{ steps.t.outputs.publicar }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - id: t
+        env:
+          FORCAR_PRODUCAO: ${{ (github.event.schedule == '10 5 * * *' || inputs.acao == 'produzir-agora') && '1' || '0' }}
+        run: python -m canal.painel tick
+      - name: Salvar estado
+        run: bash scripts/salvar.sh "robô: atualiza agenda"
+
+  produzir:
+    needs: tick
+    if: needs.tick.outputs.produzir != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null
+          pip install -r requirements.txt
+      - name: Personagens SVG (só se o estilo for svg)
+        run: |
+          if grep -q 'estilo: "svg"' config.yaml; then pip install playwright && python -m playwright install --with-deps chromium; fi
+      - run: python -m canal.painel produzir "${{ needs.tick.outputs.produzir }}"
+      - name: Salvar estado
+        if: always()
+        run: bash scripts/salvar.sh "robô: produção ${{ needs.tick.outputs.produzir }}"
+
+  publicar:
+    needs: tick
+    if: needs.tick.outputs.publicar != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - run: python -m canal.painel publicar "${{ needs.tick.outputs.publicar }}"
+      - name: Salvar estado
+        if: always()
+        run: bash scripts/salvar.sh "robô: publicação ${{ needs.tick.outputs.publicar }}"
