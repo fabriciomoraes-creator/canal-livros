@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Elenco de Personagens</title>
+<style>
+:root{--bg:#F6F4EF;--card:#FFFFFF;--ink:#1F2328;--muted:#5F6670;--line:#E3DED3;--accent:#2C3E66;--cell:#EFEAE0}
+@media (prefers-color-scheme: dark){:root{--bg:#16181C;--card:#1F2227;--ink:#ECEDEE;--muted:#9BA1A9;--line:#2E3239;--accent:#9DB4E8;--cell:#2A2E35}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1180px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:28px;margin:0 0 4px}
+h2{font-size:19px;margin:40px 0 4px}
+p.sub{color:var(--muted);margin:0 0 16px;max-width:780px}
+.scene{width:100%;height:auto;border-radius:14px;display:block;box-shadow:0 2px 14px rgba(0,0,0,.10)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px}
+.cell{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 8px 10px;text-align:center}
+.cell svg{width:100%;height:auto;display:block;background:var(--cell);border-radius:8px}
+.cell span{display:block;font-size:13px;color:var(--muted);margin-top:6px;line-height:1.3}
+.cell b{display:block;font-size:13px;color:var(--ink);margin-top:6px}
+.maker{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:20px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px;align-content:start}
+label{font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:4px}
+.checks{grid-column:1/-1;display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--ink)}
+.checks label{flex-direction:row;align-items:center;gap:6px;color:var(--ink);font-size:14px}
+select,button{font:inherit;font-size:14px;padding:7px 8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+button{background:var(--accent);color:var(--card);border:none;cursor:pointer;font-weight:600;grid-column:1/-1}
+.preview svg{width:100%;height:auto;display:block;background:var(--cell);border-radius:10px}
+pre{font-size:12px;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px;overflow:auto;margin:10px 0 0;white-space:pre-wrap}
+.stat{display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 14px;margin:4px 8px 0 0;font-size:14px}
+.stat b{font-size:18px;color:var(--accent)}
+@media (max-width:760px){.maker{grid-template-columns:1fr}.controls{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<main>
+<h1>Protótipo: elenco de personagens</h1>
+<p class="sub">Nenhuma imagem aqui é desenhada à mão nem gerada por IA paga. Tudo sai de código gratuito, montado peça por peça (idade, pele, cabelo, roupa, expressão, pose). É por isso que o personagem fica <b>idêntico</b> em todas as cenas e em todas as partes do filme.</p>
+<div id="stats"></div>
+
+<h2>Exemplo de quadro do vídeo</h2>
+<p class="sub">Como ficaria uma cena do vídeo de liderança, com narração e legenda. No vídeo final os personagens se movem, piscam e gesticulam.</p>
+<div id="scene"></div>
+
+<h2>Mesmo personagem, várias emoções</h2>
+<p class="sub">O "Líder executivo" em 8 momentos diferentes da história. Rosto, roupa e proporções nunca mudam.</p>
+<div class="grid" id="consist"></div>
+
+<h2>Elenco base</h2>
+<p class="sub">Ponto de partida do canal. Inclui o exemplo que você deu: um bebê de pele clara e um de pele morena.</p>
+<div class="grid" id="cast"></div>
+
+<h2>Criar o personagem que falta</h2>
+<p class="sub">É isso que o sistema faz sozinho. Quando o roteiro pede alguém que ainda não existe, ele monta o personagem, salva a ficha (o texto à direita) e reaproveita nos próximos vídeos. Teste à vontade.</p>
+<div class="maker">
+  <div class="controls" id="controls"></div>
+  <div class="preview"><div id="pv"></div><pre id="json"></pre></div>
+</div>
+</main>
+
+<script>
+/* ===================== GERADOR DE PERSONAGENS ===================== */
+const SKIN=[{n:'Clara',c:'#FBE3CF'},{n:'Clara rosada',c:'#F1C7A5'},{n:'Média',c:'#DDA56B'},{n:'Morena',c:'#C08045'},{n:'Morena escura',c:'#8D5524'},{n:'Negra',c:'#5A3820'}];
+const HAIR_C={preto:'#1E1B1A',castanho:'#5A3825',loiro:'#E1BE6A',ruivo:'#A5442A',grisalho:'#9C9C9C',branco:'#E6E6E6'};
+const CLOTH_C={'azul marinho':'#2C3E66','cinza':'#5B6573','vinho':'#7B2D3B','verde':'#3F6B4E','mostarda':'#C9962B','branco':'#EDEDED','rosa':'#E59AAE','azul claro':'#7FB3D5','preto':'#2A2A2A'};
+const AGES={
+  bebe:{headR:30,neck:0,torso:48,legs:34,sw:40,s:0.5},
+  crianca:{headR:27,neck:4,torso:66,legs:72,sw:44,s:0.65},
+  adolescente:{headR:25,neck:6,torso:96,legs:124,sw:54,s:0.85},
+  adulto:{headR:26,neck:8,torso:112,legs:146,sw:64,s:1},
+  idoso:{headR:26,neck:7,torso:106,legs:136,sw:62,s:0.95}
+};
+const AGE_LABEL={bebe:'Bebê',crianca:'Criança',adolescente:'Adolescente',adulto:'Adulto',idoso:'Idoso'};
+const PORTE={magro:0.88,medio:1,robusto:1.22};
+const HAIR_STYLES=['curto','raspado','longo','cacheado','black power','coque','rabo de cavalo','careca','tufo'];
+const OUTFITS=['terno','casual','vestido','cardigã','jaleco'];
+const EXPR=['neutro','feliz','triste','surpreso','bravo','pensativo','confiante'];
+const POSES=['parado','apontando','acenando','braços cruzados','pensando','comemorando'];
+const ACC=['oculos','barba','bigode'];
+
+const f=n=>Math.round(n*10)/10;
+let UID=0;
+function shade(hex,amt){const n=parseInt(hex.slice(1),16);const m=x=>amt<0?Math.round(x*(1+amt)):Math.round(x+(255-x)*amt);return '#'+[n>>16,(n>>8)&255,n&255].map(v=>m(v).toString(16).padStart(2,'0')).join('');}
+const st=(d,c,w)=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${f(w)}" stroke-linecap="round" stroke-linejoin="round"/>`;
+const circle=(x,y,rr,fill,extra='')=>`<circle cx="${f(x)}" cy="${f(y)}" r="${f(rr)}" fill="${fill}" ${extra}/>`;
+const poly=(pts,fill,extra='')=>`<polygon points="${pts.map(q=>f(q[0])+','+f(q[1])).join(' ')}" fill="${fill}" ${extra}/>`;
+const DEFS=`<defs><linearGradient id="sombra" x1="0" y1="0" x2="1" y2="0"><stop offset=".5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".13"/></linearGradient></defs>`;
+
+function torsoPath(top,bot,wt,wb,rad){const l=-wt/2,rr=wt/2;return `M${f(l)} ${f(top+rad)} Q${f(l)} ${f(top)} ${f(l+rad)} ${f(top)} L${f(rr-rad)} ${f(top)} Q${f(rr)} ${f(top)} ${f(rr)} ${f(top+rad)} L${f(wb/2)} ${f(bot)} L${f(-wb/2)} ${f(bot)} Z`;}
+
+function cap(r,hy,fy,sideY){
+  const cy=hy-r*0.03,rx=r*1.06,ry=r*1.1,y0=hy+r*sideY;
+  const t=Math.max(-1,Math.min(1,(y0-cy)/ry)),x0=rx*Math.sqrt(1-t*t),large=y0>cy?1:0;
+  return `M${f(-x0)} ${f(y0)} A${f(rx)} ${f(ry)} 0 ${large} 1 ${f(x0)} ${f(y0)} Q${f(r*0.85)} ${f(hy+r*(fy+0.04))} ${f(r*0.4)} ${f(hy+r*fy)} Q${f(-r*0.15)} ${f(hy+r*(fy+0.16))} ${f(-r*0.68)} ${f(hy+r*(fy+0.02))} Q${f(-r*0.95)} ${f(hy+r*(fy+0.2))} ${f(-x0)} ${f(y0)} Z`;
+}
+function hairBack(s,r,hy,hc){
+  switch(s){
+    case 'longo':return `<rect x="${f(-r*1.13)}" y="${f(hy-r*0.7)}" width="${f(r*2.26)}" height="${f(r*2.45)}" rx="${f(r*0.55)}" fill="${hc}"/>`;
+    case 'cacheado':{let o='';for(const k of[-1,1])o+=circle(k*r*0.95,hy+r*0.35,r*0.36,hc)+circle(k*r*0.82,hy+r*0.72,r*0.3,hc);return o;}
+    case 'black power':return circle(0,hy-r*0.25,r*1.48,hc);
+    case 'rabo de cavalo':return `<ellipse cx="${f(r*1.05)}" cy="${f(hy+r*0.35)}" rx="${f(r*0.28)}" ry="${f(r*0.72)}" fill="${hc}" transform="rotate(-18 ${f(r*1.05)} ${f(hy+r*0.35)})"/>`;
+    case 'coque':return circle(0,hy-r*1.08,r*0.42,hc);
+  }
+  return '';
+}
+function hairFront(s,r,hy,hc,idade){
+  const P=(d,extra='')=>`<path d="${d}" fill="${hc}" ${extra}/>`;
+  switch(s){
+    case 'curto':return P(cap(r,hy,-0.42,0.12));
+    case 'raspado':return P(cap(r,hy,-0.64,-0.2),'opacity=".9"');
+    case 'longo':{let o=P(cap(r,hy,-0.4,0.15));for(const k of[-1,1])o+=P(`M${f(k*r*1.06)} ${f(hy+r*0.1)} Q${f(k*r*1.12)} ${f(hy+r*1.0)} ${f(k*r*0.98)} ${f(hy+r*1.5)} L${f(k*r*0.74)} ${f(hy+r*1.35)} Q${f(k*r*0.86)} ${f(hy+r*0.6)} ${f(k*r*0.84)} ${f(hy-r*0.1)} Z`);return o;}
+    case 'cacheado':{let o=P(cap(r,hy,-0.45,0.05));for(let a=-175;a<=-5;a+=17){const t=a*Math.PI/180;o+=circle(Math.cos(t)*r,hy-r*0.05+Math.sin(t)*r*1.02,r*0.3,hc);}for(const x of[-0.45,0,0.45])o+=circle(x*r,hy-r*0.52,r*0.24,hc);return o;}
+    case 'black power':return P(cap(r,hy,-0.5,0.0));
+    case 'coque':return P(cap(r,hy,-0.55,0.05));
+    case 'rabo de cavalo':return P(cap(r,hy,-0.45,0.08));
+    case 'careca':{let o=`<ellipse cx="${f(-r*0.35)}" cy="${f(hy-r*0.62)}" rx="${f(r*0.22)}" ry="${f(r*0.1)}" fill="#fff" opacity=".22" transform="rotate(-25 ${f(-r*0.35)} ${f(hy-r*0.62)})"/>`;if(idade==='adulto'||idade==='idoso')for(const k of[-1,1])o+=`<ellipse cx="${f(k*r*0.97)}" cy="${f(hy-r*0.2)}" rx="${f(r*0.17)}" ry="${f(r*0.25)}" fill="${hc}"/>`;return o;}
+    case 'tufo':return `<path d="M${f(-r*0.12)} ${f(hy-r*0.98)} Q${f(-r*0.05)} ${f(hy-r*1.38)} ${f(r*0.28)} ${f(hy-r*1.22)}" fill="none" stroke="${hc}" stroke-width="${f(r*0.11)}" stroke-linecap="round"/>`;
+  }
+  return '';
+}
+
+function character(p,o={}){
+  const id='k'+(++UID);
+  const A=AGES[p.idade]||AGES.adulto,s=A.s,r=A.headR,porte=PORTE[p.porte]||1;
+  const skin=SKIN[p.pele].c,skinD=shade(skin,-0.22);
+  const hc=HAIR_C[p.corCabelo]||HAIR_C.preto;
+  const cc=CLOTH_C[p.corRoupa]||'#2C3E66';
+  const roupa=p.idade==='bebe'?'body':p.roupa;
+  const acc=p.acessorios||[];
+  const sw=A.sw*porte,hipW=sw*0.84,T=A.torso;
+  const shoeH=7*s+2,legTop=-A.legs-shoeH*0.5,torsoTop=legTop-T,neckTop=torsoTop-A.neck,hy=neckTop-r*0.82;
+  const B=[];
+  B.push(`<ellipse cx="0" cy="0" rx="${f(sw*0.85)}" ry="${f(5*s+2)}" fill="#000" opacity=".14"/>`);
+  B.push(hairBack(p.cabelo,r,hy,hc));
+  // pernas e sapatos
+  const pants={'terno':shade(cc,-0.08),'casual':'#3D5A80','vestido':skin,'cardigã':'#5E5A55','jaleco':'#2F3E46','body':cc}[roupa]||'#3D5A80';
+  const shoe={'casual':'#F0F0F0','body':skin,'vestido':'#7B2D3B'}[roupa]||'#2B2B2B';
+  const legW=hipW*0.42,gap=hipW*0.07;
+  [-gap/2-legW,gap/2].forEach((lx,i)=>{
+    B.push(`<rect x="${f(lx)}" y="${f(legTop-6)}" width="${f(legW)}" height="${f(A.legs+6)}" rx="${f(legW*0.35)}" fill="${pants}" stroke="${shade(pants,-0.2)}" stroke-width=".8"/>`);
+    B.push(`<ellipse cx="${f(lx+legW/2+(i?3:-3)*s)}" cy="${f(-shoeH*0.5)}" rx="${f(legW*0.7)}" ry="${f(shoeH*0.5+1)}" fill="${shoe}" stroke="${shade(shoe,-0.25)}" stroke-width=".8"/>`);
+  });
+  // tronco
+  const tp=(bot,wb,fill,extra='')=>{const d=torsoPath(torsoTop,bot,sw,wb,sw*0.26);return `<path d="${d}" fill="${fill}" ${extra}/><path d="${d}" fill="url(#sombra)"/>`;};
+  if(roupa==='vestido'){
+    B.push(`<path d="M${f(-hipW*0.5)} ${f(legTop-6)} L${f(hipW*0.5)} ${f(legTop-6)} L${f(hipW*0.85)} ${f(legTop+A.legs*0.5)} Q0 ${f(legTop+A.legs*0.58)} ${f(-hipW*0.85)} ${f(legTop+A.legs*0.5)} Z" fill="${cc}" stroke="${shade(cc,-0.2)}" stroke-width=".8"/>`);
+    B.push(tp(legTop+2,hipW,cc));
+  }else if(roupa==='jaleco'){
+    B.push(tp(legTop+A.legs*0.42,hipW*1.15,'#F4F4F2','stroke="#D4D4CF" stroke-width="1"'));
+  }else B.push(tp(legTop+2,hipW,cc,`stroke="${shade(cc,-0.2)}" stroke-width=".8"`));
+  // pescoço
+  B.push(`<rect x="${f(-r*0.27)}" y="${f(neckTop-r*0.4)}" width="${f(r*0.54)}" height="${f(A.neck+r*0.4+5*s)}" rx="${f(r*0.18)}" fill="${skin}"/>`);
+  B.push(`<rect x="${f(-r*0.27)}" y="${f(neckTop+r*0.2)}" width="${f(r*0.54)}" height="${f(r*0.16)}" fill="${skinD}" opacity=".45"/>`);
+  // detalhes da roupa
+  if(roupa==='terno'){
+    B.push(poly([[-sw*0.17,torsoTop-1],[sw*0.17,torsoTop-1],[0,torsoTop+T*0.42]],'#F7F7F5'));
+    B.push(poly([[-3.5*s,torsoTop+2*s],[3.5*s,torsoTop+2*s],[5.5*s,torsoTop+T*0.34],[0,torsoTop+T*0.4],[-5.5*s,torsoTop+T*0.34]],p.corDetalhe||'#B23A48'));
+    for(const k of[-1,1])B.push(poly([[k*sw*0.17,torsoTop],[k*sw*0.32,torsoTop+1],[k*sw*0.02,torsoTop+T*0.5]],shade(cc,-0.2)));
+    B.push(circle(0,torsoTop+T*0.62,2.2*s,shade(cc,-0.4)));
+  }else if(roupa==='cardigã'){
+    B.push(poly([[-sw*0.15,torsoTop-1],[sw*0.15,torsoTop-1],[0,torsoTop+T*0.38]],'#EFEDE6'));
+    B.push(st(`M0 ${f(torsoTop+T*0.38)} L0 ${f(legTop)}`,shade(cc,-0.3),1));
+    for(const y of[0.52,0.68,0.84])B.push(circle(0,torsoTop+T*y,2.2*s,shade(cc,-0.35)));
+  }else if(roupa==='jaleco'){
+    B.push(poly([[-sw*0.16,torsoTop-1],[sw*0.16,torsoTop-1],[0,torsoTop+T*0.4]],cc));
+    B.push(st(`M0 ${f(torsoTop+T*0.4)} L0 ${f(legTop+A.legs*0.42)}`,'#CFCFCA',1.2));
+    B.push(`<rect x="${f(sw*0.12)}" y="${f(torsoTop+T*0.55)}" width="${f(sw*0.22)}" height="${f(T*0.12)}" rx="2" fill="none" stroke="#CFCFCA" stroke-width="1.2"/>`);
+  }else if(roupa==='casual'){
+    B.push(st(`M${f(-r*0.32)} ${f(torsoTop+0.5)} Q0 ${f(torsoTop+8*s)} ${f(r*0.32)} ${f(torsoTop+0.5)}`,shade(cc,-0.25),1.4));
+  }else if(roupa==='body'){
+    for(const y of[0.4,0.6])B.push(circle(0,torsoTop+T*y,2.4*s,'#FFFFFF',`opacity=".85"`));
+  }
+  // braços
+  const armW=Math.max(7,13*s*Math.sqrt(porte)),L=T*0.92;
+  const shortSl=(roupa==='casual'||roupa==='vestido'||roupa==='body');
+  const sleeve=roupa==='jaleco'?'#F4F4F2':cc;
+  const SH=[{x:-sw/2+armW*0.5,y:torsoTop+armW*0.55},{x:sw/2-armW*0.5,y:torsoTop+armW*0.55}];
+  const pose=p.pose||'parado';
+  const pts=i=>{const sh=SH[i],d=i?1:-1;const idle=[{x:sh.x+d*6*s,y:sh.y+L*0.48},{x:sh.x+d*7*s,y:sh.y+L*0.95}];
+    switch(pose){
+      case 'apontando':return i?[{x:sh.x+L*0.42,y:sh.y+L*0.02},{x:sh.x+L*0.88,y:sh.y-L*0.18}]:idle;
+      case 'acenando':return i?[{x:sh.x+L*0.42,y:sh.y+L*0.18},{x:sh.x+L*0.5,y:sh.y-L*0.32}]:idle;
+      case 'comemorando':return [{x:sh.x+d*L*0.3,y:sh.y-L*0.25},{x:sh.x+d*L*0.38,y:sh.y-L*0.7}];
+      case 'pensando':return i?[{x:sh.x+8*s,y:sh.y+L*0.5},{x:r*0.3,y:hy+r*0.98}]:[{x:sh.x-4*s,y:sh.y+L*0.48},{x:SH[1].x+4*s,y:sh.y+L*0.5}];
+      case 'braços cruzados':return i?[{x:sh.x+3*s,y:sh.y+L*0.45},{x:-sw*0.3,y:sh.y+L*0.36}]:[{x:sh.x-3*s,y:sh.y+L*0.45},{x:sw*0.3,y:sh.y+L*0.32}];
+    }return idle;};
+  const arm=i=>{const sh=SH[i],[e,h]=pts(i);const d=`M${f(sh.x)} ${f(sh.y)} L${f(e.x)} ${f(e.y)} L${f(h.x)} ${f(h.y)}`;let g='';
+    if(shortSl){g+=st(d,skinD,armW+1.6)+st(d,skin,armW);const mx=sh.x+(e.x-sh.x)*0.6,my=sh.y+(e.y-sh.y)*0.6,ds=`M${f(sh.x)} ${f(sh.y)} L${f(mx)} ${f(my)}`;g+=st(ds,shade(sleeve,-0.2),armW+3.2)+st(ds,sleeve,armW+1.6);}
+    else g+=st(d,shade(sleeve,-0.25),armW+1.6)+st(d,sleeve,armW);
+    return g+circle(h.x,h.y,armW*0.62,skin,`stroke="${skinD}" stroke-width=".8"`);};
+  const ARMS=arm(0)+arm(1);
+  // cabeça
+  const H=[];
+  for(const k of[-1,1])H.push(circle(k*r*0.97,hy+r*0.1,r*0.19,skin)+circle(k*r*0.97,hy+r*0.1,r*0.09,skinD));
+  H.push(`<ellipse cx="0" cy="${f(hy)}" rx="${f(r)}" ry="${f(r*1.04)}" fill="${skin}"/><ellipse cx="0" cy="${f(hy)}" rx="${f(r)}" ry="${f(r*1.04)}" fill="url(#sombra)"/>`);
+  const e=p.expressao||'neutro',ex=r*0.36,ey=hy+r*0.1,ink='#1F1A17';
+  let er=r*({bebe:0.13,crianca:0.115}[p.idade]||0.095);if(e==='surpreso')er*=1.2;
+  for(const k of[-1,1])H.push(`<ellipse cx="${f(k*ex)}" cy="${f(ey)}" rx="${f(er)}" ry="${f(er*1.12)}" fill="${ink}"/>`+circle(k*ex+er*0.35,ey-er*0.4,er*0.33,'#fff'));
+  const bc=(p.cabelo==='careca'||p.cabelo==='tufo')?shade(skin,-0.45):(['loiro','branco','grisalho'].includes(p.corCabelo)?shade(hc,-0.35):hc);
+  const BR={neutro:[0,0],feliz:[-0.05,-0.03],triste:[-0.1,0.04],surpreso:[-0.14,-0.12],bravo:[0.09,-0.05],pensativo:[0,0],confiante:[0.04,-0.01]}[e]||[0,0];
+  const by=ey-r*0.3;
+  for(const k of[-1,1]){let[bi,bo]=BR;if(e==='pensativo'&&k===1){bi=-0.12;bo=-0.1;}H.push(st(`M${f(k*(ex-r*0.15))} ${f(by+r*bi)} L${f(k*(ex+r*0.16))} ${f(by+r*bo)}`,bc,r*0.075));}
+  H.push(st(`M${f(-r*0.08)} ${f(hy+r*0.34)} Q0 ${f(hy+r*0.41)} ${f(r*0.08)} ${f(hy+r*0.34)}`,shade(skin,-0.3),r*0.05));
+  if(p.idade==='bebe'||p.idade==='crianca'||e==='feliz')for(const k of[-1,1])H.push(circle(k*r*0.55,hy+r*0.42,r*0.13,'#FF6B6B','opacity=".22"'));
+  const my=hy+r*0.6,mw=r*0.27;
+  if(acc.includes('barba')){
+    H.push(`<clipPath id="${id}b"><ellipse cx="0" cy="${f(hy+r*0.08)}" rx="${f(r*1.01)}" ry="${f(r*1.14)}"/></clipPath>`);
+    H.push(`<path clip-path="url(#${id}b)" d="M${f(-r*1.2)} ${f(hy-r*0.05)} L${f(-r*0.86)} ${f(hy-r*0.05)} Q${f(-r*0.78)} ${f(hy+r*0.5)} ${f(-r*0.3)} ${f(hy+r*0.47)} Q0 ${f(hy+r*0.42)} ${f(r*0.3)} ${f(hy+r*0.47)} Q${f(r*0.78)} ${f(hy+r*0.5)} ${f(r*0.86)} ${f(hy-r*0.05)} L${f(r*1.2)} ${f(hy-r*0.05)} L${f(r*1.2)} ${f(hy+r*1.6)} L${f(-r*1.2)} ${f(hy+r*1.6)} Z" fill="${hc}"/>`);
+    H.push(`<ellipse cx="0" cy="${f(my+r*0.02)}" rx="${f(mw*1.05)}" ry="${f(r*0.12)}" fill="${skin}"/>`);
+  }
+  const mc='#3A1D16',lw=r*0.07;
+  const M={
+    neutro:()=>st(`M${f(-mw*0.55)} ${f(my)} L${f(mw*0.55)} ${f(my)}`,mc,lw),
+    feliz:()=>`<path d="M${f(-mw)} ${f(my-r*0.05)} Q0 ${f(my+r*0.34)} ${f(mw)} ${f(my-r*0.05)} Z" fill="#6B2A26" stroke="${mc}" stroke-width="${f(lw*0.6)}" stroke-linejoin="round"/>`,
+    triste:()=>st(`M${f(-mw*0.7)} ${f(my+r*0.07)} Q0 ${f(my-r*0.1)} ${f(mw*0.7)} ${f(my+r*0.07)}`,mc,lw),
+    surpreso:()=>`<ellipse cx="0" cy="${f(my+r*0.03)}" rx="${f(mw*0.38)}" ry="${f(mw*0.52)}" fill="#6B2A26" stroke="${mc}" stroke-width="${f(lw*0.6)}"/>`,
+    bravo:()=>st(`M${f(-mw*0.65)} ${f(my+r*0.05)} Q0 ${f(my-r*0.05)} ${f(mw*0.65)} ${f(my+r*0.05)}`,mc,lw*1.15),
+    pensativo:()=>st(`M${f(-mw*0.2)} ${f(my+r*0.02)} Q${f(mw*0.3)} ${f(my)} ${f(mw*0.75)} ${f(my-r*0.07)}`,mc,lw),
+    confiante:()=>st(`M${f(-mw*0.7)} ${f(my-r*0.01)} Q0 ${f(my+r*0.13)} ${f(mw*0.75)} ${f(my-r*0.04)}`,mc,lw)
+  };
+  H.push((M[e]||M.neutro)());
+  if(acc.includes('bigode')||acc.includes('barba'))H.push(`<path d="M${f(-r*0.34)} ${f(my-r*0.06)} Q0 ${f(my-r*0.26)} ${f(r*0.34)} ${f(my-r*0.06)} Q0 ${f(my-r*0.13)} ${f(-r*0.34)} ${f(my-r*0.06)} Z" fill="${hc}"/>`);
+  if(p.idade==='idoso'){const wc=shade(skin,-0.3);for(const k of[-1,1])H.push(st(`M${f(k*(ex+r*0.18))} ${f(ey-r*0.06)} L${f(k*(ex+r*0.27))} ${f(ey-r*0.11)}`,wc,r*0.035)+st(`M${f(k*(ex+r*0.18))} ${f(ey+r*0.04)} L${f(k*(ex+r*0.27))} ${f(ey+r*0.07)}`,wc,r*0.035));}
+  if(acc.includes('oculos')){const gc='#2A2A2A';for(const k of[-1,1])H.push(circle(k*ex,ey,r*0.21,'rgba(255,255,255,.18)',`stroke="${gc}" stroke-width="${f(r*0.05)}"`)+st(`M${f(k*(ex+r*0.21))} ${f(ey)} L${f(k*r*0.95)} ${f(ey-r*0.03)}`,gc,r*0.045));H.push(st(`M${f(-ex+r*0.21)} ${f(ey)} Q0 ${f(ey-r*0.07)} ${f(ex-r*0.21)} ${f(ey)}`,gc,r*0.05));}
+  H.push(hairFront(p.cabelo,r,hy,hc,p.idade));
+  const body=B.join('')+(pose==='pensando'?'':ARMS)+H.join('')+(pose==='pensando'?ARMS:'');
+  const sc=o.scale||1;
+  return `<g transform="translate(${f(o.x||0)} ${f(o.y||0)}) scale(${(o.flip?-1:1)*sc} ${sc})">${body}</g>`;
+}
+
+/* ===================== ELENCO ===================== */
+const CAST=[
+  {nome:'Líder executivo',p:{idade:'adulto',pele:1,cabelo:'curto',corCabelo:'castanho',roupa:'terno',corRoupa:'azul marinho',porte:'medio',expressao:'confiante',pose:'braços cruzados'}},
+  {nome:'Executiva',p:{idade:'adulto',pele:4,cabelo:'coque',corCabelo:'preto',roupa:'terno',corRoupa:'vinho',corDetalhe:'#C9962B',porte:'magro',expressao:'confiante',pose:'parado'}},
+  {nome:'Mentor',p:{idade:'idoso',pele:2,cabelo:'careca',corCabelo:'grisalho',roupa:'cardigã',corRoupa:'verde',porte:'medio',expressao:'feliz',pose:'acenando',acessorios:['barba','oculos']}},
+  {nome:'Mentora',p:{idade:'idoso',pele:5,cabelo:'curto',corCabelo:'branco',roupa:'cardigã',corRoupa:'mostarda',porte:'medio',expressao:'feliz',pose:'parado',acessorios:['oculos']}},
+  {nome:'Estagiário',p:{idade:'adolescente',pele:3,cabelo:'cacheado',corCabelo:'castanho',roupa:'casual',corRoupa:'azul claro',porte:'magro',expressao:'surpreso',pose:'parado'}},
+  {nome:'Jovem talento',p:{idade:'adolescente',pele:0,cabelo:'rabo de cavalo',corCabelo:'ruivo',roupa:'casual',corRoupa:'rosa',porte:'magro',expressao:'feliz',pose:'acenando'}},
+  {nome:'Médica',p:{idade:'adulto',pele:3,cabelo:'longo',corCabelo:'preto',roupa:'jaleco',corRoupa:'azul claro',porte:'medio',expressao:'neutro',pose:'apontando'}},
+  {nome:'Trabalhador',p:{idade:'adulto',pele:4,cabelo:'raspado',corCabelo:'preto',roupa:'casual',corRoupa:'mostarda',porte:'robusto',expressao:'feliz',pose:'comemorando'}},
+  {nome:'Menino',p:{idade:'crianca',pele:0,cabelo:'curto',corCabelo:'loiro',roupa:'casual',corRoupa:'verde',porte:'medio',expressao:'feliz',pose:'comemorando'}},
+  {nome:'Menina',p:{idade:'crianca',pele:5,cabelo:'black power',corCabelo:'preto',roupa:'vestido',corRoupa:'rosa',porte:'medio',expressao:'feliz',pose:'acenando'}},
+  {nome:'Bebê (pele clara)',p:{idade:'bebe',pele:0,cabelo:'tufo',corCabelo:'loiro',roupa:'casual',corRoupa:'azul claro',porte:'medio',expressao:'feliz',pose:'parado'}},
+  {nome:'Bebê (pele morena)',p:{idade:'bebe',pele:4,cabelo:'cacheado',corCabelo:'preto',roupa:'casual',corRoupa:'mostarda',porte:'medio',expressao:'surpreso',pose:'comemorando'}},
+  {nome:'Empreendedor',p:{idade:'adulto',pele:2,cabelo:'curto',corCabelo:'preto',roupa:'casual',corRoupa:'cinza',porte:'medio',expressao:'pensativo',pose:'pensando',acessorios:['barba']}},
+  {nome:'Professora',p:{idade:'adulto',pele:1,cabelo:'longo',corCabelo:'castanho',roupa:'vestido',corRoupa:'verde',porte:'magro',expressao:'confiante',pose:'apontando',acessorios:['oculos']}},
+  {nome:'Senhor',p:{idade:'idoso',pele:4,cabelo:'raspado',corCabelo:'branco',roupa:'terno',corRoupa:'cinza',corDetalhe:'#2C3E66',porte:'robusto',expressao:'neutro',pose:'parado',acessorios:['bigode']}},
+  {nome:'Atleta',p:{idade:'adulto',pele:5,cabelo:'rabo de cavalo',corCabelo:'preto',roupa:'casual',corRoupa:'vinho',porte:'medio',expressao:'feliz',pose:'comemorando'}}
+];
+const VB='-130 -385 260 395';
+const cellSVG=p=>`<svg viewBox="${VB}" xmlns="http://www.w3.org/2000/svg">${DEFS}${character(p)}</svg>`;
+
+document.getElementById('cast').innerHTML=CAST.map(c=>`<div class="cell">${cellSVG(c.p)}<b>${c.nome}</b></div>`).join('');
+
+const lider=CAST[0].p;
+const MOMENTS=[['neutro','parado','Ouvindo'],['feliz','acenando','Cumprimentando'],['confiante','apontando','Dando direção'],['pensativo','pensando','Decidindo'],['surpreso','parado','Recebendo a notícia'],['triste','parado','Diante do fracasso'],['bravo','braços cruzados','Cobrando'],['feliz','comemorando','Vitória da equipe']];
+document.getElementById('consist').innerHTML=MOMENTS.map(([e,po,t])=>`<div class="cell">${cellSVG({...lider,expressao:e,pose:po})}<span>${t}</span></div>`).join('');
+
+/* ===================== CENA ===================== */
+function scene(){
+  let s=`<svg class="scene" viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,'Segoe UI',sans-serif">${DEFS}`;
+  s+=`<rect width="1280" height="720" fill="#E8E2D6"/><rect y="520" width="1280" height="200" fill="#C9B595"/><rect y="520" width="1280" height="8" fill="#B39E7C"/>`;
+  s+=`<rect x="800" y="80" width="380" height="330" rx="6" fill="#FFFFFF"/><rect x="814" y="94" width="352" height="302" fill="#CFE8F3"/>`;
+  [[820,250,50],[875,200,40],[920,280,60],[985,170,45],[1035,230,55],[1095,190,40],[1140,260,26]].forEach(([x,y,w],i)=>{s+=`<rect x="${x}" y="${y}" width="${w}" height="${396-y}" fill="${i%2?'#86AEC4':'#9DC0D3'}"/>`;});
+  s+=`<rect x="987" y="94" width="6" height="302" fill="#fff"/><rect x="814" y="242" width="352" height="6" fill="#fff"/>`;
+  s+=`<rect x="100" y="100" width="400" height="270" rx="8" fill="#3A3F47"/><rect x="110" y="110" width="380" height="250" rx="4" fill="#FBFBF8"/>`;
+  s+=`<text x="130" y="145" font-size="18" font-weight="700" fill="#2C3E66">Crescimento do time</text>`;
+  [[150,50,'#7FB3D5'],[225,85,'#5B8DB8'],[300,125,'#2C3E66'],[375,170,'#C9962B']].forEach(([x,h,c])=>{s+=`<rect x="${x}" y="${330-h}" width="50" height="${h}" rx="4" fill="${c}"/>`;});
+  s+=`<line x1="135" y1="330" x2="465" y2="330" stroke="#3A3F47" stroke-width="2"/>`;
+  s+=`<polyline points="160,290 245,262 320,220 408,152" fill="none" stroke="#B23A48" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><polygon points="420,142 398,146 413,166" fill="#B23A48"/>`;
+  s+=`<polygon points="1205,560 1255,560 1248,612 1212,612" fill="#B5643C"/>`;
+  [[-40,'#4F8A5B'],[-15,'#3F6B4E'],[10,'#4F8A5B'],[35,'#3F6B4E'],[-60,'#3F6B4E'],[55,'#4F8A5B']].forEach(([a,c])=>{s+=`<ellipse cx="1230" cy="505" rx="14" ry="52" fill="${c}" transform="rotate(${a} 1230 560)"/>`;});
+  const sc=1.3,g=625;
+  s+=character({...lider,expressao:'confiante',pose:'apontando'},{x:600,y:g,scale:sc,flip:true});
+  s+=character({...CAST[4].p,expressao:'feliz'},{x:800,y:g,scale:sc});
+  s+=character({...CAST[1].p,expressao:'pensativo',pose:'pensando'},{x:950,y:g,scale:sc});
+  s+=character({...CAST[2].p,pose:'parado'},{x:1100,y:g,scale:sc});
+  s+=`<rect x="40" y="30" width="250" height="40" rx="20" fill="#2C3E66"/><text x="165" y="56" text-anchor="middle" font-size="16" font-weight="700" fill="#fff" letter-spacing="1.5">LIDERANÇA · PARTE 1</text>`;
+  s+=`<rect x="190" y="645" width="900" height="54" rx="12" fill="#000" opacity=".62"/><text x="640" y="680" text-anchor="middle" font-size="25" fill="#fff" font-weight="600">Um grande líder não cria seguidores. Cria novos líderes.</text>`;
+  return s+'</svg>';
+}
+document.getElementById('scene').innerHTML=scene();
+
+/* ===================== NÚMEROS ===================== */
+const looks=5*SKIN.length*HAIR_STYLES.length*Object.keys(HAIR_C).length*OUTFITS.length*Object.keys(CLOTH_C).length*3*8;
+const fmt=n=>n.toLocaleString('pt-BR');
+document.getElementById('stats').innerHTML=`<span class="stat"><b>${fmt(looks)}</b> aparências diferentes</span><span class="stat"><b>${EXPR.length}</b> expressões × <b>${POSES.length}</b> poses</span><span class="stat"><b>R$ 0</b> de custo</span>`;
+
+/* ===================== CRIADOR ===================== */
+const FIELDS=[
+  ['idade','Idade',Object.keys(AGES).map(k=>[k,AGE_LABEL[k]])],
+  ['pele','Tom de pele',SKIN.map((x,i)=>[i,x.n])],
+  ['cabelo','Cabelo',HAIR_STYLES.map(x=>[x,x])],
+  ['corCabelo','Cor do cabelo',Object.keys(HAIR_C).map(x=>[x,x])],
+  ['roupa','Roupa (bebês usam body)',OUTFITS.map(x=>[x,x])],
+  ['corRoupa','Cor da roupa',Object.keys(CLOTH_C).map(x=>[x,x])],
+  ['porte','Porte',Object.keys(PORTE).map(x=>[x,x==='medio'?'médio':x])],
+  ['expressao','Expressão',EXPR.map(x=>[x,x])],
+  ['pose','Pose',POSES.map(x=>[x,x])]
+];
+let state={idade:'bebe',pele:4,cabelo:'cacheado',corCabelo:'preto',roupa:'casual',corRoupa:'verde',porte:'medio',expressao:'feliz',pose:'acenando',acessorios:[]};
+const ctr=document.getElementById('controls');
+ctr.innerHTML=FIELDS.map(([k,l,opts])=>`<label>${l}<select data-k="${k}">${opts.map(([v,t])=>`<option value="${v}">${t}</option>`).join('')}</select></label>`).join('')
+  +`<div class="checks">${ACC.map(a=>`<label><input type="checkbox" data-acc="${a}"> ${a==='oculos'?'óculos':a}</label>`).join('')}</div><button id="rnd">Gerar personagem aleatório</button>`;
+function sync(){ctr.querySelectorAll('select').forEach(s=>s.value=state[s.dataset.k]);ctr.querySelectorAll('[data-acc]').forEach(c=>c.checked=state.acessorios.includes(c.dataset.acc));draw();}
+function draw(){document.getElementById('pv').innerHTML=cellSVG(state);document.getElementById('json').textContent=JSON.stringify({nome:'Novo personagem',...state},null,2);}
+ctr.addEventListener('change',ev=>{const t=ev.target;if(t.dataset.k){state[t.dataset.k]=t.dataset.k==='pele'?+t.value:t.value;}else if(t.dataset.acc){state.acessorios=[...ctr.querySelectorAll('[data-acc]:checked')].map(c=>c.dataset.acc);}draw();});
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+document.getElementById('rnd').onclick=()=>{
+  const idade=pick(Object.keys(AGES));
+  const cabelo=idade==='bebe'?pick(['tufo','careca','cacheado','curto']):pick(HAIR_STYLES.filter(h=>h!=='tufo'));
+  const corCabelo=idade==='idoso'?pick(['grisalho','branco']):pick(['preto','castanho','loiro','ruivo','preto','castanho']);
+  const acessorios=ACC.filter(a=>a==='oculos'?(idade!=='bebe'&&Math.random()<0.25):((idade==='adulto'||idade==='idoso')&&Math.random()<0.2));
+  state={idade,pele:Math.floor(Math.random()*SKIN.length),cabelo,corCabelo,roupa:pick(OUTFITS),corRoupa:pick(Object.keys(CLOTH_C)),porte:pick(Object.keys(PORTE)),expressao:pick(EXPR),pose:pick(POSES),acessorios};
+  sync();
+};
+sync();
+</script>
+</body>
+</html>
