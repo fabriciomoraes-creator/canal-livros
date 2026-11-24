@@ -66,6 +66,7 @@ def _info_arquivos(titulos: list[str], api: str) -> list[dict]:
             if ii.get("width", 0) < 700:
                 continue
             autor = re.sub("<[^>]+>", "", meta.get("Artist", {}).get("value", "desconhecido")).strip()
+            autor = re.sub(r"^(.+?)\1+$", r"\1", autor)   # "Unknown authorUnknown author" -> "Unknown author"
             desc = re.sub("<[^>]+>", "", meta.get("ImageDescription", {}).get("value", "")).strip()
             out.append({"arquivo": p["title"], "url": html.unescape(ii.get("thumburl") or ii["url"]),
                         "pagina": ii.get("descriptionurl"), "licenca": lic, "autor": autor[:120],
