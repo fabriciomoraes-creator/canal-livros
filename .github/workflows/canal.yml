@@ -22,9 +22,6 @@ permissions:
   contents: write
   actions: read
 
-concurrency:
-  group: canal
-  cancel-in-progress: false
 
 env:
   TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
@@ -41,6 +38,7 @@ env:
 
 jobs:
   tick:
+    concurrency: { group: canal-tick, cancel-in-progress: false }
     runs-on: ubuntu-latest
     timeout-minutes: 10
     outputs:
@@ -61,6 +59,7 @@ jobs:
   produzir:
     needs: tick
     if: needs.tick.outputs.produzir != ''
+    concurrency: { group: "canal-produzir-${{ needs.tick.outputs.produzir }}", cancel-in-progress: false }
     runs-on: ubuntu-latest
     timeout-minutes: 170
     steps:
@@ -95,6 +94,7 @@ jobs:
   publicar:
     needs: tick
     if: needs.tick.outputs.publicar != ''
+    concurrency: { group: canal-publicar, cancel-in-progress: false }
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:

@@ -1,0 +1,63 @@
+// "Porteiro" do canal (Cloudflare Workers, plano grátis).
+// A cada minuto: se você mandou algo no Telegram (comando ou botão), acorda o robô no GitHub na hora.
+// Também faz o papel do relógio: leituras a cada 2 h e a produção da madrugada.
+
+const HORARIOS_TICK = ["10:05", "12:05", "14:05", "16:05", "18:05", "20:05", "22:05", "23:05", "00:05", "02:05"]; // UTC
+const HORARIO_PRODUCAO = "05:10"; // UTC = 02:10 em Brasília
+
+async function gh(env, caminho, opcoes = {}) {
+  return fetch(`https://api.github.com/repos/${env.REPO}${caminho}`, {
+    ...opcoes,
+    headers: { "Authorization": `Bearer ${env.GH_TOKEN}`, "Accept": "application/vnd.github+json",
+               "User-Agent": "porteiro-livros-em-cena", "Content-Type": "application/json" },
+  });
+}
+
+async function acordar(env, acao) {
+  const r = await gh(env, "/actions/workflows/canal.yml/dispatches",
+    { method: "POST", body: JSON.stringify({ ref: "main", inputs: { acao } }) });
+  return r.status;
+}
+
+async function roboOcupadoComTick(env) {
+  // já existe uma leitura do Telegram rodando ou na fila? (evita acordar duas vezes)
+  for (const status of ["queued", "in_progress"]) {
+    const r = await gh(env, `/actions/workflows/canal.yml/runs?status=${status}&per_page=5`);
+    if (!r.ok) continue;
+    const j = await r.json();
+    const recentes = (j.workflow_runs || []).filter(w => Date.now() - Date.parse(w.created_at) < 4 * 60 * 1000);
+    if (recentes.length) return true;
+  }
+  return false;
+}
+
+async function verTelegram(env) {
+  const r = await fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/getUpdates?timeout=0&limit=20`);
+  if (!r.ok) return 0;
+  const j = await r.json();
+  const novos = j.result || [];
+  // responde os botões na hora ("Recebido!"), sem consumir as mensagens (o robô lê depois)
+  for (const u of novos) {
+    if (u.callback_query) {
+      await fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/answerCallbackQuery`, {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ callback_query_id: u.callback_query.id, text: "✅ Recebido! Processando..." }),
+      });
+    }
+  }
+  return novos.length;
+}
+
+export default {
+  async scheduled(evento, env, ctx) {
+    const d = new Date(evento.scheduledTime);
+    const hm = d.toISOString().slice(11, 16);
+    if (hm === HORARIO_PRODUCAO) { await acordar(env, "produzir-agora"); return; }
+    if (HORARIOS_TICK.includes(hm)) { await acordar(env, "tick"); return; }
+    const pendentes = await verTelegram(env);
+    if (pendentes > 0 && !(await roboOcupadoComTick(env))) await acordar(env, "tick");
+  },
+  async fetch(req, env) {
+    return new Response("Porteiro do Livros em Cena funcionando ✅", { headers: { "content-type": "text/plain; charset=utf-8" } });
+  },
+};

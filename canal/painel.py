@@ -236,7 +236,7 @@ def publicar_manual(p: dict) -> None:
     if not pub:
         try:
             pasta = SAIDA / "publicar" / p["id"]
-            arqs = {a.name: a for a in github.baixar_release(f"video-{p['id']}", pasta)}
+            arqs = {a.name: a for a in github.baixar_release(f"video-{p['id']}", pasta, so={"publicacao.json"})}
             pub = ler_json(arqs["publicacao.json"])
         except Exception as e:
             log(f"Sem publicacao.json: {e}")

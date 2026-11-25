@@ -79,7 +79,7 @@ def baixar_artifact(nome: str, pasta: Path) -> list[Path]:
     return saida
 
 
-def baixar_release(tag: str, pasta: Path) -> list[Path]:
+def baixar_release(tag: str, pasta: Path, so: set[str] | None = None) -> list[Path]:
     r = requests.get(f"{API}/repos/{_repo()}/releases/tags/{tag}", headers=_h(), timeout=60)
     if not r.ok:
         log(f"Release {tag} não encontrada; usando o artifact.")
@@ -87,6 +87,8 @@ def baixar_release(tag: str, pasta: Path) -> list[Path]:
     pasta.mkdir(parents=True, exist_ok=True)
     saida = []
     for a in r.json()["assets"]:
+        if so and a["name"] not in so:
+            continue
         destino = pasta / a["name"]
         with requests.get(a["url"], headers={**_h(), "Accept": "application/octet-stream"}, stream=True,
                           timeout=1800) as d:
