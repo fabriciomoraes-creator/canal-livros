@@ -112,3 +112,166 @@ def miniatura(titulo_livro: str, chamada: str, img: Path, destino: Path) -> Path
     d.text((60, y + 20), titulo_livro, font=f2, fill=(240, 240, 240), stroke_width=3, stroke_fill=(0, 0, 0))
     im.save(destino, quality=92)
     return destino
+
+
+# ====================================================================== versão nova
+FONTES_DIR = Path(__file__).resolve().parent.parent / "assets" / "fontes"
+
+
+def _fonte(nome: str, tam: int) -> ImageFont.FreeTypeFont:
+    arq = FONTES_DIR / nome
+    return ImageFont.truetype(str(arq if arq.exists() else FONTE), tam)
+
+
+def _cartao_final_vertical(fundo: Path, destino: Path, canal: str) -> Path:
+    """Tela final dos Shorts: ▶ ASSISTA AO FILME COMPLETO."""
+    im = Image.open(fundo).convert("RGB")
+    im = im.resize((int(im.width * H / im.height), H))
+    l = max(0, (im.width - W) // 2)
+    im = im.crop((l, 0, l + W, H)).filter(ImageFilter.GaussianBlur(25))
+    im = ImageEnhance.Brightness(im).enhance(0.35)
+    d = ImageDraw.Draw(im)
+    f_play, f1, f2, f3 = _fonte("Montserrat-ExtraBold.ttf", 210), _fonte("Montserrat-ExtraBold.ttf", 92), \
+        _fonte("Cinzel-ExtraBold.ttf", 70), _fonte("Montserrat-SemiBold.ttf", 46)
+    d.ellipse([W / 2 - 150, 520, W / 2 + 150, 820], fill=(204, 26, 26))
+    d.polygon([(W / 2 - 45, 590), (W / 2 - 45, 750), (W / 2 + 75, 670)], fill=(255, 255, 255))
+    for i, ln in enumerate(["ASSISTA AO", "FILME COMPLETO"]):
+        d.text((W / 2, 950 + i * 110), ln, font=f1, fill=(255, 214, 60) if i else (255, 255, 255),
+               anchor="mm", stroke_width=6, stroke_fill=(0, 0, 0))
+    d.text((W / 2, 1210), "no canal", font=f3, fill=(235, 228, 210), anchor="mm")
+    d.text((W / 2, 1290), canal.upper(), font=f2, fill=(240, 205, 120), anchor="mm", stroke_width=3, stroke_fill=(0, 0, 0))
+    d.text((W / 2, 1480), "toque no link logo abaixo", font=f3, fill=(255, 255, 255), anchor="mm",
+           stroke_width=3, stroke_fill=(0, 0, 0))
+    d.polygon([(W / 2 - 45, 1560), (W / 2 + 45, 1560), (W / 2, 1625)], fill=(255, 214, 60), outline=(0, 0, 0))
+    im.save(destino, quality=93)
+    return destino
+
+
+def gerar_short(roteiro: dict, short: dict, n: int, pasta_img: Path, manifesto: dict, pasta_out: Path) -> Path | None:
+    """Short com mini-roteiro próprio (gancho → revelação → convite), imagens das cenas e tela final."""
+    import asyncio
+    from . import narracao
+    tmp = pasta_out / "tmp" / f"short{n}"
+    tmp.mkdir(parents=True, exist_ok=True)
+    cfg = config()
+    mp3 = tmp / "voz.mp3"
+    palavras = asyncio.run(narracao._edge(short["narracao"], mp3, cfg["narracao"]["voz_edge"], "+4%"))
+    dur_voz = montagem._ler_audio(mp3).shape[0] / montagem.SR
+    imgs = []
+    for cid in short.get("imagens_de", []):
+        info = manifesto.get(cid, {})
+        for nome in [f"{cid}.jpg"] + info.get("extras", []):
+            if (pasta_img / nome).exists():
+                imgs.append(pasta_img / nome)
+    if not imgs:
+        return None
+    por = max(2.2, min(5.0, dur_voz / max(1, len(imgs))))
+    imgs = (imgs * 3)[: max(1, int(np.ceil(dur_voz / por)))]
+    clipes = []
+    for i, img in enumerate(imgs):
+        q = _quadro_vertical(img, tmp / f"q{i}.jpg")
+        destino = tmp / f"s{i:02d}.mp4"
+        rodar(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-i", str(q), "-t", f"{por:.3f}", "-vf",
+               f"scale=2160:-2,zoompan=z='1+0.05*on/{int(por * 30)}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
+               f":d=1:s={W}x{H}:fps=30,format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+               str(destino)])
+        clipes.append(destino)
+    final_img = _cartao_final_vertical(imgs[-1], tmp / "final.jpg", cfg["canal"]["nome"])
+    rodar(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-i", str(final_img), "-t", "3.2", "-vf",
+           f"fade=t=in:st=0:d=0.3,format=yuv420p", "-r", "30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+           str(tmp / "s99.mp4")])
+    clipes.append(tmp / "s99.mp4")
+    lista = tmp / "lista.txt"
+    lista.write_text("".join(f"file '{c.name}'\n" for c in clipes))
+    mudo = tmp / "mudo.mp4"
+    rodar(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lista), "-c", "copy", str(mudo)])
+    total = por * len(imgs) + 3.2
+    voz = np.zeros(int(montagem.SR * (total + 0.5)), dtype=np.float32)
+    a = montagem._ler_audio(mp3)
+    voz[: len(a)] += a[: len(voz)]
+    from . import sons
+    w = sons.whoosh(0.9, True).astype(np.float32) * 0.3
+    i0 = int((total - 3.2) * montagem.SR)
+    voz[i0:i0 + len(w)] += w[: len(voz) - i0]
+    trilha = pasta_out / "tmp" / "trilha.wav"
+    mix = montagem.trilha_mixada(voz, trilha, cfg["musica"]["volume"]) if trilha.exists() else voz
+    wav = tmp / "audio.wav"
+    montagem._gravar_wav(mix, wav)
+    itens = [{"offset": 0.0, "palavras": montagem.pontuar(palavras, short["narracao"])}]
+    rot = [(0.0, total - 3.2)] if any(manifesto.get(c, {}).get("tipo") == "ia" for c in short.get("imagens_de", [])) else []
+    ass = montagem.legenda_ass(itens, rot, tmp / "leg.ass", W, H, vertical=True,
+                               ganchos=[(0, 3.5, short.get("gancho", ""))])
+    destino = pasta_out / f"corte{n}.mp4"
+    rodar(["ffmpeg", "-y", "-v", "error", "-i", str(mudo), "-i", str(wav), "-vf", f"ass={ass}",
+           "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-c:a", "aac", "-b:a", "160k",
+           "-shortest", "-movflags", "+faststart", str(destino)])
+    log(f"Short {n} pronto ({total:.0f}s)")
+    return destino
+
+
+def miniatura_pro(img: Path, texto: str, destaque: str, livro: str, autor: str, destino: Path) -> Path:
+    """Capa do vídeo: imagem forte à direita, 2 a 4 palavras enormes à esquerda, selo dourado do livro."""
+    LW, LH = 1280, 720
+    im = Image.open(img).convert("RGB")
+    s = max(LW / im.width, LH / im.height)
+    im = im.resize((int(im.width * s + 0.5), int(im.height * s + 0.5)), Image.LANCZOS)
+    l = im.width - LW   # mantém o lado direito (onde fica o assunto)
+    t = (im.height - LH) // 2
+    im = im.crop((l, t, l + LW, t + LH))
+    im = ImageEnhance.Color(ImageEnhance.Contrast(im).enhance(1.25)).enhance(1.2)
+    im = im.filter(ImageFilter.UnsharpMask(radius=2, percent=80, threshold=3))
+    # escurece a esquerda (texto) e as bordas
+    msk = Image.new("L", (LW, LH))
+    md = ImageDraw.Draw(msk)
+    for x in range(LW):
+        md.line([(x, 0), (x, LH)], fill=int(max(0, min(235, 300 - x * 0.42))))
+    im = Image.composite(Image.new("RGB", (LW, LH), (5, 5, 8)), im, msk)
+    yy, xx = np.mgrid[0:LH, 0:LW]
+    vin = np.clip(1.15 - 0.55 * (((xx - LW * 0.62) / LW) ** 2 + ((yy - LH / 2) / LH) ** 2) * 2.2, 0.35, 1.0)
+    im = Image.fromarray((np.array(im) * vin[..., None]).astype(np.uint8))
+    # texto principal
+    palavras = texto.upper().split()[:5]
+    alvo = destaque.upper().strip()
+    camada = Image.new("RGBA", (LW, LH), (0, 0, 0, 0))
+    d = ImageDraw.Draw(camada)
+    tam = 170
+    while True:
+        f = _fonte("Montserrat-ExtraBold.ttf", tam)
+        linhas, atual = [], []
+        for p in palavras:
+            teste = " ".join(atual + [p])
+            if atual and d.textlength(teste, font=f) > 660:
+                linhas.append(atual)
+                atual = [p]
+            else:
+                atual.append(p)
+        if atual:
+            linhas.append(atual)
+        altura = len(linhas) * tam * 1.02
+        if (altura <= 450 and all(d.textlength(" ".join(ln), font=f) <= 680 for ln in linhas)) or tam <= 70:
+            break
+        tam -= 8
+    y = (LH - 90 - altura) / 2
+    sombra = Image.new("RGBA", (LW, LH), (0, 0, 0, 0))
+    ds = ImageDraw.Draw(sombra)
+    for ln in linhas:
+        x = 56
+        for p in ln:
+            cor = (255, 212, 0) if p.strip(".,!?") == alvo or alvo in p else (255, 255, 255)
+            ds.text((x + 6, y + 8), p, font=f, fill=(0, 0, 0, 230))
+            d.text((x, y), p, font=f, fill=cor, stroke_width=max(6, tam // 16), stroke_fill=(0, 0, 0))
+            x += d.textlength(p + " ", font=f)
+        y += tam * 1.02
+    sombra = sombra.filter(ImageFilter.GaussianBlur(8))
+    im = Image.alpha_composite(Image.alpha_composite(im.convert("RGBA"), sombra), camada)
+    # selo dourado com o livro
+    d = ImageDraw.Draw(im)
+    fs = _fonte("Montserrat-ExtraBold.ttf", 30)
+    selo = f"{livro.upper()}  ·  {autor.upper()}" if autor else livro.upper()
+    while d.textlength(selo, font=fs) > 640 and fs.size > 18:
+        fs = _fonte("Montserrat-ExtraBold.ttf", fs.size - 2)
+    wsel = d.textlength(selo, font=fs) + 44
+    d.rounded_rectangle([50, LH - 92, 50 + wsel, LH - 38], radius=27, fill=(214, 166, 70))
+    d.text((72, LH - 65), selo, font=fs, fill=(20, 14, 6), anchor="lm")
+    im.convert("RGB").save(destino, quality=94)
+    return destino

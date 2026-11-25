@@ -234,12 +234,23 @@ def metadados(livro, roteiro) -> dict:
     prompt = f"""Crie os dados de publicação no YouTube para este vídeo sobre "{livro['titulo']}".
 Roteiro: {texto}
 - "titulo": até 70 caracteres, curioso e honesto (sem clickbait enganoso), com o nome do livro.
-- "chamada_miniatura": 3 a 5 palavras fortes para a miniatura.
 - "descricao": 3 parágrafos curtos sobre o vídeo (o livro completo + a história real), sem links.
 - "tags": 15 tags.
-- "cortes": 3 trechos para Shorts. Cada um com "de" e "ate" (ids de cena, contínuos, que somem
-  de 35 a 55 segundos ≈ 80 a 130 palavras) e "gancho" (frase curta de até 8 palavras para o topo).
-JSON: {{"titulo":"","chamada_miniatura":"","descricao":"","tags":[],"cortes":[{{"de":"c03","ate":"c05","gancho":""}}]}}"""
+- "miniaturas": 3 conceitos DIFERENTES de capa (thumbnail) que dão vontade irresistível de clicar,
+  sem mentir. Cada um com: "texto" (2 a 4 palavras em português, impactantes, que não repetem o título),
+  "destaque" (a palavra mais forte do texto, que fica amarela) e "visual" (prompt em INGLÊS para a
+  imagem da capa: UM assunto forte e dramático em close ou plano médio — um rosto com emoção intensa,
+  um objeto icônico, um momento decisivo —, alto contraste, luz cinematográfica, o assunto ocupando o
+  LADO DIREITO e o lado esquerdo escuro e vazio para o texto, sem nenhum texto na imagem).
+- "shorts": 3 Shorts de 45 a 55 segundos, cada um um MINI-ROTEIRO próprio (110 a 135 palavras):
+  1ª frase = gancho fortíssimo (pergunta ou fato chocante); depois a revelação mais interessante do
+  livro ou da história, contada de um jeito completo e satisfatório; última frase = convite natural para
+  o filme completo no canal (ex.: "O filme completo, com o livro inteiro e a história real, está no
+  canal. Toque no link aqui embaixo."). Cada um com "gancho" (até 7 palavras para o topo da tela),
+  "narracao" e "imagens_de" (3 a 5 ids de cenas cujas imagens combinam com o que é dito).
+JSON: {{"titulo":"","descricao":"","tags":[],
+"miniaturas":[{{"texto":"","destaque":"","visual":"english prompt"}}],
+"shorts":[{{"gancho":"","narracao":"","imagens_de":["c03","c04","c05"]}}]}}"""
     return llm.perguntar(prompt, SISTEMA, json_saida=True)
 
 

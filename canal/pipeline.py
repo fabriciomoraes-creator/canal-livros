@@ -64,17 +64,31 @@ def produzir(livro: dict, tema: dict, slug_livro: str) -> dict:
     res = montagem.montar(r, out / "audio", out / "img", manifesto, out)
 
     clips = []
-    for n, c in enumerate(r.get("cortes", [])[: config()["cortes"]["quantidade"]], 1):
+    shorts = r.get("shorts") or []
+    for n, c in enumerate((shorts or r.get("cortes", []))[: config()["cortes"]["quantidade"]], 1):
         try:
-            v = cortes.gerar(r, c, n, out / "audio", out / "img", manifesto, out)
+            v = (cortes.gerar_short(r, c, n, out / "img", manifesto, out) if shorts
+                 else cortes.gerar(r, c, n, out / "audio", out / "img", manifesto, out))
             if v:
-                clips.append({"arquivo": v.name, "gancho": c.get("gancho", ""), "de": c["de"], "ate": c["ate"]})
+                clips.append({"arquivo": v.name, "gancho": c.get("gancho", ""), "texto": c.get("narracao", "")})
         except Exception as e:
             log(f"Corte {n} falhou: {e}")
-    # miniatura: primeira imagem de IA (ou a primeira cena)
-    cand = next((k for k, m in manifesto.items() if m.get("tipo") in ("ia", "svg")), "c01")
-    mini = cortes.miniatura(r["livro"]["titulo"], r.get("chamada_miniatura") or r.get("titulo", ""),
-                            out / "img" / f"{cand}.jpg", out / "miniatura.jpg")
+    # capas: até 3 opções (o YouTube deixa testar as 3 em "Testar e comparar")
+    minis = []
+    ideias = r.get("miniaturas") or [{"texto": r.get("chamada_miniatura") or r.get("titulo", ""), "destaque": ""}]
+    reserva = next((k for k, m in manifesto.items() if m.get("tipo") == "ia" and not m.get("reaproveitada")), None)
+    for k, m in enumerate(ideias[:3], 1):
+        base = out / "img" / f"capa{k}.jpg"
+        if not base.exists():
+            base = out / "img" / f"{reserva or 'c01'}.jpg"
+        destino = out / ("miniatura.jpg" if k == 1 else f"miniatura_{k}.jpg")
+        try:
+            minis.append(cortes.miniatura_pro(base, m.get("texto", ""), m.get("destaque", ""), r["livro"]["titulo"],
+                                              r["livro"].get("autor", ""), destino))
+        except Exception as e:
+            log(f"Capa {k} falhou: {e}")
+    mini = minis[0] if minis else cortes.miniatura(r["livro"]["titulo"], r.get("titulo", ""),
+                                                    out / "img" / "c01.jpg", out / "miniatura.jpg")
     desc = descricao(r, res["capitulos"], manifesto)
     pub = {"titulo": r.get("titulo") or r["livro"]["titulo"], "descricao": desc, "tags": r.get("tags", []),
            "cortes": clips, "duracao": res["duracao"], "gerado_em": dt.datetime.now().isoformat(timespec="minutes")}
@@ -82,5 +96,6 @@ def produzir(livro: dict, tema: dict, slug_livro: str) -> dict:
     gravar_json(pasta_livro / "publicacao.json", pub)
     previa = montagem.previa_leve(res["video"], out / "previa.mp4")
     log(f"PRONTO: {res['video']} ({res['duracao'] / 60:.1f} min), {len(clips)} cortes")
-    return {"pasta": out, "video": res["video"], "previa": previa, "miniatura": mini, "publicacao": pub,
+    return {"pasta": out, "video": res["video"], "previa": previa, "miniatura": mini, "miniaturas": minis or [mini],
+            "publicacao": pub,
             "cortes": [out / c["arquivo"] for c in clips], "srt": out / "legenda.srt"}

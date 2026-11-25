@@ -213,6 +213,13 @@ def gerar(roteiro: dict, biblia: dict, pasta: Path, fotos_disp: list[dict] | Non
 
     # abertura primeiro (são poucas imagens e aparecem logo no começo)
     _abertura_imagens(roteiro, biblia, pasta, manifesto, fotos_autor, cfg)
+    # capas (miniaturas): imagens próprias, feitas para chamar o clique
+    for k, m in enumerate(roteiro.get("miniaturas", [])[:3], 1):
+        dest = pasta / f"capa{k}.jpg"
+        if not dest.exists() and m.get("visual"):
+            prompt = (m["visual"] + ". dramatic thumbnail composition, subject on the right third, dark empty "
+                      "negative space on the left, high contrast, vivid, ultra sharp, " + cfg["prompt_mestre"])
+            _gerar_ia(prompt, 4242 + k, dest)
 
     # tomadas extras: 2ª imagem de todas as cenas; depois a 3ª, enquanto houver cota
     for parte in roteiro["partes"]:

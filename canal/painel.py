@@ -174,8 +174,8 @@ def produzir(pid: str) -> None:
         raise
     pub = res["publicacao"]
     url = github.publicar_release(f"video-{pid}", f"{pid} — {pub['titulo']}", pub["descricao"],
-                                  [res["video"], res["miniatura"], res["srt"], *res["cortes"],
-                                   res["pasta"] / "publicacao.json"])
+                                  [res["video"], *(res.get("miniaturas") or [res["miniatura"]]), res["srt"],
+                                   *res["cortes"], res["pasta"] / "publicacao.json"])
     agenda.marcar(pid, status="aguardando_aprovacao", release=url,
                   publicacao={k: pub[k] for k in ("titulo", "descricao", "tags") if k in pub})
     enviar_para_aprovacao(pid, res, url)
@@ -183,7 +183,10 @@ def produzir(pid: str) -> None:
 
 def enviar_para_aprovacao(pid: str, res: dict, url: str | None) -> None:
     pub = res["publicacao"]
-    telegram.enviar_arquivo(res["miniatura"], f"🖼 Miniatura — <b>{pub['titulo']}</b>", "foto")
+    minis = res.get("miniaturas") or [res["miniatura"]]
+    for k, m in enumerate(minis, 1):
+        telegram.enviar_arquivo(m, f"🖼 Capa {k} de {len(minis)} — <b>{pub['titulo']}</b>"
+                                + ("\n(No YouTube Studio, use \"Testar e comparar\" para testar as 3.)" if k == len(minis) > 1 else ""), "foto")
     telegram.enviar_arquivo(res["previa"], f"🎬 Prévia (qualidade reduzida) — {pub['duracao'] / 60:.1f} min", "video")
     for c in res["cortes"]:
         telegram.enviar_arquivo(c, f"✂️ Corte: {c.name}", "video")
