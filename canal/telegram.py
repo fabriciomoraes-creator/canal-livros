@@ -53,10 +53,34 @@ def enviar_arquivo(caminho: Path, legenda: str = "", tipo: str = "video"):
                                   "parse_mode": "HTML", **extra}, files={campo: f})
 
 
+def _do_porteiro() -> tuple[list[dict] | None, callable]:
+    """Se o porteiro (Cloudflare) estiver instalado, as mensagens ficam guardadas lá."""
+    cfg = ler_json(DADOS / "porteiro.json", {}) or {}
+    token = segredo("TELEGRAM_TOKEN")
+    if not (cfg.get("url") and token):
+        return None, lambda ate: None
+    import hashlib
+    chave = hashlib.sha256(("porteiro:" + token).encode()).hexdigest()[:40]
+    try:
+        r = requests.get(cfg["url"] + "/novidades", headers={"X-Chave": chave}, timeout=60)
+        r.raise_for_status()
+        ups = r.json()
+    except Exception as e:
+        log(f"Porteiro indisponível ({e}); tentando direto no Telegram.")
+        return None, lambda ate: None
+
+    def confirmar(ate):
+        requests.post(cfg["url"] + "/confirmar", headers={"X-Chave": chave}, json={"ate": ate}, timeout=60)
+    return ups, confirmar
+
+
 def ler_novidades() -> list[dict]:
     """Devolve as mensagens/cliques novos do dono do bot, desde a última leitura."""
     estado = ler_json(ESTADO, {}) or {}
-    res = _api("getUpdates", data={"offset": estado.get("offset", 0), "timeout": 0})
+    res, confirmar = _do_porteiro()
+    if res is None:
+        res = _api("getUpdates", data={"offset": estado.get("offset", 0), "timeout": 0})
+        confirmar = lambda ate: None
     if not res:
         return []
     meu_chat = chat_id()
@@ -75,4 +99,5 @@ def ler_novidades() -> list[dict]:
         estado["chat_id"] = eventos[0]["chat"]
         meu_chat = estado["chat_id"]
     gravar_json(ESTADO, estado)
+    confirmar(max(u["update_id"] for u in res))
     return [e for e in eventos if e["chat"] == str(meu_chat)]

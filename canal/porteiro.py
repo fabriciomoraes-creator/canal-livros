@@ -48,30 +48,33 @@ def instalar() -> None:
                           headers={**h, "Content-Type": "application/json"},
                           data=json.dumps({"subdomain": nome_sub}), timeout=60)
         print("endereço workers.dev:", cs.status_code, cs.text[:300])
-    c = requests.put(base + "/schedules", headers={**h, "Content-Type": "application/json"},
-                     data=json.dumps([{"cron": "* * * * *"}]), timeout=60)
-    print("relógio:", c.status_code, c.text[:300])
-    c.raise_for_status()
-    # liga o endereço público do porteiro (para o diagnóstico)
+    # sem relógio no Cloudflare: quem avisa o porteiro é o próprio Telegram (webhook)
+    requests.put(base + "/schedules", headers={**h, "Content-Type": "application/json"}, data="[]", timeout=60)
     requests.post(base + "/subdomain", headers={**h, "Content-Type": "application/json"},
                   data=json.dumps({"enabled": True, "previews_enabled": False}), timeout=60)
     s = requests.get(f"https://api.cloudflare.com/client/v4/accounts/{conta}/workers/subdomain", headers=h, timeout=60)
     sub_nome = (s.json().get("result") or {}).get("subdomain", "")
+    url = f"https://{NOME}.{sub_nome}.workers.dev"
+    import hashlib
     import time
-    if sub_nome:
-        for espera in (5, 90, 90):     # dá tempo de o relógio rodar e anotar no diário
-            time.sleep(espera)
-            diag = requests.get(f"https://{NOME}.{sub_nome}.workers.dev/teste", timeout=60)
-            print("diagnóstico do porteiro:", diag.status_code, diag.text[:700])
-    c2 = requests.get(base + "/schedules", headers=h, timeout=60)
-    print("relógio ativo:", c2.status_code, c2.text[:300])
+    chave = hashlib.sha256(("porteiro:" + segredo("TELEGRAM_TOKEN")).encode()).hexdigest()[:40]
+    time.sleep(10)
+    w = requests.post(f"https://api.telegram.org/bot{segredo('TELEGRAM_TOKEN')}/setWebhook", timeout=60,
+                      data={"url": url + "/telegram", "secret_token": chave,
+                            "allowed_updates": json.dumps(["message", "callback_query"]), "drop_pending_updates": "false"})
+    print("Telegram → porteiro:", w.status_code, w.text[:300])
+    w.raise_for_status()
+    diag = requests.get(url + "/teste", timeout=60)
+    print("diagnóstico do porteiro:", diag.status_code, diag.text[:300])
+    from .util import DADOS, gravar_json
+    gravar_json(DADOS / "porteiro.json", {"url": url})
     # teste: o token do GitHub consegue ver o robô?
     t = requests.get(f"https://api.github.com/repos/{os.environ['GITHUB_REPOSITORY']}/actions/workflows/canal.yml",
                      headers={"Authorization": f"Bearer {segredo('PORTEIRO_GITHUB_TOKEN')}",
                               "Accept": "application/vnd.github+json"}, timeout=60)
     print("teste GitHub:", t.status_code)
     ok = t.ok
-    telegram.enviar("🚪 Porteiro instalado! A partir de agora seus comandos e botões são atendidos em até 1–2 minutos."
+    telegram.enviar("🚪 Porteiro instalado! Agora o Telegram avisa o robô na hora: comandos e botões são atendidos em cerca de 1 minuto."
                     if ok else f"⚠️ Porteiro instalado, mas o token do GitHub não funcionou ({t.status_code}). Confira as permissões.")
     log("pronto")
 

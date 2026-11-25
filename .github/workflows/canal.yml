@@ -6,9 +6,10 @@
 name: Canal
 
 on:
-  # O relógio principal agora é o "porteiro" no Cloudflare (porteiro/worker.js): ele lê o Telegram
-  # a cada minuto e acorda este robô. Aqui fica só a produção da madrugada, como reserva.
+  # Mensagens e botões do Telegram acordam o robô na hora pelo "porteiro" (porteiro/worker.js).
+  # Os horários abaixo cuidam do que depende do relógio (opções, prazo da escolha, madrugada).
   schedule:
+    - cron: "5 10,16,23 * * *"                # 07h05, 13h05 e 20h05 (limite da escolha): opções e escolhas
     - cron: "10 5 * * *"                      # 02h10: produção da madrugada
   workflow_dispatch:
     inputs:

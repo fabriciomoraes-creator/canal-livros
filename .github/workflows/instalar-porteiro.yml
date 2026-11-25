@@ -1,6 +1,8 @@
 # Instala o "porteiro" no Cloudflare (rode uma vez, depois de criar os 2 segredos novos).
 name: Instalar porteiro
 on: workflow_dispatch
+permissions:
+  contents: write
 jobs:
   instalar:
     runs-on: ubuntu-latest
@@ -17,3 +19,4 @@ jobs:
         with: { python-version: "3.12", cache: pip }
       - run: pip install -r requirements.txt
       - run: python -m canal.porteiro
+      - run: bash scripts/salvar.sh "robô - endereço do porteiro"
