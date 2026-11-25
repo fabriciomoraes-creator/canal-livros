@@ -19,10 +19,21 @@ def instalar() -> None:
     tok = segredo("CLOUDFLARE_WORKERS_TOKEN", True)
     base = f"https://api.cloudflare.com/client/v4/accounts/{conta}/workers/scripts/{NOME}"
     h = {"Authorization": f"Bearer {tok}"}
+    # "diário" (KV) onde o porteiro anota cada rodada do relógio
+    kv_base = f"https://api.cloudflare.com/client/v4/accounts/{conta}/storage/kv/namespaces"
+    kvs = requests.get(kv_base, headers=h, params={"per_page": 100}, timeout=60).json().get("result") or []
+    kv_id = next((k["id"] for k in kvs if k["title"] == "porteiro-diario"), None)
+    if not kv_id:
+        r = requests.post(kv_base, headers={**h, "Content-Type": "application/json"},
+                          data=json.dumps({"title": "porteiro-diario"}), timeout=60)
+        print("diário:", r.status_code, r.text[:200])
+        kv_id = (r.json().get("result") or {}).get("id")
     meta = {"main_module": "worker.js", "compatibility_date": "2025-01-01",
             "bindings": [{"type": "secret_text", "name": "GH_TOKEN", "text": segredo("PORTEIRO_GITHUB_TOKEN", True)},
                          {"type": "secret_text", "name": "TG_TOKEN", "text": segredo("TELEGRAM_TOKEN", True)},
                          {"type": "plain_text", "name": "REPO", "text": os.environ["GITHUB_REPOSITORY"]}]}
+    if kv_id:
+        meta["bindings"].append({"type": "kv_namespace", "name": "DIARIO", "namespace_id": kv_id})
     codigo = (RAIZ / "porteiro" / "worker.js").read_bytes()
     r = requests.put(base, headers=h, timeout=60, files={
         "metadata": (None, json.dumps(meta), "application/json"),
@@ -47,10 +58,11 @@ def instalar() -> None:
     s = requests.get(f"https://api.cloudflare.com/client/v4/accounts/{conta}/workers/subdomain", headers=h, timeout=60)
     sub_nome = (s.json().get("result") or {}).get("subdomain", "")
     import time
-    time.sleep(20)
     if sub_nome:
-        diag = requests.get(f"https://{NOME}.{sub_nome}.workers.dev/teste?acordar=1", timeout=60)
-        print("diagnóstico do porteiro:", diag.status_code, diag.text[:500])
+        for espera in (5, 90, 90):     # dá tempo de o relógio rodar e anotar no diário
+            time.sleep(espera)
+            diag = requests.get(f"https://{NOME}.{sub_nome}.workers.dev/teste", timeout=60)
+            print("diagnóstico do porteiro:", diag.status_code, diag.text[:700])
     c2 = requests.get(base + "/schedules", headers=h, timeout=60)
     print("relógio ativo:", c2.status_code, c2.text[:300])
     # teste: o token do GitHub consegue ver o robô?

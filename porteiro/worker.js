@@ -49,14 +49,28 @@ async function verTelegram(env) {
   return novos.length;
 }
 
+async function anotar(env, obj) {
+  if (env.DIARIO) { try { await env.DIARIO.put("ultimo", JSON.stringify({ ...obj, em: new Date().toISOString() })); } catch (e) {} }
+}
+
+async function rodada(env, scheduledTime) {
+  const d = new Date(scheduledTime);
+  const hm = d.toISOString().slice(11, 16);
+  if (hm === HORARIO_PRODUCAO) return { hm, fez: "produção", gh: await acordar(env, "produzir-agora") };
+  if (HORARIOS_TICK.includes(hm)) return { hm, fez: "leitura do horário", gh: await acordar(env, "tick") };
+  const pendentes = await verTelegram(env);
+  if (pendentes > 0 && !(await roboOcupadoComTick(env))) return { hm, pendentes, fez: "acordou pelo Telegram", gh: await acordar(env, "tick") };
+  return { hm, pendentes, fez: "nada" };
+}
+
 export default {
   async scheduled(evento, env, ctx) {
-    const d = new Date(evento.scheduledTime);
-    const hm = d.toISOString().slice(11, 16);
-    if (hm === HORARIO_PRODUCAO) { await acordar(env, "produzir-agora"); return; }
-    if (HORARIOS_TICK.includes(hm)) { await acordar(env, "tick"); return; }
-    const pendentes = await verTelegram(env);
-    if (pendentes > 0 && !(await roboOcupadoComTick(env))) await acordar(env, "tick");
+    try {
+      await anotar(env, await rodada(env, evento.scheduledTime));
+    } catch (e) {
+      await anotar(env, { erro: String(e && e.stack || e) });
+      throw e;
+    }
   },
   async fetch(req, env) {
     const url = new URL(req.url);
@@ -68,7 +82,8 @@ export default {
       if (url.searchParams.get("acordar") === "1") acordou = await acordar(env, "tick");
       return Response.json({ pendentes_no_telegram: pendentes, robo_ocupado: ocupado,
                              github_ve_o_robo: wf.status, acordou, repo: env.REPO,
-                             tem_tg: !!env.TG_TOKEN, tem_gh: !!env.GH_TOKEN });
+                             tem_tg: !!env.TG_TOKEN, tem_gh: !!env.GH_TOKEN,
+                             ultima_rodada_do_relogio: env.DIARIO ? await env.DIARIO.get("ultimo") : "sem diário" });
     }
     return new Response("Porteiro do Livros em Cena funcionando ✅", { headers: { "content-type": "text/plain; charset=utf-8" } });
   },
