@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": "2026-11-25",
+    "data_video": "2026-11-25",
+    "tema": "História, estratégia e grandes ideias",
+    "publico": "curiosos por história, estratégia e liderança",
+    "opcoes": [
+      {
+        "titulo": "A Arte da Guerra",
+        "autor": "Sun Tzu",
+        "por_que": "Escolhido por você para o primeiro vídeo",
+        "da_fila": false
+      }
+    ],
+    "escolhido": 0,
+    "slug": "a-arte-da-guerra",
+    "limite": "2026-11-25T12:00:00-03:00",
+    "status": "escolhido"
+  }
+]

@@ -241,9 +241,14 @@ def publicar_manual(p: dict) -> None:
         except Exception as e:
             log(f"Sem publicacao.json: {e}")
     link = p.get("release") or "(veja em GitHub → Actions → a última execução do Canal → Artifacts)"
-    quando = dt.date.fromisoformat(p["data_video"]).strftime("%d/%m")
-    passo = ("É um vídeo de TESTE: publique só se quiser." if p.get("teste") else
-             f"Publique no dia <b>{quando}</b> às <b>{config()['horarios']['publicar_as']}</b> (ou agende no app).")
+    d = dt.date.fromisoformat(p["data_video"])
+    hora = config()["horarios"]["publicar_as"]
+    if p.get("teste"):
+        passo = "É um vídeo de TESTE: publique só se quiser."
+    elif d < agora().date() or (d == agora().date() and agora().strftime("%H:%M") >= hora):
+        passo = "Pode publicar <b>agora mesmo</b>."
+    else:
+        passo = f"Publique no dia <b>{d.strftime('%d/%m')}</b> às <b>{hora}</b> (ou agende no app)."
     telegram.enviar(f"✅ <b>Aprovado!</b> {passo}\n\n"
                     f"1️⃣ Baixe o vídeo, a miniatura e os cortes aqui:\n{link}\n\n"
                     "2️⃣ No app do YouTube: <b>+ → Enviar vídeo</b>, escolha o vídeo e cole o título e a descrição "
