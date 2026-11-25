@@ -91,13 +91,10 @@ def _blocos(palavras: list[dict], max_chars=40, max_pal=8) -> list[tuple[float, 
     return out
 
 
-def legenda_ass(itens: list[dict], rotulos: list[tuple[float, float]], destino: Path,
-                W: int, H: int, vertical: bool = False, ganchos=()) -> Path:
-    """itens: [{offset, palavras}] ; rotulos: trechos com imagem de IA."""
-    cfg = config()["video"]
+def _cabecalho_ass(W: int, H: int, vertical: bool) -> str:
     tam = 76 if vertical else 54
     margem = 520 if vertical else 70
-    cab = f"""[Script Info]
+    return f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
 PlayResY: {H}
@@ -112,20 +109,38 @@ Style: Gancho,DejaVu Serif,{84 if vertical else 60},&H0000E5FF,&H00FFFFFF,&H0000
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
-    linhas = []
+
+
+def eventos_legenda(itens: list[dict], rotulos: list[tuple[float, float]], vertical: bool = False,
+                    ganchos=()) -> list[tuple]:
+    """Lista de (camada, início, fim, estilo, texto) do vídeo inteiro."""
+    ev = []
     for it in itens:
         for ini, fim, txt in _blocos(it["palavras"], 24 if vertical else 42, 5 if vertical else 8):
-            a, b = it["offset"] + ini, it["offset"] + fim + 0.12
-            txt = txt.replace("{", "(").replace("}", ")")
-            linhas.append(f"Dialogue: 0,{_ass_tempo(a)},{_ass_tempo(b)},Leg,,0,0,0,,{txt}")
-    rot = cfg.get("rotulo_ia")
+            ev.append((0, it["offset"] + ini, it["offset"] + fim + 0.12, "Leg", txt.replace("{", "(").replace("}", ")")))
+    rot = config()["video"].get("rotulo_ia")
     if rot:
-        for a, b in rotulos:
-            linhas.append(f"Dialogue: 0,{_ass_tempo(a)},{_ass_tempo(b)},Rot,,0,0,0,,{rot}")
-    for a, b, txt in ganchos:
-        linhas.append(f"Dialogue: 1,{_ass_tempo(a)},{_ass_tempo(b)},Gancho,,0,0,0,,{txt}")
-    destino.write_text(cab + "\n".join(linhas) + "\n", encoding="utf-8")
+        ev += [(0, a, b, "Rot", rot) for a, b in rotulos]
+    ev += [(1, a, b, "Gancho", txt) for a, b, txt in ganchos]
+    return ev
+
+
+def escrever_ass(eventos: list[tuple], destino: Path, W: int, H: int, vertical: bool = False,
+                 ini: float = 0.0, fim: float | None = None) -> Path:
+    """Escreve o .ass; com ini/fim, só o trecho daquele clipe (tempos relativos ao clipe)."""
+    linhas = []
+    for camada, a, b, estilo, txt in eventos:
+        if fim is not None and (b <= ini or a >= fim):
+            continue
+        a2, b2 = max(0.0, a - ini), (min(b, fim) if fim is not None else b) - ini
+        linhas.append(f"Dialogue: {camada},{_ass_tempo(a2)},{_ass_tempo(b2)},{estilo},,0,0,0,,{txt}")
+    destino.write_text(_cabecalho_ass(W, H, vertical) + "\n".join(linhas) + "\n", encoding="utf-8")
     return destino
+
+
+def legenda_ass(itens: list[dict], rotulos: list[tuple[float, float]], destino: Path,
+                W: int, H: int, vertical: bool = False, ganchos=()) -> Path:
+    return escrever_ass(eventos_legenda(itens, rotulos, vertical, ganchos), destino, W, H, vertical)
 
 
 # ------------------------------------------------------------------ principal
@@ -165,9 +180,8 @@ def _render_trabalho(args):
     if kw["destino"].exists():
         return kw["destino"]
     if tipo == "asset":
-        rodar(["ffmpeg", "-y", "-v", "error", "-i", str(kw["arquivo"]), "-an", "-r", str(kw["fps"]), "-c:v", "libx264",
-               "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "-vf", f"scale={kw['W']}:{kw['H']}",
-               str(kw["destino"])])
+        rodar(["ffmpeg", "-y", "-v", "error", "-i", str(kw["arquivo"]), "-an", "-vf", f"scale={kw['W']}:{kw['H']}",
+               *movimento.CODIFICACAO, str(kw["destino"])])
         return kw["destino"]
     texto = kw.pop("texto_linhas", None)
     W, H, y = kw.pop("W"), kw.pop("H"), kw.pop("y_texto", 0.5)
@@ -217,8 +231,19 @@ def montar(roteiro: dict, pasta_aud: Path, pasta_img: Path, manifesto: dict, pas
         seq.append({"tipo": "cena", "id": g["id"], "dur": meta["duracao"] + 0.25, "meta": meta, "texto": g["narracao"],
                     "imgs": imgs, "ambiente": g.get("ambiente", ""), "ia": manifesto.get(origem or "", {}).get("tipo", "ia") == "ia",
                     "capitulo": "Abertura"})
-    # 2) apresentação do livro
-    if ab.get("livro"):
+    # 2) apresentação de prestígio do livro (várias falas; a primeira com o título na tela)
+    for a in ab.get("apresentacao", []):
+        meta = ler_json(pasta_aud / f"{a['id']}.json")
+        img = pasta_img / f"{a['id']}.jpg"
+        it = {"tipo": "cena", "id": a["id"], "dur": meta["duracao"] + 0.3, "meta": meta, "texto": a["narracao"],
+              "imgs": [img if img.exists() else pasta_img / "livro_capa.jpg"], "ambiente": a.get("ambiente") or "poeira",
+              "ia": manifesto.get(a["id"], {}).get("tipo") == "ia" and not a.get("capa"), "capitulo": "O livro e o autor"}
+        if a.get("capa"):
+            it.update({"titulo": [(livro["titulo"].upper(), "titulo", 96, (240, 214, 150)),
+                                  (livro.get("autor", ""), "sub", 46, (232, 224, 208))], "texto_ini": 0.8,
+                       "dur": meta["duracao"] + 0.9})
+        seq.append(it)
+    if ab.get("livro") and not ab.get("apresentacao"):   # formato antigo
         meta = ler_json(pasta_aud / "livro.json")
         seq.append({"tipo": "cena", "id": "livro", "dur": meta["duracao"] + 0.9, "meta": meta,
                     "texto": ab["livro"]["narracao"], "imgs": [pasta_img / "livro_capa.jpg"], "ambiente": "poeira",
@@ -244,6 +269,11 @@ def montar(roteiro: dict, pasta_aud: Path, pasta_img: Path, manifesto: dict, pas
             seq.append({"tipo": "cena", "id": c["id"], "dur": meta["duracao"] + PAUSA, "meta": meta, "texto": c["narracao"],
                         "imgs": imgs_da_cena(c["id"]), "ambiente": c.get("ambiente", ""),
                         "ia": manifesto.get(c["id"], {}).get("tipo") == "ia", "capitulo": c.get("capitulo")})
+        # pedido de inscrição do meio: depois do livro, prometendo a história real
+        if parte["tipo"] == "livro" and pi + 1 < len(roteiro["partes"]):
+            meio = ASSETS / "inscreva_meio.mp4"
+            if meio.exists():
+                seq.append({"tipo": "asset", "id": "inscreva_meio", "arquivo": meio, "dur": duracao_midia(meio)})
     # 5) tela de inscrição
     cta = ASSETS / "inscreva.mp4"
     if cta.exists():
@@ -260,6 +290,15 @@ def montar(roteiro: dict, pasta_aud: Path, pasta_img: Path, manifesto: dict, pas
         t += it["dur"]
     total = t
 
+    # legenda e etiqueta "Recriação ilustrativa" (calculadas antes, para irem dentro de cada clipe)
+    itens_leg, rotulos = [], []
+    for it in seq:
+        if it["tipo"] == "cena" and it.get("meta"):
+            itens_leg.append({"offset": it["ini"], "palavras": pontuar(it["meta"]["palavras"], it["texto"])})
+        if it["tipo"] == "cena" and it.get("ia"):
+            rotulos.append((it["ini"], it["ini"] + it["dur"]))
+    eventos = eventos_legenda(itens_leg, rotulos) if cfg["video"]["legenda"] else []
+
     # trabalhos de vídeo (em paralelo)
     trabalhos = []
     for i, it in enumerate(seq):
@@ -273,7 +312,8 @@ def montar(roteiro: dict, pasta_aud: Path, pasta_img: Path, manifesto: dict, pas
         kw = {"imagens": it["imgs"], "dur": it["dur"], "destino": destino, "chave": it["id"],
               "ambiente": it.get("ambiente", ""), "fade_in": ant == "asset" or it["id"].startswith("parte"),
               "fade_out": prox == "asset" or (i + 1 < len(seq) and seq[i + 1]["id"].startswith("parte")),
-              "indice": i, "W": W, "H": H, "fps": fps}
+              "indice": i, "W": W, "H": H, "fps": fps,
+              "ass": escrever_ass(eventos, tmp / f"leg{i:03d}.ass", W, H, ini=it["ini"], fim=it["ini"] + it["dur"])}
         if it.get("titulo"):
             kw["texto_linhas"] = it["titulo"]
             kw["texto_ini"] = it.get("texto_ini", 0.5)
@@ -284,15 +324,12 @@ def montar(roteiro: dict, pasta_aud: Path, pasta_img: Path, manifesto: dict, pas
         list(ex.map(_render_trabalho, trabalhos))
     lista = tmp / "lista.txt"
     lista.write_text("".join(f"file '{it['clip'].name}'\n" for it in seq))
-    video_mudo = tmp / "video_mudo.mp4"
-    rodar(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lista), "-c", "copy", str(video_mudo)])
 
     # áudio: voz + efeitos/sons das vinhetas + trilha (que abaixa nas vinhetas)
     n = int(SR * (total + 1))
     voz = np.zeros(n, dtype=np.float32)
     efeitos = np.zeros(n, dtype=np.float32)
     env_trilha = np.ones(n, dtype=np.float32)
-    itens_leg, rotulos = [], []
     for it in seq:
         i0 = int(it["ini"] * SR)
         if it["tipo"] == "asset":
@@ -304,12 +341,9 @@ def montar(roteiro: dict, pasta_aud: Path, pasta_img: Path, manifesto: dict, pas
         if it.get("meta"):
             a = _ler_audio(pasta_aud / f"{it['id']}.mp3")
             voz[i0:i0 + len(a)] += a[: n - i0]
-            itens_leg.append({"offset": it["ini"], "palavras": pontuar(it["meta"]["palavras"], it["texto"])})
         if it.get("som") == "whoosh":
             w = sons.whoosh(1.2, True).astype(np.float32) * 0.35
             efeitos[i0:i0 + len(w)] += w[: n - i0]
-        if it.get("ia"):
-            rotulos.append((it["ini"], it["ini"] + it["dur"]))
     janela = int(SR * 0.5)
     env_trilha = np.convolve(env_trilha, np.ones(janela) / janela, mode="same").astype(np.float32)
     trilha = musica.escolher(total + 2, tmp / "trilha.wav", semente=sum(map(ord, livro["titulo"])))
@@ -323,14 +357,11 @@ def montar(roteiro: dict, pasta_aud: Path, pasta_img: Path, manifesto: dict, pas
                 {"total": total, "cenas": [{"id": it["id"], "ini": it["ini"], "dur": it["dur"]} for it in seq],
                  "capitulos": capitulos})
 
-    ass = legenda_ass(itens_leg, rotulos, tmp / "legenda.ass", W, H)
     final_mp4 = pasta_out / "video.mp4"
-    vf = f"ass={ass}" if cfg["video"]["legenda"] else "null"
-    log("Juntando vídeo, voz, trilha e legenda...")
-    rodar(["ffmpeg", "-y", "-v", "error", "-i", str(video_mudo), "-i", str(audio), "-vf", vf,
-           "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-maxrate", "9M", "-bufsize", "18M",
-           "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart",
-           str(final_mp4)])
+    log("Juntando os clipes com a voz e a trilha...")
+    rodar(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lista), "-i", str(audio),
+           "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest",
+           "-movflags", "+faststart", str(final_mp4)])
     srt, k = [], 0
     fmt = lambda s: f"{int(s // 3600):02d}:{int(s % 3600 // 60):02d}:{int(s % 60):02d},{int(s * 1000 % 1000):03d}"
     for it in itens_leg:

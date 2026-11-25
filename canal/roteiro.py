@@ -1,8 +1,17 @@
-"""Pesquisa + bíblia do livro + roteiro em duas partes (livro contado como filme + história real).
+"""Roteiro no padrão Livros em Cena.
 
-Livros longos viram várias partes. Antes de cada parte, a IA relê a "bíblia"
-(personagens com ficha visual fixa, cenários e o que já foi contado), para que
-personagens e lugares fiquem idênticos do começo ao fim.
+  1. Gancho (antes da vinheta): o momento mais intrigante do vídeo.
+  2. Apresentação de prestígio do livro: autor, lançamento, sucesso, quem recomenda, curiosidades
+     (só fatos das fontes da Wikipédia).
+  3. [vinheta]
+  4. O LIVRO COMPLETO: o robô monta o mapa do livro inteiro (todas as partes importantes, na ordem)
+     e narra seção por seção, como filme, para quem não leu entender de verdade.
+  5. [pedido de inscrição do meio, prometendo a parte 2]
+  6. A história real: abertura que explica por que vale a pena ficar, a história, e a conexão com o livro.
+  7. [pedido de inscrição final]
+
+Antes de cada bloco, a IA relê a "bíblia" (personagens com ficha visual fixa, cenários e o que já
+foi contado), para que personagens e lugares fiquem idênticos do começo ao fim.
 """
 from __future__ import annotations
 
@@ -11,50 +20,80 @@ import hashlib
 from . import fontes, llm
 from .util import LIVROS, config, gravar_json, ler_json, log
 
-PALAVRAS_POR_MINUTO = 140   # ritmo da narração calma de documentário
+SISTEMA = """Você é o roteirista-chefe do "Livros em Cena", canal brasileiro de documentários sobre os
+livros mais lidos do mundo, contados como cinema. Narração envolvente, frases curtas, suspense,
+ganchos, imagens mentais fortes. Português do Brasil natural, falado, sem clichês de IA (nada de
+"mergulhar", "jornada transformadora", "no mundo de hoje", "em suma", "vale ressaltar").
 
-SISTEMA = """Você é o roteirista-chefe de um canal brasileiro de documentários sobre livros, no estilo
-dos melhores canais "dark" do YouTube: narração envolvente, frases curtas, suspense, ganchos,
-imagens mentais fortes. Você escreve em português do Brasil natural, falado, sem clichês de IA
-(nada de "mergulhar", "jornada transformadora", "no mundo de hoje", "em suma").
-
-REGRAS DE DIREITOS AUTORAIS (obrigatórias):
+DIREITOS AUTORAIS (obrigatório):
 - Resuma as IDEIAS do livro com palavras e exemplos próprios. NUNCA copie frases ou trechos do livro.
-  No máximo cite o título e uma ideia-chave com suas palavras.
-- Se o livro for ficção protegida (autor vivo ou morto há menos de 70 anos), NÃO reconte a trama
-  com os personagens: explique temas e lições. Só reconte a história com personagens se a obra
-  estiver em domínio público.
-- Fatos sobre pessoas reais precisam ser verdadeiros e conhecidos. Não invente diálogos de pessoas
-  reais como se fossem citações literais.
+- Ficção protegida (autor vivo ou morto há menos de 70 anos): não reconte a trama com os personagens;
+  explique temas e lições. Só reconte a história com personagens se a obra estiver em domínio público.
+- Fatos sobre pessoas reais precisam ser verdadeiros. Não invente números, datas, vendas, prêmios,
+  recomendações de famosos nem citações. Se não tiver certeza, não diga.
 
-REGRAS DE ROTEIRO:
-- Quem assiste precisa ENTENDER o livro de verdade: as ideias centrais, por que importam e como aplicar.
+NARRAÇÃO:
+- Quem assiste precisa ENTENDER o livro de verdade, mesmo sem nunca tê-lo lido.
 - Conte como filme: cenas concretas, lugares, pessoas, conflito, virada, consequência.
-- Cada cena tem de 25 a 70 palavras de narração e UMA imagem que a ilustra.
-- O campo "visual" é um prompt em INGLÊS para gerar a imagem: descreva enquadramento (wide shot,
-  close-up, over the shoulder, silhouette), ação, luz e lugar. Não descreva rostos de pessoas reais
-  famosas; use silhueta, costas, mãos, plano aberto. Personagens recorrentes entram pelo id."""
+- Cada cena tem de 30 a 70 palavras de narração.
+
+IMAGENS (cada cena tem 3: "visual" + 2 em "visuais", em INGLÊS):
+- Mostre LITERALMENTE o que a frase narra: o objeto, a ação, o gesto, o lugar, a emoção daquele
+  momento. Nada genérico (proibido: "people in an office", "abstract concept", "person thinking").
+- Pense como diretor de fotografia: plano (extreme wide, close-up, over the shoulder, low angle,
+  silhouette, macro detail), luz (candlelight, dawn, harsh noon, storm), época e lugar corretos
+  (roupas, arquitetura, armas, objetos do período).
+- As 3 imagens da cena são 3 planos diferentes do mesmo momento (ex.: plano geral, rosto, detalhe da mão).
+- Nunca peça texto, letras, placas ou números escritos na imagem.
+- Não desenhe o rosto de pessoas reais famosas; use costas, silhueta, mãos, multidão, plano aberto.
+- Personagens recorrentes entram pelo id (a ficha visual deles é adicionada automaticamente)."""
+
+AMBIENTES = '"ambiente": efeito animado por cima ("neve", "poeira", "brasas", "chuva", "fumaca" ou "")'
 
 
 def _seed(texto: str) -> int:
     return int(hashlib.sha1(texto.encode()).hexdigest()[:8], 16) % 2_000_000_000
 
 
-def pesquisar(livro: dict, tema: dict) -> dict:
-    prompt = f"""Livro: "{livro['titulo']}" {('de ' + livro['autor']) if livro.get('autor') else ''}.
-Tema do canal neste dia: {tema.get('tema')}. Público: {tema.get('publico')}.
+def _cfg() -> dict:
+    r = config().get("roteiro", {})
+    return {"palavras_livro": int(r.get("palavras_livro", 2800)),
+            "palavras_historia": int(r.get("palavras_historia", 1000))}
 
-1) Faça um dossiê fiel do livro: autor, ano, tese central, 5 a 8 ideias principais (cada uma com
-   explicação e um exemplo/caso que o próprio livro usa, contado com suas palavras), estrutura,
-   críticas comuns, e 5 lições práticas.
-2) Diga se é ficção ou não-ficção e se está em domínio público.
-3) Sugira 3 HISTÓRIAS REAIS famosas e bem documentadas (com artigo na Wikipédia em inglês) que
-   ilustram as ideias do livro de forma emocionante. Para cada uma: título EXATO do artigo na
-   Wikipédia em inglês, e por que se conecta.
-Responda em JSON:
-{{"autor":"","ano":"","ficcao":false,"dominio_publico":false,"tese":"","ideias":[{{"nome":"","explicacao":"","caso":""}}],
-"licoes":[""],"criticas":"","historias":[{{"artigo_wikipedia_en":"","conexao":""}}]}}"""
-    return llm.perguntar(prompt, SISTEMA, json_saida=True)
+
+# ------------------------------------------------------------------ pesquisa
+def pesquisar(livro: dict, tema: dict, fontes_livro: dict) -> dict:
+    textos = "\n\n".join(fontes_livro.get("textos", []))[:40000]
+    prompt = f"""Livro: "{livro['titulo']}" {('de ' + livro['autor']) if livro.get('autor') else ''}.
+Tema do canal neste dia: {tema.get('tema', '')}. Público: {tema.get('publico', '')}.
+
+FONTES (Wikipédia) sobre o livro e o autor:
+{textos or '(sem fontes encontradas)'}
+
+Monte o dossiê do livro:
+1) "ficha" para a apresentação de prestígio. Use SÓ fatos das fontes acima ou extremamente conhecidos;
+   se não souber, deixe "" ou lista vazia. NÃO invente vendas, editoras, datas nem famosos.
+   - autor_bio: quem é o autor, em 2 ou 3 frases marcantes.
+   - lancamento: quando e onde o livro foi escrito/lançado (e editora original, se constar).
+   - no_brasil: editora/ano no Brasil, se constar nas fontes.
+   - impacto: vendas, traduções, listas de mais vendidos, influência.
+   - quem_recomenda: pessoas/instituições conhecidas que usam ou recomendam o livro (só se constar).
+   - curiosidades: 2 a 4 curiosidades surpreendentes.
+2) "mapa": o livro INTEIRO dividido em 8 a 14 seções, na ordem do livro, cobrindo TODOS os pontos
+   importantes (capítulos, ideias, viradas). Para cada seção: titulo (curto, de capítulo de filme),
+   essencia (o que o leitor precisa entender), pontos (3 a 5 ideias concretas), exemplo (um caso ou
+   imagem que o próprio livro usa, contado com suas palavras), por_que_importa (aplicação hoje).
+3) "licoes": as 5 lições práticas mais importantes.
+4) Diga se é ficção e se está em domínio público.
+5) "historias": 3 HISTÓRIAS REAIS famosas e bem documentadas (com artigo na Wikipédia em inglês) que
+   provam as ideias do livro na vida real. Título EXATO do artigo em inglês e por que se conecta.
+JSON: {{"autor":"","ano":"","ficcao":false,"dominio_publico":false,"tese":"",
+"ficha":{{"autor_bio":"","lancamento":"","no_brasil":"","impacto":"","quem_recomenda":[],"curiosidades":[]}},
+"mapa":[{{"titulo":"","essencia":"","pontos":[""],"exemplo":"","por_que_importa":""}}],
+"licoes":[""],"historias":[{{"artigo_wikipedia_en":"","conexao":""}}]}}"""
+    d = llm.perguntar(prompt, SISTEMA, json_saida=True)
+    d["fontes_livro"] = fontes_livro.get("urls", [])
+    return d
 
 
 def escolher_historia(dossie: dict) -> dict:
@@ -70,12 +109,13 @@ def escolher_historia(dossie: dict) -> dict:
 
 def criar_biblia(livro: dict, dossie: dict) -> dict:
     prompt = f"""Crie a BÍBLIA VISUAL deste vídeo sobre "{livro['titulo']}".
-Dossiê: {dossie}
-Defina os personagens recorrentes da parte do livro (pessoas dos casos contados, ou personagens
-ilustrativos como "a gerente" — no máximo 6) e os cenários recorrentes (no máximo 6).
-Cada personagem precisa de uma FICHA VISUAL fixa em inglês, bem específica e marcante (idade,
-etnia, cabelo, barba, roupa com cores, um acessório marcante), porque ela será repetida em todas
-as imagens para manter o personagem igual.
+Mapa do livro: {dossie.get('mapa')}
+Defina os personagens recorrentes da parte do livro (pessoas dos casos contados, o próprio autor em
+recriação, ou personagens ilustrativos — no máximo 6) e os cenários recorrentes (no máximo 6), com
+época e lugar corretos.
+Cada personagem precisa de uma FICHA VISUAL fixa em inglês, bem específica e marcante (idade, etnia,
+cabelo, barba, roupa da época com cores, um acessório marcante), porque será repetida em todas as
+imagens para manter o personagem igual.
 JSON: {{"personagens":[{{"id":"p1","nome":"","papel":"","ficha":"english visual description"}}],
 "cenarios":[{{"id":"s1","nome":"","ficha":"english visual description"}}]}}"""
     b = llm.perguntar(prompt, SISTEMA, json_saida=True)
@@ -85,96 +125,144 @@ JSON: {{"personagens":[{{"id":"p1","nome":"","papel":"","ficha":"english visual 
     return b
 
 
-def _parte_livro(livro, dossie, biblia, n, total, palavras) -> list[dict]:
-    prompt = f"""Escreva a PARTE {n} de {total} do resumo-filme do livro "{livro['titulo']}".
-Dossiê do livro: {dossie}
+# ------------------------------------------------------------------ parte 1: o livro completo
+def _bloco_livro(livro, dossie, biblia, secoes, ini, total, palavras_por_secao, ultimo) -> list[dict]:
+    lista = [{"n": ini + i + 1, **s} for i, s in enumerate(secoes)]
+    prompt = f"""Escreva as seções {ini + 1} a {ini + len(secoes)} (de {total}) do FILME do livro "{livro['titulo']}".
+Tese do livro: {dossie.get('tese')}
+MAPA COMPLETO (para você saber o que vem antes e depois): {[s.get('titulo') for s in dossie.get('mapa', [])]}
+SEÇÕES DESTE BLOCO (narre todas, na ordem): {lista}
 BÍBLIA (use exatamente estes personagens e cenários pelos ids): {biblia['personagens']} {biblia['cenarios']}
-O que JÁ foi contado nas partes anteriores (não repita, continue daí): {biblia['ja_contado']}
-Tamanho: cerca de {palavras} palavras de narração no total.
-{"Comece com um gancho forte nos primeiros 15 segundos (uma cena intrigante), depois apresente o livro e o autor." if n == 1 else "Continue sem reapresentar o livro."}
-{"Termine fechando as ideias com as lições práticas e uma ponte para a história real que vem a seguir, sem contá-la ainda." if n == total else "Termine com um gancho para a próxima parte."}
-Cada cena tem 3 imagens que se revezam na tela (como num filme): "visual" (plano principal) e
-"visuais" (mais 2: por exemplo um close e um detalhe/ângulo diferente), sempre em inglês.
-"ambiente" é o efeito animado por cima da cena: "neve", "poeira", "brasas", "chuva", "fumaca" ou "".
-JSON: {{"cenas":[{{"capitulo":"título curto do capítulo","narracao":"","visual":"english prompt",
-"visuais":["english close-up prompt","english detail prompt"],"ambiente":"poeira",
-"personagens":["p1"],"cenario":"s1"}}],"resumo_desta_parte":"3 frases"}}"""
+O que JÁ foi contado (não repita, continue daí): {biblia['ja_contado'][-4:]}
+
+Para CADA seção, cerca de {palavras_por_secao} palavras, nesta ordem natural:
+- uma cena dramatizada que coloca quem assiste dentro da ideia (pessoas, lugar, tensão);
+- a explicação clara da ideia do livro, com os pontos importantes, como se ensinasse um amigo;
+- o exemplo que o próprio livro usa, contado com suas palavras;
+- por que isso importa hoje (uma aplicação concreta).
+Faça transições suaves entre as seções. Sem despedidas, sem pedir inscrição, sem "neste capítulo".
+{"Esta é a ÚLTIMA parte do livro: termine com uma recapitulação curta e marcante das grandes lições (3 a 5 frases). Não fale da segunda parte do vídeo." if ultimo else ""}
+{AMBIENTES}.
+Em cada cena, "secao" é o número da seção.
+JSON: {{"cenas":[{{"secao":{ini + 1},"narracao":"","visual":"english prompt","visuais":["english prompt","english prompt"],
+"ambiente":"","personagens":["p1"],"cenario":"s1"}}],"resumo_do_bloco":"3 frases"}}"""
     r = llm.perguntar(prompt, SISTEMA, json_saida=True)
-    biblia["ja_contado"].append(r.get("resumo_desta_parte", ""))
+    biblia["ja_contado"].append(r.get("resumo_do_bloco", ""))
     return r["cenas"]
 
 
-def _parte_historia(livro, dossie, historia, palavras) -> dict:
+def parte_livro(livro, dossie, biblia, palavras) -> list[dict]:
+    mapa = dossie.get("mapa") or [{"titulo": i.get("nome", ""), "essencia": i.get("explicacao", ""),
+                                   "exemplo": i.get("caso", "")} for i in dossie.get("ideias", [])]
+    dossie["mapa"] = mapa
+    por_secao = max(150, palavras // max(1, len(mapa)))
+    cenas = []
+    tam = 3
+    for ini in range(0, len(mapa), tam):
+        bloco = mapa[ini:ini + tam]
+        log(f"Roteiro: livro, seções {ini + 1}-{ini + len(bloco)} de {len(mapa)}")
+        novas = _bloco_livro(livro, dossie, biblia, bloco, ini, len(mapa), por_secao, ini + tam >= len(mapa))
+        for c in novas:
+            n = int(c.get("secao") or ini + 1)
+            c["capitulo"] = mapa[min(len(mapa), max(1, n)) - 1].get("titulo", "")
+        cenas += novas
+    return cenas
+
+
+# ------------------------------------------------------------------ parte 2: história real
+def parte_historia(livro, dossie, historia, palavras) -> dict:
     fotos = [{"arquivo": f["arquivo"], "descricao": f["descricao"][:150]} for f in historia["fotos"]]
-    prompt = f"""Agora escreva a SEGUNDA PARTE do vídeo: a história real "{historia['artigo']['titulo']}",
-narrada como documentário, mostrando como ela ilustra as ideias de "{livro['titulo']}".
+    prompt = f"""Escreva a SEGUNDA PARTE do vídeo: a história real "{historia['artigo']['titulo']}",
+narrada como documentário, provando na vida real as ideias de "{livro['titulo']}".
+Lições do livro: {dossie.get('licoes')}
 Conexão: {historia['conexao']}
 FONTE (use SÓ fatos desta fonte; não invente números, datas ou falas):
 {historia['artigo']['texto'][:25000]}
 Fotos reais disponíveis (domínio público/licença livre): {fotos}
-Tamanho: cerca de {palavras} palavras. Comece com uma cena forte. No final, amarre a história às
-ideias do livro em 3 ou 4 cenas e termine com uma pergunta para o público responder nos comentários
-(o convite para se inscrever vem depois, numa tela própria).
-Para cada cena indique "foto": nome exato de um arquivo da lista acima que combine, ou "" se nenhuma
-combinar (aí a cena usa uma imagem ilustrativa gerada a partir de "visual"). Em "fotos_extra", até 2
-outras fotos da lista que também combinem (sem repetir fotos já usadas em outras cenas).
-"ambiente": efeito animado por cima ("neve", "poeira", "brasas", "chuva", "fumaca" ou "").
-JSON: {{"cenas":[{{"capitulo":"","narracao":"","foto":"File:...","fotos_extra":["File:..."],
-"visual":"english prompt","ambiente":"neve"}}]}}"""
+Tamanho: cerca de {palavras} palavras. Estrutura:
+1) ABERTURA DA HISTÓRIA (2 ou 3 cenas): por que essa história é fascinante e o que ela tem a ver com o
+   livro, sem contar o final; quem assiste precisa pensar "eu preciso ver isso".
+2) A HISTÓRIA, como filme: personagens, contexto, tensão, virada, desfecho.
+3) A CONEXÃO (3 ou 4 cenas): mostre, ponto por ponto, onde as ideias do livro aparecem na história.
+4) Última cena: uma pergunta para o público responder nos comentários.
+Não peça inscrição (vem depois, numa tela própria).
+Para cada cena: "foto" = nome exato de um arquivo da lista que combine (ou "" para imagem ilustrativa
+a partir de "visual"); "fotos_extra" = até 2 outras fotos da lista que combinem, sem repetir fotos.
+O primeiro item de cada um dos 4 blocos leva "capitulo" com um título curto; os outros, "".
+{AMBIENTES}.
+"titulo_pt": nome curto e forte da história em português (ex.: "A Batalha de Canas").
+JSON: {{"titulo_pt":"","cenas":[{{"capitulo":"","narracao":"","foto":"File:...","fotos_extra":["File:..."],
+"visual":"english prompt","ambiente":""}}]}}"""
     return llm.perguntar(prompt, SISTEMA, json_saida=True)
 
 
-def _abertura(livro, roteiro) -> dict:
-    cenas = [{"id": c["id"], "narracao": c["narracao"][:200]} for p in roteiro["partes"] for c in p["cenas"]]
-    prompt = f"""Escreva a ABERTURA do vídeo sobre "{livro['titulo']}" (vem ANTES da vinheta do canal).
+# ------------------------------------------------------------------ abertura
+def abertura(livro, dossie, roteiro, tem_foto_autor: bool) -> dict:
+    cenas = [{"id": c["id"], "narracao": c["narracao"][:160]} for p in roteiro["partes"] for c in p["cenas"]]
+    prompt = f"""Escreva a ABERTURA do vídeo sobre "{livro['titulo']}", de {roteiro['livro'].get('autor', '')}.
 Cenas do vídeo: {cenas}
-1) "gancho": 2 ou 3 falas curtas (20 a 35 palavras cada) que jogam quem assiste direto no momento
-   mais intenso ou intrigante do vídeo (pode ser do livro ou da história real), terminando em suspense.
-   Sem "olá", sem apresentar o canal. Cada fala reaproveita a imagem de uma cena: "imagem_de" = id da cena.
-2) "livro": UMA fala empolgante (30 a 45 palavras) dizendo que livro vamos explorar, por que ele é
-   tão lido e o que a pessoa vai descobrir/ganhar assistindo. Não repita o título no começo da frase.
-JSON: {{"gancho":[{{"id":"g1","narracao":"","imagem_de":"c05","ambiente":""}}],"livro":{{"narracao":""}}}}"""
+FICHA DO LIVRO (só use estes fatos; o que estiver vazio, não mencione): {dossie.get('ficha')}
+
+1) "gancho" (vem antes da vinheta): 2 ou 3 falas curtas (20 a 35 palavras cada) que jogam quem assiste
+   direto no momento mais intenso ou intrigante do vídeo, terminando em suspense. Sem "olá", sem
+   apresentar o canal. Cada fala reaproveita a imagem de uma cena: "imagem_de" = id da cena.
+2) "apresentacao" (logo depois do gancho): a APRESENTAÇÃO DE PRESTÍGIO do livro, em 4 a 6 falas
+   (25 a 40 palavras cada, total de 130 a 200 palavras). Objetivo: quem assiste pensa "esse livro é
+   gigante, eu PRECISO ver esse filme". Nesta ordem, usando só fatos da ficha:
+   - o título e o autor, com peso;
+   - quem é o autor (algo marcante da vida dele);
+   - quando e como o livro surgiu, e (se houver na ficha) a edição brasileira;
+   - o tamanho do sucesso: vendas, traduções, influência, quem recomenda ou usa;
+   - uma curiosidade surpreendente;
+   - a promessa: o que você vai entender até o fim deste filme, e que depois vem uma história real que
+     prova tudo isso.
+   Para cada fala, "visual" em inglês mostrando aquilo que ela diz (época, lugar, objetos). {"Na fala sobre o autor, use \"foto_autor\": true (temos uma imagem real dele ou da obra)." if tem_foto_autor else ""}
+JSON: {{"gancho":[{{"id":"g1","narracao":"","imagem_de":"c05","ambiente":""}}],
+"apresentacao":[{{"narracao":"","visual":"english prompt","foto_autor":false,"ambiente":""}}]}}"""
     ab = llm.perguntar(prompt, SISTEMA, json_saida=True)
     for i, g in enumerate(ab.get("gancho", []), 1):
         g["id"] = f"g{i}"
+    for i, a in enumerate(ab.get("apresentacao", []), 1):
+        a["id"] = f"a{i}"
+    if ab.get("apresentacao"):
+        ab["apresentacao"][0]["capa"] = True     # a primeira fala aparece com o título do livro na tela
     return ab
 
 
-def _metadados(livro, roteiro) -> dict:
-    texto = " ".join(c["narracao"] for p in roteiro["partes"] for c in p["cenas"])[:12000]
+def metadados(livro, roteiro) -> dict:
+    texto = " ".join(c["narracao"] for p in roteiro["partes"] for c in p["cenas"])[:14000]
     prompt = f"""Crie os dados de publicação no YouTube para este vídeo sobre "{livro['titulo']}".
 Roteiro: {texto}
 - "titulo": até 70 caracteres, curioso e honesto (sem clickbait enganoso), com o nome do livro.
-- "descricao": 3 parágrafos curtos sobre o vídeo, sem links.
-- "tags": 12 tags.
+- "chamada_miniatura": 3 a 5 palavras fortes para a miniatura.
+- "descricao": 3 parágrafos curtos sobre o vídeo (o livro completo + a história real), sem links.
+- "tags": 15 tags.
 - "cortes": 3 trechos para Shorts. Cada um com "de" e "ate" (ids de cena, contínuos, que somem
   de 35 a 55 segundos ≈ 80 a 130 palavras) e "gancho" (frase curta de até 8 palavras para o topo).
-JSON: {{"titulo":"","descricao":"","tags":[],"cortes":[{{"de":"c03","ate":"c05","gancho":""}}]}}"""
+JSON: {{"titulo":"","chamada_miniatura":"","descricao":"","tags":[],"cortes":[{{"de":"c03","ate":"c05","gancho":""}}]}}"""
     return llm.perguntar(prompt, SISTEMA, json_saida=True)
 
 
+# ------------------------------------------------------------------ principal
 def gerar(livro: dict, tema: dict, slug_livro: str) -> dict:
     pasta = LIVROS / slug_livro
-    cfg = config()["video"]
-    minutos = cfg["minutos_alvo"]
-    palavras_total = minutos * PALAVRAS_POR_MINUTO
-    palavras_livro = int(palavras_total * 0.6)
-    palavras_hist = palavras_total - palavras_livro
+    cfg = _cfg()
 
-    dossie = ler_json(pasta / "dossie.json") or pesquisar(livro, tema)
+    fontes_livro = ler_json(pasta / "fontes_livro.json")
+    if not fontes_livro:
+        log("Pesquisando o livro e o autor na Wikipédia...")
+        fontes_livro = fontes.fontes_do_livro(livro["titulo"], livro.get("autor", ""))
+        gravar_json(pasta / "fontes_livro.json", fontes_livro)
+    dossie = ler_json(pasta / "dossie.json") or pesquisar(livro, tema, fontes_livro)
     gravar_json(pasta / "dossie.json", dossie)
     historia = escolher_historia(dossie)
     biblia = ler_json(pasta / "biblia.json") or criar_biblia(livro, dossie)
     gravar_json(pasta / "biblia.json", biblia)
 
-    partes = max(1, round(palavras_livro / 900))   # partes de ~6 minutos
-    cenas_livro = []
-    for n in range(1, partes + 1):
-        log(f"Roteiro: parte {n}/{partes} do livro")
-        cenas_livro += _parte_livro(livro, dossie, biblia, n, partes, palavras_livro // partes)
-        gravar_json(pasta / "biblia.json", biblia)   # a bíblia guarda o que já foi contado
+    cenas_livro = parte_livro(livro, dossie, biblia, cfg["palavras_livro"])
+    gravar_json(pasta / "biblia.json", biblia)
     log("Roteiro: história real")
-    hist = _parte_historia(livro, dossie, historia, palavras_hist)
+    hist = parte_historia(livro, dossie, historia, cfg["palavras_historia"])
 
     roteiro = {
         "livro": {"titulo": livro["titulo"], "autor": dossie.get("autor") or livro.get("autor", ""),
@@ -182,17 +270,19 @@ def gerar(livro: dict, tema: dict, slug_livro: str) -> dict:
         "partes": [
             {"tipo": "livro", "nome": "O livro", "cenas": cenas_livro},
             {"tipo": "historia", "nome": historia["artigo"]["titulo"], "cenas": hist["cenas"],
-             "fontes": [historia["artigo"]["url"]]},
+             "fontes": [historia["artigo"]["url"]], "titulo_cartao": hist.get("titulo_pt") or historia["artigo"]["titulo"]},
         ],
+        "fontes_livro": dossie.get("fontes_livro", []),
     }
     numerar(roteiro)
     try:
-        roteiro["abertura"] = _abertura(livro, roteiro)
+        roteiro["abertura"] = abertura(livro, dossie, roteiro, bool(fontes_livro.get("fotos_autor")))
     except Exception as e:
         log(f"Abertura não gerada ({e}); o vídeo começa direto na vinheta.")
-    roteiro.update(_metadados(livro, roteiro))
+    roteiro.update(metadados(livro, roteiro))
     gravar_json(pasta / "roteiro.json", roteiro)
     gravar_json(pasta / "fotos_disponiveis.json", historia["fotos"])
+    gravar_json(pasta / "fotos_autor.json", fontes_livro.get("fotos_autor", []))
     return roteiro
 
 

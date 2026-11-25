@@ -99,7 +99,7 @@ def tratar_comandos() -> set[str]:
             ps = agenda.producoes()
             ps.append({"id": pid, "data_video": agora().date().isoformat(), "tema": tema["tema"], "publico": tema["publico"],
                        "opcoes": [{"titulo": arg.strip(), "autor": "", "por_que": "teste", "da_fila": False}],
-                       "escolhido": 0, "slug": slug(arg.strip()), "limite": agora().isoformat(), "status": "escolhido",
+                       "escolhido": 0, "slug": f"{slug(arg.strip())}-{pid}", "limite": agora().isoformat(), "status": "escolhido",
                        "teste": True})
             agenda.salvar_producoes(ps)
             forcar.add(pid)
@@ -154,6 +154,8 @@ def tick() -> None:
     madrugada = 0 <= agora().hour < 6 or os.environ.get("FORCAR_PRODUCAO") == "1"
     produzir = [p["id"] for p in agenda.a_produzir()] if madrugada else []
     produzir = sorted(set(produzir) | forcar)
+    if os.environ.get("PRODUZIR_ID"):
+        produzir = [os.environ["PRODUZIR_ID"]]
     _saida("produzir", produzir[0] if produzir else "")
     aprovados = [p["id"] for p in agenda.producoes() if p["status"] == "aprovado"]
     _saida("publicar", aprovados[0] if aprovados else "")

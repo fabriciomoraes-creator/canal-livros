@@ -22,9 +22,20 @@
         "ambiente": ""
       }
     ],
-    "livro": {
-      "narracao": "Essa história abre um dos livros de liderança mais lidos do mundo. Hoje, você vai entender o que ele ensina... e conhecer o homem que provou essas ideias no lugar mais perigoso da Terra."
-    }
+    "apresentacao": [
+      {
+        "id": "a1",
+        "capa": true,
+        "narracao": "Líderes se Servem por Último, de Simon Sinek. Um dos livros de liderança mais comentados do mundo.",
+        "ambiente": "poeira"
+      },
+      {
+        "id": "a2",
+        "narracao": "Sinek ficou conhecido por uma das palestras mais vistas da história, sobre por que algumas pessoas inspiram e outras não.",
+        "visual": "a lone speaker on a dark stage under a single spotlight, a huge silent audience in silhouette, cinematic",
+        "ambiente": "poeira"
+      }
+    ]
   },
   "partes": [
     {
@@ -57,30 +68,6 @@
             "close-up of an older executive hand pushing away a document on a wooden desk, papers without readable text"
           ],
           "ambiente": "poeira"
-        },
-        {
-          "narracao": "A lógica era simples: é melhor que todos percam um pouco do que alguns percam tudo. E aconteceu algo que nenhuma planilha previa. Quem tinha mais folga financeira passou a tirar semanas extras, para que um colega apertado não precisasse tirar nenhuma.",
-          "visual": "two factory workers in work clothes shaking hands next to a machine, warm sunlight, a sense of solidarity",
-          "personagens": [],
-          "cenario": "s2",
-          "id": "c12",
-          "visuais": [
-            "two factory workers talking in a locker room, one putting a hand on the other's shoulder, warm light",
-            "a paper wall calendar in a factory with weeks circled by hand, soft light, no readable text"
-          ],
-          "ambiente": "poeira"
-        },
-        {
-          "narracao": "A empresa atravessou a crise sem demissões. E quando a economia voltou, aquelas pessoas trabalharam como quem defende a própria casa. Quando o líder protege a equipe, a equipe protege o líder.",
-          "visual": "the same factory floor now busy and bright, machines running, workers smiling, warm golden light",
-          "personagens": [],
-          "cenario": "s2",
-          "id": "c13",
-          "visuais": [
-            "wide shot of a busy factory floor full of workers at dawn, golden light, sparks from welding",
-            "close-up of a smiling factory worker wiping sweat from his forehead, golden light"
-          ],
-          "ambiente": "poeira"
         }
       ]
     },
@@ -102,25 +89,6 @@
           "ambiente": "neve",
           "fotos_extra": [
             "File:Endurance trapped in pack ice.jpg"
-          ]
-        },
-        {
-          "capitulo": "Preso no gelo",
-          "narracao": "Em janeiro de mil novecentos e quinze, no mar de Weddell, o gelo se fecha em volta do navio. Os homens tentam abrir caminho com picaretas e serrotes. Inútil. O Endurance fica preso, derivando com o gelo.",
-          "foto": "File:TryingToCutAWayForTheShip.jpg",
-          "id": "c21",
-          "ambiente": "neve",
-          "fotos_extra": [
-            "File:Endurance night 1915 SLNSW.jpg"
-          ]
-        },
-        {
-          "narracao": "A pressão do gelo foi esmagando o casco. Em outubro, Shackleton deu a ordem de abandonar o navio. Os homens acamparam sobre o mar congelado, com três botes, barracas e poucos sacos de dormir.",
-          "foto": "File:WildAndShackletonInTheHeavyPressure.jpg",
-          "id": "c23",
-          "ambiente": "neve",
-          "fotos_extra": [
-            "File:Endurance Final Sinking.jpg"
           ]
         }
       ]

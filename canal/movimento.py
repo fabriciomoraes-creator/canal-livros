@@ -20,6 +20,9 @@ import numpy as np
 from .util import config, log
 
 _SESSAO = None
+# mesma codificação em todos os clipes: o vídeo final é só a junção deles (sem recodificar de novo)
+CODIFICACAO = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-maxrate", "9M", "-bufsize", "18M",
+               "-pix_fmt", "yuv420p", "-r", "30", "-g", "60"]
 
 
 def _rng(chave: str) -> np.random.Generator:
@@ -239,7 +242,7 @@ class Acabamento:
 def renderizar_cena(imagens: list[Path], dur: float, destino: Path, chave: str, ambiente: str = "",
                     fade_in: bool = False, fade_out: bool = False, texto: np.ndarray | None = None,
                     texto_ini: float = 0.0, paralaxe: bool = True, acab: Acabamento | None = None,
-                    indice: int = 0) -> Path:
+                    indice: int = 0, ass: Path | None = None) -> Path:
     """Renderiza uma cena (1 a 3 imagens, com fusão) com partículas e acabamento."""
     cfg = config()["video"]
     W, H, fps = cfg["largura"], cfg["altura"], cfg["fps"]
@@ -250,9 +253,9 @@ def renderizar_cena(imagens: list[Path], dur: float, destino: Path, chave: str, 
     part = Particulas(ambiente, chave, W, H) if ambiente else None
     luz = LuzCinema(W, H, chave)
     acab = acab or Acabamento(W, H)
+    filtro = ["-vf", f"ass={ass}"] if ass else []
     proc = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}",
-                             "-r", str(fps), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19",
-                             "-pix_fmt", "yuv420p", str(destino)], stdin=subprocess.PIPE)
+                             "-r", str(fps), "-i", "-", *filtro, *CODIFICACAO, str(destino)], stdin=subprocess.PIPE)
     for i in range(n_q):
         t = i / fps
         k = min(len(tomadas) - 1, int(i / por))

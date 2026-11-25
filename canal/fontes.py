@@ -122,3 +122,57 @@ def pontuar(foto: dict, termos: str) -> int:
 def credito(foto: dict) -> str:
     nome = foto["arquivo"].replace("File:", "")
     return f"• {nome} — {foto['autor']} — {foto['licenca']} — {foto['pagina']}"
+
+
+def buscar_artigo(termo: str, idioma: str = "en") -> dict:
+    """Procura o artigo mais provável da Wikipédia para um termo (ex.: título do livro + autor)."""
+    d = _get(f"https://{idioma}.wikipedia.org/w/api.php",
+             {"action": "query", "list": "search", "srsearch": termo, "srlimit": 3})
+    res = d.get("query", {}).get("search", [])
+    return artigo(res[0]["title"], idioma) if res else {}
+
+
+def _equivalente(titulo: str, de: str, para: str) -> str:
+    d = _get(f"https://{de}.wikipedia.org/w/api.php",
+             {"action": "query", "prop": "langlinks", "titles": titulo, "lllang": para, "redirects": 1})
+    pags = d.get("query", {}).get("pages", [])
+    ll = (pags[0].get("langlinks") if pags else None) or []
+    return ll[0].get("title", "") if ll else ""
+
+
+def fontes_do_livro(titulo: str, autor: str) -> dict:
+    """Textos da Wikipédia sobre o livro e o autor (pt e en), para a apresentação não inventar fatos."""
+    out = {"textos": [], "urls": [], "fotos_autor": []}
+
+    def add(a):
+        if a and a.get("url") not in out["urls"] and len(a.get("texto", "")) > 800:
+            out["textos"].append(f"[{a['titulo']} — Wikipédia {a['idioma']}]\n{a['texto'][:12000]}")
+            out["urls"].append(a["url"])
+            return True
+        return False
+
+    livro_pt = {}
+    sobrenome = autor.split()[-1].lower() if autor else ""
+    for consulta in (f'intitle:"{titulo}"', f"{titulo} {autor}"):
+        d = _get("https://pt.wikipedia.org/w/api.php", {"action": "query", "list": "search", "srsearch": consulta, "srlimit": 5})
+        for res in d.get("query", {}).get("search", []):
+            if res["title"].lower() == autor.lower():
+                continue
+            a = artigo(res["title"], "pt")
+            if a and (not sobrenome or sobrenome in a.get("texto", "").lower()[:4000]):
+                livro_pt = a
+                break
+        if livro_pt:
+            break
+    add(livro_pt)
+    en = _equivalente(livro_pt["titulo"], "pt", "en") if livro_pt else ""
+    add(artigo(en, "en") if en else buscar_artigo(f"{titulo} {autor} book", "en"))
+    if autor:
+        autor_pt = buscar_artigo(autor, "pt")
+        add(autor_pt)
+        autor_en_t = _equivalente(autor_pt["titulo"], "pt", "en") if autor_pt else ""
+        autor_en = artigo(autor_en_t, "en") if autor_en_t else buscar_artigo(autor, "en")
+        add(autor_en)
+        if autor_en:
+            out["fotos_autor"] = fotos_do_artigo(autor_en["titulo"])[:4]
+    return out

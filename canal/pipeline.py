@@ -54,9 +54,12 @@ def produzir(livro: dict, tema: dict, slug_livro: str) -> dict:
         r = rot.gerar(livro, tema, slug_livro)
     biblia = ler_json(pasta_livro / "biblia.json", {}) or {}
     fotos_disp = ler_json(pasta_livro / "fotos_disponiveis.json", []) or []
+    fotos_autor = ler_json(pasta_livro / "fotos_autor.json", []) or []
 
     narracao.narrar(r, out / "audio")
-    manifesto = imagens.gerar(r, biblia, out / "img", fotos_disp)
+    manifesto = imagens.gerar(r, biblia, out / "img", fotos_disp, fotos_autor)
+    from . import curadoria
+    manifesto = curadoria.revisar(r, biblia, out / "img", manifesto)
     gravar_json(pasta_livro / "imagens.json", manifesto)
     res = montagem.montar(r, out / "audio", out / "img", manifesto, out)
 

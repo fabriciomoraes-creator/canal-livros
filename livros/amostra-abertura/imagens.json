@@ -19,7 +19,8 @@
     "extras": [
       "c10_2.jpg",
       "c10_3.jpg"
-    ]
+    ],
+    "revisado": true
   },
   "c11": {
     "tipo": "ia",
@@ -29,7 +30,8 @@
     "extras": [
       "c11_2.jpg",
       "c11_3.jpg"
-    ]
+    ],
+    "revisado": true
   },
   "c12": {
     "tipo": "ia",
@@ -104,5 +106,11 @@
     "extras": [
       "c23_2.jpg"
     ]
+  },
+  "a1": {
+    "tipo": "ia"
+  },
+  "a2": {
+    "tipo": "cartao"
   }
 }

@@ -18,6 +18,10 @@ on:
         type: choice
         options: [tick, produzir-agora]
         default: tick
+      id:
+        description: "(opcional) produzir esta produção agora, pelo id"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -53,6 +57,7 @@ jobs:
       - id: t
         env:
           FORCAR_PRODUCAO: ${{ (github.event.schedule == '10 5 * * *' || inputs.acao == 'produzir-agora') && '1' || '0' }}
+          PRODUZIR_ID: ${{ inputs.id }}
         run: python -m canal.painel tick
       - name: Salvar estado
         run: bash scripts/salvar.sh "robô - atualiza agenda"

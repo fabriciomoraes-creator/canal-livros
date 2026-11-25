@@ -66,7 +66,8 @@ def falas(roteiro: dict) -> list[dict]:
     """Tudo que é narrado: gancho, apresentação do livro e as cenas, em ordem."""
     ab = roteiro.get("abertura") or {}
     itens = [g for g in ab.get("gancho", [])]
-    if ab.get("livro"):
+    itens += ab.get("apresentacao", [])
+    if ab.get("livro"):            # formato antigo (uma fala só)
         itens.append({"id": "livro", **ab["livro"]})
     for parte in roteiro["partes"]:
         itens += parte["cenas"]

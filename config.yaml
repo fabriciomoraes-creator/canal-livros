@@ -22,9 +22,9 @@ horarios:
   limite_escolha: "20:00"         # até que horas você pode escolher o livro (no dia anterior à produção)
 
 video:
-  minutos_min: 10
-  minutos_max: 25
-  minutos_alvo: 12                # duração mirada no começo
+  minutos_min: 15
+  minutos_max: 35
+  minutos_alvo: 28                # o livro completo (~20 min) + a história real (~7 min)
   largura: 1920
   altura: 1080
   fps: 30
@@ -48,6 +48,8 @@ visual:
   estilo: "ia"
   # "estatico" = imagem parada com efeitos (padrão) | "camera" = zoom lento | "3d" = efeito de profundidade
   movimento: "estatico"
+  curadoria: true
+  max_imagens_ia: 170             # cota grátis do Cloudflare: ~180 imagens por dia (renova 21h de Brasília)                 # o Gemini dá nota às imagens e as fracas são refeitas
   provedores_ia: ["cloudflare", "pollinations"]
   prompt_mestre: >-
     cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting,
@@ -61,6 +63,8 @@ musica:
   gerar_trilha_propria: true      # se a pasta estiver vazia, o sistema compõe uma trilha ambiente própria
 
 roteiro:
+  palavras_livro: 2800            # ~20 min: o livro inteiro, seção por seção
+  palavras_historia: 1000         # ~7 min: a história real
   # deixe vazio para o sistema escolher sozinho o melhor modelo grátis disponível
   modelo_gemini: ""
   modelo_groq: ""

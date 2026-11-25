@@ -9,6 +9,7 @@ Se tudo falhar, a cena recebe um cartão escuro com o título (o vídeo nunca tr
 from __future__ import annotations
 
 import base64
+from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import io
 import time
@@ -44,6 +45,9 @@ def cloudflare(prompt: str, seed: int) -> bytes | None:
         if r.status_code == 200 and r.json().get("success"):
             return base64.b64decode(r.json()["result"]["image"])
         log(f"Cloudflare klein {r.status_code}: {r.text[:200]}")
+        if "daily free allocation" in r.text:
+            _GASTO["esgotou"] = True
+            return None
         if r.status_code in (429, 500, 502, 503):
             time.sleep(10)
             continue
@@ -131,12 +135,14 @@ def _salvar(dados: bytes, destino: Path) -> bool:
 
 
 # ---------------------------------------------------------------- principal
-def gerar(roteiro: dict, biblia: dict, pasta: Path, fotos_disp: list[dict] | None = None) -> dict:
+def gerar(roteiro: dict, biblia: dict, pasta: Path, fotos_disp: list[dict] | None = None,
+          fotos_autor: list[dict] | None = None) -> dict:
     cfg = config()["visual"]
     pasta.mkdir(parents=True, exist_ok=True)
     manifesto = ler_json(pasta / "imagens.json", {}) or {}
     fotos_por_nome = {f["arquivo"]: f for f in (fotos_disp or [])}
     usadas: set[str] = {m.get("arquivo") for m in manifesto.values() if m.get("arquivo")}
+    fila_ia = []
 
     for parte in roteiro["partes"]:
         for c in parte["cenas"]:
@@ -164,56 +170,94 @@ def gerar(roteiro: dict, biblia: dict, pasta: Path, fotos_disp: list[dict] | Non
                 from . import personagens_svg
                 if personagens_svg.renderizar_cena(c, biblia, destino):
                     info = {"tipo": "svg"}
-            # 3) IA cinematográfica
+            # 3) IA cinematográfica (fica para a rodada em paralelo, logo abaixo)
             if not info:
                 prompt, seed = montar_prompt(c, biblia)
-                for nomep in cfg["provedores_ia"]:
-                    try:
-                        dados = PROVEDORES[nomep](prompt, seed)
-                    except requests.RequestException as e:
-                        log(f"{nomep}: {e}")
-                        dados = None
-                    if dados and _salvar(dados, destino):
-                        info = {"tipo": "ia", "provedor": nomep, "seed": seed, "prompt": prompt}
-                        break
-            # 4) reserva: cartão
-            if not info:
-                cartao(c.get("capitulo") or roteiro["livro"]["titulo"], destino)
-                info = {"tipo": "cartao"}
+                fila_ia.append((c, destino, prompt, seed))
+                continue
             manifesto[c["id"]] = info
             gravar_json(pasta / "imagens.json", manifesto)
-            log(f"Imagem {c['id']}: {info['tipo']} {info.get('provedor', '')}")
+            log(f"Imagem {c['id']}: {info['tipo']}")
 
-    # tomadas extras: mais imagens por cena (plano aberto, close, detalhe), trocando a cada ~5 s
+    def fazer_ia(tarefa):
+        c, destino, prompt, seed = tarefa
+        if _gerar_ia(prompt, seed, destino):
+            return c, {"tipo": "ia", "seed": seed, "prompt": prompt}
+        return c, None
+
+    falhas = []
+    with ThreadPoolExecutor(max_workers=3) as ex:
+        for c, info in ex.map(fazer_ia, fila_ia):
+            if info is None:
+                falhas.append(c)
+                continue
+            manifesto[c["id"]] = info
+            gravar_json(pasta / "imagens.json", manifesto)
+            log(f"Imagem {c['id']}: {info['tipo']}")
+    # sem cota: reaproveita a imagem de IA mais próxima (melhor que um cartão escuro)
+    ordem = [c["id"] for p in roteiro["partes"] for c in p["cenas"]]
+    for c in falhas:
+        destino = pasta / f"{c['id']}.jpg"
+        i = ordem.index(c["id"])
+        vizinhas = sorted((x for x in ordem if manifesto.get(x, {}).get("tipo") == "ia" and (pasta / f"{x}.jpg").exists()),
+                          key=lambda x: abs(ordem.index(x) - i))
+        if vizinhas:
+            import shutil
+            shutil.copy(pasta / f"{vizinhas[0]}.jpg", destino)
+            manifesto[c["id"]] = {"tipo": "ia", "reaproveitada": vizinhas[0]}
+        else:
+            cartao(c.get("capitulo") or roteiro["livro"]["titulo"], destino)
+            manifesto[c["id"]] = {"tipo": "cartao"}
+        gravar_json(pasta / "imagens.json", manifesto)
+        log(f"Imagem {c['id']}: {manifesto[c['id']]['tipo']} (sem cota)")
+
+    # abertura primeiro (são poucas imagens e aparecem logo no começo)
+    _abertura_imagens(roteiro, biblia, pasta, manifesto, fotos_autor, cfg)
+
+    # tomadas extras: 2ª imagem de todas as cenas; depois a 3ª, enquanto houver cota
     for parte in roteiro["partes"]:
         for c in parte["cenas"]:
             info = manifesto.get(c["id"], {})
-            extras = info.get("extras", [])
-            if extras and all((pasta / e).exists() for e in extras):
+            if info.get("tipo") != "foto" or info.get("extras") is not None:
                 continue
             extras = []
-            if info.get("tipo") == "foto":
-                termos = c.get("visual", "") + " " + c.get("narracao", "")
-                for nome in c.get("fotos_extra", [])[:2]:
-                    foto = fotos_por_nome.get(nome)
-                    dest = pasta / f"{c['id']}_{len(extras) + 2}.jpg"
-                    if foto and foto["arquivo"] not in usadas and fontes.baixar(foto, dest):
-                        extras.append(dest.name)
-                        usadas.add(foto["arquivo"])
-                        info.setdefault("creditos_extras", []).append(
-                            {k: foto[k] for k in ("arquivo", "autor", "licenca", "pagina")})
-            elif info.get("tipo") == "ia":
-                for k, visual in enumerate(c.get("visuais", [])[:2], start=2):
-                    dest = pasta / f"{c['id']}_{k}.jpg"
-                    prompt, seed = montar_prompt({**c, "visual": visual}, biblia)
-                    if _gerar_ia(prompt, seed + k, dest):
-                        extras.append(dest.name)
+            for nome in c.get("fotos_extra", [])[:2]:
+                foto = fotos_por_nome.get(nome)
+                dest = pasta / f"{c['id']}_{len(extras) + 2}.jpg"
+                if foto and foto["arquivo"] not in usadas and fontes.baixar(foto, dest):
+                    extras.append(dest.name)
+                    usadas.add(foto["arquivo"])
+                    info.setdefault("creditos_extras", []).append(
+                        {k: foto[k] for k in ("arquivo", "autor", "licenca", "pagina")})
             info["extras"] = extras
-            manifesto[c["id"]] = info
-            gravar_json(pasta / "imagens.json", manifesto)
-            if extras:
-                log(f"Imagem {c['id']}: +{len(extras)} tomadas")
+    for k in (2, 3):
+        tarefas = []
+        for parte in roteiro["partes"]:
+            for c in parte["cenas"]:
+                info = manifesto.get(c["id"], {})
+                if info.get("tipo") != "ia" or info.get("reaproveitada"):
+                    continue
+                visuais = c.get("visuais", [])
+                dest = pasta / f"{c['id']}_{k}.jpg"
+                if len(visuais) >= k - 1 and not dest.exists():
+                    prompt, seed = montar_prompt({**c, "visual": visuais[k - 2]}, biblia)
+                    tarefas.append((c["id"], prompt, seed + k, dest))
+        tarefas = tarefas[:orcamento_restante()]
+        with ThreadPoolExecutor(max_workers=3) as ex:
+            feitos = list(ex.map(lambda t: (t, _gerar_ia(t[1], t[2], t[3])), tarefas))
+        for (cid, _, _, dest), ok in feitos:
+            if ok:
+                ex_list = manifesto[cid].setdefault("extras", [])
+                if dest.name not in ex_list:
+                    ex_list.append(dest.name)
+        gravar_json(pasta / "imagens.json", manifesto)
+        log(f"Tomadas extras ({k}ª imagem): {sum(1 for _, ok in feitos if ok)} de {len(tarefas)}; "
+            f"cota restante: {orcamento_restante()}")
+    gravar_json(pasta / "imagens.json", manifesto)
+    return manifesto
 
+
+def _abertura_imagens(roteiro, biblia, pasta, manifesto, fotos_autor, cfg):
     # abertura: gancho e "capa" do livro
     ab = roteiro.get("abertura") or {}
     for g in ab.get("gancho", []):
@@ -222,16 +266,62 @@ def gerar(roteiro: dict, biblia: dict, pasta: Path, fotos_disp: list[dict] | Non
         prompt, seed = montar_prompt({**g, "id": g["id"]}, biblia)
         if not _gerar_ia(prompt, seed, pasta / f"{g['id']}.jpg"):
             cartao(roteiro["livro"]["titulo"], pasta / f"{g['id']}.jpg")
-    if ab.get("livro") and not (pasta / "livro_capa.jpg").exists():
-        visual = ab["livro"].get("visual") or (
-            "an old closed leather-bound book lying on a dark wooden desk, a single warm beam of light from above, "
-            "floating dust, candle bokeh in the background, mysterious atmosphere, plain cover without any text")
-        if not _gerar_ia(visual + ". " + cfg["prompt_mestre"], 777, pasta / "livro_capa.jpg"):
+    capa_visual = ("an old closed leather-bound book lying on a dark wooden desk, a single warm beam of light from above, "
+                   "floating dust, candle bokeh in the background, mysterious atmosphere, plain cover without any text")
+    if (ab.get("livro") or ab.get("apresentacao")) and not (pasta / "livro_capa.jpg").exists():
+        if not _gerar_ia(capa_visual + ". " + cfg["prompt_mestre"], 777, pasta / "livro_capa.jpg"):
             cartao(roteiro["livro"]["titulo"], pasta / "livro_capa.jpg")
+    fotos_autor = list(fotos_autor or [])
+    for a in ab.get("apresentacao", []):
+        destino = pasta / f"{a['id']}.jpg"
+        if a["id"] in manifesto and destino.exists():
+            continue
+        info = None
+        if a.get("capa"):
+            import shutil
+            shutil.copy(pasta / "livro_capa.jpg", destino)
+            info = {"tipo": "ia"}
+        elif a.get("foto_autor") and fotos_autor:
+            foto = fotos_autor.pop(0)
+            if fontes.baixar(foto, destino):
+                info = {"tipo": "foto", **{k: foto[k] for k in ("arquivo", "autor", "licenca", "pagina")}}
+        if not info:
+            prompt, seed = montar_prompt({**a, "id": a["id"]}, biblia)
+            info = {"tipo": "ia"} if _gerar_ia(prompt, seed, destino) else None
+        if not info and (pasta / "livro_capa.jpg").exists():   # sem cota: usa a imagem do livro
+            import shutil
+            shutil.copy(pasta / "livro_capa.jpg", destino)
+            info = {"tipo": "ia"}
+        if not info:
+            cartao(roteiro["livro"]["titulo"], destino)
+            info = {"tipo": "cartao"}
+        manifesto[a["id"]] = info
+        gravar_json(pasta / "imagens.json", manifesto)
     return manifesto
 
 
+_GASTO = {"n": 0, "esgotou": False}
+_TRAVA = __import__("threading").Lock()
+
+
+def orcamento_restante() -> int:
+    """Quantas imagens de IA ainda cabem hoje (a cota grátis do Cloudflare dá ~180 por dia)."""
+    if _GASTO["esgotou"]:
+        return 0
+    return max(0, int(config()["visual"].get("max_imagens_ia", 170)) - _GASTO["n"])
+
+
 def _gerar_ia(prompt: str, seed: int, destino: Path) -> bool:
+    if orcamento_restante() <= 0:
+        return False
+    ok = _gerar_ia_bruto(prompt, seed, destino)
+    with _TRAVA:
+        if ok:
+            _GASTO["n"] += 1
+    return ok
+
+
+def _gerar_ia_bruto(prompt: str, seed: int, destino: Path) -> bool:
     for nomep in config()["visual"]["provedores_ia"]:
         try:
             dados = PROVEDORES[nomep](prompt, seed)

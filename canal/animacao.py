@@ -289,7 +289,7 @@ window.render = function(t){
   const alvo = [[W/2-250+200, H*.42+70+50],[W/2-250+455,H*.42+70+50],[W/2-250+572,H*.42+70+52]];
   let hx, hy;
   const entra=[W*0.78,H*1.15];
-  const k0 = easeIO(seg(t,0.6,CL[0]-0.05)), k1=easeIO(seg(t,CL[0]+0.35,CL[1]-0.05)), k2=easeIO(seg(t,CL[1]+0.4,CL[2]-0.05)), k3=easeIO(seg(t,CL[2]+0.5,CL[2]+1.3));
+  const k0 = easeIO(seg(t,Math.max(0.6,CL[0]-1.6),CL[0]-0.05)), k1=easeIO(seg(t,CL[0]+0.35,CL[1]-0.05)), k2=easeIO(seg(t,CL[1]+0.4,CL[2]-0.05)), k3=easeIO(seg(t,CL[2]+0.5,CL[2]+1.3));
   hx = entra[0]+(alvo[0][0]-entra[0])*k0; hy = entra[1]+(alvo[0][1]-entra[1])*k0;
   hx += (alvo[1][0]-alvo[0][0])*k1; hy += (alvo[1][1]-alvo[0][1])*k1;
   hx += (alvo[2][0]-alvo[1][0])*k2; hy += (alvo[2][1]-alvo[1][1])*k2;
@@ -304,9 +304,9 @@ window.render = function(t){
 """
 
 
-def inscreva(destino: Path, voz: Path, t_inscrever: float, t_sino: float, t_gostei: float, dur: float) -> Path:
+def inscreva(destino: Path, voz: Path, t_inscrever: float, t_sino: float, t_gostei: float, dur: float,
+             frase: str = "Toda semana, uma nova história dos livros mais lidos do mundo") -> Path:
     cfg = config()["canal"]
-    frase = "Toda semana, uma nova história dos livros mais lidos do mundo"
     extra = (f"const NOME={cfg['nome']!r}; const USUARIO={cfg.get('usuario', '')!r}; const FRASE={frase!r};"
              f"const T_INSCREVER={t_inscrever}; const T_SINO={t_sino}; const T_GOSTEI={t_gostei}; const DUR={dur};")
     m = sons.Mixer(dur)
