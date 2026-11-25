@@ -46,16 +46,20 @@ def modelo_gemini(tipo: str = "texto") -> str:
     else:
         cand = [n for n in nomes if "flash" in n and not re.search(r"tts|image|audio|live|embed|thinking|lite", n)]
         cand = cand or [n for n in nomes if "gemini" in n and not re.search(r"tts|image|audio|live|embed", n)]
-    if preferido in cand and tipo == "texto":
-        escolhido = preferido
-    elif cand:
-        estaveis = [n for n in cand if not re.search(r"preview|exp", n)] or cand
-        escolhido = sorted(estaveis, key=lambda n: (_versao(n), "latest" in n))[-1]
-    else:
-        escolhido = preferido or "gemini-flash-latest"
-    _MODELOS[chave] = escolhido
-    log(f"Modelo Gemini ({tipo}): {escolhido}")
-    return escolhido
+    estaveis = sorted([n for n in cand if not re.search(r"preview|exp", n)],
+                      key=lambda n: (_versao(n), "latest" in n), reverse=True)
+    outros = sorted([n for n in cand if n not in estaveis], key=_versao, reverse=True)
+    ordem = ([preferido] if preferido in cand else []) + estaveis + outros
+    ordem = list(dict.fromkeys(ordem)) or [preferido or "gemini-flash-latest"]
+    _MODELOS[chave + "-lista"] = ordem[:4]      # reservas, se o primeiro estiver sobrecarregado
+    _MODELOS[chave] = ordem[0]
+    log(f"Modelos Gemini ({tipo}): {ordem[:4]}")
+    return ordem[0]
+
+
+def modelos_gemini(tipo: str = "texto") -> list[str]:
+    modelo_gemini(tipo)
+    return _MODELOS[f"gemini-{tipo}-lista"]
 
 
 def modelo_groq() -> str:
@@ -86,8 +90,6 @@ def _gemini(prompt: str, sistema: str, json_saida: bool) -> str:
     chave = segredo("GEMINI_API_KEY")
     if not chave:
         raise SemIA("sem GEMINI_API_KEY")
-    modelo = modelo_gemini("texto")
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent"
     corpo = {
         "systemInstruction": {"parts": [{"text": sistema}]},
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
@@ -95,9 +97,19 @@ def _gemini(prompt: str, sistema: str, json_saida: bool) -> str:
     }
     if json_saida:
         corpo["generationConfig"]["responseMimeType"] = "application/json"
-    r = requests.post(url, params={"key": chave}, json=corpo, timeout=300)
-    if r.status_code != 200:
-        raise SemIA(f"Gemini {r.status_code}: {r.text[:300]}")
+    erro = ""
+    for modelo in modelos_gemini("texto"):
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent"
+        r = requests.post(url, params={"key": chave}, json=corpo, timeout=300)
+        if r.status_code == 200:
+            _MODELOS["gemini-usado"] = modelo
+            break
+        erro = f"Gemini {modelo} {r.status_code}: {r.text[:200]}"
+        if r.status_code not in (404, 429, 500, 503):
+            raise SemIA(erro)
+        log(erro.splitlines()[0])
+    else:
+        raise SemIA(erro)
     partes = r.json()["candidates"][0]["content"]["parts"]
     return "".join(p.get("text", "") for p in partes)
 
