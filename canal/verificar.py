@@ -1,0 +1,32 @@
+"""Confere se todas as chaves (Secrets) estão funcionando e avisa no Telegram."""
+from __future__ import annotations
+
+import requests
+
+from . import imagens, llm, telegram
+from .util import segredo
+
+
+def checar() -> list[str]:
+    linhas = []
+    linhas.append("✅ Telegram" if segredo("TELEGRAM_TOKEN") and segredo("TELEGRAM_CHAT_ID") else "❌ Telegram: falta chave")
+    for nome, fn in (("Gemini", llm._gemini), ("Groq", llm._groq)):
+        try:
+            fn("Responda só: ok", "Responda em uma palavra.", False)
+            linhas.append(f"✅ {nome}")
+        except Exception as e:
+            linhas.append(f"❌ {nome}: {str(e)[:150]}")
+    try:
+        img = imagens.cloudflare("a red apple on a wooden table, cinematic", 1)
+        linhas.append("✅ Cloudflare (imagens)" if img else "❌ Cloudflare: não gerou a imagem (veja o token)")
+    except requests.RequestException as e:
+        linhas.append(f"❌ Cloudflare: {e}")
+    yt = all(segredo(n) for n in ("YOUTUBE_CLIENT_ID", "YOUTUBE_CLIENT_SECRET", "YOUTUBE_REFRESH_TOKEN"))
+    linhas.append("✅ YouTube" if yt else "⏳ YouTube: ainda não configurado (último passo)")
+    return linhas
+
+
+if __name__ == "__main__":
+    res = checar()
+    print("\n".join(res))
+    telegram.enviar("🤖 <b>Robô do canal conectado!</b>\n\n" + "\n".join(res))
