@@ -137,15 +137,22 @@ def aplicar() -> None:
                      headers={**h, "Content-Type": "application/json"},
                      data=json.dumps({"id": cid, "brandingSettings": {"channel": ch, "image": branding["image"]}}), timeout=60)
     print("Descrição/banner:", u.status_code, u.text[:300])
-    # marca d'água (botão de inscrição no canto dos vídeos)
-    meta = {"timing": {"type": "offsetFromEnd", "offsetMs": 0, "durationMs": 0}, "position": {"type": "corner", "cornerPosition": "bottomRight"}}
-    bnd = "marca_bnd"
-    corpo = (f"--{bnd}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n{json.dumps(meta)}\r\n--{bnd}\r\n"
-             "Content-Type: image/png\r\n\r\n").encode() + (PASTA / "marca_dagua.png").read_bytes() + f"\r\n--{bnd}--".encode()
-    w = requests.post("https://www.googleapis.com/upload/youtube/v3/watermarks/set",
-                      params={"channelId": cid, "uploadType": "multipart"},
-                      headers={**h, "Content-Type": f"multipart/related; boundary={bnd}"}, data=corpo, timeout=60)
-    print("Marca d'água:", w.status_code, w.text[:300])
+    # marca d'água (botão de inscrição no canto dos vídeos): tenta formatos aceitos pela API
+    w = None
+    for timing in ({"type": "offsetFromStart", "offsetMs": "0"},
+                   {"type": "offsetFromEnd", "offsetMs": "15000", "durationMs": "15000"},
+                   {"type": "offsetFromStart", "offsetMs": "15000", "durationMs": "86400000"}):
+        meta = {"timing": timing, "position": {"type": "corner", "cornerPosition": "bottomRight"},
+                "imageUrl": "", "targetChannelId": cid}
+        bnd = "marca_bnd"
+        corpo = (f"--{bnd}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n{json.dumps(meta)}\r\n--{bnd}\r\n"
+                 "Content-Type: image/png\r\n\r\n").encode() + (PASTA / "marca_dagua.png").read_bytes() + f"\r\n--{bnd}--".encode()
+        w = requests.post("https://www.googleapis.com/upload/youtube/v3/watermarks/set",
+                          params={"channelId": cid, "uploadType": "multipart"},
+                          headers={**h, "Content-Type": f"multipart/related; boundary={bnd}"}, data=corpo, timeout=60)
+        print("Marca d'água", timing, "->", w.status_code, w.text[:200])
+        if w.ok:
+            break
     from . import telegram
     ok = u.ok and w.ok
     telegram.enviar(("✅ Canal formatado: descrição, palavras-chave, banner e marca d'água aplicados.\n"
