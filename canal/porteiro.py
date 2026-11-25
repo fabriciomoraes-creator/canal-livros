@@ -29,6 +29,14 @@ def instalar() -> None:
         "worker.js": ("worker.js", codigo, "application/javascript+module")})
     print("script:", r.status_code, r.text[:300])
     r.raise_for_status()
+    # contas novas precisam de um endereço workers.dev antes de ligar o relógio
+    sub = requests.get(f"https://api.cloudflare.com/client/v4/accounts/{conta}/workers/subdomain", headers=h, timeout=60)
+    if not (sub.ok and (sub.json().get("result") or {}).get("subdomain")):
+        nome_sub = f"livros-em-cena-{conta[:6]}"
+        cs = requests.put(f"https://api.cloudflare.com/client/v4/accounts/{conta}/workers/subdomain",
+                          headers={**h, "Content-Type": "application/json"},
+                          data=json.dumps({"subdomain": nome_sub}), timeout=60)
+        print("endereço workers.dev:", cs.status_code, cs.text[:300])
     c = requests.put(base + "/schedules", headers={**h, "Content-Type": "application/json"},
                      data=json.dumps([{"cron": "* * * * *"}]), timeout=60)
     print("relógio:", c.status_code, c.text[:300])
