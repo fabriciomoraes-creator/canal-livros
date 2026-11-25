@@ -41,9 +41,9 @@ O robô nunca repete um livro: o histórico fica em `dados/historico.json`.
 | `/agora` | Produz agora o vídeo já escolhido, sem esperar a madrugada. |
 | `/testar Nome do livro` | Faz um vídeo completo de teste desse livro (não publica e não conta no histórico). |
 
-⏱️ **O bot não responde na hora.** Ele lê as mensagens a cada 2 horas, das 7h às 23h (e às 20h05,
-o horário limite da escolha). Isso economiza os minutos grátis do GitHub. Com pressa? Abra o app
-do GitHub → seu repositório → **Actions → Canal → Run workflow**.
+⏱️ **O bot responde em 1 a 2 minutos.** Um "porteiro" gratuito no Cloudflare (`porteiro/worker.js`)
+olha o Telegram a cada minuto e acorda o robô no GitHub quando você manda algo. Ele também é o relógio
+do canal (leituras a cada 2 h e a produção das 2h10). Se precisar reinstalar: **Actions → Instalar porteiro**.
 
 🎥 **Para ver o vídeo em qualidade total:** a prévia do Telegram tem qualidade reduzida (o Telegram
 limita o tamanho do arquivo). O vídeo completo fica no GitHub, em **Releases** (o link vem na mensagem).
