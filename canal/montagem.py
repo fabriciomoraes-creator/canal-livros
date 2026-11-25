@@ -328,8 +328,9 @@ def montar(roteiro: dict, pasta_aud: Path, pasta_img: Path, manifesto: dict, pas
     vf = f"ass={ass}" if cfg["video"]["legenda"] else "null"
     log("Juntando vídeo, voz, trilha e legenda...")
     rodar(["ffmpeg", "-y", "-v", "error", "-i", str(video_mudo), "-i", str(audio), "-vf", vf,
-           "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
-           "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(final_mp4)])
+           "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-maxrate", "9M", "-bufsize", "18M",
+           "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart",
+           str(final_mp4)])
     srt, k = [], 0
     fmt = lambda s: f"{int(s // 3600):02d}:{int(s % 3600 // 60):02d}:{int(s % 60):02d},{int(s * 1000 % 1000):03d}"
     for it in itens_leg:

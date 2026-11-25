@@ -200,7 +200,7 @@ class Acabamento:
         r = np.random.default_rng(3)
         self.graos = []
         for _ in range(6):
-            g = cv2.resize(r.normal(0, 1, (H // 2, W // 2)).astype(np.float32), (W, H)) * 7
+            g = cv2.resize(r.normal(0, 1, (H // 2, W // 2)).astype(np.float32), (W, H)) * 4
             self.graos.append(cv2.merge([g, g, g]))
 
     def aplicar(self, q: np.ndarray, i: int, t: float) -> np.ndarray:
