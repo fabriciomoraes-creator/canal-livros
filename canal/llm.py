@@ -18,16 +18,80 @@ class SemIA(RuntimeError):
     pass
 
 
+_MODELOS: dict[str, str] = {}
+
+
+def _versao(nome: str) -> float:
+    m = re.search(r"(\d+(?:\.\d+)?)", nome)
+    return float(m.group(1)) if m else 0.0
+
+
+def modelo_gemini(tipo: str = "texto") -> str:
+    """Descobre sozinho o melhor modelo grátis disponível (os nomes mudam com o tempo)."""
+    chave = f"gemini-{tipo}"
+    if chave in _MODELOS:
+        return _MODELOS[chave]
+    preferido = config()["roteiro"].get("modelo_gemini", "")
+    try:
+        r = requests.get("https://generativelanguage.googleapis.com/v1beta/models",
+                         params={"key": segredo("GEMINI_API_KEY"), "pageSize": 200}, timeout=60)
+        r.raise_for_status()
+        nomes = [m["name"].split("/")[-1] for m in r.json().get("models", [])
+                 if "generateContent" in m.get("supportedGenerationMethods", [])]
+    except Exception as e:
+        log(f"Não consegui listar os modelos do Gemini: {e}")
+        nomes = []
+    if tipo == "tts":
+        cand = [n for n in nomes if "tts" in n]
+    else:
+        cand = [n for n in nomes if "flash" in n and not re.search(r"tts|image|audio|live|embed|thinking|lite", n)]
+        cand = cand or [n for n in nomes if "gemini" in n and not re.search(r"tts|image|audio|live|embed", n)]
+    if preferido in cand and tipo == "texto":
+        escolhido = preferido
+    elif cand:
+        estaveis = [n for n in cand if not re.search(r"preview|exp", n)] or cand
+        escolhido = sorted(estaveis, key=lambda n: (_versao(n), "latest" in n))[-1]
+    else:
+        escolhido = preferido or "gemini-flash-latest"
+    _MODELOS[chave] = escolhido
+    log(f"Modelo Gemini ({tipo}): {escolhido}")
+    return escolhido
+
+
+def modelo_groq() -> str:
+    if "groq" in _MODELOS:
+        return _MODELOS["groq"]
+    preferido = config()["roteiro"].get("modelo_groq", "")
+    try:
+        r = requests.get("https://api.groq.com/openai/v1/models",
+                         headers={"Authorization": f"Bearer {segredo('GROQ_API_KEY')}"}, timeout=60)
+        r.raise_for_status()
+        nomes = [m["id"] for m in r.json().get("data", []) if m.get("active", True)]
+    except Exception as e:
+        log(f"Não consegui listar os modelos do Groq: {e}")
+        nomes = []
+    texto = [n for n in nomes if not re.search(r"whisper|tts|guard|embed|vision|prompt|safeguard|orpheus|playai", n, re.I)]
+    escolhido = preferido if preferido in texto else None
+    for padrao in (r"gpt-oss-120b", r"llama-4-maverick", r"70b", r"kimi", r"qwen.*32b", r"gpt-oss"):
+        if escolhido:
+            break
+        escolhido = next((n for n in texto if re.search(padrao, n)), None)
+    escolhido = escolhido or (texto[0] if texto else preferido)
+    _MODELOS["groq"] = escolhido
+    log(f"Modelo Groq: {escolhido}")
+    return escolhido
+
+
 def _gemini(prompt: str, sistema: str, json_saida: bool) -> str:
     chave = segredo("GEMINI_API_KEY")
     if not chave:
         raise SemIA("sem GEMINI_API_KEY")
-    modelo = config()["roteiro"]["modelo_gemini"]
+    modelo = modelo_gemini("texto")
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent"
     corpo = {
         "systemInstruction": {"parts": [{"text": sistema}]},
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-        "generationConfig": {"temperature": 0.8, "maxOutputTokens": 32000},
+        "generationConfig": {"temperature": 0.8, "maxOutputTokens": 30000},
     }
     if json_saida:
         corpo["generationConfig"]["responseMimeType"] = "application/json"
@@ -43,7 +107,7 @@ def _groq(prompt: str, sistema: str, json_saida: bool) -> str:
     if not chave:
         raise SemIA("sem GROQ_API_KEY")
     corpo = {
-        "model": config()["roteiro"]["modelo_groq"],
+        "model": modelo_groq(),
         "messages": [{"role": "system", "content": sistema}, {"role": "user", "content": prompt}],
         "temperature": 0.8,
         "max_tokens": 8000,

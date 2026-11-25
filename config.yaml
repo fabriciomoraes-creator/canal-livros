@@ -57,8 +57,9 @@ musica:
   gerar_trilha_propria: true      # se a pasta estiver vazia, o sistema compõe uma trilha ambiente própria
 
 roteiro:
-  modelo_gemini: "gemini-2.5-flash"
-  modelo_groq: "llama-3.3-70b-versatile"
+  # deixe vazio para o sistema escolher sozinho o melhor modelo grátis disponível
+  modelo_gemini: ""
+  modelo_groq: ""
 
 youtube:
   categoria: "27"                 # 27 = Educação

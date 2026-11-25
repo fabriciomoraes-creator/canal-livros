@@ -13,7 +13,8 @@ def checar() -> list[str]:
     for nome, fn in (("Gemini", llm._gemini), ("Groq", llm._groq)):
         try:
             fn("Responda só: ok", "Responda em uma palavra.", False)
-            linhas.append(f"✅ {nome}")
+            modelo = llm.modelo_gemini() if nome == "Gemini" else llm.modelo_groq()
+            linhas.append(f"✅ {nome} ({modelo})")
         except Exception as e:
             linhas.append(f"❌ {nome}: {str(e)[:150]}")
     try:

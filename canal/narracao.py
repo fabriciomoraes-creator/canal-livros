@@ -34,7 +34,8 @@ async def _edge(texto: str, mp3: Path, voz: str, vel: str) -> list[dict]:
 
 def _gemini(texto: str, destino: Path, voz: str) -> list[dict]:
     chave = segredo("GEMINI_API_KEY", obrigatorio=True)
-    url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent"
+    from .llm import modelo_gemini
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{modelo_gemini('tts')}:generateContent"
     corpo = {"contents": [{"parts": [{"text": "Narre em português do Brasil, tom de documentário, calmo e envolvente: " + texto}]}],
              "generationConfig": {"responseModalities": ["AUDIO"],
                                   "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voz}}}}}
