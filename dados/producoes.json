@@ -16,5 +16,37 @@
     "slug": "a-arte-da-guerra",
     "limite": "2026-11-25T12:00:00-03:00",
     "status": "escolhido"
+  },
+  {
+    "id": "2026-11-27",
+    "data_video": "2026-11-27",
+    "tema": "História, estratégia e grandes ideias",
+    "publico": "curiosos por história e estratégia",
+    "opcoes": [
+      {
+        "titulo": "O Príncipe",
+        "autor": "Nicolau Maquiavel",
+        "por_que": "Obra fundacional do realismo político que analisa a manutenção do poder sem romantismo ou moralismos.",
+        "historia_real": "A ascensão militar e as manobras políticas implacáveis de César Bórgia na Itália renascentista.",
+        "da_fila": false
+      },
+      {
+        "titulo": "Armas, Germes e Aço",
+        "autor": "Jared Diamond",
+        "por_que": "Explica as grandes ideias e fatores geográficos que fizeram certas civilizações prosperarem e conquistarem outras.",
+        "historia_real": "O Encontro de Cajamarca em 1532, onde um pequeno grupo de conquistadores espanhóis capturou o imperador inca Atahualpa.",
+        "da_fila": false
+      },
+      {
+        "titulo": "As 48 Leis do Poder",
+        "autor": "Robert Greene",
+        "por_que": "Um dos livros de estratégia mais populares no YouTube, focado na psicologia da dominação e nas dinâmicas de poder.",
+        "historia_real": "O Golpe de 18 de Brumário, no qual Napoleão Bonaparte articulou sua tomada de poder e se tornou Primeiro-Cônsul da França.",
+        "da_fila": false
+      }
+    ],
+    "escolhido": null,
+    "limite": "2026-11-25T20:00:00-03:00",
+    "status": "opcoes_enviadas"
   }
 ]
