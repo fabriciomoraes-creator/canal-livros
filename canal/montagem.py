@@ -170,7 +170,8 @@ def _render_trabalho(args):
                str(kw["destino"])])
         return kw["destino"]
     texto = kw.pop("texto_linhas", None)
-    camada = _texto_camada(texto, kw.pop("W"), kw.pop("H"), kw.pop("y_texto", 0.5)) if texto else None
+    W, H, y = kw.pop("W"), kw.pop("H"), kw.pop("y_texto", 0.5)
+    camada = _texto_camada(texto, W, H, y) if texto else None
     kw.pop("fps", None)
     return movimento.renderizar_cena(texto=camada, **kw)
 
