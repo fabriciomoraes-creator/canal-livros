@@ -136,13 +136,15 @@ def _caber(img: np.ndarray, W: int, H: int, folga: float) -> np.ndarray:
 
 
 class Tomada:
-    """Uma imagem com movimento de câmera (paralaxe quando possível)."""
+    """Uma imagem na tela. Modos (config visual.movimento):
+    "estatico" = imagem parada (padrão), "camera" = zoom/pan lento, "3d" = paralaxe."""
 
     def __init__(self, caminho: Path, W: int, H: int, i: int, paralaxe: bool = True):
         self.W, self.H = W, H
-        folga = 1.16
+        self.modo = config()["visual"].get("movimento", "estatico")
+        folga = 1.0 if self.modo == "estatico" else 1.16
         bgr = cv2.imread(str(caminho))
-        m = mascara(caminho) if paralaxe else None
+        m = mascara(caminho) if (paralaxe and self.modo == "3d") else None
         self.base = _caber(bgr, W, H, folga).astype(np.float32)
         self.camadas = None
         if m is not None:
@@ -178,6 +180,8 @@ class Tomada:
 
     def quadro(self, p: float) -> np.ndarray:
         W, H = self.W, self.H
+        if self.modo == "estatico":
+            return self.base.copy()
         if self.camadas is None:
             return cv2.warpAffine(self.base, self._M(p, 1.0), (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
         fundo, frente, alfa = self.camadas
@@ -189,6 +193,28 @@ class Tomada:
 
 
 # ------------------------------------------------------------------ cena completa
+class LuzCinema:
+    """Clarão quente e suave que atravessa a tela nas trocas de imagem (light leak)."""
+
+    def __init__(self, W: int, H: int, chave: str):
+        self.W, self.H = W, H
+        r = _rng(chave + "luz")
+        self.y = r.uniform(0.2, 0.8)
+        self.cor = np.array(r.choice([[60, 150, 255], [90, 170, 255], [120, 120, 255]]), dtype=np.float32)
+        w2, h2 = W // 4, H // 4
+        yy, xx = np.mgrid[0:h2, 0:w2].astype(np.float32)
+        self.grade = (xx / w2, yy / h2)
+
+    def desenhar(self, q: np.ndarray, forca: float, prog: float) -> None:
+        if forca <= 0.01:
+            return
+        xx, yy = self.grade
+        cx = -0.3 + 1.6 * prog
+        g = np.exp(-(((xx - cx) / 0.35) ** 2 + ((yy - self.y) / 0.6) ** 2)) * forca
+        cam = cv2.resize(g, (self.W, self.H))[..., None] * self.cor * 0.55
+        cv2.add(q, cam.astype(np.float32), dst=q)
+
+
 class Acabamento:
     """Granulação, vinheta e variação de luz (iguais em todo o vídeo)."""
 
@@ -222,6 +248,7 @@ def renderizar_cena(imagens: list[Path], dur: float, destino: Path, chave: str, 
     funde = int(0.6 * fps)
     por = n_q / len(tomadas)
     part = Particulas(ambiente, chave, W, H) if ambiente else None
+    luz = LuzCinema(W, H, chave)
     acab = acab or Acabamento(W, H)
     proc = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}",
                              "-r", str(fps), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19",
@@ -237,6 +264,9 @@ def renderizar_cena(imagens: list[Path], dur: float, destino: Path, chave: str, 
             a = (i - (fim_k - funde)) / funde
             q2 = tomadas[k + 1].quadro(0.08)
             q = q * (1 - a) + q2 * a
+        if k + 1 < len(tomadas) and i > fim_k - funde * 2:
+            a2 = (i - (fim_k - funde * 2)) / (funde * 3)
+            luz.desenhar(q, float(np.sin(np.pi * min(1.0, a2))) * 0.8, a2)
         if part:
             part.desenhar(q, t + indice * 3.7)
         if texto is not None:
