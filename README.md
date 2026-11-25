@@ -119,11 +119,14 @@ Esta é a parte mais chata, mas só se faz uma vez. Dá para fazer pelo navegado
 4. **O filme:** parte 1, o livro contado como filme. Parte 2, a história real com fotos de verdade.
 5. **Tela de inscrição (≈12 s):** uma mãozinha clica em "Inscrever-se", no sininho e no "gostei", com os sons.
 
-Para as imagens não ficarem paradas:
-* **Efeito 3D:** o robô recorta a pessoa do fundo e move as camadas em velocidades diferentes.
+Acabamento das imagens (elas ficam paradas, como fotos de cinema):
 * **3 imagens por cena** (plano aberto, close e detalhe), trocando com fusão suave.
+* **Clarão de luz quente** atravessando a tela em cada troca de imagem.
 * **Efeitos animados** de acordo com a cena: neve, poeira na luz, brasas, chuva, fumaça.
 * Granulação de filme, vinheta escura nas bordas e leve variação de luz.
+* No `config.yaml`, `movimento:` aceita `"estatico"` (padrão), `"camera"` (zoom lento) ou `"3d"`
+  (efeito de profundidade, precisa instalar o pacote `rembg`).
+* Movimento de verdade (pessoas andando, máquinas funcionando) exige IA de vídeo paga. Fica para depois.
 
 A vinheta e a tela de inscrição ficam prontas em `assets/`. Se mudar o nome ou o slogan do canal no
 `config.yaml`, rode **Actions → Gerar vinhetas → Run workflow**.
