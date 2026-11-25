@@ -23,7 +23,19 @@ def checar() -> list[str]:
     except requests.RequestException as e:
         linhas.append(f"❌ Cloudflare: {e}")
     yt = all(segredo(n) for n in ("YOUTUBE_CLIENT_ID", "YOUTUBE_CLIENT_SECRET", "YOUTUBE_REFRESH_TOKEN"))
-    linhas.append("✅ YouTube" if yt else "⏳ YouTube: ainda não configurado (último passo)")
+    if not yt:
+        linhas.append("⏳ YouTube: ainda não configurado (último passo)")
+    else:
+        try:
+            from . import youtube
+            tok = youtube._token()
+            r = requests.get("https://www.googleapis.com/youtube/v3/channels", params={"part": "snippet", "mine": "true"},
+                             headers={"Authorization": f"Bearer {tok}"}, timeout=60)
+            itens = r.json().get("items", [])
+            nome = itens[0]["snippet"]["title"] if itens else "(conta sem canal!)"
+            linhas.append(f"✅ YouTube: canal <b>{nome}</b>" if itens else "❌ YouTube: essa conta não tem canal")
+        except Exception as e:
+            linhas.append(f"❌ YouTube: {str(e)[:200]}")
     return linhas
 
 
