@@ -24,6 +24,13 @@ def _token() -> str:
         "client_secret": segredo("YOUTUBE_CLIENT_SECRET", True),
         "refresh_token": segredo("YOUTUBE_REFRESH_TOKEN", True),
         "grant_type": "refresh_token"}, timeout=60)
+    if r.status_code in (400, 401) and "invalid_grant" in r.text:
+        from . import telegram
+        telegram.enviar("🔑 A ligação com o YouTube venceu (acontece a cada 7 dias com o app em modo teste).\n"
+                        "No GitHub, abra <b>Actions → Autorizar YouTube → Run workflow</b>. Eu te mando um código "
+                        "novo aqui; digite em google.com/device e troque o segredo <b>YOUTUBE_REFRESH_TOKEN</b>. "
+                        "Depois mande /aprovar de novo.")
+        raise RuntimeError("Autorização do YouTube vencida: é preciso autorizar de novo.")
     r.raise_for_status()
     return r.json()["access_token"]
 

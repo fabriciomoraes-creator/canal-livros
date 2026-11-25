@@ -189,6 +189,10 @@ def publicar(pid: str) -> None:
     if quando < agora() + dt.timedelta(minutes=30):
         quando = agora() + dt.timedelta(minutes=45)
     utc = lambda x: x.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+    try:
+        youtube._token()
+    except RuntimeError:
+        return   # o aviso já foi para o Telegram; o vídeo continua aprovado e sai na próxima rodada
     vid = youtube.enviar_video(arqs["video.mp4"], pub["titulo"], pub["descricao"], pub["tags"], utc(quando),
                                arqs.get("miniatura.jpg"), arqs.get("legenda.srt"))
     shorts = []
