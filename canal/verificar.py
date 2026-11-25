@@ -10,13 +10,6 @@ from .util import segredo
 def checar() -> list[str]:
     linhas = []
     linhas.append("✅ Telegram" if segredo("TELEGRAM_TOKEN") and segredo("TELEGRAM_CHAT_ID") else "❌ Telegram: falta chave")
-    for nome, fn in (("Gemini", llm._gemini), ("Groq", llm._groq)):
-        try:
-            fn("Responda só: ok", "Responda em uma palavra.", False)  # teste curto
-            modelo = llm._MODELOS.get('gemini-usado') or llm.modelo_gemini() if nome == "Gemini" else llm.modelo_groq()
-            linhas.append(f"✅ {nome} ({modelo})")
-        except Exception as e:
-            linhas.append(f"❌ {nome}: {str(e)[:150]}")
     try:
         img = imagens.cloudflare("a red apple on a wooden table, cinematic", 1)
         linhas.append("✅ Cloudflare (imagens)" if img else "❌ Cloudflare: não gerou a imagem (veja o token)")
@@ -36,6 +29,13 @@ def checar() -> list[str]:
             linhas.append(f"✅ YouTube: canal <b>{nome}</b>" if itens else "❌ YouTube: essa conta não tem canal")
         except Exception as e:
             linhas.append(f"❌ YouTube: {str(e)[:200]}")
+    for nome, fn in (("Gemini", llm._gemini), ("Groq", llm._groq)):
+        try:
+            fn("Responda só: ok", "Responda em uma palavra.", False)  # teste curto
+            modelo = llm._MODELOS.get('gemini-usado') or llm.modelo_gemini() if nome == "Gemini" else llm.modelo_groq()
+            linhas.append(f"✅ {nome} ({modelo})")
+        except Exception as e:
+            linhas.append(f"❌ {nome}: {str(e)[:150]}")
     return linhas
 
 

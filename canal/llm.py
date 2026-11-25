@@ -102,7 +102,7 @@ def _gemini(prompt: str, sistema: str, json_saida: bool) -> str:
     for modelo in modelos_gemini("texto"):
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent"
         try:
-            r = requests.post(url, params={"key": chave}, json=corpo, timeout=(20, 240))
+            r = requests.post(url, params={"key": chave}, json=corpo, timeout=(20, 150))
         except requests.Timeout:
             erro = f"Gemini {modelo}: demorou demais"
             log(erro)
