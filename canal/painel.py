@@ -13,7 +13,7 @@ import os
 import sys
 
 from . import agenda, github, pipeline, telegram
-from .util import SAIDA, agora, config, ler_json, log
+from .util import SAIDA, agora, config, ler_json, log, slug
 
 AJUDA = """🤖 <b>Comandos</b>
 /livro Nome do livro — coloca na fila (tem prioridade)
@@ -24,6 +24,7 @@ AJUDA = """🤖 <b>Comandos</b>
 /aprovar — aprova o vídeo que está esperando
 /refazer — refaz o vídeo que está esperando
 /agora — produz agora o vídeo já escolhido
+/testar Nome do livro — faz um vídeo completo de teste (não publica)
 Os botões das mensagens fazem o mesmo."""
 
 
@@ -49,7 +50,7 @@ def tratar_comandos() -> set[str]:
             acao, pid, *resto = d.split(":")
             if acao == "esc":
                 telegram.enviar(agenda.escolher(pid, int(resto[0])))
-            elif acao == "apr" and pid.startswith("teste-"):
+            elif acao == "apr" and pid.startswith("teste-") and not any(x["id"] == pid for x in agenda.producoes()):
                 telegram.enviar("👍 Anotado! Era só um teste, então nada vai para o YouTube.")
             elif acao == "apr":
                 agenda.marcar(pid, status="aprovado")
@@ -88,6 +89,22 @@ def tratar_comandos() -> set[str]:
         elif cmd == "/refazer":
             p = _pendente("aguardando_aprovacao")
             _refazer(p["id"]) if p else telegram.enviar("Nenhum vídeo esperando aprovação.")
+        elif cmd == "/testar":
+            if not arg.strip():
+                telegram.enviar("Use assim: /testar Nome do livro")
+                continue
+            pid = "teste-" + agora().strftime("%m%d%H%M")
+            grade = config()["grade"]
+            tema = grade.get(agora().weekday()) or next(iter(grade.values()))
+            ps = agenda.producoes()
+            ps.append({"id": pid, "data_video": agora().date().isoformat(), "tema": tema["tema"], "publico": tema["publico"],
+                       "opcoes": [{"titulo": arg.strip(), "autor": "", "por_que": "teste", "da_fila": False}],
+                       "escolhido": 0, "slug": slug(arg.strip()), "limite": agora().isoformat(), "status": "escolhido",
+                       "teste": True})
+            agenda.salvar_producoes(ps)
+            forcar.add(pid)
+            telegram.enviar(f"🎬 Fazendo um vídeo de teste de <b>{arg.strip()}</b>. Leva uns 30 a 60 minutos; "
+                            "te mando a prévia aqui. Não vai para o YouTube.")
         elif cmd == "/agora":
             p = _pendente("escolhido")
             if p:
@@ -157,7 +174,8 @@ def produzir(pid: str) -> None:
     url = github.publicar_release(f"video-{pid}", f"{pid} — {pub['titulo']}", pub["descricao"],
                                   [res["video"], res["miniatura"], res["srt"], *res["cortes"],
                                    res["pasta"] / "publicacao.json"])
-    agenda.marcar(pid, status="aguardando_aprovacao", release=url)
+    agenda.marcar(pid, status="aguardando_aprovacao", release=url,
+                  publicacao={k: pub[k] for k in ("titulo", "descricao", "tags") if k in pub})
     enviar_para_aprovacao(pid, res, url)
 
 
@@ -179,6 +197,9 @@ def publicar(pid: str) -> None:
     p = next(x for x in agenda.producoes() if x["id"] == pid)
     if p["status"] != "aprovado":
         log("Não aprovado: nada a publicar.")
+        return
+    if p.get("teste") or not config()["youtube"].get("auditoria_aprovada", False):
+        publicar_manual(p)
         return
     pasta = SAIDA / "publicar" / pid
     arqs = {a.name: a for a in github.baixar_release(f"video-{pid}", pasta)}
@@ -207,6 +228,36 @@ def publicar(pid: str) -> None:
     agenda.registrar_historico(p)
     telegram.enviar(f"📺 Agendado! Fica público em {quando.strftime('%d/%m às %H:%M')}.\n"
                     f"https://youtu.be/{vid}\nCortes: {len(shorts)} agendados.")
+
+
+def publicar_manual(p: dict) -> None:
+    """Enquanto o YouTube não aprova a auditoria: manda tudo pronto para você publicar pelo app."""
+    pub = p.get("publicacao") or {}
+    if not pub:
+        try:
+            pasta = SAIDA / "publicar" / p["id"]
+            arqs = {a.name: a for a in github.baixar_release(f"video-{p['id']}", pasta)}
+            pub = ler_json(arqs["publicacao.json"])
+        except Exception as e:
+            log(f"Sem publicacao.json: {e}")
+    link = p.get("release") or "(veja em GitHub → Actions → a última execução do Canal → Artifacts)"
+    quando = dt.date.fromisoformat(p["data_video"]).strftime("%d/%m")
+    passo = ("É um vídeo de TESTE: publique só se quiser." if p.get("teste") else
+             f"Publique no dia <b>{quando}</b> às <b>{config()['horarios']['publicar_as']}</b> (ou agende no app).")
+    telegram.enviar(f"✅ <b>Aprovado!</b> {passo}\n\n"
+                    f"1️⃣ Baixe o vídeo, a miniatura e os cortes aqui:\n{link}\n\n"
+                    "2️⃣ No app do YouTube: <b>+ → Enviar vídeo</b>, escolha o vídeo e cole o título e a descrição "
+                    "que mando abaixo. Em <b>Configurações avançadas</b>, marque <b>Conteúdo alterado ou sintético: Sim</b>.\n"
+                    "3️⃣ Troque a miniatura pela que veio no link.\n"
+                    "4️⃣ Os cortes (corte1, corte2...) vão como Shorts nos dias seguintes.")
+    if pub:
+        telegram.enviar(f"📌 <b>TÍTULO</b> (toque e segure para copiar):\n\n<code>{pub.get('titulo', '')}</code>")
+        telegram.enviar(f"📝 <b>DESCRIÇÃO</b>:\n\n<code>{pub.get('descricao', '')[:3800]}</code>")
+        if pub.get("tags"):
+            telegram.enviar(f"🏷 <b>TAGS</b>:\n\n<code>{', '.join(pub['tags'])}</code>")
+    agenda.marcar(p["id"], status="publicar_manual")
+    if not p.get("teste"):
+        agenda.registrar_historico(p)
 
 
 def teste(slug_livro: str) -> None:

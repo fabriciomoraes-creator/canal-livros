@@ -32,8 +32,8 @@ def salvar_producoes(p: list[dict]) -> None:
 def ja_feito(titulo: str) -> bool:
     s = slug(titulo)
     usados = {h["slug"] for h in historico()}
-    usados |= {slug(o["titulo"]) for p in producoes() if p.get("escolhido") is not None
-               for o in [p["opcoes"][p["escolhido"]]]}
+    usados |= {slug(o["titulo"]) for p in producoes() if p.get("escolhido") is not None and not p.get("teste")
+               and p.get("status") != "descartado" for o in [p["opcoes"][p["escolhido"]]]}
     return s in usados
 
 
@@ -160,7 +160,7 @@ def escolher_vencidos() -> None:
 def a_produzir() -> list[dict]:
     """Produções escolhidas cujo vídeo é amanhã ou hoje (produz de madrugada)."""
     hoje = agora().date()
-    return [p for p in producoes() if p["status"] == "escolhido"
+    return [p for p in producoes() if p["status"] == "escolhido" and not p.get("teste")
             and (dt.date.fromisoformat(p["data_video"]) - hoje).days <= 1]
 
 

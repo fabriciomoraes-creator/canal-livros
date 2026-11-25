@@ -39,6 +39,7 @@ O robô nunca repete um livro: o histórico fica em `dados/historico.json`.
 | `/aprovar` | Aprova o vídeo que está esperando. |
 | `/refazer` | Joga o vídeo fora e faz de novo, com roteiro novo. |
 | `/agora` | Produz agora o vídeo já escolhido, sem esperar a madrugada. |
+| `/testar Nome do livro` | Faz um vídeo completo de teste desse livro (não publica e não conta no histórico). |
 
 ⏱️ **O bot não responde na hora.** Ele lê as mensagens a cada 2 horas, das 7h às 23h (e às 20h05,
 o horário limite da escolha). Isso economiza os minutos grátis do GitHub. Com pressa? Abra o app
@@ -102,6 +103,10 @@ Esta é a parte mais chata, mas só se faz uma vez. Dá para fazer pelo navegado
    Telegram. Abra **google.com/device**, digite o código e autorize. Se aparecer "o Google não
    verificou este app", toque em **Avançado → Continuar**: o app é seu.
 7. O bot manda um código comprido → Secret **`YOUTUBE_REFRESH_TOKEN`**. Depois **apague a mensagem**.
+
+> ℹ️ No `config.yaml`, `auditoria_aprovada: false` faz o robô, ao você aprovar, mandar no Telegram o
+> link do vídeo + título, descrição e tags prontos para copiar. Quando o Google aprovar a auditoria,
+> mude para `true` e a publicação fica 100% automática.
 
 > ⚠️ **Aviso importante do YouTube:** vídeos enviados pela API de um projeto novo ("não
 > verificado") ficam **travados como privados** até o Google aprovar o projeto numa

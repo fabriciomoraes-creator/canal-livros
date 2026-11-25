@@ -66,6 +66,9 @@ roteiro:
   modelo_groq: ""
 
 youtube:
+  # Mude para true quando o Google aprovar a auditoria da API. Até lá, ao aprovar no Telegram,
+  # o robô te manda o link do vídeo + título/descrição prontos para publicar pelo app.
+  auditoria_aprovada: false
   categoria: "27"                 # 27 = Educação
   privacidade_ate_publicar: "private"
   conteudo_sintetico: true        # marca "conteúdo alterado ou sintético" (exigência do YouTube)
