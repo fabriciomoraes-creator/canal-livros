@@ -12,7 +12,7 @@ def checar() -> list[str]:
     linhas.append("✅ Telegram" if segredo("TELEGRAM_TOKEN") and segredo("TELEGRAM_CHAT_ID") else "❌ Telegram: falta chave")
     for nome, fn in (("Gemini", llm._gemini), ("Groq", llm._groq)):
         try:
-            fn("Responda só: ok", "Responda em uma palavra.", False)
+            fn("Responda só: ok", "Responda em uma palavra.", False)  # teste curto
             modelo = llm._MODELOS.get('gemini-usado') or llm.modelo_gemini() if nome == "Gemini" else llm.modelo_groq()
             linhas.append(f"✅ {nome} ({modelo})")
         except Exception as e:

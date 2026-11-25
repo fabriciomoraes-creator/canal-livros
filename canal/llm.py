@@ -98,9 +98,15 @@ def _gemini(prompt: str, sistema: str, json_saida: bool) -> str:
     if json_saida:
         corpo["generationConfig"]["responseMimeType"] = "application/json"
     erro = ""
+    r = None
     for modelo in modelos_gemini("texto"):
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent"
-        r = requests.post(url, params={"key": chave}, json=corpo, timeout=300)
+        try:
+            r = requests.post(url, params={"key": chave}, json=corpo, timeout=(20, 240))
+        except requests.Timeout:
+            erro = f"Gemini {modelo}: demorou demais"
+            log(erro)
+            continue
         if r.status_code == 200:
             _MODELOS["gemini-usado"] = modelo
             break
