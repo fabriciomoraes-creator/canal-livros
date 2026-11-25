@@ -1,0 +1,130 @@
+{
+  "livro": {
+    "titulo": "Líderes se Servem por Último",
+    "autor": "Simon Sinek",
+    "ano": "2014"
+  },
+  "titulo": "AMOSTRA — nova abertura e animações",
+  "descricao": "Amostra para aprovação.",
+  "tags": [],
+  "abertura": {
+    "gancho": [
+      {
+        "id": "g1",
+        "narracao": "Afeganistão. Uma noite sem lua. No rádio, soldados encurralados pedem socorro... mas o céu está fechado por nuvens, e nenhum avião enxerga nada lá embaixo.",
+        "imagem_de": "c01",
+        "ambiente": "brasas"
+      },
+      {
+        "id": "g2",
+        "narracao": "Lá em cima, um piloto tem duas escolhas: voltar em segurança para a base... ou mergulhar às cegas entre as montanhas, para salvar homens que ele nunca viu.",
+        "imagem_de": "c02",
+        "ambiente": ""
+      }
+    ],
+    "livro": {
+      "narracao": "Essa história abre um dos livros de liderança mais lidos do mundo. Hoje, você vai entender o que ele ensina... e conhecer o homem que provou essas ideias no lugar mais perigoso da Terra."
+    }
+  },
+  "partes": [
+    {
+      "tipo": "livro",
+      "nome": "O livro",
+      "cenas": [
+        {
+          "capitulo": "A fábrica que não demitiu",
+          "narracao": "Agora, a história que talvez seja o coração do livro. Dois mil e oito. A crise financeira atinge os Estados Unidos. Numa fabricante de máquinas do Meio-Oeste americano, os pedidos despencam. Para fechar as contas, seria preciso demitir cerca de duzentas pessoas.",
+          "visual": "a huge quiet industrial factory floor in the American Midwest, machines stopped, a few workers standing in silence, grey winter light through high windows",
+          "personagens": [],
+          "cenario": "s2",
+          "id": "c10",
+          "visuais": [
+            "close-up of a worried factory worker's hands resting on a stopped machine, grey winter light",
+            "a stack of cancelled paper orders on a dusty desk in a factory office, papers without readable text, cold light"
+          ],
+          "ambiente": "poeira"
+        },
+        {
+          "narracao": "O presidente da empresa, Bob Chapman, se recusou. Para ele, funcionários não eram números numa planilha. Então propôs outra saída: todos, do chão de fábrica à diretoria, tirariam quatro semanas de licença sem salário.",
+          "visual": "an older executive with neat white hair and rimless glasses, seen from behind, addressing a crowd of factory workers on the factory floor",
+          "personagens": [
+            "p2"
+          ],
+          "cenario": "s2",
+          "id": "c11",
+          "visuais": [
+            "Bob Chapman seen from behind at a high window overlooking the factory floor at dusk, thoughtful",
+            "close-up of an older executive hand pushing away a document on a wooden desk, papers without readable text"
+          ],
+          "ambiente": "poeira"
+        },
+        {
+          "narracao": "A lógica era simples: é melhor que todos percam um pouco do que alguns percam tudo. E aconteceu algo que nenhuma planilha previa. Quem tinha mais folga financeira passou a tirar semanas extras, para que um colega apertado não precisasse tirar nenhuma.",
+          "visual": "two factory workers in work clothes shaking hands next to a machine, warm sunlight, a sense of solidarity",
+          "personagens": [],
+          "cenario": "s2",
+          "id": "c12",
+          "visuais": [
+            "two factory workers talking in a locker room, one putting a hand on the other's shoulder, warm light",
+            "a paper wall calendar in a factory with weeks circled by hand, soft light, no readable text"
+          ],
+          "ambiente": "poeira"
+        },
+        {
+          "narracao": "A empresa atravessou a crise sem demissões. E quando a economia voltou, aquelas pessoas trabalharam como quem defende a própria casa. Quando o líder protege a equipe, a equipe protege o líder.",
+          "visual": "the same factory floor now busy and bright, machines running, workers smiling, warm golden light",
+          "personagens": [],
+          "cenario": "s2",
+          "id": "c13",
+          "visuais": [
+            "wide shot of a busy factory floor full of workers at dawn, golden light, sparks from welding",
+            "close-up of a smiling factory worker wiping sweat from his forehead, golden light"
+          ],
+          "ambiente": "poeira"
+        }
+      ]
+    },
+    {
+      "tipo": "historia",
+      "nome": "Shackleton e a expedição Endurance",
+      "titulo_cartao": "Shackleton e o Endurance",
+      "fontes": [
+        "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition",
+        "https://en.wikipedia.org/wiki/Endurance_(1912_ship)",
+        "https://en.wikipedia.org/wiki/James_Caird_(boat)"
+      ],
+      "cenas": [
+        {
+          "capitulo": "O Endurance",
+          "narracao": "Dezembro de mil novecentos e catorze. O navio de madeira Endurance parte rumo à Antártida com vinte e oito homens. O plano do explorador britânico Ernest Shackleton era ousado: atravessar o continente gelado inteiro, a pé.",
+          "foto": "File:Endurance under full sail Frank Hurley State Library NSW a090012h.jpg",
+          "id": "c19",
+          "ambiente": "neve",
+          "fotos_extra": [
+            "File:Endurance trapped in pack ice.jpg"
+          ]
+        },
+        {
+          "capitulo": "Preso no gelo",
+          "narracao": "Em janeiro de mil novecentos e quinze, no mar de Weddell, o gelo se fecha em volta do navio. Os homens tentam abrir caminho com picaretas e serrotes. Inútil. O Endurance fica preso, derivando com o gelo.",
+          "foto": "File:TryingToCutAWayForTheShip.jpg",
+          "id": "c21",
+          "ambiente": "neve",
+          "fotos_extra": [
+            "File:Endurance night 1915 SLNSW.jpg"
+          ]
+        },
+        {
+          "narracao": "A pressão do gelo foi esmagando o casco. Em outubro, Shackleton deu a ordem de abandonar o navio. Os homens acamparam sobre o mar congelado, com três botes, barracas e poucos sacos de dormir.",
+          "foto": "File:WildAndShackletonInTheHeavyPressure.jpg",
+          "id": "c23",
+          "ambiente": "neve",
+          "fotos_extra": [
+            "File:Endurance Final Sinking.jpg"
+          ]
+        }
+      ]
+    }
+  ],
+  "cortes": []
+}

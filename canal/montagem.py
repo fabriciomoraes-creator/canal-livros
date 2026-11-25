@@ -1,10 +1,8 @@
 """Montagem com FFmpeg: movimento leve de câmera, cartões de título, legenda, trilha e créditos."""
 from __future__ import annotations
 
-import random
 import subprocess
 import wave
-from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import numpy as np
@@ -12,99 +10,11 @@ from PIL import Image, ImageDraw, ImageFont
 
 from . import musica
 from .imagens import FONTE
-from .util import config, gravar_json, ler_json, log, rodar
+from .util import config, duracao_midia, gravar_json, ler_json, log, rodar
 
 SR = 44100
 PAUSA = 0.35          # respiro entre cenas
 FONTE_SANS = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
-
-
-# ------------------------------------------------------------------ vídeo
-def _movimento(i: int, dur: float, W: int, H: int, fps: int, quadrada: bool) -> str:
-    """Escolhe um movimento de câmera suave (zoom lento ou panorâmica)."""
-    frames = max(1, int(dur * fps))
-    tipo = ["zoom_in", "pan_dir", "zoom_out", "pan_esq", "pan_cima"][i % 5]
-    if quadrada and tipo in ("pan_dir", "pan_esq"):
-        tipo = "pan_cima"
-    vel = 0.10 / frames      # 10% de zoom ao longo da cena
-    base = f"scale={W * 2}:-2"
-    if tipo == "zoom_in":
-        z = f"1.0+{vel}*on"
-        x, y = "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"
-    elif tipo == "zoom_out":
-        z = f"1.10-{vel}*on"
-        x, y = "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"
-    elif tipo == "pan_dir":
-        z, x, y = "1.12", f"(iw-iw/zoom)*on/{frames}", "ih/2-(ih/zoom/2)"
-    elif tipo == "pan_esq":
-        z, x, y = "1.12", f"(iw-iw/zoom)*(1-on/{frames})", "ih/2-(ih/zoom/2)"
-    else:   # pan para cima (bom para imagens quadradas/retratos)
-        z, x, y = "1.12", "iw/2-(iw/zoom/2)", f"(ih-ih/zoom)*(0.75-0.5*on/{frames})"
-    return (f"{base},zoompan=z='{z}':x='{x}':y='{y}':d=1:s={W}x{H}:fps={fps}")
-
-
-def _preparar(img: Path, W: int, H: int) -> tuple[Path, bool]:
-    """Ajusta a imagem para 16:9 (ou quadrada, que ganha panorâmica vertical)."""
-    im = Image.open(img).convert("RGB")
-    w, h = im.size
-    quadrada = h / w > 0.75
-    if quadrada:   # mantém mais altura para a câmera "descer/subir"
-        alvo_h = int(w * 9 / 16 * 1.45)
-        if h > alvo_h:
-            top = int((h - alvo_h) * 0.4)
-            im = im.crop((0, top, w, top + alvo_h))
-    else:
-        alvo_w = int(h * 16 / 9)
-        if w > alvo_w:
-            l = (w - alvo_w) // 2
-            im = im.crop((l, 0, l + alvo_w, h))
-        elif w < alvo_w:
-            alvo_h = int(w * 9 / 16)
-            t = (h - alvo_h) // 2
-            im = im.crop((0, t, w, t + alvo_h))
-    saida = img.with_name(img.stem + "_prep.jpg")
-    im.save(saida, quality=94)
-    return saida, quadrada
-
-
-def clipe(img: Path, dur: float, destino: Path, i: int, fade_in=False, fade_out=False) -> Path:
-    cfg = config()["video"]
-    W, H, fps = cfg["largura"], cfg["altura"], cfg["fps"]
-    prep, quadrada = _preparar(img, W, H)
-    vf = _movimento(i, dur, W, H, fps, quadrada)
-    if fade_in:
-        vf += ",fade=t=in:st=0:d=0.6"
-    if fade_out:
-        vf += f",fade=t=out:st={max(0, dur - 0.6):.2f}:d=0.6"
-    vf += ",format=yuv420p"
-    rodar(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-i", str(prep), "-t", f"{dur:.3f}",
-           "-vf", vf, "-r", str(fps), "-c:v", "libx264", "-preset", "veryfast", "-crf", "19",
-           "-pix_fmt", "yuv420p", str(destino)])
-    return destino
-
-
-def cartao_titulo(linhas: list[tuple[str, int, tuple]], destino: Path, fundo: Path | None = None) -> Path:
-    cfg = config()["video"]
-    W, H = cfg["largura"], cfg["altura"]
-    if fundo and fundo.exists():
-        from PIL import ImageFilter, ImageEnhance
-        im = Image.open(fundo).convert("RGB")
-        im = im.resize((W, int(im.height * W / im.width))).crop((0, 0, W, H))
-        im = ImageEnhance.Brightness(im.filter(ImageFilter.GaussianBlur(6))).enhance(0.35)
-    else:
-        im = Image.new("RGB", (W, H), (10, 11, 14))
-    d = ImageDraw.Draw(im)
-    total = sum(t + 30 for _, t, _ in linhas)
-    y = (H - total) / 2
-    for texto, tam, cor in linhas:
-        f = ImageFont.truetype(FONTE, tam)
-        while d.textlength(texto, font=f) > W * 0.86 and tam > 24:   # encolhe títulos longos
-            tam -= 4
-            f = ImageFont.truetype(FONTE, tam)
-        d.text((W / 2, y + tam / 2), texto, font=f, fill=cor, anchor="mm")
-        y += tam + 30
-    im.save(destino, quality=94)
-    return destino
 
 
 # ------------------------------------------------------------------ áudio
@@ -123,7 +33,7 @@ def _gravar_wav(x: np.ndarray, destino: Path) -> None:
         w.writeframes(est.tobytes())
 
 
-def trilha_mixada(voz: np.ndarray, trilha: Path, volume: float) -> np.ndarray:
+def trilha_mixada(voz: np.ndarray, trilha: Path, volume: float, env: np.ndarray | None = None) -> np.ndarray:
     m = _ler_audio(trilha)
     if len(m) < len(voz):
         m = np.tile(m, int(np.ceil(len(voz) / len(m))))
@@ -135,6 +45,8 @@ def trilha_mixada(voz: np.ndarray, trilha: Path, volume: float) -> np.ndarray:
     tem_voz = np.clip(env * 25, 0, 1)
     ganho = volume * (1.0 - 0.45 * tem_voz) * 1.0
     fade = np.minimum(1, np.arange(len(m)) / (SR * 2)) * np.minimum(1, (len(m) - np.arange(len(m))) / (SR * 4))
+    if env is not None:
+        ganho = ganho * env[: len(ganho)]
     return voz * 0.95 + m * ganho * fade * 2.2
 
 
@@ -217,105 +129,212 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
 
 # ------------------------------------------------------------------ principal
+ASSETS = Path(__file__).resolve().parent.parent / "assets"
+
+
+def _texto_camada(linhas: list[tuple[str, str, int, tuple]], W: int, H: int, y_centro: float = 0.5,
+                  escurecer: int = 110) -> np.ndarray:
+    """Camada RGBA (BGR+alfa) com títulos elegantes, para sobrepor ao vídeo (escurece o fundo junto)."""
+    from PIL import Image as _I
+    im = _I.new("RGBA", (W, H), (0, 0, 0, escurecer))
+    d = ImageDraw.Draw(im)
+    fontes = {"titulo": ASSETS / "fontes" / "Cinzel-ExtraBold.ttf", "sub": ASSETS / "fontes" / "Montserrat-Light.ttf",
+              "rotulo": ASSETS / "fontes" / "Montserrat-SemiBold.ttf"}
+    alturas = [tam + 26 for _, _, tam, _ in linhas]
+    y = H * y_centro - sum(alturas) / 2
+    for (texto, tipo, tam, cor), alt in zip(linhas, alturas):
+        arq = fontes.get(tipo, fontes["sub"])
+        f = ImageFont.truetype(str(arq if arq.exists() else FONTE), tam)
+        while d.textlength(texto, font=f) > W * 0.84 and tam > 24:
+            tam -= 4
+            f = ImageFont.truetype(str(arq if arq.exists() else FONTE), tam)
+        sombra = _I.new("RGBA", (W, H), (0, 0, 0, 0))
+        ImageDraw.Draw(sombra).text((W / 2, y + tam / 2 + 4), texto, font=f, fill=(0, 0, 0, 200), anchor="mm")
+        from PIL import ImageFilter as _F
+        im = _I.alpha_composite(im, sombra.filter(_F.GaussianBlur(10)))
+        d = ImageDraw.Draw(im)
+        d.text((W / 2, y + tam / 2), texto, font=f, fill=cor + (255,), anchor="mm")
+        y += alt
+    arr = np.array(im)
+    return np.dstack([arr[..., 2], arr[..., 1], arr[..., 0], arr[..., 3]]).astype(np.float32)
+
+
+def _render_trabalho(args):
+    from . import movimento
+    tipo, kw = args
+    if kw["destino"].exists():
+        return kw["destino"]
+    if tipo == "asset":
+        rodar(["ffmpeg", "-y", "-v", "error", "-i", str(kw["arquivo"]), "-an", "-r", str(kw["fps"]), "-c:v", "libx264",
+               "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "-vf", f"scale={kw['W']}:{kw['H']}",
+               str(kw["destino"])])
+        return kw["destino"]
+    texto = kw.pop("texto_linhas", None)
+    camada = _texto_camada(texto, kw.pop("W"), kw.pop("H"), kw.pop("y_texto", 0.5)) if texto else None
+    kw.pop("fps", None)
+    return movimento.renderizar_cena(texto=camada, **kw)
+
+
+def _asset(nome: str) -> Path | None:
+    p = ASSETS / nome
+    if p.exists():
+        return p
+    try:   # gera na hora se tiver navegador (normalmente já vem pronto no repositório)
+        from . import animacao
+        return animacao.vinheta(p) if nome == "vinheta.mp4" else None
+    except Exception as e:
+        log(f"Sem {nome}: {e}")
+        return None
+
+
 def montar(roteiro: dict, pasta_aud: Path, pasta_img: Path, manifesto: dict, pasta_out: Path) -> dict:
+    from concurrent.futures import ProcessPoolExecutor
+    from . import sons
     cfg = config()
     W, H, fps = cfg["video"]["largura"], cfg["video"]["altura"], cfg["video"]["fps"]
     tmp = pasta_out / "tmp"
     tmp.mkdir(parents=True, exist_ok=True)
     livro = roteiro["livro"]
+    ab = roteiro.get("abertura") or {}
 
-    # Linha do tempo: [abertura] [cenas do livro] [cartão parte 2] [cenas da história] [final]
-    seq = []   # (tipo, id/arquivo, duração, extra)
-    t_abert = 4.5
-    abertura = cartao_titulo([(livro["titulo"].upper(), 92, (240, 228, 200)),
-                              (livro.get("autor", ""), 48, (190, 180, 160))],
-                             tmp / "abertura.jpg", pasta_img / "c01.jpg")
-    seq.append(("cartao", abertura, t_abert, None))
-    capitulos = [(0.0, "Abertura")]
+    def imgs_da_cena(cid: str) -> list[Path]:
+        base = [pasta_img / f"{cid}.jpg"]
+        return base + [pasta_img / e for e in manifesto.get(cid, {}).get("extras", []) if (pasta_img / e).exists()]
+
+    seq = []   # cada item: tipo, dur, trabalho, fala(meta+id), ia, capitulo, som
+
+    # 1) gancho
+    for g in ab.get("gancho", []):
+        meta = ler_json(pasta_aud / f"{g['id']}.json")
+        origem = g.get("imagem_de")
+        if origem and not (pasta_img / f"{origem}.jpg").exists():
+            origem = None
+        imgs = imgs_da_cena(origem) if origem else [pasta_img / f"{g['id']}.jpg"]
+        if not imgs[0].exists():
+            primeira = roteiro["partes"][0]["cenas"][0]["id"]
+            origem, imgs = primeira, imgs_da_cena(primeira)
+        seq.append({"tipo": "cena", "id": g["id"], "dur": meta["duracao"] + 0.25, "meta": meta, "texto": g["narracao"],
+                    "imgs": imgs, "ambiente": g.get("ambiente", ""), "ia": manifesto.get(origem or "", {}).get("tipo", "ia") == "ia",
+                    "capitulo": "Abertura"})
+    # 2) apresentação do livro
+    if ab.get("livro"):
+        meta = ler_json(pasta_aud / "livro.json")
+        seq.append({"tipo": "cena", "id": "livro", "dur": meta["duracao"] + 0.9, "meta": meta,
+                    "texto": ab["livro"]["narracao"], "imgs": [pasta_img / "livro_capa.jpg"], "ambiente": "poeira",
+                    "ia": False, "titulo": [(livro["titulo"].upper(), "titulo", 96, (240, 214, 150)),
+                                            (livro.get("autor", ""), "sub", 46, (232, 224, 208))],
+                    "texto_ini": 1.0})
+    # 3) vinheta do canal
+    vin = _asset("vinheta.mp4")
+    if vin:
+        seq.append({"tipo": "asset", "id": "vinheta", "arquivo": vin, "dur": duracao_midia(vin)})
+    # 4) as partes do filme
     for pi, parte in enumerate(roteiro["partes"]):
         if pi > 0:
-            img = pasta_img / f"{parte['cenas'][0]['id']}.jpg"
-            car = cartao_titulo([("PARTE 2", 46, (200, 170, 110)),
-                                 (parte.get("titulo_cartao") or "A história real", 84, (240, 228, 200))],
-                                tmp / f"parte{pi}.jpg", img)
-            seq.append(("cartao", car, 4.0, None))
+            primeira = parte["cenas"][0]["id"]
+            seq.append({"tipo": "cena", "id": f"parte{pi}", "dur": 4.0, "meta": None, "texto": "",
+                        "imgs": [pasta_img / f"{primeira}.jpg"], "ambiente": parte["cenas"][0].get("ambiente", ""),
+                        "ia": False, "titulo": [(f"PARTE {pi + 1}", "rotulo", 40, (214, 172, 96)),
+                                                ((parte.get("titulo_cartao") or "A história real").upper(), "titulo", 84,
+                                                 (240, 226, 196))],
+                        "texto_ini": 0.3, "escurecer": True, "som": "whoosh"})
         for c in parte["cenas"]:
             meta = ler_json(pasta_aud / f"{c['id']}.json")
-            seq.append(("cena", c, meta["duracao"] + PAUSA, meta))
-    final = cartao_titulo([("Obrigado por assistir", 70, (240, 228, 200)),
-                           ("Créditos das imagens e fontes na descrição", 40, (190, 180, 160))],
-                          tmp / "final.jpg", pasta_img / f"{roteiro['partes'][-1]['cenas'][-1]['id']}.jpg")
-    seq.append(("cartao", final, 6.0, None))
+            seq.append({"tipo": "cena", "id": c["id"], "dur": meta["duracao"] + PAUSA, "meta": meta, "texto": c["narracao"],
+                        "imgs": imgs_da_cena(c["id"]), "ambiente": c.get("ambiente", ""),
+                        "ia": manifesto.get(c["id"], {}).get("tipo") == "ia", "capitulo": c.get("capitulo")})
+    # 5) tela de inscrição
+    cta = ASSETS / "inscreva.mp4"
+    if cta.exists():
+        seq.append({"tipo": "asset", "id": "inscreva", "arquivo": cta, "dur": duracao_midia(cta)})
 
-    # tempos
-    t = 0.0
-    tempos = []
-    cap_atual = None
-    for tipo, obj, dur, meta in seq:
-        tempos.append(t)
-        if tipo == "cena" and obj.get("capitulo") and obj["capitulo"] != cap_atual:
-            cap_atual = obj["capitulo"]
-            capitulos.append((t, cap_atual))
-        t += dur
+    # tempos e capítulos
+    t, capitulos, cap_atual = 0.0, [], None
+    for it in seq:
+        it["ini"] = t
+        cap = it.get("capitulo")
+        if cap and cap != cap_atual:
+            capitulos.append((t, cap))
+            cap_atual = cap
+        t += it["dur"]
     total = t
 
-    # clipes em paralelo
+    # trabalhos de vídeo (em paralelo)
     trabalhos = []
-    for i, ((tipo, obj, dur, meta), t0) in enumerate(zip(seq, tempos)):
-        destino = tmp / f"v{i:03d}.mp4"
-        img = obj if tipo == "cartao" else pasta_img / f"{obj['id']}.jpg"
-        borda = tipo == "cartao" or (i + 1 < len(seq) and seq[i + 1][0] == "cartao") or seq[i - 1][0] == "cartao"
-        trabalhos.append((img, dur, destino, i, tipo == "cartao" or seq[i - 1][0] == "cartao",
-                          tipo == "cartao" or (i + 1 < len(seq) and seq[i + 1][0] == "cartao")))
-    log(f"Renderizando {len(trabalhos)} clipes ({total / 60:.1f} min)...")
-    with ThreadPoolExecutor(max_workers=3) as ex:
-        list(ex.map(lambda a: clipe(*a) if not a[2].exists() else a[2], trabalhos))
-    lista = tmp / "lista.txt"
-    lista.write_text("".join(f"file '{a[2].name}'\n" for a in trabalhos))
-    video_mudo = tmp / "video_mudo.mp4"
-    rodar(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lista), "-c", "copy",
-           str(video_mudo)])
-
-    # áudio
-    voz = np.zeros(int(SR * (total + 1)), dtype=np.float32)
-    itens, rotulos = [], []
-    for (tipo, obj, dur, meta), t0 in zip(seq, tempos):
-        if tipo != "cena":
+    for i, it in enumerate(seq):
+        destino = tmp / f"v{i:03d}_{it['id']}.mp4"
+        it["clip"] = destino
+        if it["tipo"] == "asset":
+            trabalhos.append(("asset", {"arquivo": it["arquivo"], "destino": destino, "fps": fps, "W": W, "H": H}))
             continue
-        a = _ler_audio(pasta_aud / f"{obj['id']}.mp3")
-        i0 = int(t0 * SR)
-        voz[i0:i0 + len(a)] += a[: len(voz) - i0]
-        itens.append({"offset": t0, "palavras": pontuar(meta["palavras"], obj["narracao"])})
-        if manifesto.get(obj["id"], {}).get("tipo") == "ia":
-            rotulos.append((t0, t0 + dur))
+        ant = seq[i - 1]["tipo"] if i else "asset"
+        prox = seq[i + 1]["tipo"] if i + 1 < len(seq) else "asset"
+        kw = {"imagens": it["imgs"], "dur": it["dur"], "destino": destino, "chave": it["id"],
+              "ambiente": it.get("ambiente", ""), "fade_in": ant == "asset" or it["id"].startswith("parte"),
+              "fade_out": prox == "asset" or (i + 1 < len(seq) and seq[i + 1]["id"].startswith("parte")),
+              "indice": i, "W": W, "H": H, "fps": fps}
+        if it.get("titulo"):
+            kw["texto_linhas"] = it["titulo"]
+            kw["texto_ini"] = it.get("texto_ini", 0.5)
+        trabalhos.append(("cena", kw))
+    log(f"Renderizando {len(trabalhos)} cenas animadas ({total / 60:.1f} min)...")
+    import os
+    with ProcessPoolExecutor(max_workers=max(1, min(3, (os.cpu_count() or 2)))) as ex:
+        list(ex.map(_render_trabalho, trabalhos))
+    lista = tmp / "lista.txt"
+    lista.write_text("".join(f"file '{it['clip'].name}'\n" for it in seq))
+    video_mudo = tmp / "video_mudo.mp4"
+    rodar(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lista), "-c", "copy", str(video_mudo)])
+
+    # áudio: voz + efeitos/sons das vinhetas + trilha (que abaixa nas vinhetas)
+    n = int(SR * (total + 1))
+    voz = np.zeros(n, dtype=np.float32)
+    efeitos = np.zeros(n, dtype=np.float32)
+    env_trilha = np.ones(n, dtype=np.float32)
+    itens_leg, rotulos = [], []
+    for it in seq:
+        i0 = int(it["ini"] * SR)
+        if it["tipo"] == "asset":
+            a = _ler_audio(it["arquivo"])
+            efeitos[i0:i0 + len(a)] += a[: n - i0]
+            i1 = min(n, i0 + int(it["dur"] * SR))
+            env_trilha[i0:i1] = 0.0
+            continue
+        if it.get("meta"):
+            a = _ler_audio(pasta_aud / f"{it['id']}.mp3")
+            voz[i0:i0 + len(a)] += a[: n - i0]
+            itens_leg.append({"offset": it["ini"], "palavras": pontuar(it["meta"]["palavras"], it["texto"])})
+        if it.get("som") == "whoosh":
+            w = sons.whoosh(1.2, True).astype(np.float32) * 0.35
+            efeitos[i0:i0 + len(w)] += w[: n - i0]
+        if it.get("ia"):
+            rotulos.append((it["ini"], it["ini"] + it["dur"]))
+    janela = int(SR * 0.5)
+    env_trilha = np.convolve(env_trilha, np.ones(janela) / janela, mode="same").astype(np.float32)
     trilha = musica.escolher(total + 2, tmp / "trilha.wav", semente=sum(map(ord, livro["titulo"])))
-    if trilha != tmp / "trilha.wav":   # música da pasta: converte para os cortes reaproveitarem
-        rodar(["ffmpeg", "-y", "-v", "error", "-i", str(trilha), "-ar", str(SR), "-ac", "2",
-               str(tmp / "trilha.wav")])
+    if trilha != tmp / "trilha.wav":
+        rodar(["ffmpeg", "-y", "-v", "error", "-i", str(trilha), "-ar", str(SR), "-ac", "2", str(tmp / "trilha.wav")])
         trilha = tmp / "trilha.wav"
-    mix = trilha_mixada(voz, trilha, cfg["musica"]["volume"])
+    mix = trilha_mixada(voz, trilha, cfg["musica"]["volume"], env_trilha) + efeitos
     audio = tmp / "audio.wav"
     _gravar_wav(mix, audio)
     gravar_json(pasta_out / "linha_do_tempo.json",
-                {"total": total, "cenas": [{"id": o["id"], "ini": t0, "dur": d}
-                                           for (tp, o, d, m), t0 in zip(seq, tempos) if tp == "cena"],
+                {"total": total, "cenas": [{"id": it["id"], "ini": it["ini"], "dur": it["dur"]} for it in seq],
                  "capitulos": capitulos})
 
-    ass = legenda_ass(itens, rotulos, tmp / "legenda.ass", W, H)
+    ass = legenda_ass(itens_leg, rotulos, tmp / "legenda.ass", W, H)
     final_mp4 = pasta_out / "video.mp4"
     vf = f"ass={ass}" if cfg["video"]["legenda"] else "null"
     log("Juntando vídeo, voz, trilha e legenda...")
     rodar(["ffmpeg", "-y", "-v", "error", "-i", str(video_mudo), "-i", str(audio), "-vf", vf,
-           "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p",
+           "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
            "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(final_mp4)])
-    # SRT separado (o YouTube aceita como legenda oficial também)
-    srt = []
-    n = 0
-    for it in itens:
+    srt, k = [], 0
+    fmt = lambda s: f"{int(s // 3600):02d}:{int(s % 3600 // 60):02d}:{int(s % 60):02d},{int(s * 1000 % 1000):03d}"
+    for it in itens_leg:
         for ini, fim, txt in _blocos(it["palavras"]):
-            n += 1
-            f = lambda s: f"{int(s // 3600):02d}:{int(s % 3600 // 60):02d}:{int(s % 60):02d},{int(s * 1000 % 1000):03d}"
-            srt.append(f"{n}\n{f(it['offset'] + ini)} --> {f(it['offset'] + fim)}\n{txt}\n")
+            k += 1
+            srt.append(f"{k}\n{fmt(it['offset'] + ini)} --> {fmt(it['offset'] + fim)}\n{txt}\n")
     (pasta_out / "legenda.srt").write_text("\n".join(srt), encoding="utf-8")
     return {"video": final_mp4, "duracao": total, "capitulos": capitulos, "audio": audio}
 

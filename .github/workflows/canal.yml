@@ -70,6 +70,11 @@ jobs:
       - run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null
           pip install -r requirements.txt
+      - name: Guardar o modelo do efeito 3D entre execuções
+        uses: actions/cache@v4
+        with:
+          path: ~/.rembg
+          key: rembg-isnet-v1
       - name: Personagens SVG (só se o estilo for svg)
         run: |
           if grep -q 'estilo: "svg"' config.yaml; then pip install playwright && python -m playwright install --with-deps chromium; fi

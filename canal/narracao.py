@@ -62,10 +62,21 @@ def _tempos_estimados(texto: str, dur: float) -> list[dict]:
     return out
 
 
+def falas(roteiro: dict) -> list[dict]:
+    """Tudo que é narrado: gancho, apresentação do livro e as cenas, em ordem."""
+    ab = roteiro.get("abertura") or {}
+    itens = [g for g in ab.get("gancho", [])]
+    if ab.get("livro"):
+        itens.append({"id": "livro", **ab["livro"]})
+    for parte in roteiro["partes"]:
+        itens += parte["cenas"]
+    return itens
+
+
 def narrar(roteiro: dict, pasta: Path) -> None:
     cfg = config()["narracao"]
     pasta.mkdir(parents=True, exist_ok=True)
-    for parte in roteiro["partes"]:
+    for parte in [{"nome": "tudo", "cenas": falas(roteiro)}]:
         for c in parte["cenas"]:
             mp3 = pasta / f"{c['id']}.mp3"
             meta = pasta / f"{c['id']}.json"

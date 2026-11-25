@@ -3,7 +3,9 @@
 # ============================================================
 
 canal:
-  nome: "Livros em Cena"          # troque pelo nome do seu canal
+  nome: "Livros em Cena"
+  slogan: "Os livros mais lidos do mundo, contados como cinema"
+  usuario: "@livrosemcena"
   idioma: "pt-BR"
   fuso: "America/Sao_Paulo"
 
