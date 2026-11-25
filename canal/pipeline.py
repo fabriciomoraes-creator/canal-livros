@@ -29,7 +29,6 @@ def descricao(r: dict, capitulos: list, manifesto: dict) -> str:
     if fontes_:
         partes += ["📚 Fontes da história real:", *[f"• {u}" for u in fontes_], ""]
     fotos = [m for m in manifesto.values() if m.get("tipo") == "foto"]
-    fotos += [c for m in manifesto.values() for c in m.get("creditos_extras", [])]
     vistos, cred = set(), []
     for f in fotos:
         if f["arquivo"] not in vistos:

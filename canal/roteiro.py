@@ -93,11 +93,7 @@ O que JÁ foi contado nas partes anteriores (não repita, continue daí): {bibli
 Tamanho: cerca de {palavras} palavras de narração no total.
 {"Comece com um gancho forte nos primeiros 15 segundos (uma cena intrigante), depois apresente o livro e o autor." if n == 1 else "Continue sem reapresentar o livro."}
 {"Termine fechando as ideias com as lições práticas e uma ponte para a história real que vem a seguir, sem contá-la ainda." if n == total else "Termine com um gancho para a próxima parte."}
-Cada cena tem 3 imagens que se revezam na tela (como num filme): "visual" (plano principal) e
-"visuais" (mais 2: por exemplo um close e um detalhe/ângulo diferente), sempre em inglês.
-"ambiente" é o efeito animado por cima da cena: "neve", "poeira", "brasas", "chuva", "fumaca" ou "".
 JSON: {{"cenas":[{{"capitulo":"título curto do capítulo","narracao":"","visual":"english prompt",
-"visuais":["english close-up prompt","english detail prompt"],"ambiente":"poeira",
 "personagens":["p1"],"cenario":"s1"}}],"resumo_desta_parte":"3 frases"}}"""
     r = llm.perguntar(prompt, SISTEMA, json_saida=True)
     biblia["ja_contado"].append(r.get("resumo_desta_parte", ""))
@@ -113,31 +109,11 @@ FONTE (use SÓ fatos desta fonte; não invente números, datas ou falas):
 {historia['artigo']['texto'][:25000]}
 Fotos reais disponíveis (domínio público/licença livre): {fotos}
 Tamanho: cerca de {palavras} palavras. Comece com uma cena forte. No final, amarre a história às
-ideias do livro em 3 ou 4 cenas e termine com uma pergunta para o público responder nos comentários
-(o convite para se inscrever vem depois, numa tela própria).
+ideias do livro em 3 ou 4 cenas e encerre convidando a comentar e a se inscrever, sem exagero.
 Para cada cena indique "foto": nome exato de um arquivo da lista acima que combine, ou "" se nenhuma
-combinar (aí a cena usa uma imagem ilustrativa gerada a partir de "visual"). Em "fotos_extra", até 2
-outras fotos da lista que também combinem (sem repetir fotos já usadas em outras cenas).
-"ambiente": efeito animado por cima ("neve", "poeira", "brasas", "chuva", "fumaca" ou "").
-JSON: {{"cenas":[{{"capitulo":"","narracao":"","foto":"File:...","fotos_extra":["File:..."],
-"visual":"english prompt","ambiente":"neve"}}]}}"""
+combinar (aí a cena usa uma imagem ilustrativa gerada a partir de "visual").
+JSON: {{"cenas":[{{"capitulo":"","narracao":"","foto":"File:...","visual":"english prompt"}}]}}"""
     return llm.perguntar(prompt, SISTEMA, json_saida=True)
-
-
-def _abertura(livro, roteiro) -> dict:
-    cenas = [{"id": c["id"], "narracao": c["narracao"][:200]} for p in roteiro["partes"] for c in p["cenas"]]
-    prompt = f"""Escreva a ABERTURA do vídeo sobre "{livro['titulo']}" (vem ANTES da vinheta do canal).
-Cenas do vídeo: {cenas}
-1) "gancho": 2 ou 3 falas curtas (20 a 35 palavras cada) que jogam quem assiste direto no momento
-   mais intenso ou intrigante do vídeo (pode ser do livro ou da história real), terminando em suspense.
-   Sem "olá", sem apresentar o canal. Cada fala reaproveita a imagem de uma cena: "imagem_de" = id da cena.
-2) "livro": UMA fala empolgante (30 a 45 palavras) dizendo que livro vamos explorar, por que ele é
-   tão lido e o que a pessoa vai descobrir/ganhar assistindo. Não repita o título no começo da frase.
-JSON: {{"gancho":[{{"id":"g1","narracao":"","imagem_de":"c05","ambiente":""}}],"livro":{{"narracao":""}}}}"""
-    ab = llm.perguntar(prompt, SISTEMA, json_saida=True)
-    for i, g in enumerate(ab.get("gancho", []), 1):
-        g["id"] = f"g{i}"
-    return ab
 
 
 def _metadados(livro, roteiro) -> dict:
@@ -186,10 +162,6 @@ def gerar(livro: dict, tema: dict, slug_livro: str) -> dict:
         ],
     }
     numerar(roteiro)
-    try:
-        roteiro["abertura"] = _abertura(livro, roteiro)
-    except Exception as e:
-        log(f"Abertura não gerada ({e}); o vídeo começa direto na vinheta.")
     roteiro.update(_metadados(livro, roteiro))
     gravar_json(pasta / "roteiro.json", roteiro)
     gravar_json(pasta / "fotos_disponiveis.json", historia["fotos"])
