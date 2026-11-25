@@ -16,6 +16,7 @@ async function gh(env, caminho, opcoes = {}) {
 async function acordar(env, acao) {
   const r = await gh(env, "/actions/workflows/canal.yml/dispatches",
     { method: "POST", body: JSON.stringify({ ref: "main", inputs: { acao } }) });
+  if (!r.ok) console.log("falha ao acordar o robô", r.status, await r.text());
   return r.status;
 }
 
@@ -33,7 +34,7 @@ async function roboOcupadoComTick(env) {
 
 async function verTelegram(env) {
   const r = await fetch(`https://api.telegram.org/bot${env.TG_TOKEN}/getUpdates?timeout=0&limit=20`);
-  if (!r.ok) return 0;
+  if (!r.ok) { console.log("telegram", r.status, await r.text()); return 0; }
   const j = await r.json();
   const novos = j.result || [];
   // responde os botões na hora ("Recebido!"), sem consumir as mensagens (o robô lê depois)
@@ -58,6 +59,17 @@ export default {
     if (pendentes > 0 && !(await roboOcupadoComTick(env))) await acordar(env, "tick");
   },
   async fetch(req, env) {
+    const url = new URL(req.url);
+    if (url.pathname === "/teste") {
+      const pendentes = await verTelegram(env);
+      const ocupado = await roboOcupadoComTick(env);
+      const wf = await gh(env, "/actions/workflows/canal.yml");
+      let acordou = null;
+      if (url.searchParams.get("acordar") === "1") acordou = await acordar(env, "tick");
+      return Response.json({ pendentes_no_telegram: pendentes, robo_ocupado: ocupado,
+                             github_ve_o_robo: wf.status, acordou, repo: env.REPO,
+                             tem_tg: !!env.TG_TOKEN, tem_gh: !!env.GH_TOKEN });
+    }
     return new Response("Porteiro do Livros em Cena funcionando ✅", { headers: { "content-type": "text/plain; charset=utf-8" } });
   },
 };
