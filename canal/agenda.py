@@ -158,10 +158,10 @@ def escolher_vencidos() -> None:
 
 
 def a_produzir() -> list[dict]:
-    """Produções escolhidas cujo vídeo é amanhã ou hoje (produz de madrugada)."""
+    """Produções escolhidas cujo vídeo é hoje (produz cedo, com as cotas grátis do dia renovadas)."""
     hoje = agora().date()
     return [p for p in producoes() if p["status"] == "escolhido" and not p.get("teste")
-            and (dt.date.fromisoformat(p["data_video"]) - hoje).days <= 1]
+            and (dt.date.fromisoformat(p["data_video"]) - hoje).days <= 0]
 
 
 def marcar(pid: str, **campos) -> None:

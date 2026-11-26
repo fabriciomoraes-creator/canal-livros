@@ -38,12 +38,12 @@ O robô nunca repete um livro: o histórico fica em `dados/historico.json`.
 | `/escolher 2` | Escolhe a opção 2 (o mesmo que tocar no botão). |
 | `/aprovar` | Aprova o vídeo que está esperando. |
 | `/refazer` | Joga o vídeo fora e faz de novo, com roteiro novo. |
-| `/agora` | Produz agora o vídeo já escolhido, sem esperar a madrugada. |
+| `/agora` | Produz agora o vídeo já escolhido, sem esperar as 5h25. |
 | `/testar Nome do livro` | Faz um vídeo completo de teste desse livro (não publica e não conta no histórico). |
 
 ⏱️ **O bot responde em 1 a 2 minutos.** Um "porteiro" gratuito no Cloudflare (`porteiro/worker.js`)
 olha o Telegram a cada minuto e acorda o robô no GitHub quando você manda algo. Ele também é o relógio
-do canal (leituras a cada 2 h e a produção das 2h10). Se precisar reinstalar: **Actions → Instalar porteiro**.
+do canal (leituras a cada 2 h e a produção das 5h25). Se precisar reinstalar: **Actions → Instalar porteiro**.
 
 🎥 **Para ver o vídeo em qualidade total:** a prévia do Telegram tem qualidade reduzida (o Telegram
 limita o tamanho do arquivo). O vídeo completo fica no GitHub, em **Releases** (o link vem na mensagem).
@@ -223,7 +223,7 @@ a bíblia antes, para que personagens e lugares fiquem iguais do começo ao fim.
 ## 🆘 Problemas comuns
 * **O bot não responde:** espere a próxima rodada (até 2 h) ou rode Actions → Canal → Run workflow.
   Veja se você tocou em "Iniciar" no bot e se `TELEGRAM_CHAT_ID` está certo.
-* **"A produção falhou":** a mensagem mostra o erro. O robô tenta de novo na madrugada seguinte, ou mande `/agora`.
+* **"A produção falhou":** a mensagem mostra o erro. O robô tenta de novo na manhã seguinte, ou mande `/agora`.
 * **O GitHub parou de rodar sozinho:** o GitHub pausa agendamentos de repositórios sem atividade
   há 60 dias. O robô grava a agenda no repositório, o que normalmente evita isso. Se acontecer:
   Actions → Canal → "Enable workflow".

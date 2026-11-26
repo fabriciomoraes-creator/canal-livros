@@ -151,7 +151,8 @@ def tick() -> None:
     forcar = tratar_comandos()
     agenda.propor_se_preciso()
     agenda.escolher_vencidos()
-    madrugada = 0 <= agora().hour < 6 or os.environ.get("FORCAR_PRODUCAO") == "1"
+    # 05h-09h: a cota do Gemini (08h UTC) e a das imagens (00h UTC) já renovaram e dá tempo antes das 12h
+    madrugada = 5 <= agora().hour < 9 or os.environ.get("FORCAR_PRODUCAO") == "1"
     produzir = [p["id"] for p in agenda.a_produzir()] if madrugada else []
     produzir = sorted(set(produzir) | forcar)
     if os.environ.get("PRODUZIR_ID"):
@@ -170,7 +171,7 @@ def produzir(pid: str) -> None:
     except Exception as e:
         agenda.marcar(pid, status="escolhido")
         telegram.enviar(f"⚠️ A produção de <b>{livro['titulo']}</b> falhou: <code>{str(e)[:500]}</code>\n"
-                        "Vou tentar de novo na próxima madrugada (ou mande /agora).")
+                        "Vou tentar de novo na próxima rodada da manhã (ou mande /agora).")
         raise
     pub = res["publicacao"]
     url = github.publicar_release(f"video-{pid}", f"{pid} — {pub['titulo']}", pub["descricao"],
