@@ -1,0 +1,625 @@
+{
+  "livro": {
+    "titulo": "A Arte da Guerra",
+    "autor": "Sun Tzu",
+    "ano": "Século V a.C."
+  },
+  "partes": [
+    {
+      "tipo": "livro",
+      "nome": "O livro",
+      "cenas": [
+        {
+          "secao": 1,
+          "narracao": "A meia-luz do templo silencioso, varetas de bambu repousam sobre mapas de seda. Antes de soar o primeiro tambor ou erguer uma única lança, o destino de um reino já começou a ser selado. Sun Tzu observa o governante nos olhos: a vitória não nasce do ímpeto no campo aberto, mas do cálculo gélido executado com precisão absoluta.",
+          "visual": "A wide interior shot of s1, ancient Chinese wooden temple hall illuminated by soft bronze lanterns, p1 sitting opposite p3 at a low wooden table covered with bamboo map scrolls, dramatic shadows on timber pillars.",
+          "visuais": [
+            "A close-up shot of p1's intense, observant eyes and trim dark beard as he points a bamboo stylus directly at an inked strategic line on silk parchment.",
+            "A low-angle macro shot of hands laying carved wooden tokens onto a topographical scroll map, with fragrant incense smoke drifting gently across the table."
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p1",
+            "p3"
+          ],
+          "cenario": "s1",
+          "capitulo": "Os Cinco Pilares da Avaliação",
+          "id": "c01"
+        },
+        {
+          "secao": 1,
+          "narracao": "Toda avaliação militar repousa sobre cinco pilares inegociáveis. O primeiro é a harmonia moral: a comunhão inabalável entre povo e liderança diante da adversidade. O segundo e o terceiro são as forças da natureza: o clima impiedoso das estações e as distâncias reais do relevo, definindo passos estreitos, vales mortais e planícies seguras.",
+          "visual": "An extreme wide shot of s3, rugged rocky cliffs overlooking a deep misty gorge, ancient banners fluttering slightly as dark storm clouds gather over the jagged mountains.",
+          "visuais": [
+            "A medium shot of p1 standing near the edge of a cliff in s3, hands clasped behind his back, silhouetted against the vast misty horizon and descending mountain passes.",
+            "A detailed macro shot of heavy raindrops beginning to strike the weathered rock face and pine needles, capturing the unforgiving environmental conditions."
+          ],
+          "ambiente": "chuva",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s3",
+          "capitulo": "Os Cinco Pilares da Avaliação",
+          "id": "c02"
+        },
+        {
+          "secao": 1,
+          "narracao": "Completando o alicerce estão o comando e a disciplina. Um general precisa dosar sabedoria lúcida, sinceridade, benevolência com a tropa, coragem destemida e severidade implacável para manter a ordem. Sem métodos rigorosos de suprimento, hierarquia e controle de gastos, mesmo o exército mais fervoroso desmorona sob o próprio peso.",
+          "visual": "A wide shot of s2 at dawn, rows of disciplined ancient Chinese soldiers standing in formation between beige tents under tall fluttering silk standards in the morning mist.",
+          "visuais": [
+            "A side-profile close-up of p1 wearing bronze-plated leather armor, inspecting the rank and file with an uncompromising, sharp gaze.",
+            "A medium shot of bronze cauldrons and wooden grain chests being systematically inventoried by logistics officers in s2, checking provisions and ledgers."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s2",
+          "capitulo": "Os Cinco Pilares da Avaliação",
+          "id": "c03"
+        },
+        {
+          "secao": 1,
+          "narracao": "Sun Tzu ensina: quem pondera exaustivamente antes do confronto vence no templo; quem faz contas rasas já marcha para o desastre. Fora das guerras antigas, o princípio é idêntico. Projetos ambiciosos colapsam quando líderes agem pelo calor do entusiasmo, negligenciando a capacidade real da equipe, o fôlego financeiro e o terreno hostil da concorrência.",
+          "visual": "A medium shot of p3 seated regally in s1, listening intently as p1 unrolls an extensive ledger of tallies and military calculations.",
+          "visuais": [
+            "A macro focus on bamboo tally slips marked with precise notches lying next to a bronze incense burner on polished dark wood.",
+            "An over-the-shoulder shot looking past p3 towards p1, framed against the lattice windows and the tranquil temple courtyard outside."
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p1",
+            "p3"
+          ],
+          "cenario": "s1",
+          "capitulo": "Os Cinco Pilares da Avaliação",
+          "id": "c04"
+        },
+        {
+          "secao": 2,
+          "narracao": "A marcha prolongada cobra um preço impiedoso. Sob o peso do lodo e do cansaço, carruagens rangem com eixos trincados, armaduras perdem o brilho e provisões escasseiam a cada légua percorrida. O entusiasmo inicial da partida logo se dissipa quando a distância entre o fronte e os silos da capital se torna intransponível.",
+          "visual": "A wide shot of a military supply train struggling through mud along the riverbank in s5, wooden supply carts with heavy wheels sinking into wet soil beneath tall bamboo stalks.",
+          "visuais": [
+            "A low-angle close-up of wooden wagon wheels caked in mud, strained draft oxen, and weary foot soldiers pushing together through the quagmire.",
+            "A medium shot of exhausted soldiers resting on damp ground near river reeds, resting their heads on weathered wooden shields."
+          ],
+          "ambiente": "poeira",
+          "personagens": [],
+          "cenario": "s5",
+          "capitulo": "A Economia da Guerra Prolongada",
+          "id": "c05"
+        },
+        {
+          "secao": 2,
+          "narracao": "Nenhum Estado se beneficia de um combate que se arrasta no tempo. A permanência em campanha drena o tesouro público, esgota a mão de obra no campo e empobrece as famílias. O atraso deliberado nunca foi sinônimo de astúcia. A verdadeira maestria reside na velocidade e na precisão cirúrgica de um golpe rápido.",
+          "visual": "A wide view of s2 at dusk, rows of empty supply tents and tired sentries on the wooden watchtowers, reflecting the mounting exhaustion of a long campaign.",
+          "visuais": [
+            "A close-up shot of an empty iron grain chest sitting open in the dirt, with dry leaves blowing across its rusty bottom.",
+            "A silhouette shot of a solitary soldier standing guard beside a drooping silk banner as evening fog rolls across the camp."
+          ],
+          "ambiente": "neve",
+          "personagens": [],
+          "cenario": "s2",
+          "capitulo": "A Economia da Guerra Prolongada",
+          "id": "c06"
+        },
+        {
+          "secao": 2,
+          "narracao": "Por isso, o estrategista prudente alimenta suas tropas a partir do celeiro adversário. Transportar alimentos por centenas de quilômetros consome mais ração na viagem do que entrega aos soldados na linha de frente. Uma medida de cereal capturada do oponente poupa vinte medidas dos cofres da própria pátria e mantém a expedição autossuficiente.",
+          "visual": "A low-angle medium shot in s2 of allied soldiers unloading sacks of grain captured from an enemy convoy, stacking them efficiently under watchful command.",
+          "visuais": [
+            "A close-up of p1 gesturing calmly toward captured enemy supply wagons, directing officers with confident economy of movement.",
+            "A macro detail of coarse grain pouring into a bronze measuring vessel, symbolizing captured resources sustaining the army."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s2",
+          "capitulo": "A Economia da Guerra Prolongada",
+          "id": "c07"
+        },
+        {
+          "secao": 2,
+          "narracao": "O aviso ecoa com força total na vida prática: desgastes intermináveis corroem qualquer vantagem. Disputas judiciais que se estendem por anos, lançamentos que nunca chegam ao mercado e reuniões sem fim drenam o caixa e esgotam o talento das pessoas. Saber agir com rapidez e encerrar processos poupa a riqueza essencial da sobrevivência.",
+          "visual": "A cinematic high-angle wide shot of an empty, vast stone courtyard at dusk, dry leaves sweeping across polished grey paving stones in the cold wind.",
+          "visuais": [
+            "A close-up of a melting candle wick flickering out on a solitary wooden desk, wax pooling and hardening over blank ledgers.",
+            "An over-the-shoulder shot looking from a dark corridor out into an abandoned administrative pavilion, highlighting stillness and wasted potential."
+          ],
+          "ambiente": "poeira",
+          "personagens": [],
+          "cenario": "s1",
+          "capitulo": "A Economia da Guerra Prolongada",
+          "id": "c08"
+        },
+        {
+          "secao": 3,
+          "narracao": "Diante das muralhas imponentes erguidas pelo adversário, a fúria cega sugere um ataque frontal de aríetes e sangue. O Comandante Rival, protegido em sua fortaleza, aguarda ansioso pelo massacre do assalto. Mas Sun Tzu não se move; ele sabe que destruir as pedras da fortaleza significa admitir o fracasso da inteligência.",
+          "visual": "An imposing low-angle shot of s4, showing massive rammed-earth ramparts towering over a muddy moat under an overcast grey sky.",
+          "visuais": [
+            "A dramatic medium shot of p2 on the wooden parapet of s4, clad in heavy dark red lamellar armor, glaring downward with arrogant defiance.",
+            "A wide shot of p1 standing motionless on a distant rise, his charcoal-grey robe fluttering in the wind as he studies the ramparts without drawing a weapon."
+          ],
+          "ambiente": "neve",
+          "personagens": [
+            "p1",
+            "p2"
+          ],
+          "cenario": "s4",
+          "capitulo": "Vencer sem Rolar uma Gotícula de Sangue",
+          "id": "c09"
+        },
+        {
+          "secao": 3,
+          "narracao": "A excelência suprema não consiste em vencer cem batalhas sangrentas, mas em dominar o oponente sem desferir um único golpe. A melhor das estratégias desmonta os planos do inimigo ainda no berço. O segundo melhor movimento é romper suas alianças e deixá-lo isolado. Enfrentar seu exército em campo é apenas o terceiro recurso.",
+          "visual": "A medium shot inside s1 where p1 points out political fault lines on an unrolled scroll to an attentive young advisor.",
+          "visuais": [
+            "A close-up of p4, the lean intelligence scout, handing an encoded silk missive to p1 under the dim temple light.",
+            "A macro detail of a bronze seal being stamped into warm red wax on a diplomatic treaty scroll."
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p1",
+            "p4"
+          ],
+          "cenario": "s1",
+          "capitulo": "Vencer sem Rolar uma Gotícula de Sangue",
+          "id": "c10"
+        },
+        {
+          "secao": 3,
+          "narracao": "Sitiar uma praça fortificada é a pior escolha possível. Construir rampas de terra, preparar catapultas e manter homens acampados na lama exige meses preciosos de agonia. Quando o comandante perde a paciência e lança seus soldados contra as muralhas como formigas, um terço de seus homens perece sem alcançar resultado algum.",
+          "visual": "A dramatic wide view of s4 from the base of the moat, showing spiked wooden barricades and steep earthworks looming ominously above.",
+          "visuais": [
+            "A medium shot of an abandoned wooden siege platform half-submerged in the mud outside s4, broken timber ladders scattered around it.",
+            "A tight close-up of p2’s scarred face and ornate helmet plume atop the rampart, his mouth set in a grim, watchful scowl."
+          ],
+          "ambiente": "chuva",
+          "personagens": [
+            "p2"
+          ],
+          "cenario": "s4",
+          "capitulo": "Vencer sem Rolar uma Gotícula de Sangue",
+          "id": "c11"
+        },
+        {
+          "secao": 3,
+          "narracao": "Preservar cidades intactas gera riqueza; reduzi-las a cinzas deixa apenas poeira e dívidas. No ambiente profissional, entrar em guerras predatórias de preços destrói a margem de todo o setor e não cria vencedores reais. O mestre contemporâneo isola o concorrente pela inovação e pelo posicionamento, conquistando o terreno antes mesmo do primeiro confronto.",
+          "visual": "A wide panoramic view of a thriving, intact river city at dawn seen from s5, wooden docks bustling peacefully without any signs of destruction.",
+          "visuais": [
+            "A medium shot of merchant boats gliding down the wide river bordered by lush green bamboo, laden with trade goods rather than weapons.",
+            "A final contemplative profile shot of p1 watching the calm city from the riverbank, serene in having secured victory without devastation."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s5",
+          "capitulo": "Vencer sem Rolar uma Gotícula de Sangue",
+          "id": "c12"
+        },
+        {
+          "secao": 4,
+          "narracao": "A névoa da manhã se arrasta sobre o Acampamento de Guerra. Sun Tzu caminha entre trincheiras escavadas a ferro e pedra, a mão deslizando sobre a parede de terra compacta. Ao fundo, o Soberano observa do alto de uma tenda de comando, o olhar atento às linhas que se fecham como uma concha. Cada soldado está posicionado para cobrir um ponto fraco, e nenhum espaço deixa brecha para o inimigo. Sun Tzu para, vira‑se para o soberano e, em voz baixa, explica que a verdadeira invencibilidade nasce ao selar todas as vulnerabilidades internas: disciplina rígida, suprimentos seguros, comunicação clara. A vitória, porém, não depende de lançar o ataque; ela surge quando o rival comete um erro de cálculo e expõe um ponto vulnerável. Ele destaca quatro pilares – fechar as falhas próprias, reconhecer que a vitória pode demorar, usar a defesa como preservação quando a força falta, atacar somente quando a vantagem for abundante. O exemplo que ele cita é de um exército que ergue trincheiras inexpugnáveis, aguarda pacientemente a falha estratégica da linha inimiga e, então, rompe o ponto fraco com mínima perda. Hoje, essa lição vale para empresas que consolidam processos internos, evitam brechas de segurança e só expandem quando o mercado oferece uma abertura real, impedindo que concorrentes explorem suas fraquezas. ",
+          "visual": "wide shot of an ancient Chinese military camp at dawn, fog over rows of earthworks and stone trenches, commanders in bronze armor observing, low angle, soft morning light",
+          "visuais": [
+            "close-up of Sun Tzu, mid‑30s East Asian male, inspecting a fortified earth wall, hand touching compacted soil, dramatic side lighting",
+            "macro detail of a hidden trap mechanism made of bronze and wood, dew on metal, focus on interlocking gears"
+          ],
+          "ambiente": "nevoa",
+          "personagens": [
+            "p1",
+            "p3"
+          ],
+          "cenario": "s2",
+          "capitulo": "Invencibilidade e Oportunidade",
+          "id": "c13"
+        },
+        {
+          "secao": 5,
+          "narracao": "A chuva fina martela o Desfiladeiro e a Colina Estratégica, criando rios de lama que escorrem pelas pedras. Sun Tzu observa do alto, a figura encapuzada do Comandante Rival avança com sua força direta pelo vale, enquanto uma pequena unidade encurvada desliza silenciosa pelos flancos da colina, ocultada pela vegetação rasteira. O contraste entre a marcha visível e o movimento oculto cria tensão: o inimigo foca sua atenção no centro, alheio ao ataque que se prepara nas sombras. Sun Tzu explica que as forças diretas prendem o foco do adversário, enquanto as manobras indiretas surgem pelos flancos inesperados, como água represada pronta a transbordar. Ele ressalta que a energia acumulada deve ser liberada no momento certo, e que o comandante sábio busca a vitória na dinâmica do instante, não no esforço solitário. O exemplo clássico descreve uma formação que avança pelo centro, enquanto uma tropa oculta escala a colina e atinge a retaguarda desprevenida, selando o combate. Na prática moderna, a lição se traduz em campanhas de marketing que combinam um produto tradicional confiável com uma inovação disruptiva que surpreende o consumidor, forçando a concorrência a reagir demais tarde demais.",
+          "visual": "wide aerial view of a rugged Chinese canyon with a marching army in the valley, rain creating mist, low angle on hidden troops on the cliff side",
+          "visuais": [
+            "over‑the‑shoulder shot of Sun Tzu watching the battlefield, rain droplets on his jade hairpin, intense focused eyes",
+            "close‑up of a bronze spear tip glinting in the rain, embedded in a rock, indicating the hidden flank attack"
+          ],
+          "ambiente": "chuva",
+          "personagens": [
+            "p1",
+            "p2"
+          ],
+          "cenario": "s3",
+          "capitulo": "A Força Direta e Indireta",
+          "id": "c14"
+        },
+        {
+          "secao": 6,
+          "narracao": "A luz dourada do sol penetra o denso bambuzal ao lado do rio, criando feixes que dançam entre os caules verdes. O Agente Secreto avança silencioso, deixando pegadas leves na terra úmida, enquanto Sun Tzu observa da margem, calculando o tempo. O primeiro a chegar ao campo de batalha escolhe a posição: quem chega antes ocupa a água e o alto, forçando o rival a chegar cansado. Sun Tzu demonstra que a estratégia consiste em atrair o inimigo para onde se deseja, oferecendo vantagens irresistíveis, bloqueando rotas de abastecimento e atacando onde o adversário está vazio, evitando onde está forte. Ele enumera quatro preceitos – atrair o oponente com ofertas, impedir seu acesso aos pontos críticos, atacar nas fraquezas vazias e adaptar‑se como água ao terreno. O exemplo narrado descreve tropas que marcham à noite por centenas de quilômetros para ocupar o topo da colina que controla o rio antes da chegada do inimigo, garantindo água e visão. Hoje, a ideia se aplica a startups que lançam produtos pioneiros em nichos pouco explorados, forçando concorrentes estabelecidos a gastar recursos para alcançar mercados já saturados, cansando‑os antes da disputa direta. ",
+          "visual": "wide shot of a misty bamboo forest beside a wide river at sunrise, Sun Tzu standing on a riverbank watching a lone scout moving through the stalks",
+          "visuais": [
+            "close‑up of the secret agent's boots stepping softly on wet earth, water droplets splashing, focus on tread pattern",
+            "detail of a bamboo shoot bending under a light breeze, sunlight highlighting its texture, symbolizing flexibility"
+          ],
+          "ambiente": "brasa",
+          "personagens": [
+            "p1",
+            "p4"
+          ],
+          "cenario": "s5",
+          "capitulo": "Cheios e Vazios",
+          "id": "c15"
+        },
+        {
+          "secao": 7,
+          "narracao": "A noite cai sobre o Acampamento de Guerra. O vento leve traz o cheiro de madeira queimada enquanto sombras tremulam entre as tendas. Sun Tzu, de pé num pequeno morro, observa o horizonte e, num gesto sutil, ordena que cada posto acenda duas fogueiras extras. O Comandante Rival, ao longe, conta as chamas e vê um exército que parece três vezes maior. A ilusão nasce do barulho das madeiras sendo jogadas, do brilho que se espalha e da fumaça que sobe em espirais, confundindo a percepção do inimigo. O princípio aqui é simples: enganar o adversário sobre a própria força cria vantagem sem necessidade de combate. Transformar caminhos tortuosos em rotas diretas, mover-se como vento e permanecer firme como montanha, deixar sempre uma saída para que o rival não se desespere, e jamais atacar formações bem‑motivadas em terreno alto. Sun Tzu demonstra tudo ao fazer o campo parecer um mar de fogo, quando na verdade a maioria das tropas permanece em silêncio. Essa tática impede que o inimigo planeje um ataque direto, porque ele teme um número que não existe. No mundo corporativo, a lição se traduz em lançar campanhas de marketing que sugerem capacidade de produção maior que a real, desestimulando concorrentes de entrar no mesmo segmento. Quando a percepção é controlada, a competição perde a coragem de avançar, e o líder conquista mercado sem precisar lutar contra preço ou qualidade.",
+          "visual": "wide shot of an ancient Chinese night camp on a grassy plain, dozens of small fire pits flickering, tents silhouetted against a pale moon, low smoke rising, dramatic side lighting",
+          "visuais": [
+            "close-up of General Sun Tzu in a charcoal-grey silk robe, hand raised, directing soldiers to light extra fires, intense focused eyes",
+            "macro detail of a wooden torch being lit, sparks flying, orange flame reflecting on bronze armor"
+          ],
+          "ambiente": "smoke",
+          "personagens": [
+            "p1",
+            "p2"
+          ],
+          "cenario": "s2",
+          "capitulo": "A Manobra e a Arte da Ilusão",
+          "id": "c16"
+        },
+        {
+          "secao": 8,
+          "narracao": "Ao romper da madrugada, nuvens carregadas cobrem o Desfiladeiro e Colina Estratégica. Sun Tzu acompanha o avanço de suas tropas quando um mensageiro traz a ordem do soberano: marchar pelo vale estreito que corta a encosta. O General, porém, percebe que a chuva recente fez o solo escorregadio e que a encosta está saturada, pronta a desabar. Ele sinaliza ao Agente Secreto, que se esgueira entre as rochas e confirma que uma avalanche iminente bloquearia a passagem. Em vez de seguir o plano rígido, Sun Tzu muda a rota, guiando o exército por um trilho alto que contorna o desfiladeiro, ainda coberto de névoa, mas seguro. A ideia central é flexibilidade: quando o terreno ou o comportamento do adversário mudar, o comandante deve adaptar a estratégia, evitando caminhos mortais e ignorando ordens que põem em risco a missão. Ele lembra que algumas estradas nunca devem ser percorridas, que ordens podem ser desafiadas se forem prejudiciais, e que o líder deve equilibrar ganhos e perigos. O exemplo mostra como a decisão de desviar evitou um desastre natural e manteve o exército pronto para o próximo confronto. Hoje, a mesma mentalidade vale para gestores de projetos que, ao detectar um risco técnico inesperado, replanejam o cronograma ao invés de insistir em um caminho inviável, preservando recursos e garantindo a entrega.",
+          "visual": "panoramic view of a rugged ancient Chinese cliff edge overlooking a narrow valley, storm clouds gathering, mist covering the trail, low-angle perspective",
+          "visuais": [
+            "over‑the‑shoulder shot of General Sun Tzu pointing toward a higher ridge, hand gripping a bronze staff, determined expression",
+            "close‑up of the Agent Secret in dark indigo cloth, examining a cracked stone, a concealed bronze knife glinting"
+          ],
+          "ambiente": "dust",
+          "personagens": [
+            "p1",
+            "p4"
+          ],
+          "cenario": "s3",
+          "capitulo": "Adaptação e Variação Tática",
+          "id": "c17"
+        },
+        {
+          "secao": 9,
+          "narracao": "Um leve orvalho cobre o bambuzal ao lado do rio, onde o Sol ainda não rompe o horizonte. O Agente Secreto avança silencioso, os pés quase não tocam o solo macio. De repente, um bando de pássaros levanta voo em formação desordenada, espalhando-se para o norte. Ao mesmo tempo, finas colunas de poeira surgem do caminho de terra, subindo em ondas curtas. Ele interpreta os sinais: as aves escapam de uma emboscada escondida entre os bambus, e a poeira indica que o inimigo está transportando suprimentos leves, provavelmente um destacamento avançado. Sun Tzu, ao receber o relatório, decide acampar em um terreno elevado e ensolarado, garantindo que suas tropas mantenham energia e visibilidade. A essência da lição é observar atentamente o ambiente – o voo das aves, a direção da poeira, as palavras humildes acompanhadas de reforços – para ler as intenções do rival antes que elas se manifestem em batalha aberta. O exemplo ilustra como um simples batedor, ao notar mudanças sutis, evita uma armadilha mortal e posiciona o exército de forma vantajosa. No mercado atual, a prática equivale a monitorar micro‑tendências nas redes sociais ou variações de busca, detectando a movimentação da concorrência antes que relatórios formais sejam publicados, permitindo ajustes rápidos de produto ou campanha.",
+          "visual": "wide view of a dense bamboo forest beside a wide river at dawn, mist rising, sunlight filtering through tall green stalks, tranquil atmosphere",
+          "visuais": [
+            "medium shot of the Agent Secret crouched behind a bamboo stalk, eyes narrowed, listening to distant bird cries",
+            "detail of dust particles swirling in a thin column above a muddy trail, illuminated by early light"
+          ],
+          "ambiente": "mist",
+          "personagens": [
+            "p1",
+            "p4"
+          ],
+          "cenario": "s5",
+          "capitulo": "A Leitura do Terreno e dos Sinais",
+          "id": "c18"
+        },
+        {
+          "secao": 10,
+          "narracao": "A névoa densa se eleva sobre o bambuzal enquanto o sol tímido rasga a cortina verde. O General Sun Tzu, de costas, observa de um tronco antigo, o rosto oculto pela sombra da gola. Ao seu lado, o Agente Secreto desliza entre os caules, mãos firmes, olhos atentos, carregando um pequeno pergaminho. Cada passo é um sussurro; cada folha que se move revela a presença de um mensageiro rival que tenta infiltrar‑se. Sun Tzu explica que o domínio da guerra nasce da informação que chega antes do confronto, não de adivinhações místicas. Ele descreve cinco categorias de espiões – locais que vigiam rotas, internos que vivem dentro da corte, convertidos que abandonam o inimigo, condenados que negociam liberdade e sobreviventes que escapam para relatar. O agente, agora convertido, recebe ouro generoso para entregar códigos de acesso aos portões da fortaleza rival, exatamente como o comandante rival fez ao recrutar oficiais insatisfeitos para roubar as senhas antes da invasão. Sun Tzu insiste que um soberano sábio aloca recursos abundantes a essa rede, pois a precisão de um único relatório pode evitar milhares de soldados no campo. Hoje, a mesma lógica guia empresas que investem em análise de dados, monitoramento de mercado e inteligência competitiva; conhecer a estratégia do concorrente permite ajustar produtos antes que a demanda mude, economizando tempo e capital. A cena termina com o agente entregando o pergaminho ao general, enquanto a névoa se dissipa, revelando a clareza que a informação traz ao campo de batalha.",
+          "visual": "wide shot of a misty bamboo forest at dawn, ancient bamboo trunks framing a silhouetted figure of a wise strategist watching from a tree stump, low angle, soft morning light filtering through leaves",
+          "visuais": [
+            "close‑up of a lean young spy crouching among bamboo stalks, hand gripping a rolled parchment, focus on intense eyes, shallow depth of field",
+            "medium shot of the strategist's back, jade hairpin glinting, bronze armor catching faint light, the spy passing the parchment, subtle motion blur to convey secrecy"
+          ],
+          "ambiente": "nevoa",
+          "personagens": [
+            "p1",
+            "p4"
+          ],
+          "cenario": "s5",
+          "capitulo": "O Uso da Inteligência e dos Espiões",
+          "id": "c19"
+        }
+      ]
+    },
+    {
+      "tipo": "historia",
+      "nome": "Battle of Dien Bien Phu",
+      "cenas": [
+        {
+          "capitulo": "Abertura - O Vale Esquecido",
+          "narracao": "Um vale isolado na província de Tonkin, rodeado por colinas cobertas de névoa. Ali, o futuro palco de uma batalha que mudaria o rumo da história. Por que um exército colonial ousou cravar um forte ali? A resposta está no próprio terreno.",
+          "foto": "File:Toàn cảnh cánh đồng Điện Biên.jpg",
+          "fotos_extra": [],
+          "visual": "wide aerial view of the Dien Bien Phu valley at dawn, mist over rice fields, surrounding hills under soft light",
+          "ambiente": "",
+          "id": "c20"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Paratroopers franceses chegam de avião, carregando equipamentos pesados. Um bulldozer é descarregado para abrir a pista de pouso improvisada. Cada passo ecoa a confiança de um exército que acredita na superioridade do ar para sustentar a frente.",
+          "foto": "File:French M24s atr Dien Bien Phu.jpg",
+          "fotos_extra": [
+            "File:Điện Biên Phủ2.JPG"
+          ],
+          "visual": "close-up of a French M24 tank being assembled on a makeshift runway, soldiers sweating under a bright sky",
+          "ambiente": "poeira",
+          "id": "c21"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Em uma tenda simples, o general Võ Nguyên Giáp folheia um volume antigo de Sun Tzu. As palavras sobre conhecer o inimigo e a si mesmo se tornam o mapa mental que guiará cada decisão nos próximos dois meses.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "close-up of a worn copy of The Art of War lying on a wooden table beside a hand‑drawn map of the valley",
+          "ambiente": "",
+          "id": "c22"
+        },
+        {
+          "capitulo": "O Cerco Se Forma",
+          "narracao": "Viet Minh arrasta canhões de 105 mm pelos trilhos estreitos das encostas, camuflando-os entre bambus e rochas. Cada peça chega silenciosa, pronta para virar o jogo antes que o inimigo perceba o peso da ameaça.",
+          "foto": "File:Phao phong khong To Vinh Dien.JPG",
+          "fotos_extra": [
+            "File:Victory in Battle of Dien Bien Phu.jpg"
+          ],
+          "visual": "medium shot of Viet Minh soldiers dragging a heavy artillery piece through a jungle trail, camouflaged with foliage",
+          "ambiente": "fumaca",
+          "id": "c23"
+        },
+        {
+          "capitulo": "Béatrice Sob Fogo",
+          "narracao": "À noite, o céu se ilumina com explosões. O forte Béatrice, ponto estratégico no norte, é atingido por artilharia direta. O comando francês é silenciado por um projétil que estilhaça a torre de observação.",
+          "foto": "File:Điện Biên Phủ2.JPG",
+          "fotos_extra": [
+            "File:Explosion crater at the top of A1 Hill (named Eliane 2 by french), Điện Biên Phủ city, Vietnam)"
+          ],
+          "visual": "close-up of a crater on the hillside where Beatrice once stood, thick black smoke rising",
+          "ambiente": "fumaca",
+          "id": "c24"
+        },
+        {
+          "capitulo": "Contra‑ataque Francês",
+          "narracao": "Os canhões franceses, posicionados a zero grau, disparam direto contra a avançada inimiga. Cada disparo cria um muro de fogo que corta a investida, mostrando que a força pode ser usada de forma inesperada.",
+          "foto": "File:Explosion crater at the top of A1 Hill (named Eliane 2 by french), Điện Biên Phủ city, Vietnam)",
+          "fotos_extra": [
+            "File:French M24s atr Dien Bien Phu.jpg"
+          ],
+          "visual": "low angle view of a French 105mm gun firing directly at approaching Viet Minh troops, muzzle flash bright against dusk",
+          "ambiente": "brasas",
+          "id": "c25"
+        },
+        {
+          "capitulo": "A Queda da Pista",
+          "narracao": "Os primeiros tiros atingem a pista de pouso. Estruturas de madeira se despedaçam, aviões são abatidos, e o ar se enche de destroços. A promessa de suprimentos aéreos começa a ruir.",
+          "foto": "File:French M24s atr Dien Bien Phu.jpg",
+          "fotos_extra": [
+            "File:USS Saipan (CVL-48) with AU-1s off Da Nang 1954.jpg"
+          ],
+          "visual": "wide shot of the cracked airstrip littered with wrecked aircraft and burning fuel drums, smoke curling upward",
+          "ambiente": "fumaca",
+          "id": "c26"
+        },
+        {
+          "capitulo": "Desespero no Ar",
+          "narracao": "Pilotos franceses tentam ainda lançar suprimentos por pára‑quedas. Metralhadoras antiaéreas disparavam rajadas de fogo amarelo, derrubando planadores antes que toquem o solo.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "overhead view of a French transport plane descending toward a small clearing, tracer rounds streaking from ground antiaircraft guns",
+          "ambiente": "poeira",
+          "id": "c27"
+        },
+        {
+          "capitulo": "Rendição",
+          "narracao": "Depois de dois meses de cerco, os franceses baixam as armas. Soldados exaustos são conduzidos pelos Viet Minh, enquanto a bandeira vermelha tremula sobre o quartel‑general conquistado.",
+          "foto": "File:Victory in Battle of Dien Bien Phu.jpg",
+          "fotos_extra": [
+            "File:Dien Bien Phu001.jpg"
+          ],
+          "visual": "silhouette of Viet Minh soldiers raising a flag over the French headquarters at dusk, smoke drifting from nearby ruins",
+          "ambiente": "",
+          "id": "c28"
+        },
+        {
+          "capitulo": "Conexão – Conheça a Si Mesmo e ao Oponente",
+          "narracao": "Giáp enviou espiões disfarçados como operários do acampamento. Eles mapearam posições de artilharia francesa, permitindo que os canhões fossem colocados exatamente onde o inimigo não esperava.",
+          "foto": "File:Toàn cảnh cánh đồng Điện Biên.jpg",
+          "fotos_extra": [
+            "File:Phao phong khong To Vinh Dien.JPG"
+          ],
+          "visual": "close-up of a Viet Minh spy in a laborer’s uniform sketching French gun emplacements on a notebook",
+          "ambiente": "",
+          "id": "c29"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Ao invés de um ataque frontal sangrento, Giáp usou artilharia escondida para quebrar a resistência. A vitória foi alcançada antes que o exército francês precisasse lutar em grande escala.",
+          "foto": "File:Explosion crater at the top of A1 Hill (named Eliane 2 by french), Điện Biên Phủ city, Vietnam)",
+          "fotos_extra": [
+            "File:Điện Biên Phủ2.JPG"
+          ],
+          "visual": "pan over the silent French bunker network as hidden Viet Minh artillery continues to fire from concealed positions",
+          "ambiente": "",
+          "id": "c30"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Os canhões foram transportados em túneis escavados nas encostas. Quando o fogo precisava, surgiam como fantasmas, disparavam e recuavam para a proteção dos túneis, enganando o inimigo sobre sua força real.",
+          "foto": "File:Phao phong khong To Vinh Dien.JPG",
+          "fotos_extra": [
+            "File:Explosion crater at the top of A1 Hill (named Eliane 2 by french), Điện Biên Phủ city, Vietnam)"
+          ],
+          "visual": "detail of a camouflaged artillery piece peeking from a narrow tunnel entrance, barrel hidden by bamboo and earth",
+          "ambiente": "",
+          "id": "c31"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Quando a chuva começou, Giáp mudou a estratégia de ataque rápido para um cerco constante, adaptando‑se ao clima e ao cansaço francês. Como água, a tática fluiu ao redor das defesas inimigas.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "time‑lapse illustration of rainwater flowing over the valley, merging with mud and carving new paths",
+          "ambiente": "chuva",
+          "id": "c32"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Antes de lançar o cerco, Giáp passou meses acumulando munição, armas e informações. Cada decisão de alto risco foi baseada em dados concretos, provando que a inteligência precede a ação.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "map table illuminated by lantern light, red pins marking French positions, Viet Minh commanders studying the layout",
+          "ambiente": "",
+          "id": "c33"
+        },
+        {
+          "capitulo": "Última Pergunta",
+          "narracao": "Se você fosse o comandante francês, teria confiado na pista de pouso como garantia de suprimentos ou teria buscado outra estratégia? Deixe sua resposta nos comentários.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "close-up of a question mark drawn in the sand of the valley, sunrise casting long shadows behind it",
+          "ambiente": "",
+          "id": "c34"
+        }
+      ],
+      "fontes": [
+        "https://en.wikipedia.org/wiki/Battle_of_Dien_Bien_Phu"
+      ],
+      "titulo_cartao": "Dien Bien Phu: Estratégia de Sun Tzu em Ação"
+    }
+  ],
+  "fontes_livro": [
+    "https://pt.wikipedia.org/wiki/A_Arte_da_Guerra",
+    "https://en.wikipedia.org/wiki/The_Art_of_War",
+    "https://pt.wikipedia.org/wiki/Sun_Tzu",
+    "https://en.wikipedia.org/wiki/Sun_Tzu"
+  ],
+  "abertura": {
+    "gancho": [
+      {
+        "id": "g1",
+        "narracao": "Vencer cem combates não é o ápice da maestria. A glória absoluta reside em quebrar a resistência do oponente sem derramar uma única gota de sangue.",
+        "imagem_de": "c10",
+        "ambiente": "tensa reflexão estratégica"
+      },
+      {
+        "id": "g2",
+        "narracao": "Nas montanhas de Dien Bien Phu, um exército de camponeses colocou uma potência militar de joelhos sem recorrer a ataques desesperados. Eles aplicaram um único segredo milenar.",
+        "imagem_de": "c24",
+        "ambiente": "trovões e artilharia na noite"
+      },
+      {
+        "id": "g3",
+        "narracao": "Escrito há vinte e cinco séculos, este tratado revela por que a batalha é ganha antes mesmo do primeiro golpe. Mas como transformar cálculo invisível em vitória implacável?",
+        "imagem_de": "c01",
+        "ambiente": "silêncio cerimonial no templo"
+      }
+    ],
+    "apresentacao": [
+      {
+        "narracao": "Este é A Arte da Guerra, o manual definitivo de estratégia atribuído a Sun Tzu, a obra que redefiniu para sempre a compreensão humana sobre conflito, poder e liderança.",
+        "visual": "Extreme close-up on an ancient Chinese silk scroll slowly unrolling on a dark lacquer table, revealing elegant vertical calligraphy beside a bronze ceremonial dagger, warm candlelight illumination.",
+        "foto_autor": false,
+        "ambiente": "solene e misterioso",
+        "id": "a1",
+        "capa": true
+      },
+      {
+        "narracao": "Sun Tzu foi um lendário general e filósofo a serviço do rei Helü de Wu, durante o violento período das Primaveras e Outonos na China antiga.",
+        "visual": "Medium shot of an ancient Chinese warlord standing on a stone parapet overlooking misty pine-covered mountains at dawn, dressed in authentic period lamellar armor and silk tunic.",
+        "foto_autor": true,
+        "ambiente": "vento frio sobre as montanhas",
+        "id": "a2"
+      },
+      {
+        "narracao": "Entalhado em estreitas tiras de bambu entre quinhentos e quatrocentos e trinta antes de Cristo, o texto permaneceu oculto do Ocidente até o jesuíta Jean Joseph Marie Amiot traduzi-lo na França, em 1772.",
+        "visual": "Macro shot of hands binding narrow bamboo slats with dark silk thread, ink glistening on carved ideograms, surrounded by inkstones and porcelain bowls under soft window light.",
+        "foto_autor": false,
+        "ambiente": "estudo acadêmico antigo",
+        "id": "a3"
+      },
+      {
+        "narracao": "Tornou-se o tratado militar mais lido do planeta. Estudo obrigatório em academias de elite como West Point e Sandhurst, inspirou generais históricos, governantes mundiais e grandes estrategistas contemporâneos dos negócios.",
+        "visual": "Over the shoulder shot of an officer in dress uniform examining detailed operational maps and an antique military volume under the green banker's lamp of a historic military library.",
+        "foto_autor": false,
+        "ambiente": "sala de comando imponente",
+        "id": "a4"
+      },
+      {
+        "narracao": "Sua força ultrapassou fardas: durante a vitoriosa campanha da Copa do Mundo de dois mil e dois, o técnico Luiz Felipe Scolari deslizava trechos impressos do livro por debaixo da porta dos atletas.",
+        "visual": "Low-angle shot down a carpeted modern hotel corridor late at night, a folded white paper with printed text being quietly slid under a dark wooden door.",
+        "foto_autor": false,
+        "ambiente": "corredor silencioso de hotel",
+        "id": "a5"
+      },
+      {
+        "narracao": "Neste filme, você vai dominar as leis fundamentais para desarmar rivais sem desgaste. Logo depois, verá como um comandante asiático usou cada uma delas para derrubar um império moderno.",
+        "visual": "Cinematic wide angle of mist rising through a dense bamboo forest across steep jungle ridges, silhouettes of soldiers moving silently through the morning fog.",
+        "foto_autor": false,
+        "ambiente": "névoa e suspense militar",
+        "id": "a6"
+      }
+    ]
+  },
+  "titulo": "A Arte da Guerra: Estratégias Militares e Lições Modernas",
+  "descricao": "Neste vídeo exploramos o clássico de Sun Tzu, \"A Arte da Guerra\", e como seus princípios milenares moldam decisões de campo e de negócios. Apresentamos os cinco pilares fundamentais – moral, clima, terreno, comando e disciplina – e mostramos como a análise fria supera a bravura impetuosa.\nEm paralelo, trazemos um caso histórico real: o General Võ Nguyên Giáp estudando Sun Tzu antes de enfrentar forças coloniais, usando a geografia de Tonkin para virar o jogo. A estratégia de enganar o inimigo e atacar apenas quando a vantagem é certa ganha vida nas imagens.\nAo final, conectamos as lições ao mundo corporativo: projetos, marketing e liderança que prosperam ao antecipar falhas, economizar recursos e agir com rapidez cirúrgica. Tudo isso em formato de documentário cinematográfico.",
+  "tags": [
+    "A Arte da Guerra",
+    "Sun Tzu",
+    "Estratégia Militar",
+    "Liderança",
+    "Negócios",
+    "Táticas",
+    "História",
+    "Gestão de Projetos",
+    "Inteligência Competitiva",
+    "Marketing",
+    "Conflitos",
+    "Sabedoria Antiga",
+    "Planejamento",
+    "Inovação",
+    "Disciplina"
+  ],
+  "miniaturas": [
+    {
+      "texto": "Vença sem lutar",
+      "destaque": "Vença",
+      "visual": "close-up of a fierce warrior's eyes, intense expression, cinematic lighting, high contrast, subject on right side, dark left background"
+    },
+    {
+      "texto": "Tempestade que salva",
+      "destaque": "Tempestade",
+      "visual": "medium shot of a soldier standing in heavy rain on a muddy hill, dramatic lighting, high contrast, subject on right, dark left side empty"
+    },
+    {
+      "texto": "Ilusão de fogo",
+      "destaque": "Ilusão",
+      "visual": "close-up of a campfire blazing, sparks flying, cinematic glow, high contrast, fire on right side, dark left side empty"
+    }
+  ],
+  "shorts": [
+    {
+      "gancho": "Qual é o segredo da vitória sem batalha?",
+      "narracao": "Sun Tzu afirma que o ápice da estratégia é vencer sem precisar lutar. Ele descreve como um líder inteligente cria alianças, rompe as do adversário e deixa o inimigo sem opções antes mesmo do primeiro golpe. No mundo atual, empresas que lançam um produto inovador em nicho ainda inexplorado forçam concorrentes a desperdiçar recursos tentando reagir. Essa tática de dominar o terreno antes da disputa direta gera vantagem sustentável e reduz custos. Quer ver como esses princípios são encenados em um cenário épico de guerra e negócios? O filme completo, com o livro inteiro e a história real, está no canal. Toque no link aqui embaixo.",
+      "imagens_de": [
+        "c01",
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "gancho": "Como a chuva pode salvar um exército?",
+      "narracao": "Quando a tempestade transforma o solo em lama, Sun Tzu recomenda mudar a rota ao invés de insistir no plano. Em um vale de Tonkin, a chuva recente ameaçava desabar a encosta, mas o general percebeu o risco e desviou para um trilho alto, evitando uma avalanche que teria aniquilado milhares de soldados. Na prática corporativa, reconhecer um risco técnico inesperado e replanejar o cronograma salva projetos de custos descontrolados e atrasos catastróficos. A flexibilidade torna‑se a arma mais valiosa quando o terreno – físico ou de mercado – muda de repente. Curioso para ver a cena completa e a lição aplicada hoje? O filme completo, com o livro inteiro e a história real, está no canal. Toque no link aqui embaixo.",
+      "imagens_de": [
+        "c04",
+        "c05",
+        "c06"
+      ]
+    },
+    {
+      "gancho": "Por que líderes gastam milhões em ilusões?",
+      "narracao": "Sun Tzu ensina que enganar o inimigo sobre a própria força pode ser decisivo. No acampamento, o comandante ordena duas fogueiras extras, criando a impressão de um exército triplicado; o rival, ao contar as chamas, hesita em avançar, temendo um número que não existe. Essa ilusão de poder evita combate desnecessário e preserva recursos. Hoje, startups que anunciam capacidade de produção maior que a real intimidam concorrentes, desestimulando investidas e garantindo espaço no mercado sem precisar aumentar a fábrica. A percepção controlada se torna um escudo invisível. Quer ver a dramatização dessa tática e sua aplicação nos negócios? O filme completo, com o livro inteiro e a história real, está no canal. Toque no link aqui embaixo.",
+      "imagens_de": [
+        "c07",
+        "c08",
+        "c09"
+      ]
+    }
+  ]
+}

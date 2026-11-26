@@ -1,0 +1,65 @@
+{
+  "personagens": [
+    {
+      "id": "p1",
+      "nome": "General Sun Tzu",
+      "papel": "Mestre estrategista e autor das lições",
+      "ficha": "A 45-year-old East Asian male with sharp observant eyes, a neat black topknot secured with a dark jade hairpin, a trim black beard, wearing a charcoal-grey silk robe layered over refined bronze-plated leather armor, holding a carved bamboo scroll.",
+      "seed": 1743834417
+    },
+    {
+      "id": "p2",
+      "nome": "Comandante Rival",
+      "papel": "Líder militar oponente, impetuoso e confiante",
+      "ficha": "A 50-year-old East Asian male with a rugged weathered face, a scar across his left cheek, heavy dark red and bronze lamellar armor, a crimson silk cape, wearing an ornate metal helmet with red horsehair plume.",
+      "seed": 1892229704
+    },
+    {
+      "id": "p3",
+      "nome": "O Soberano",
+      "papel": "Rei que pondera as decisões políticas e de estado",
+      "ficha": "A 60-year-old East Asian male with a long grey beard, wearing an ornate deep purple silk ceremonial gown embroidered with golden thread, a formal dark wooden headpiece with jade beads, sitting with regal posture.",
+      "seed": 790591672
+    },
+    {
+      "id": "p4",
+      "nome": "O Agente Secreto",
+      "papel": "Espião e batedor encarregado da coleta de inteligência",
+      "ficha": "A 28-year-old East Asian male with a lean athletic build, intense focused eyes, short black hair tied tightly back, wearing dark indigo fitted cloth garments, leather wrist wraps, and carrying a concealed bronze knife.",
+      "seed": 343654546
+    }
+  ],
+  "cenarios": [
+    {
+      "id": "s1",
+      "nome": "Templo do Planejamento",
+      "ficha": "Interior of an ancient Chinese wooden temple hall in the 5th century BC, large dark timber columns, low polished wooden tables strewn with bamboo maps, bronze incense burners producing soft smoke, dramatic side lighting from tall sliding lattice windows."
+    },
+    {
+      "id": "s2",
+      "nome": "Acampamento de Guerra",
+      "ficha": "Vast ancient military camp on a grassy plain at dawn, rows of beige linen tents, tall wooden watchtowers, dark silk flags fluttering on tall poles, misty morning atmosphere."
+    },
+    {
+      "id": "s3",
+      "nome": "Desfiladeiro e Colina Estratégica",
+      "ficha": "High rocky cliff overlooking a deep narrow valley in ancient China, gnarled pine trees growing from rock crevices, dramatic storm clouds gathering overhead, wide perspective of winding valley paths."
+    },
+    {
+      "id": "s4",
+      "nome": "Muralhas da Cidade Fortificada",
+      "ficha": "Massive ancient rammed-earth city wall topped with dark wooden watchtowers, heavy timber gates, wide muddy moat below, dramatic low-angle view under an overcast grey sky."
+    },
+    {
+      "id": "s5",
+      "nome": "Bambuzal e Vale do Rio",
+      "ficha": "Dense bamboo forest beside a wide muddy river, shafts of morning sunlight breaking through tall green stalks, misty air, natural concealed environment."
+    }
+  ],
+  "ja_contado": [
+    "Sun Tzu estabelece que o confronto é decidido antes da marcha por meio de cinco fatores essenciais calculados no templo da estratégia. Ele adverte que guerras prolongadas sangram os recursos do Estado e que a única expedição viável é veloz e sustentada pelo celeiro do próprio rival. Por fim, consagra que a suprema excelência consiste em desarmar os planos e as alianças do oponente, conquistando o objetivo intacto sem derramar uma única gota de sangue.",
+    "Sun Tzu mostra que a invencibilidade vem da proteção interna e da espera por erros alheios. Ele ensina a combinar força direta visível com manobras indiretas surpresa para dominar o campo. Por fim, enfatiza a importância de chegar primeiro ao terreno, cansar o inimigo e agir onde ele está vulnerável.",
+    "A ilusão cria vantagem sem combate, a adaptação salva missões de armadilhas inesperadas e a observação do terreno revela intenções ocultas. Cada princípio transforma percepção em poder decisivo. Aplicações modernas vão do marketing à gestão de projetos e análise de tendências.",
+    "A inteligência correta transforma a guerra em um jogo de xadrez, não de força bruta. Cinco tipos de espiões criam uma rede que antecipa o movimento do adversário. Investir na coleta e no tratamento de informação é o caminho mais seguro para vencer sem derramar sangue."
+  ]
+}

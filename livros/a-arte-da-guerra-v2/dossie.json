@@ -1,0 +1,177 @@
+{
+  "autor": "Sun Tzu",
+  "ano": "Século V a.C.",
+  "ficcao": false,
+  "dominio_publico": true,
+  "tese": "A suprema arte da guerra consiste em subjugar o inimigo sem a necessidade de combater, utilizando planejamento minucioso, engano tático, profundo conhecimento de si e do outro, e adaptação fluida às circunstâncias.",
+  "ficha": {
+    "autor_bio": "Sun Tzu foi um lendário general, estrategista e filósofo militar da antiga China. Atribuído como ministro e comandante a serviço do rei Helü de Wu durante o período das Primaveras e Outonos, seus ensinamentos formaram a espinha dorsal do pensamento estratégico militar e de gestão por mais de dois milênios.",
+    "lancamento": "Escrito originalmente em tiras de bambu na China antiga, entre 500 a.C. e 430 a.C. A primeira tradução ocidental foi publicada em francês pelo jesuíta Jean Joseph Marie Amiot em 1772.",
+    "no_brasil": "",
+    "impacto": "É o tratado militar mais lido e influente da história. Integra a lista de leitura obrigatória de academias militares como West Point, Sandhurst e o Corpo de Fuzileiros Navais dos EUA, além de inspirar estratégias no mundo corporativo, esportivo e jurídico.",
+    "quem_recomenda": [
+      "Mao Tsé-Tung",
+      "Takeda Shingen",
+      "Võ Nguyên Giáp",
+      "Douglas MacArthur",
+      "Colin Powell",
+      "Bill Belichick",
+      "Luiz Felipe Scolari"
+    ],
+    "curiosidades": [
+      "A descoberta arqueológica das tiras de bambu de Yinqueshan em 1972 confirmou que existiam dois textos históricos distintos: 'A Arte da Guerra' de Sun Tzu e outro escrito por seu descendente Sun Bin.",
+      "O famoso estandarte de batalha 'Fūrinkazan' do daimyō japonês Takeda Shingen foi extraído do livro: rápido como o vento, silencioso como a floresta, feroz como o fogo e imóvel como a montanha.",
+      "Durante a campanha vitoriosa da Copa do Mundo de 2002, o técnico Luiz Felipe Scolari deslizava trechos impressos do livro por debaixo da porta do quarto dos jogadores durante a noite."
+    ]
+  },
+  "mapa": [
+    {
+      "titulo": "Os Cinco Pilares da Avaliação",
+      "essencia": "Antes de qualquer confronto, o resultado é determinado no templo do planejamento pela comparação exata de cinco fatores fundamentais.",
+      "pontos": [
+        "A harmonia moral entre o povo e seus líderes determina o empenho na crise.",
+        "O clima e as estações impõem limites operacionais incontornáveis.",
+        "A topografia e as distâncias definem quem tem a vantagem de posição.",
+        "A liderança exige sabedoria, sinceridade, benevolência, coragem e severidade.",
+        "A disciplina e a organização logística garantem a sustentação do esforço."
+      ],
+      "exemplo": "Um comandante calcula no papel as distâncias de caminhada e os suprimentos necessários antes de colocar o primeiro soldado em marcha.",
+      "por_que_importa": "Projetos e negócios falham quando executados por impulso sem a análise prévia das variáveis reais do mercado e da capacidade interna."
+    },
+    {
+      "titulo": "A Economia da Guerra Prolongada",
+      "essencia": "Nenhum país se beneficia de um conflito extenso; a demora consome recursos e empobrece a estrutura do estado.",
+      "pontos": [
+        "O custo diário de manter forças em campo drena as riquezas rapidamente.",
+        "Operações longas desgastam o moral das equipes e cimbram os equipamentos.",
+        "A chave da vitória é a velocidade e a capacidade de capturar os recursos do oponente.",
+        "Comer do celeiro adversário reduz os custos logísticos da própria expedição."
+      ],
+      "exemplo": "Carretas de suprimentos que viajam centenas de quilômetros gastam mais comida no trajeto do que entregam às tropas na linha de frente.",
+      "por_que_importa": "Processos longos ou disputas corporativas intermináveis sangram o caixa e a energia da empresa antes mesmo de qualquer vitória."
+    },
+    {
+      "titulo": "Vencer sem Rolar uma Gotícula de Sangue",
+      "essencia": "A excelência suprema não é vencer cem batalhas, mas sim subjugar a resistência do inimigo sem precisar lutar.",
+      "pontos": [
+        "A melhor estratégia destrói os planos do inimigo antes que eles se concretizem.",
+        "O segundo melhor caminho é romper as alianças do adversário.",
+        "Atacar exércitos no campo vem em seguida; cercar cidades fortificadas é a pior opção.",
+        "Preservar a infraestrutura e os recursos intactos traz maior valor que destruí-los."
+      ],
+      "exemplo": "Mestres da negociação cercam o oponente diplomaticamente, fazendo-o render-se antes do primeiro disparo de flecha.",
+      "por_que_importa": "Em negócios, dominar o mercado pela diferenciação ou aquisição é melhor do que travar guerras de preços que destroem a margem de todos."
+    },
+    {
+      "titulo": "Invencibilidade e Oportunidade",
+      "essencia": "A invencibilidade depende da defesa de suas próprias falhas; a oportunidade de vitória depende dos erros cometidos pelo inimigo.",
+      "pontos": [
+        "Tornar-se invencível significa fechar todas as vulnerabilidades internas.",
+        "Conhecer a vitória não significa necessariamente ser capaz de forçá-la imediatamente.",
+        "A defesa garante a preservação quando a força é insuficiente.",
+        "O ataque é a escolha certa apenas quando se possui abundância de vantagem."
+      ],
+      "exemplo": "Um exército constrói trincheiras e defesas inexpugnáveis, aguardando pacientemente que a linha inimiga cometa uma falha estratégica.",
+      "por_que_importa": "Fortalecer a operação interna impede que a concorrência o derrube, enquanto a expansão só deve ocorrer quando houver abertura real."
+    },
+    {
+      "titulo": "A Força Direta e Indireta",
+      "essencia": "O uso combinado da força ordinária para engajar e da força extraordinária para surpreender gera um impulso irresistível.",
+      "pontos": [
+        "As forças diretas prendem a atenção do oponente no ponto visível.",
+        "As manobras indiretas surgem pelos flancos inesperados para decretar o fim do combate.",
+        "A energia acumulada deve ser como a água represada prestes a romper o duto.",
+        "O bom comandante busca a vitória na dinâmica do momento, não no esforço individual."
+      ],
+      "exemplo": "Uma formação avança abertamente pelo centro enquanto uma tropa oculta cruza a colina para atacar a retaguarda desprevenida.",
+      "por_que_importa": "Produtos e estratégias de marketing precisam de um elemento tradicional que traga confiança e um fator de inovação que surpreenda."
+    },
+    {
+      "titulo": "Cheios e Vazios",
+      "essencia": "Quem chega primeiro ao campo de batalha aguarda o inimigo descansado; quem chega atrasado entra na luta exausto.",
+      "pontos": [
+        "Faça o oponente vir até você oferecendo vantagens irrecusáveis.",
+        "Impeça o oponente de chegar atacando os locais de seu maior interesse.",
+        "Ataque onde o inimigo é fraco e vazio; evite onde ele está forte e preparado.",
+        "Adote formas como a água, que molda seu curso de acordo com o terreno."
+      ],
+      "exemplo": "Tropas marcham centenas de quilômetros à noite para ocupar o topo de uma colina com acesso à água antes da chegada do adversário.",
+      "por_que_importa": "Pioneirismo e escolha do terreno de atuação permitem ditar as regras do jogo e cansar a concorrência antes do combate direto."
+    },
+    {
+      "titulo": "A Manobra e a Arte da Ilusão",
+      "essencia": "Toda guerra é baseada no engano: quando forte, finja fraqueza; quando perto, faça parecer que está longe.",
+      "pontos": [
+        "Transformar caminhos tortuosos em rotas diretas engana o deslocamento rival.",
+        "A velocidade deve ser ágil como o vento e a presença sólida como a montanha.",
+        "Nunca encurrale um inimigo sem deixar uma rota de fuga aparente, evitando desespero brutal.",
+        "Não ataque formações organizadas que descem colinas com elevado moral."
+      ],
+      "exemplo": "Soldados acendem centenas de fogueiras extras à noite para simular um exército três vezes maior do que a força real.",
+      "por_que_importa": "Manter a discrição e ocultar suas verdadeiras capacidades operacionais impede que concorrentes antecipem seus movimentos estratégicos."
+    },
+    {
+      "titulo": "Adaptação e Variação Tática",
+      "essencia": "O comando eficaz exige flexibilidade para alterar planos quando o terreno ou o comportamento do oponente mudar.",
+      "pontos": [
+        "Existem estradas que não devem ser percorridas e exércitos que não devem ser atacados.",
+        "Existem ordens do soberano que não devem ser seguidas se prejudicarem a missão.",
+        "Considerar simultaneamente os ganhos e os perigos traz estabilidade à decisão.",
+        "Cinco falhas perigosas no líder: imprudência, covardia, temperamento ávido, sensibilidade excessiva à honra e compaixão desmedida."
+      ],
+      "exemplo": "Um general ignora a ordem de marchar para um vale fechado ao perceber que a área é uma armadilha natural perfeita.",
+      "por_que_importa": "Líderes rígidos que seguem planos ultrapassados diante de mudanças de cenário levam suas organizações ao colapso."
+    },
+    {
+      "titulo": "A Leitura do Terreno e dos Sinais",
+      "essencia": "A observação atenta do ambiente e dos movimentos da natureza revela as intenções e posições do inimigo.",
+      "pontos": [
+        "Pássaros levantando voo repentinamente indicam tropas emboscadas na mata.",
+        "Poeira subindo em colunas altas e estreitas sinaliza a aproximação de carros de guerra.",
+        "Palavras humildes acompanhadas de reforços significam que o oponente quer ganhar tempo.",
+        "Acampar em locais altos e ensolarados preserva a saúde e a energia da tropa."
+      ],
+      "exemplo": "Ao ver que a poeira no horizonte se espalha de forma baixa e contínua, o batedor avisa que a infantaria inimiga vem colhendo lenha.",
+      "por_que_importa": "Sinais sutis no comportamento dos clientes ou concorrentes revelam mudanças de tendência antes que apareçam em relatórios formais."
+    },
+    {
+      "titulo": "O Uso da Inteligência e dos Espiões",
+      "essencia": "A informação precisa e antecipada obtida por meio de agentes humanos é o único fator que permite antever a vitória.",
+      "pontos": [
+        "O conhecimento do futuro não vem de espíritos ou deuses, mas de homens bem informados.",
+        "Existem cinco tipos de espiões: locais, internos, convertidos, condenados e sobreviventes.",
+        "Agentes convertidos do inimigo devem ser pagos generously para atuarem a seu favor.",
+        "Um soberano sábio investe os maiores recursos na rede de inteligência estratégica."
+      ],
+      "exemplo": "Um comandante recruta oficiais insatisfeitos da corte rival para obter as senhas de acesso aos portões antes da invasão.",
+      "por_que_importa": "Pesquisa de mercado, análise de dados e inteligência competitiva reduzem a incerteza e economizam investimentos equivocados."
+    }
+  ],
+  "licoes": [
+    "Conheça a si mesmo e ao seu oponente; se conhecer a ambos, não precisará temer o resultado de cem batalhas.",
+    "A maior vitória é aquela que exige zero batalhas e zero destruição de recursos.",
+    "Baseie cada movimento na dissimulação: finja incapacidade quando puder agir e distância quando estiver perto.",
+    "Seja fluido e adaptável como a água, amoldando suas táticas à forma e ao comportamento do adversário.",
+    "Invista pesado na coleta de informações e inteligência antes de tomar decisões de alto risco."
+  ],
+  "historias": [
+    {
+      "artigo_wikipedia_en": "Battle of Dien Bien Phu",
+      "conexao": "O general vietnamita Võ Nguyên Giáp estudou profundamente A Arte da Guerra e aplicou o uso da logística imprevista, camuflagem e manobras indiretas no cerco às forças francesas em Dien Bien Phu, encerrando o domínio colonial francês."
+    },
+    {
+      "artigo_wikipedia_en": "Battle of Boju",
+      "conexao": "Batalha histórica em 506 a.C. onde o estado de Wu derrotou o estado muito maior de Chu. A tradição atribui a vitória ao uso prático dos conceitos de manobra e surpresa defendidos por Sun Tzu."
+    },
+    {
+      "artigo_wikipedia_en": "Takeda Shingen",
+      "conexao": "O lendário daimyō do período Sengoku no Japão adotou o famoso lema 'Fūrinkazan', extraído diretamente de A Arte da Guerra, para disciplinar sua cavalaria e alcançar vitórias notáveis sem depender de armas de fogo."
+    }
+  ],
+  "fontes_livro": [
+    "https://pt.wikipedia.org/wiki/A_Arte_da_Guerra",
+    "https://en.wikipedia.org/wiki/The_Art_of_War",
+    "https://pt.wikipedia.org/wiki/Sun_Tzu",
+    "https://en.wikipedia.org/wiki/Sun_Tzu"
+  ]
+}
