@@ -190,7 +190,11 @@ def enviar_para_aprovacao(pid: str, res: dict, url: str | None) -> None:
     telegram.enviar_arquivo(res["previa"], f"🎬 Prévia (qualidade reduzida) — {pub['duracao'] / 60:.1f} min", "video")
     for c in res["cortes"]:
         telegram.enviar_arquivo(c, f"✂️ Corte: {c.name}", "video")
-    texto = (f"📝 <b>{pub['titulo']}</b>\n\n{pub['descricao'][:1500]}\n\n"
+    aviso = ""
+    if res.get("sem_imagem"):
+        aviso = (f"⚠️ <b>{res['sem_imagem']} cenas ficaram sem imagem</b> (cartão escuro com texto): a cota grátis "
+                 "diária de imagens acabou. Se não gostar, toque em 🔁 Refazer e eu faço de novo amanhã com a cota renovada.\n\n")
+    texto = (aviso + f"📝 <b>{pub['titulo']}</b>\n\n{pub['descricao'][:1500]}\n\n"
              + (f"🎥 Vídeo em qualidade total: {url}\n\n" if url else "")
              + "Nada vai para o YouTube sem o seu OK.")
     telegram.enviar(texto, [[("✅ Aprovar", f"apr:{pid}"), ("🔁 Refazer", f"ref:{pid}")],

@@ -98,4 +98,5 @@ def produzir(livro: dict, tema: dict, slug_livro: str) -> dict:
     log(f"PRONTO: {res['video']} ({res['duracao'] / 60:.1f} min), {len(clips)} cortes")
     return {"pasta": out, "video": res["video"], "previa": previa, "miniatura": mini, "miniaturas": minis or [mini],
             "publicacao": pub,
+            "sem_imagem": sum(1 for v in manifesto.values() if isinstance(v, dict) and v.get("tipo") == "cartao"),
             "cortes": [out / c["arquivo"] for c in clips], "srt": out / "legenda.srt"}

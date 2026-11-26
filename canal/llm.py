@@ -100,13 +100,23 @@ def _gemini(prompt: str, sistema: str, json_saida: bool) -> str:
     erro = ""
     r = None
     for modelo in modelos_gemini("texto"):
+        if modelo in _ESGOTADOS:
+            continue
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent"
+        # pensar pouco: responde em segundos em vez de minutos (e não estoura o tempo)
+        corpo_m = json.loads(json.dumps(corpo))
+        if not modelo.startswith("gemini-2"):
+            corpo_m["generationConfig"]["thinkingConfig"] = {"thinkingLevel": "low"}
         try:
-            r = requests.post(url, params={"key": chave}, json=corpo, timeout=(20, 150))
+            r = requests.post(url, params={"key": chave}, json=corpo_m, timeout=(20, 240))
+            if r.status_code == 400 and "thinking" in r.text.lower():
+                r = requests.post(url, params={"key": chave}, json=corpo, timeout=(20, 240))
         except requests.Timeout:
             erro = f"Gemini {modelo}: demorou demais"
             log(erro)
             continue
+        if r.status_code == 429 and "quota" in r.text.lower() and "day" in r.text.lower():
+            _ESGOTADOS.add(modelo)      # cota do dia acabou: nem tenta mais este modelo hoje
         if r.status_code == 200:
             _MODELOS["gemini-usado"] = modelo
             break
@@ -120,23 +130,47 @@ def _gemini(prompt: str, sistema: str, json_saida: bool) -> str:
     return "".join(p.get("text", "") for p in partes)
 
 
+_ESGOTADOS: set[str] = set()
+
+# O Groq grátis limita ~8 mil "tokens por minuto" (pergunta + resposta juntas). Pedidos maiores
+# voltam com erro 413. Então: encurta o material de apoio e pede uma resposta que caiba.
+_GROQ_LIMITE = 7600
+
+
+def _tokens(txt: str) -> int:
+    return len(txt) // 3 + 1          # estimativa conservadora para português
+
+
 def _groq(prompt: str, sistema: str, json_saida: bool) -> str:
     chave = segredo("GROQ_API_KEY")
     if not chave:
         raise SemIA("sem GROQ_API_KEY")
+    saida = 3800
+    espaco = (_GROQ_LIMITE - saida - _tokens(sistema)) * 3
+    if len(prompt) > espaco:
+        # mantém o começo (instruções) e o fim (pedido final); corta o meio (fontes longas)
+        meio = "\n[... material de apoio resumido por limite de tamanho ...]\n"
+        prompt = prompt[: int(espaco * 0.7)] + meio + prompt[-int(espaco * 0.3) + len(meio):]
     corpo = {
         "model": modelo_groq(),
         "messages": [{"role": "system", "content": sistema}, {"role": "user", "content": prompt}],
         "temperature": 0.8,
-        "max_tokens": 8000,
+        "max_tokens": saida,
     }
+    if "gpt-oss" in corpo["model"]:
+        corpo["reasoning_effort"] = "low"
     if json_saida:
         corpo["response_format"] = {"type": "json_object"}
-    r = requests.post("https://api.groq.com/openai/v1/chat/completions",
-                      headers={"Authorization": f"Bearer {chave}"}, json=corpo, timeout=300)
-    if r.status_code != 200:
-        raise SemIA(f"Groq {r.status_code}: {r.text[:300]}")
-    return r.json()["choices"][0]["message"]["content"]
+    for tentativa in range(3):
+        r = requests.post("https://api.groq.com/openai/v1/chat/completions",
+                          headers={"Authorization": f"Bearer {chave}"}, json=corpo, timeout=300)
+        if r.status_code == 200:
+            return r.json()["choices"][0]["message"]["content"]
+        if r.status_code == 429 and tentativa < 2:      # limite por minuto: espera o minuto virar
+            time.sleep(62)
+            continue
+        break
+    raise SemIA(f"Groq {r.status_code}: {r.text[:300]}")
 
 
 def perguntar(prompt: str, sistema: str = "Você é um roteirista brasileiro.", json_saida=False,

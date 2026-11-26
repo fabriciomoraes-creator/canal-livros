@@ -10,7 +10,7 @@ on:
   # Os horários abaixo cuidam do que depende do relógio (opções, prazo da escolha, madrugada).
   schedule:
     - cron: "5 10,16,23 * * *"                # 07h05, 13h05 e 20h05 (limite da escolha): opções e escolhas
-    - cron: "10 5 * * *"                      # 02h10: produção da madrugada
+    - cron: "25 8 * * *"                      # 05h25: produção (logo depois de a cota do Gemini renovar, 08h UTC)
   workflow_dispatch:
     inputs:
       acao:
@@ -56,7 +56,7 @@ jobs:
       - run: pip install -r requirements.txt
       - id: t
         env:
-          FORCAR_PRODUCAO: ${{ (github.event.schedule == '10 5 * * *' || inputs.acao == 'produzir-agora') && '1' || '0' }}
+          FORCAR_PRODUCAO: ${{ (github.event.schedule == '25 8 * * *' || inputs.acao == 'produzir-agora') && '1' || '0' }}
           PRODUZIR_ID: ${{ inputs.id }}
         run: python -m canal.painel tick
       - name: Salvar estado
