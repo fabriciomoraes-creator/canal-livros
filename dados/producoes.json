@@ -67,7 +67,7 @@
     "escolhido": 0,
     "slug": "a-arte-da-guerra-v2",
     "limite": "2026-11-25T23:00:00-03:00",
-    "status": "aguardando_aprovacao",
+    "status": "descartado",
     "teste": true,
     "release": "https://github.com/fabriciomoraes-creator/canal-livros/releases/tag/video-teste-arte-v2",
     "publicacao": {
