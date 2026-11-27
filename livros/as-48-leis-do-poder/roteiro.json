@@ -1,0 +1,805 @@
+{
+  "livro": {
+    "titulo": "As 48 Leis do Poder",
+    "autor": "Robert Greene",
+    "ano": "1998"
+  },
+  "partes": [
+    {
+      "tipo": "livro",
+      "nome": "O livro",
+      "cenas": [
+        {
+          "secao": 1,
+          "narracao": "Sob o brilho dos candelabros de cristal, o nobre exibe sua vestimenta banhada a ouro para toda a corte. Ele acredita que a ostentação garantirá o respeito do soberano. Mas ao cruzar o olhar com o monarca, o silêncio na sala se torna denso.",
+          "visual": "Wide angle shot of p1 standing in the center of s1, wearing an overly extravagant gold-embroidered doublet, under massive glittering chandeliers, while courtiers whisper in the background",
+          "visuais": [
+            "Close-up of p2 sitting on his velvet throne, his dark sharp eyes narrowing in cold displeasure as he stares down",
+            "Macro detail of p1's hand nervously adjusting his silver pocket watch as the tension in the room escalates"
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p1",
+            "p2"
+          ],
+          "cenario": "s1",
+          "capitulo": "Gestão de Aparências e Relação com Superiores",
+          "id": "c01"
+        },
+        {
+          "secao": 1,
+          "narracao": "Na manhã seguinte, o salão suntuoso permanece o mesmo, mas o nobre já não está lá. A decisão do rei foi silenciosa e definitiva. O brilho excessivo do subordinado foi interpretado como uma ameaça ao trono, resultando em sua ruína imediata.",
+          "visual": "Low angle shot of p2 walking slowly through s1 with his opulent ermine robe dragging on polished marble floors, completely solitary and imposing",
+          "visuais": [
+            "Over the shoulder shot from behind p2 looking at an empty marble hallway where royal guards stand at attention",
+            "Medium shot of p2 adjusting his heavy gold medallion chain, a cold smirk of absolute dominance on his face"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p2"
+          ],
+          "cenario": "s1",
+          "capitulo": "Gestão de Aparências e Relação com Superiores",
+          "id": "c02"
+        },
+        {
+          "secao": 1,
+          "narracao": "O poder exige que os superiores sempre pareçam mais brilhantes do que realmente são. Demonstrar talentos ou riquezas em excesso fere a vaidade das lideranças. Proteger o ego de quem comanda é a garantia primordial de segurança e permanência no jogo.",
+          "visual": "Medium shot of p1 now dressed in a modest, subtle blue doublet, bowing deeply with humility before p2 in s1",
+          "visuais": [
+            "Close-up of p1's respectful, neutral expression as he keeps his eyes lowered toward the marble floor",
+            "Wide shot of the court observing the interaction in s1, candlelight casting warm strategic shadows"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p2"
+          ],
+          "cenario": "s1",
+          "capitulo": "Gestão de Aparências e Relação com Superiores",
+          "id": "c03"
+        },
+        {
+          "secao": 1,
+          "narracao": "Cortesãos do passado caíram em desgraça por construir palácios mais impressionantes que os de seus reis. Queriam impressionar, mas despertaram a fúria e o ciúme real, pagando um preço definitivo por ferir a vaidade da coroa.",
+          "visual": "Silhouette shot of royal guards marching in a dimly lit stone corridor to seize a disgraced courtier's property",
+          "visuais": [
+            "Detail shot of heavy iron keys being confiscated on a dark wooden tray by a royal official",
+            "Extreme wide shot of a grand estate exterior at dusk, surrounded by dark clouds, symbolizing fallen power"
+          ],
+          "ambiente": "fumaca",
+          "personagens": [],
+          "cenario": "s1",
+          "capitulo": "Gestão de Aparências e Relação com Superiores",
+          "id": "c04"
+        },
+        {
+          "secao": 1,
+          "narracao": "Nas corporações de hoje, o cenário é idêntico. Expor as falhas de um chefe diante da equipe destrói a trajetória do subordinado muito antes de provocar qualquer mudança no comando. O autocontrole é o verdadeiro escudo.",
+          "visual": "Medium shot of p5 in s4, sitting quietly at the dark wood table while an older superior speaks animatedly",
+          "visuais": [
+            "Close-up of p5's calm face, maintaining composure while holding a pen over a blank notepad",
+            "Wide angle shot of s4 with floor-to-ceiling glass windows overlooking a foggy metropolis at dusk"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p5"
+          ],
+          "cenario": "s4",
+          "capitulo": "Gestão de Aparências e Relação com Superiores",
+          "id": "c05"
+        },
+        {
+          "secao": 2,
+          "narracao": "Na penumbra da tenda, o comandante desata o lacre de um pergaminho com o carimbo do exército rival. Bastou um rumor espalhado no momento certo para que os oficiais sêniores duvidassem da lealdade do seu próprio líder.",
+          "visual": "Medium close-up of p3 in s2, his weathered face illuminated by a flickering oil lamp as he breaks a red wax seal on parchment",
+          "visuais": [
+            "Macro detail of p3's calloused hands unfolding the aged paper next to iron daggers and brass compasses",
+            "Wide shot of s2 with dark shadows dancing on the canvas walls as rain drips outside"
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s2",
+          "capitulo": "A Reputação como Escudo",
+          "id": "c06"
+        },
+        {
+          "secao": 2,
+          "narracao": "Antes do primeiro confronto em campo aberto, o exército adversário já recua em desordem. A credibilidade do general ruiu sem que uma única espada fosse empunhada. A dúvida plantada nos bastidores destruiu as defesas do inimigo.",
+          "visual": "Extreme wide shot of soldiers gathered around campfires at night in a misty field, looking anxious and hesitant",
+          "visuais": [
+            "Medium shot of p3 standing at the entrance of s2, cloak draped over iron scale armor, watching the distant campfires",
+            "Close-up of a tarnished military badge discarded on the muddy ground under faint moonlight"
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s2",
+          "capitulo": "A Reputação como Escudo",
+          "id": "c07"
+        },
+        {
+          "secao": 2,
+          "narracao": "A reputação é a pedra angular da influência. Uma vez construída, ela repele ataques e intimida concorrentes. No entanto, se for manchada, qualquer estrutura se torna vulnerável e difícil de defender.",
+          "visual": "Low angle shot of p3 standing tall and resolute inside s2, his shadow looming large against the tent wall",
+          "visuais": [
+            "Close-up of p3's sharp, calculating eyes reflecting the warm glow of the flickering oil lamp",
+            "Detail shot of a heavy iron dagger pinned firmly into a tactical map on the dark wooden table"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s2",
+          "capitulo": "A Reputação como Escudo",
+          "id": "c08"
+        },
+        {
+          "secao": 2,
+          "narracao": "Estrategistas da história raramente atacavam de frente quando podiam minar o nome do rival. Boatos bem posicionados abriam brechas definitivas, fazendo com que a opinião pública fizesse o trabalho pesado de destruição.",
+          "visual": "Over the shoulder shot of p3 handing a sealed dark envelope to a hooded messenger in the shadows",
+          "visuais": [
+            "Close-up of the messenger's hands accepting the letter with faint lamplight highlighting the leather parchment",
+            "Wide shot of the messenger disappearing into the dark, foggy night outside the tent"
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s2",
+          "capitulo": "A Reputação como Escudo",
+          "id": "c09"
+        },
+        {
+          "secao": 2,
+          "narracao": "No cenário contemporâneo, a velocidade da informação amplia esse risco. Um único tropeço na imagem pública pode arruinar anos de construção profissional em poucas horas, exigindo vigilância ininterrupta sobre a própria reputação.",
+          "visual": "Medium shot of p5 in s4 staring intensely at his smartphone screen, blue ambient LED light reflecting on his face",
+          "visuais": [
+            "Close-up of p5's focused gaze as he slides the phone onto the sleek polished table",
+            "Wide shot of p5 standing in front of the floor-to-ceiling windows looking out at the cold metropolis"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p5"
+          ],
+          "cenario": "s4",
+          "capitulo": "A Reputação como Escudo",
+          "id": "c10"
+        },
+        {
+          "secao": 3,
+          "narracao": "No silêncio do gabinete, o enviado político escuta a proposta sem mover um único músculo da face. Ele permanece imóvel, enquanto seu interlocutor continua falando sem parar, preenchendo o vazio da sala com concessões precipitadas.",
+          "visual": "Medium shot of p4 sitting calmly in a leather armchair in s3, resting both hands on his brass lion-head walking cane",
+          "visuais": [
+            "Close-up of p4's sharp blue eyes watching silently through the dim light of a single desk lamp",
+            "Wide shot of s3 with heavy green velvet curtains shutting out daylight and dark mahogany paneling surrounding the room"
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p4"
+          ],
+          "cenario": "s3",
+          "capitulo": "O Mistério e a Contenção de Informação",
+          "id": "c11"
+        },
+        {
+          "secao": 3,
+          "narracao": "Ao dizer apenas o estritamente necessário, o diplomatizador força o outro lado a revelar fraquezas e planos ocultos. Quem não consegue dominar o silêncio entrega involuntariamente os trunfos que possui na mesa.",
+          "visual": "Over the shoulder shot of p4 watching an opponent gesture nervously across the desk, surrounded by leather-bound books",
+          "visuais": [
+            "Close-up of p4's slight, indecipherable smirk as he remains totally motionless",
+            "Macro detail of cigar smoke slowly curling around the brass lion-head handle of the cane"
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p4"
+          ],
+          "cenario": "s3",
+          "capitulo": "O Mistério e a Contenção de Informação",
+          "id": "c12"
+        },
+        {
+          "secao": 3,
+          "narracao": "Dizer menos do que o necessário gera imprevisibilidade. As pessoas tendem a tentar interpretar quem fala pouco, ficando na defensiva. Manter as reais intenções em segredo impede que adversários preparem uma contraofensiva eficaz.",
+          "visual": "Low angle shot of p4 standing near the heavy curtains of s3, pulling them back just an inch to look outside",
+          "visuais": [
+            "Close-up of p4's silver slicked-back hair and composed expression in the dim room light",
+            "Wide shot of the dark gabinete with shadows covering most of the desk and bookshelves"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p4"
+          ],
+          "cenario": "s3",
+          "capitulo": "O Mistério e a Contenção de Informação",
+          "id": "c13"
+        },
+        {
+          "secao": 3,
+          "narracao": "Grandes líderes da história usavam discursos curtos e enigmáticos. Deixavam a oposição em estado de paranoia constante, tentando adivinhar o próximo passo enquanto o verdadeiro movimento era preparado em absoluto sigilo.",
+          "visual": "Medium shot of p4 placing a wax-sealed letter inside a mahogany desk drawer and slowly locking it with a brass key",
+          "visuais": [
+            "Macro detail of the antique key turning inside the dark wooden desk lock",
+            "Wide shot of p4 walking toward the exit of s3, leaving the quiet office behind"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p4"
+          ],
+          "cenario": "s3",
+          "capitulo": "O Mistério e a Contenção de Informação",
+          "id": "c14"
+        },
+        {
+          "secao": 3,
+          "narracao": "Hoje, quem entrega seus objetivos antes da hora perde a margem de manobra. Seja em uma renegociação de contrato ou em um alinhamento corporativo, o excesso de transparência retira qualquer poder de barganha.",
+          "visual": "Medium shot of p5 in s4, sitting at the long dark wood boardroom table with his hands folded neatly in front of him",
+          "visuais": [
+            "Close-up of p5 maintaining a calm, unreadable facial expression during a high-stakes discussion",
+            "Wide angle shot of s4 with the foggy city lights visible behind p5 through the clean glass walls"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p5"
+          ],
+          "cenario": "s4",
+          "capitulo": "O Mistério e a Contenção de Informação",
+          "id": "c15"
+        },
+        {
+          "secao": 4,
+          "narracao": "Na penumbra da tenda de guerra, o estrategista observa dezenas de mapas rascunhados por seus auxiliares. Enquanto os soldados rasos viraram a noite colhendo dados e medindo terrenos, é o general quem assina o plano final com o carimbo real de cera vermelha.",
+          "visual": "Medium shot of p3 examining yellowed parchment maps on a wooden table in a dimly lit s2, holding an iron compass, oil lamp light casting dramatic shadows on his weathered face",
+          "visuais": [
+            "Extreme close-up of a hand wearing leather gloves pressing a heavy brass seal into red hot wax on a military document",
+            "Over the shoulder shot of p3 standing in front of young aides who present him with rolled tactical scrolls"
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s2",
+          "capitulo": "Fazer os Outros Trabalharem para Você",
+          "id": "c16"
+        },
+        {
+          "secao": 4,
+          "narracao": "O trabalho pesado esgota a energia vital. Aqueles que gastam cada segundo executando tarefas operacionais não têm tempo para pensar o jogo macro. O poder se consolida na figura que canaliza e organiza o esforço dos outros.",
+          "visual": "Wide low angle shot of p3 walking past exhausting soldiers carrying heavy iron crates outside a dimly lit tactical tent, his charcoal cloak flowing",
+          "visuais": [
+            "Macro detail of hand dipping a quill in dark ink and drawing a strategic line across a map",
+            "Close-up of p3 sharp dark eyes looking up calmly, unfazed by the surrounding chaos of a military camp"
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s2",
+          "capitulo": "Fazer os Outros Trabalharem para Você",
+          "id": "c17"
+        },
+        {
+          "secao": 4,
+          "narracao": "Grandes inventores e líderes da história raramente faziam tudo sozinhos. Eles contratavam mentes brilhantes para a pesquisa bruta e a testagem dolorosa, garantindo que o prestígio público da grande descoberta ficasse associado apenas ao seu próprio nome.",
+          "visual": "Medium shot of a 19th-century assistant working furiously with glass retorts and scientific apparatus while p4 stands in the background in shadow, leaning on his brass lion-head cane",
+          "visuais": [
+            "Close-up of a desk filled with complex mathematical formulas written on scattered papers, lit by a single flickering candle",
+            "Profile view of p4 taking a smooth leather notebook from an exhausted young assistant without making eye contact"
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p4"
+          ],
+          "cenario": "s3",
+          "capitulo": "Fazer os Outros Trabalharem para Você",
+          "id": "c18"
+        },
+        {
+          "secao": 4,
+          "narracao": "Hoje, executivos de alto nível constroem impérios usando essa exata dinâmica. Eles não escrevem cada linha de código nem fabricam os produtos. Delegam a operacionalização enquanto mantêm a visão de negócios e a propriedade sobre o resultado final.",
+          "visual": "Wide shot of p5 standing in front of floor-to-ceiling windows in s4 overlooking a foggy metropolis at dusk, holding a smartphone while junior associates work in the background",
+          "visuais": [
+            "Close-up of p5 wearing a luxury wristwatch adjusting his suit jacket sleeve with a confident gaze",
+            "Over the shoulder shot of p5 sitting at the head of a minimalist dark wood boardroom table looking at glowing presentation slides"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p5"
+          ],
+          "cenario": "s4",
+          "capitulo": "Fazer os Outros Trabalharem para Você",
+          "id": "c19"
+        },
+        {
+          "secao": 5,
+          "narracao": "No salão de baile resplandecente, a ausência de uma figura central faz a corte murmurar. O cortesão prudente nota que o rei escolheu não aparecer essa noite, transformando sua simples falta em um tópico de obsessão e ansiedade para todos os presentes.",
+          "visual": "Wide shot of s1 filled with aristocrats whispering behind velvet fans under massive crystal chandeliers, looking towards an empty golden throne",
+          "visuais": [
+            "Medium shot of p1 standing near a gilded pillar, quietly observing the anxious crowd while holding his silver pocket watch",
+            "Close-up of p1 checking his open silver watch with a subtle, calculated smile"
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s1",
+          "capitulo": "A Arte do Tempo e da Distância",
+          "id": "c20"
+        },
+        {
+          "secao": 5,
+          "narracao": "A disponibilidade constante destrói o valor da imagem. O que é abundante torna-se banal. A ausência bem calculada cria uma sensação imediata de escassez, elevando a curiosidade e o respeito natural que os outros nutrem por você.",
+          "visual": "Silhouette shot of p4 standing alone in s3 behind heavy green velvet curtains, looking out into a dark hallway",
+          "visuais": [
+            "Close-up of p4 pulling a dark pocket watch from his vest and slowly clicking it shut with precise patience",
+            "Low angle shot of an empty mahogany desk illuminated by a single lamp, conveying a sense of imposing absence"
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p4"
+          ],
+          "cenario": "s3",
+          "capitulo": "A Arte do Tempo e da Distância",
+          "id": "c21"
+        },
+        {
+          "secao": 5,
+          "narracao": "Governantes experientes do passado usavam o recolhimento estratégico durante momentos de crise. Quando a instabilidade crescia, eles se retiravam de vista até que a população, faminta por liderança, clamasse por seu retorno triunfal.",
+          "visual": "Medium shot of p2 sitting calmly in a dark private chamber wearing his ermine robe, while shadows of chaotic movement pass outside the frosted window glass",
+          "visuais": [
+            "Close-up of p2 gem-encrusted rings tapping slowly on a velvet chair armrest, showing absolute self-control",
+            "Wide shot of p2 walking out into bright sunlight onto a palace balcony as a massive crowd cheers below"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p2"
+          ],
+          "cenario": "s1",
+          "capitulo": "A Arte do Tempo e da Distância",
+          "id": "c22"
+        },
+        {
+          "secao": 5,
+          "narracao": "No mercado atual, profissionais extremamente acessíveis são tratados como serviços comuns. Já os especialistas de alto valor tornam sua agenda rígida e escassa, fazendo com que o mercado pague quantias muito superiores pelo seu tempo limitado.",
+          "visual": "Medium close-up of p5 sitting in s4, calmly declining a phone call on his screen with a swipe of a finger, completely composed",
+          "visuais": [
+            "Wide shot of p5 walking out of a high-rise office building past eager reporters, surrounded by a calm aura of detachment",
+            "Macro detail of p5 signing a high-stakes contract with a fountain pen before closing the folder smoothly"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p5"
+          ],
+          "cenario": "s4",
+          "capitulo": "A Arte do Tempo e da Distância",
+          "id": "c23"
+        },
+        {
+          "secao": 6,
+          "narracao": "Em uma sala reservada da corte, o diplomata oferece um baú ornamentado repleto de moedas de ouro e sedas raras ao seu antigo rival. O homem aceita surpreso, sem notar que o presente o coloca instantaneamente em uma posição de dívida moral.",
+          "visual": "Medium shot of p4 offering an open wooden chest full of gold coins across a dark desk in s3 to an off-screen guest, lit by warm lamp light",
+          "visuais": [
+            "Close-up of a rival's hands reaching hesitantly into the open chest to touch the smooth silk fabric inside",
+            "Profile shot of p4 leaning back in his tailcoat suit, his blue eyes watching the rival with cold calculation"
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p4"
+          ],
+          "cenario": "s3",
+          "capitulo": "Generosidade Calculada e Troca de Favores",
+          "id": "c24"
+        },
+        {
+          "secao": 6,
+          "narracao": "Um gesto aparente de altruísmo desarma as defesas mais rígidas. A psicologia humana é programada para retribuir favores. Ao dar algo de valor primeiro, você cria um desequilíbrio implícito e abre portas que estavam trancadas.",
+          "visual": "Low angle shot of p1 offering a sealed letter of recommendation with a courteous bow to another noble in s1",
+          "visuais": [
+            "Extreme close-up of p1 hands placing a silver pouch into another person's palm in a discreet gesture",
+            "Medium shot of p1 smiling gracefully while the recipient looks deeply relieved and indebted"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s1",
+          "capitulo": "Generosidade Calculada e Troca de Favores",
+          "id": "c25"
+        },
+        {
+          "secao": 6,
+          "narracao": "Na diplomacia clássica, banquetes suntuosos e concessões financeiras não eram meros atos de cortesia. Eram armadilhas psicológicas desenhadas para deixar os oponentes confortáveis, vulneráveis e dispostos a ceder em negociações cruciais.",
+          "visual": "Wide shot of a lavish dinner table in s1 with silver goblets, roasted meats, and candles, where aristocrats drink surrounded by gilded decor",
+          "visuais": [
+            "Close-up of p2 pouring wine into a rival's crystal glass with a patronizing gesture",
+            "Medium shot of a diplomat leaning over the dining table, signing a treaty while slightly intoxicated by the feast"
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p2"
+          ],
+          "cenario": "s1",
+          "capitulo": "Generosidade Calculada e Troca de Favores",
+          "id": "c26"
+        },
+        {
+          "secao": 6,
+          "narracao": "Atualmente, a generosidade estratégica é a base dos grandes acordos comerciais. Oferecer valor real de forma gratuita antes de fazer qualquer cobrança quebra a resistência do cliente e constrói um sentimento de fidelidade difícil de romper.",
+          "visual": "Medium shot of p5 in s4 warmly shaking hands with a new client over a polished dark table, presenting a detailed strategy folder",
+          "visuais": [
+            "Close-up of a premium gift box embossed with a sleek logo sitting on a modern corporate glass desk",
+            "Wide shot of p5 walking alongside a satisfied partner through the glass corridors of a modern skyscraper"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p5"
+          ],
+          "cenario": "s4",
+          "capitulo": "Generosidade Calculada e Troca de Favores",
+          "id": "c27"
+        },
+        {
+          "secao": 7,
+          "narracao": "Quando o perigo se aproxima, a reação humana mais natural é erguer muros altos e fechar as portas. O medo nos faz buscar o abrigo da solidez. Mas, no jogo do poder, transformar seu refúgio em uma fortaleza impenetrável é o primeiro passo para a sua própria queda.",
+          "visual": "Medium shot of p2 shutting double heavy wooden palace doors, looking back with a suspicious expression.",
+          "visuais": [
+            "Close-up of p2's hand locking a massive brass key mechanism",
+            "Extreme wide shot of p2 standing alone in the vast empty palace corridor"
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p2"
+          ],
+          "cenario": "s1",
+          "capitulo": "Isolamento e Adaptabilidade",
+          "id": "c28"
+        },
+        {
+          "secao": 7,
+          "narracao": "Paredes espessas protegem contra o impacto direto de um ataque, mas cobram um preço devastador. Ao se isolar para evitar ameaças, você corta completamente o fluxo de informações da rua. Sem ouvir os sussurros do ambiente, a paranoia cresce e as decisões passam a ser tomadas no cego.",
+          "visual": "Medium shot of p3 looking intently at a map spread across a wooden table in s2, surrounded by shadows.",
+          "visuais": [
+            "Macro detail of p3's hand moving a heavy iron marker across yellowed parchment",
+            "Low angle shot of p3 looking up with a tense, calculating gaze"
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s2",
+          "capitulo": "Isolamento e Adaptabilidade",
+          "id": "c29"
+        },
+        {
+          "secao": 7,
+          "narracao": "O verdadeiro poder exige fluidez, não rigidez. Em vez de erguer muralhas estáticas, a chave é se mover como a água e manter uma rede viva de contatos. Circulando livremente entre as pessoas, você capta os primeiros sinais de mudança e neutraliza conspirações antes que ganhem força.",
+          "visual": "Medium shot of p4 conversing softly with a shadowy figure in s3, holding his brass lion-head walking cane.",
+          "visuais": [
+            "Close-up of p4's sharp blue eyes glancing to the side as he listens carefully",
+            "Over the shoulder shot of p4 stepping away smoothly into the dimly lit room"
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p4"
+          ],
+          "cenario": "s3",
+          "capitulo": "Isolamento e Adaptabilidade",
+          "id": "c30"
+        },
+        {
+          "secao": 7,
+          "narracao": "A história está cheia de imperadores que se fecharam em palácios dourados para escapar de complôs. Desconectados do povo e da guarda, eles viviam uma ilusão de controle absoluto, até o momento exato em que os portões eram arrombados por rebeldes que eles nem sabiam que existiam.",
+          "visual": "Wide angle shot of p2 sitting on an ornate golden throne in s1, surrounded by towering marble mirrors and empty halls.",
+          "visuais": [
+            "Close-up of p2's jewel-encrusted rings tapping anxiously on the golden armrest",
+            "Low angle silhouette of p2 looking down the long hallway toward a heavy closed door"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p2"
+          ],
+          "cenario": "s1",
+          "capitulo": "Isolamento e Adaptabilidade",
+          "id": "c31"
+        },
+        {
+          "secao": 7,
+          "narracao": "Esse mesmo erro liquida grandes executivos. Líderes que se trancam nos últimos andares de arranha-céus e só conversam com conselheiros alinhados perdem o contato com o chão da fábrica e com o mercado. Quando percebem a transformação, a empresa já entrou em falência.",
+          "visual": "Medium shot of p5 standing by the floor-to-ceiling glass windows of s4, looking out over a foggy metropolis at dusk.",
+          "visuais": [
+            "Silhouette of p5 reflected in the dark glass window as city lights flicker outside",
+            "Close-up of p5's hand resting on the sleek dark wood boardroom table"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p5"
+          ],
+          "cenario": "s4",
+          "capitulo": "Isolamento e Adaptabilidade",
+          "id": "c32"
+        },
+        {
+          "secao": 7,
+          "narracao": "O poder não é um estado fixo, mas uma dança contínua de percepção e estratégia. Para dominá-lo, proteja sua reputação, controle suas palavras e mova-se com discrição. Mantenha os superiores seguros, cultive a flexibilidade e jamais se isole do mundo. É assim que a autoridade se torna inabalável.",
+          "visual": "Wide shot of p1 walking calmly through s1 under the golden light of crystal chandeliers.",
+          "visuais": [
+            "Close-up of p1 checking his silver pocket watch with a calm expression",
+            "Tracking shot of p1 smoothly navigating past grand pillars into the light"
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s1",
+          "capitulo": "Isolamento e Adaptabilidade",
+          "id": "c33"
+        }
+      ]
+    },
+    {
+      "tipo": "historia",
+      "nome": "Niccolò Machiavelli",
+      "cenas": [
+        {
+          "capitulo": "O Observador Silencioso",
+          "narracao": "Em uma Itália devastada por conspirações e exércitos estrangeiros, um burocrata de 29 anos caminhava pelos corredores do poder sem riqueza ou grandes títulos. Ele observava reis e tiranos falharem por ignorar as regras invisíveis da ambição humana.",
+          "foto": "File:Niccolò-Machiavelli-Amelot-de-La-Houssaie-Il-principe MG 1089.tif",
+          "fotos_extra": [
+            "File:Portrait of Niccolò Machiavelli by Santi di Tito.jpg"
+          ],
+          "visual": "Wide shot of a young Renaissance diplomat walking through a dimly lit Florentine stone corridor holding official scrolls, cinematic torch light",
+          "ambiente": "poeira",
+          "id": "c34"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Seu nome era Maquiavel. Ele não buscava ser um rei, mas o arquiteto do poder real. Sua vida se tornaria o laboratório prático das táticas mais implacáveis já escritas sobre o domínio político.",
+          "foto": "File:Portrait of Niccolò Machiavelli.jpg",
+          "fotos_extra": [
+            "File:Machiavel Offices Florence.jpg"
+          ],
+          "visual": "Close-up of Niccolò Machiavelli examining a map of Italy by candlelight, intense dark eyes reflecting flame",
+          "ambiente": "",
+          "id": "c35"
+        },
+        {
+          "capitulo": "Nas Entranhas do Poder",
+          "narracao": "Em 1498, nomeado secretário da Segunda Chancelaria de Florença, Maquiavel foi enviado às cortes mais perigosas da Europa. Em Roma, presenciou a ascensão brutal de César Bórgia, um líder que eliminava rivais sem hesitação.",
+          "foto": "File:Cesareborgia.jpg",
+          "fotos_extra": [],
+          "visual": "Low angle shot of a ruthless Renaissance commander sitting on a carved wooden throne, surrounded by armed guards in a dark grand hall",
+          "ambiente": "fumaca",
+          "id": "c36"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Maquiavel registrou como Bórgia atraiu seus generais rebeldes para um banquete de reconciliação em Sinigália, apenas para mandar executá-los friamente naquela mesma noite. A eficácia da crueldade calculada ficou gravada em sua mente.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "Wide shot of a Renaissance banquet hall, overturned goblets, shadows of soldiers surrounding panicked nobles near a stone fireplace",
+          "ambiente": "",
+          "id": "c37"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Buscando fortalecer Florença, Maquiavel convenceu a república a abandonar mercenários traçoeiros. Ele organizou uma milícia de cidadãos camponeses e, em 1509, liderou a reconquista da cidade de Pisa, alcançando o auge de sua influência.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "Extreme wide shot of Renaissance citizen-soldiers in iron breastplates marching across a dusty field with long lances",
+          "ambiente": "poeira",
+          "id": "c38"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Mas o poder é volátil. Em 1512, as tropas espanholas invadiram a região e restauraram a família Médici no controle de Florença. A república ruía, e com ela, toda a carreira do diplomata.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "Medium shot of Spanish Renaissance infantry breaching heavy wooden city gates with smoke and fire in the background",
+          "ambiente": "fumaca",
+          "id": "c39"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Suspeito de conspiração, Maquiavel foi preso e submetido ao suplício do strappado, onde seu corpo foi repetidamente erguido e solto por cordas. Mesmo sob dor extrema, ele manteve a calma e negou qualquer envolvimento.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "Dark silhouette of a man hanging from ropes in a damp stone dungeon, high contrast shadows and rim light",
+          "ambiente": "",
+          "id": "c40"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Libertado após semanas, mas banido da vida pública, Maquiavel se retirou para sua pequena propriedade camponesa. À noite, despia as roupas sujas de lama e vestia trajes diplomáticos para escrever sua obra-prima, O Príncipe.",
+          "foto": "File:Santa Croce Firenze Apr 2008 (20).JPG",
+          "fotos_extra": [],
+          "visual": "Over the shoulder shot of a man wearing fine Renaissance robes writing with a quill feather on parchment paper at a wooden desk",
+          "ambiente": "",
+          "id": "c41"
+        },
+        {
+          "capitulo": "A Anatomia das Leis",
+          "narracao": "Ao ver os governantes falharem por ingenuidade moral, Maquiavel demonstrou a importância de ocultar intenções. Ele aprendeu que revelar planos antes da hora permite que os adversários ergam defesas intransponíveis.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "Close-up of a hand placing a wax seal on a secret letter next to a dagger on a dark velvet table cover",
+          "ambiente": "",
+          "id": "c42"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Sua própria queda provou a necessidade de jamais ofuscar os superiores. Ao se alinhar intensamente ao líder republicano Soderini, Maquiavel gerou ciúme e paranoia nas facções rivais, tornando-se o alvo perfeito quando o regime ruiu.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "Extreme close-up of a noble watching from behind a heavy curtain, sharp suspicious eyes illuminated by a sliver of light",
+          "ambiente": "",
+          "id": "c43"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Ele também personificou a regra de ser fluido como a água. Quando as armas falharam e a política o expulsou, o ex-diplomata adaptou-se perfeitamente, trocando as negociações de estado pela caneta para influenciar a história para sempre.",
+          "foto": "File:British - Francis Bacon - Google Art Project.jpg",
+          "fotos_extra": [
+            "File:John Adams A18236.jpg"
+          ],
+          "visual": "Macro detail of ink spreading across aged parchment paper from the tip of a metallic nib",
+          "ambiente": "",
+          "id": "c44"
+        },
+        {
+          "capitulo": "O Veredito",
+          "narracao": "Maquiavel mostrou que a política real não perdoa o idealismo ingênuo. Para proteger sua posição, você agiria com a mesma frieza pragmática ou acredita que a moralidade rígida sobrevive no topo?",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "Wide shot of a solitary figure standing at the edge of a balcony overlooking a foggy European city at dawn",
+          "ambiente": "poeira",
+          "id": "c45"
+        }
+      ],
+      "fontes": [
+        "https://en.wikipedia.org/wiki/Niccol%C3%B2_Machiavelli"
+      ],
+      "titulo_cartao": "O Arquiteto das Sombras"
+    }
+  ],
+  "fontes_livro": [
+    "https://pt.wikipedia.org/wiki/As_48_Leis_do_Poder",
+    "https://en.wikipedia.org/wiki/The_48_Laws_of_Power",
+    "https://pt.wikipedia.org/wiki/Robert_Greene_(escritor_estadunidense)",
+    "https://en.wikipedia.org/wiki/Robert_Greene_(American_author)"
+  ],
+  "abertura": {
+    "gancho": [
+      {
+        "id": "g1",
+        "narracao": "Na penumbra da corte, um nobre veste tecidos banhados a ouro para impressionar o soberano. Na manhã seguinte, seu nome foi banido para sempre.",
+        "imagem_de": "c01",
+        "ambiente": "Sala de banquetes suntuosa com candelabros de cristal iluminando vestimentas de época."
+      },
+      {
+        "id": "g2",
+        "narracao": "Bastou um único boato espalhado no momento exato para que um exército inteiro recuasse em pânico. A reputação de um comandante ruía sem uma única gota de sangue.",
+        "imagem_de": "c06",
+        "ambiente": "Tenda militar medieval na penumbra com mapas e selos de cera."
+      },
+      {
+        "id": "g3",
+        "narracao": "O poder não perdoa o excesso de vaidade nem a ingenuidade. Quem expõe suas intenções antes da hora entrega as próprias armas ao inimigo.",
+        "imagem_de": "c11",
+        "ambiente": "Gabinete diplomático austero iluminado por luz de vela."
+      }
+    ],
+    "apresentacao": [
+      {
+        "narracao": "Este é o universo implacável de As 48 Leis do Poder, a obra-prima escrita por Robert Greene.",
+        "visual": "A prestigious leather-bound book titled 'The 48 Laws of Power' resting on a dark mahogany desk next to a vintage brass fountain pen, dramatic low key candlelight.",
+        "foto_autor": false,
+        "ambiente": "Estúdio de leitura clássico com iluminação dramática.",
+        "id": "a1",
+        "capa": true
+      },
+      {
+        "narracao": "Antes de se tornar um dos autores mais lidos do planeta, Greene passou por cerca de cinquenta empregos diferentes, trabalhando como operário de construção, tradutor e roteirista em Hollywood.",
+        "visual": "A historic vintage photo of author Robert Greene in his early writing career, natural window light, focused editorial portrait.",
+        "foto_autor": true,
+        "ambiente": "Arquivo de fotografias editoriais.",
+        "id": "a2"
+      },
+      {
+        "narracao": "Concebido em 1998 nos Estados Unidos em parceria com o designer Joost Elffers, o livro nasceu após Greene buscar inspiração na coragem de Júlio César ao cruzar o rio Rubicão.",
+        "visual": "A marble bust of Julius Caesar dramatically lit from the side, with map manuscripts spread beneath it in a dimly lit museum hall.",
+        "foto_autor": false,
+        "ambiente": "Galeria de arte clássica com iluminação lateral.",
+        "id": "a3"
+      },
+      {
+        "narracao": "Com mais de 1,2 milhão de cópias vendidas nos Estados Unidos e traduzido para 24 idiomas, a obra virou um clássico entre executivos, atletas e grandes nomes como 50 Cent e Jay-Z.",
+        "visual": "Close-up on a gold vinyl record spinning alongside a luxurious executive fountain pen on a polished dark desk, high contrast spotlighting.",
+        "foto_autor": false,
+        "ambiente": "Escritório de alto padrão contemporâneo.",
+        "id": "a4"
+      },
+      {
+        "narracao": "Curiosamente, suas estratégias são tão temidas que o livro se tornou o título mais banido e requisitado dentro das prisões norte-americanas por motivos de segurança interna.",
+        "visual": "Extreme close-up of heavy iron prison bars in silhouette, framed against a cold blue corridor light.",
+        "foto_autor": false,
+        "ambiente": "Corredor de penitenciária com iluminação fria.",
+        "id": "a5"
+      },
+      {
+        "narracao": "Até o fim deste vídeo, você entenderá as regras ocultas da influência. E, logo em seguida, verá como um homem aplicou essas táticas para sobreviver ao momento mais brutal da história.",
+        "visual": "Over the shoulder shot of a man in Renaissance diplomatic attire looking down at a parchment strategic map of Europe by candlelight.",
+        "foto_autor": false,
+        "ambiente": "Gabinete histórico do século XVI.",
+        "id": "a6"
+      }
+    ]
+  },
+  "titulo": "As 48 Leis do Poder: Estratégias Implacáveis para Vencer | Livros em Cena",
+  "descricao": "Neste documentário cinematográfico, desvendamos as lições fundamentais de As 48 Leis do Poder, de Robert Greene. Entenda como a reputação, a discrição e a psicologia humana moldam o jogo da influência e da sobrevivência no topo.\n\nAlém da análise detalhada das leis, você vai conhecer a história real e fascinante de Nicolau Maquiavel, o diplomata florentino cujas observações e provações pessoais deram origem à filosofia política mais realista e influente da história.\n\nUma aula de estratégia visual e prática para aplicar na carreira, nos negócios e na vida pessoal sem ceder ao idealismo ingênuo.",
+  "tags": [
+    "as 48 leis do poder",
+    "robert greene",
+    "maquiavel",
+    "o principe",
+    "estrategia",
+    "lideranca",
+    "persuasao",
+    "psicologia",
+    "desenvolvimento pessoal",
+    "sucesso",
+    "carreira",
+    "livros em cena",
+    "resumo de livros",
+    "poder",
+    "influencia"
+  ],
+  "miniaturas": [
+    {
+      "texto": "JAMAIS OFUSQUE O REIS",
+      "destaque": "REIS",
+      "visual": "Cinematic close-up of a 16th-century monarch sitting on a dark wooden throne, looking down with cold, calculating eyes. Harsh side-lighting illuminates half his face, leaving the left side of the image in deep shadow and completely empty. Dramatic atmosphere, ultra-realistic texture."
+    },
+    {
+      "texto": "A ARMA DO SILÊNCIO",
+      "destaque": "SILÊNCIO",
+      "visual": "Dramatic low-angle medium shot of a Renaissance diplomat in dark cloak holding a sealed document with red wax, sitting at a rustic wooden desk under warm candlelight. Deep shadows surround him, right side focus, clean dark empty background on the left."
+    },
+    {
+      "texto": "O SEGREDOS DO PODER",
+      "destaque": "PODER",
+      "visual": "Macro detail shot of a hand in vintage attire stamping a royal seal with dripping red wax onto an ancient parchment document. High contrast dramatic lighting, rich textures, positioned on the right side with deep dark space on the left."
+    }
+  ],
+  "shorts": [
+    {
+      "gancho": "Nunca supere o seu chefe",
+      "narracao": "Você sabia que demonstrar talento demais pode destruir sua carreira? Um nobre francês no século dezessete construiu um palácio tão impressionante que acabou despertando o ciúme cego do próprio rei. O resultado? Foi preso para o resto da vida. A Primeira Lei do Poder é clara: jamais ofusque o seu superior. Proteger o ego de quem comanda é a garantia primordial de segurança e permanência no topo. Quando você brilha demais, a liderança interpreta sua excelência como uma ameaça direta. O filme completo, com o livro inteiro e a história real, está no canal. Toque no link aqui embaixo.",
+      "imagens_de": [
+        "c01",
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "gancho": "Sua reputação é tudo",
+      "narracao": "Como um exército inteiro recuou antes mesmo do primeiro confronto sem que uma única espada fosse empunhada? Um rumor espalhado no momento certo fez com que os oficiais duvidassem da lealdade do seu próprio líder. A credibilidade do general ruiu em poucas horas. A reputação é a pedra angular de toda a sua influência. Uma vez construída, ela repele ataques e intimida qualquer concorrente. No entanto, se for manchada, toda a sua estrutura se torna vulnerável e difícil de defender. O filme completo, com o livro inteiro e a história real, está no canal. Toque no link aqui embaixo.",
+      "imagens_de": [
+        "c06",
+        "c07",
+        "c08"
+      ]
+    },
+    {
+      "gancho": "Fale menos que o necessário",
+      "narracao": "Por que diplomatas experientes utilizam o silêncio como arma principal em negociações? Quando você diz apenas o estritamente necessário, força o outro lado a preencher o vazio com concessões precipitadas e revelações de fraquezas ocultas. Falar pouco gera imprevisibilidade e deixa os adversários na defensiva, tentando desesperadamente adivinhar o seu próximo passo. Quem entrega seus objetivos antes da hora perde a margem de manobra e o poder de barganha. O filme completo, com o livro inteiro e a história real, está no canal. Toque no link aqui embaixo.",
+      "imagens_de": [
+        "c10",
+        "c11",
+        "c12"
+      ]
+    }
+  ]
+}
