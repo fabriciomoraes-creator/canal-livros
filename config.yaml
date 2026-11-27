@@ -63,8 +63,8 @@ musica:
   gerar_trilha_propria: true      # se a pasta estiver vazia, o sistema compõe uma trilha ambiente própria
 
 roteiro:
-  palavras_livro: 2800            # ~20 min: o livro inteiro, seção por seção
-  palavras_historia: 1000         # ~7 min: a história real
+  palavras_livro: 3300            # ~22 min: o livro inteiro, seção por seção, sem lacunas
+  palavras_historia: 1100         # ~7 min: a história real
   # deixe vazio para o sistema escolher sozinho o melhor modelo grátis disponível
   modelo_gemini: ""
   modelo_groq: ""

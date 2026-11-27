@@ -63,7 +63,16 @@ def _cfg() -> dict:
 
 # ------------------------------------------------------------------ pesquisa
 
-def _pedir(prompt: str, exige: str, tentativas: int = 3) -> dict:
+def _nota(r: dict) -> int:
+    """Tamanho de uma resposta (para escolher a mais completa entre tentativas)."""
+    return _palavras(r.get("cenas")) + 50 * len(r.get("mapa") or [])
+
+
+def _palavras(cenas) -> int:
+    return sum(len(str(c.get("narracao", "")).split()) for c in cenas or [] if isinstance(c, dict))
+
+
+def _pedir(prompt: str, exige: str, tentativas: int = 3, valida=None) -> dict:
     """Pede um JSON à IA e confere se veio no formato certo (às vezes vem uma lista solta
     ou falta a chave principal). Arruma o que dá e, se não der, pede de novo."""
     ultimo = None
@@ -77,9 +86,19 @@ def _pedir(prompt: str, exige: str, tentativas: int = 3) -> dict:
             else:
                 r = {exige: r} if r else {}
         if isinstance(r, dict) and (r.get(exige) or (exige == "personagens" and exige in r)):
-            return r
-        ultimo = r
+            problema = valida(r) if valida else ""
+            if not problema:
+                return r
+            # guarda a melhor tentativa até agora e pede de novo explicando o que faltou
+            if ultimo is None or not isinstance(ultimo, dict) or (valida and _nota(r) > _nota(ultimo)):
+                ultimo = r
+            log(f"Resposta da IA incompleta ({problema}); pedindo de novo")
+            prompt = prompt + f"\n\nATENÇÃO: a resposta anterior veio incompleta: {problema}. Corrija isso."
+            continue
         log(f"IA devolveu um formato inesperado (sem '{exige}'); pedindo de novo")
+    if valida and isinstance(ultimo, dict) and ultimo.get(exige):
+        log("Usando a melhor resposta obtida, mesmo incompleta")
+        return ultimo
     raise llm.SemIA(f"a IA não devolveu '{exige}' no formato esperado: {str(ultimo)[:200]}")
 
 
@@ -100,10 +119,13 @@ Monte o dossiê do livro:
    - impacto: vendas, traduções, listas de mais vendidos, influência.
    - quem_recomenda: pessoas/instituições conhecidas que usam ou recomendam o livro (só se constar).
    - curiosidades: 2 a 4 curiosidades surpreendentes.
-2) "mapa": o livro INTEIRO dividido em 8 a 14 seções, na ordem do livro, cobrindo TODOS os pontos
-   importantes (capítulos, ideias, viradas). Para cada seção: titulo (curto, de capítulo de filme),
-   essencia (o que o leitor precisa entender), pontos (3 a 5 ideias concretas), exemplo (um caso ou
-   imagem que o próprio livro usa, contado com suas palavras), por_que_importa (aplicação hoje).
+2) "mapa": o livro INTEIRO dividido em 10 a 14 seções, na ordem do livro, cobrindo TODOS os capítulos,
+   ideias e viradas: quem assistir precisa sair sabendo o livro inteiro, sem lacunas. Se o livro é uma
+   lista (leis, regras, hábitos, princípios, estratagemas...), agrupe os itens em seções e NOMEIE CADA
+   ITEM nos "pontos" (ex.: as 48 leis distribuídas em 12 seções, 4 leis por seção, todas citadas).
+   Para cada seção: titulo (curto, de capítulo de filme), essencia (o que o leitor precisa entender),
+   pontos (3 a 6 ideias/itens concretos), exemplo (um caso ou imagem que o próprio livro usa, contado
+   com suas palavras), por_que_importa (aplicação hoje).
 3) "licoes": as 5 lições práticas mais importantes.
 4) Diga se é ficção e se está em domínio público.
 5) "historias": 3 HISTÓRIAS REAIS famosas e bem documentadas (com artigo na Wikipédia em inglês) que
@@ -112,7 +134,8 @@ JSON: {{"autor":"","ano":"","ficcao":false,"dominio_publico":false,"tese":"",
 "ficha":{{"autor_bio":"","lancamento":"","no_brasil":"","impacto":"","quem_recomenda":[],"curiosidades":[]}},
 "mapa":[{{"titulo":"","essencia":"","pontos":[""],"exemplo":"","por_que_importa":""}}],
 "licoes":[""],"historias":[{{"artigo_wikipedia_en":"","conexao":""}}]}}"""
-    d = _pedir(prompt, "mapa")
+    d = _pedir(prompt, "mapa", valida=lambda r: "" if len(r.get("mapa") or []) >= 10 else
+               f"o mapa tem só {len(r.get('mapa') or [])} seções; precisa de 10 a 14 cobrindo o livro inteiro")
     d["fontes_livro"] = fontes_livro.get("urls", [])
     return d
 
@@ -156,37 +179,49 @@ SEÇÕES DESTE BLOCO (narre todas, na ordem): {lista}
 BÍBLIA (use exatamente estes personagens e cenários pelos ids): {biblia['personagens']} {biblia['cenarios']}
 O que JÁ foi contado (não repita, continue daí): {biblia['ja_contado'][-4:]}
 
-Para CADA seção, cerca de {palavras_por_secao} palavras, nesta ordem natural:
+Para CADA seção, NO MÍNIMO {palavras_por_secao} palavras de narração (soma das cenas), nesta ordem natural:
 - uma cena dramatizada que coloca quem assiste dentro da ideia (pessoas, lugar, tensão);
 - a explicação clara da ideia do livro, com os pontos importantes, como se ensinasse um amigo;
 - o exemplo que o próprio livro usa, contado com suas palavras;
 - por que isso importa hoje (uma aplicação concreta).
+Explique TODOS os "pontos" da seção, um por um, com profundidade: quem assiste tem que entender cada
+item mesmo sem ter lido o livro. Não resuma em uma frase o que merece um parágrafo.
 Faça transições suaves entre as seções. Sem despedidas, sem pedir inscrição, sem "neste capítulo".
 {"Esta é a ÚLTIMA parte do livro: termine com uma recapitulação curta e marcante das grandes lições (3 a 5 frases). Não fale da segunda parte do vídeo." if ultimo else ""}
 {AMBIENTES}.
 Em cada cena, "secao" é o número da seção.
 JSON: {{"cenas":[{{"secao":{ini + 1},"narracao":"","visual":"english prompt","visuais":["english prompt","english prompt"],
 "ambiente":"","personagens":["p1"],"cenario":"s1"}}],"resumo_do_bloco":"3 frases"}}"""
-    r = _pedir(prompt, "cenas")
+    minimo = int(palavras_por_secao * len(secoes) * 0.8)
+    r = _pedir(prompt, "cenas", tentativas=2, valida=lambda r: "" if _palavras(r.get("cenas")) >= minimo else
+               f"a narração somou {_palavras(r.get('cenas'))} palavras; precisa de pelo menos "
+               f"{palavras_por_secao * len(secoes)}, aprofundando cada ponto")
     biblia["ja_contado"].append(r.get("resumo_do_bloco", ""))
     return r["cenas"]
 
 
-def parte_livro(livro, dossie, biblia, palavras) -> list[dict]:
+def parte_livro(livro, dossie, biblia, palavras, pasta=None) -> list[dict]:
     mapa = dossie.get("mapa") or [{"titulo": i.get("nome", ""), "essencia": i.get("explicacao", ""),
                                    "exemplo": i.get("caso", "")} for i in dossie.get("ideias", [])]
     dossie["mapa"] = mapa
     por_secao = max(150, palavras // max(1, len(mapa)))
+    # uma seção por pedido: respostas menores saem mais completas e cabem em qualquer IA de reserva.
+    # Cada seção pronta fica guardada; se a produção cair, a próxima tentativa continua de onde parou.
+    feitas = (ler_json(pasta / "secoes.json") if pasta else None) or {}
     cenas = []
-    tam = 3
-    for ini in range(0, len(mapa), tam):
-        bloco = mapa[ini:ini + tam]
-        log(f"Roteiro: livro, seções {ini + 1}-{ini + len(bloco)} de {len(mapa)}")
-        novas = _bloco_livro(livro, dossie, biblia, bloco, ini, len(mapa), por_secao, ini + tam >= len(mapa))
-        for c in novas:
-            n = int(c.get("secao") or ini + 1)
-            c["capitulo"] = mapa[min(len(mapa), max(1, n)) - 1].get("titulo", "")
-        cenas += novas
+    for ini, secao in enumerate(mapa):
+        chave = str(ini + 1)
+        if chave not in feitas:
+            log(f"Roteiro: livro, seção {ini + 1} de {len(mapa)}: {secao.get('titulo', '')}")
+            novas = _bloco_livro(livro, dossie, biblia, [secao], ini, len(mapa), por_secao, ini + 1 >= len(mapa))
+            for c in novas:
+                c["capitulo"] = secao.get("titulo", "")
+            feitas[chave] = novas
+            if pasta:
+                gravar_json(pasta / "secoes.json", feitas)
+                gravar_json(pasta / "biblia.json", biblia)
+        cenas += feitas[chave]
+    log(f"Roteiro: livro com {_palavras(cenas)} palavras em {len(mapa)} seções")
     return cenas
 
 
@@ -200,7 +235,7 @@ Conexão: {historia['conexao']}
 FONTE (use SÓ fatos desta fonte; não invente números, datas ou falas):
 {historia['artigo']['texto'][:25000]}
 Fotos reais disponíveis (domínio público/licença livre): {fotos}
-Tamanho: cerca de {palavras} palavras. Estrutura:
+Tamanho: NO MÍNIMO {palavras} palavras de narração (soma das cenas), em 15 a 25 cenas. Estrutura:
 1) ABERTURA DA HISTÓRIA (2 ou 3 cenas): por que essa história é fascinante e o que ela tem a ver com o
    livro, sem contar o final; quem assiste precisa pensar "eu preciso ver isso".
 2) A HISTÓRIA, como filme: personagens, contexto, tensão, virada, desfecho.
@@ -214,7 +249,10 @@ O primeiro item de cada um dos 4 blocos leva "capitulo" com um título curto; os
 "titulo_pt": nome curto e forte da história em português (ex.: "A Batalha de Canas").
 JSON: {{"titulo_pt":"","cenas":[{{"capitulo":"","narracao":"","foto":"File:...","fotos_extra":["File:..."],
 "visual":"english prompt","ambiente":""}}]}}"""
-    return _pedir(prompt, "cenas")
+    minimo = int(palavras * 0.8)
+    return _pedir(prompt, "cenas", tentativas=2, valida=lambda r: "" if _palavras(r.get("cenas")) >= minimo else
+                  f"a narração somou {_palavras(r.get('cenas'))} palavras; precisa de pelo menos {palavras}, "
+                  "contando a história com mais detalhes, contexto e tensão")
 
 
 # ------------------------------------------------------------------ abertura
@@ -258,7 +296,8 @@ Roteiro: {texto}
 - "descricao": 3 parágrafos curtos sobre o vídeo (o livro completo + a história real), sem links.
 - "tags": 15 tags.
 - "miniaturas": 3 conceitos DIFERENTES de capa (thumbnail) que dão vontade irresistível de clicar,
-  sem mentir. Cada um com: "texto" (2 a 4 palavras em português, impactantes, que não repetem o título),
+  sem mentir. Cada um com: "texto" (2 a 4 palavras em português IMPECÁVEL, impactantes, que não repetem
+  o título; confira concordância de gênero e número: "O REI", "OS SEGREDOS", nunca "O REIS"),
   "destaque" (a palavra mais forte do texto, que fica amarela) e "visual" (prompt em INGLÊS para a
   imagem da capa: UM assunto forte e dramático em close ou plano médio — um rosto com emoção intensa,
   um objeto icônico, um momento decisivo —, alto contraste, luz cinematográfica, o assunto ocupando o
@@ -272,7 +311,40 @@ Roteiro: {texto}
 JSON: {{"titulo":"","descricao":"","tags":[],
 "miniaturas":[{{"texto":"","destaque":"","visual":"english prompt"}}],
 "shorts":[{{"gancho":"","narracao":"","imagens_de":["c03","c04","c05"]}}]}}"""
-    return _pedir(prompt, "titulo")
+    meta = _pedir(prompt, "titulo")
+    return revisar_textos(meta)
+
+
+def revisar_textos(meta: dict) -> dict:
+    """Revisão de português dos textos que aparecem escritos (título e capas): erro ali é fatal."""
+    textos = {"titulo": meta.get("titulo", ""),
+              "miniaturas": [{"texto": m.get("texto", ""), "destaque": m.get("destaque", "")}
+                             for m in meta.get("miniaturas", [])],
+              "shorts": [{"gancho": s.get("gancho", "")} for s in meta.get("shorts", [])]}
+    prompt = f"""Você é revisor de português do Brasil. Corrija SÓ erros de ortografia, acentuação,
+concordância (gênero e número) e regência nestes textos de capa e título de vídeo. Não mude o sentido,
+não troque palavras corretas, mantenha maiúsculas como estão e o tamanho parecido. "destaque" precisa
+ser uma palavra que aparece no "texto".
+Textos: {textos}
+Responda no MESMO formato JSON, com os textos corrigidos."""
+    try:
+        r = _pedir(prompt, "titulo", tentativas=2)
+    except Exception as e:
+        log(f"Revisão de português não feita ({e})")
+        r = {}
+    if r.get("titulo"):
+        meta["titulo"] = r["titulo"]
+    for m, c in zip(meta.get("miniaturas", []), r.get("miniaturas") or []):
+        if isinstance(c, dict) and c.get("texto"):
+            m["texto"], m["destaque"] = c["texto"], c.get("destaque") or m.get("destaque", "")
+    for s, c in zip(meta.get("shorts", []), r.get("shorts") or []):
+        if isinstance(c, dict) and c.get("gancho"):
+            s["gancho"] = c["gancho"]
+    for m in meta.get("miniaturas", []):     # o destaque tem de estar no texto, senão pinta a última palavra
+        palavras = m.get("texto", "").split()
+        if palavras and m.get("destaque", "").upper() not in [p.upper().strip(".,!?") for p in palavras]:
+            m["destaque"] = palavras[-1].strip(".,!?")
+    return meta
 
 
 # ------------------------------------------------------------------ principal
@@ -291,7 +363,7 @@ def gerar(livro: dict, tema: dict, slug_livro: str) -> dict:
     biblia = ler_json(pasta / "biblia.json") or criar_biblia(livro, dossie)
     gravar_json(pasta / "biblia.json", biblia)
 
-    cenas_livro = parte_livro(livro, dossie, biblia, cfg["palavras_livro"])
+    cenas_livro = parte_livro(livro, dossie, biblia, cfg["palavras_livro"], pasta)
     gravar_json(pasta / "biblia.json", biblia)
     log("Roteiro: história real")
     hist = parte_historia(livro, dossie, historia, cfg["palavras_historia"])

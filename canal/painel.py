@@ -123,7 +123,7 @@ def _refazer(pid: str) -> None:
         telegram.enviar("Esse era um vídeo de teste: para refazer, me diga o que mudar.")
         return
     from .util import LIVROS
-    for nome in ("roteiro.json", "imagens.json", "dossie.json", "biblia.json"):
+    for nome in ("roteiro.json", "imagens.json", "dossie.json", "biblia.json", "secoes.json"):
         (LIVROS / p["slug"] / nome).unlink(missing_ok=True)
     agenda.marcar(pid, status="escolhido")
     telegram.enviar("🔁 Certo, vou refazer do zero (roteiro novo) na próxima madrugada. Para já, mande /agora.")

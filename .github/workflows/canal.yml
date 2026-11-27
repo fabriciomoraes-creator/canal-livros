@@ -67,7 +67,7 @@ jobs:
     if: needs.tick.outputs.produzir != ''
     concurrency: { group: "canal-produzir-${{ needs.tick.outputs.produzir }}", cancel-in-progress: false }
     runs-on: ubuntu-latest
-    timeout-minutes: 170
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }   # pega a agenda mais nova (com o que o tick acabou de gravar)

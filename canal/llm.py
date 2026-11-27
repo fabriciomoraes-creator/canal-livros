@@ -173,6 +173,13 @@ def _groq(prompt: str, sistema: str, json_saida: bool) -> str:
     raise SemIA(f"Groq {r.status_code}: {r.text[:300]}")
 
 
+def _gemini_sem_cota() -> bool:
+    try:
+        return bool(segredo("GEMINI_API_KEY")) is False or set(modelos_gemini("texto")) <= _ESGOTADOS
+    except Exception:
+        return False
+
+
 def perguntar(prompt: str, sistema: str = "Você é um roteirista brasileiro.", json_saida=False,
               tentativas: int = 3):
     """Tenta o Gemini; se falhar (cota, erro), cai para o Groq. Repete algumas vezes."""
@@ -180,13 +187,26 @@ def perguntar(prompt: str, sistema: str = "Você é um roteirista brasileiro.", 
         raise SemIA("nenhuma chave de IA configurada (GEMINI_API_KEY / GROQ_API_KEY)")
     erros = []
     for rodada in range(tentativas):
-        for nome, fn in (("Gemini", _gemini), ("Groq", _groq)):
+        # O Gemini escreve melhor e mais longo. Quando está sobrecarregado (erro 503), isso costuma
+        # passar em poucos minutos: espera e insiste antes de recorrer à reserva.
+        for espera in (0, 45, 90, 120):
+            if _gemini_sem_cota():
+                break
+            if espera:
+                log(f"Gemini sobrecarregado; espero {espera}s e tento de novo")
+                time.sleep(espera)
             try:
-                txt = fn(prompt, sistema, json_saida)
+                txt = _gemini(prompt, sistema, json_saida)
                 return extrair_json(txt) if json_saida else txt
             except (SemIA, requests.RequestException, KeyError, ValueError) as e:
-                erros.append(f"{nome}: {e}")
-                log(f"IA {nome} falhou: {str(e)[:200]}")
+                erros.append(f"Gemini: {e}")
+                log(f"IA Gemini falhou: {str(e)[:200]}")
+        try:
+            txt = _groq(prompt, sistema, json_saida)
+            return extrair_json(txt) if json_saida else txt
+        except (SemIA, requests.RequestException, KeyError, ValueError) as e:
+            erros.append(f"Groq: {e}")
+            log(f"IA Groq falhou: {str(e)[:200]}")
         time.sleep(20 * (rodada + 1))
     raise SemIA("Nenhuma IA respondeu:\n" + "\n".join(erros[-6:]))
 
