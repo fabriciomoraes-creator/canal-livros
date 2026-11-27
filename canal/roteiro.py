@@ -62,6 +62,27 @@ def _cfg() -> dict:
 
 
 # ------------------------------------------------------------------ pesquisa
+
+def _pedir(prompt: str, exige: str, tentativas: int = 3) -> dict:
+    """Pede um JSON à IA e confere se veio no formato certo (às vezes vem uma lista solta
+    ou falta a chave principal). Arruma o que dá e, se não der, pede de novo."""
+    ultimo = None
+    for _ in range(tentativas):
+        r = llm.perguntar(prompt, SISTEMA, json_saida=True)
+        if isinstance(r, list):
+            if len(r) == 1 and isinstance(r[0], dict) and exige in r[0]:
+                r = r[0]
+            elif r and all(isinstance(x, dict) for x in r) and exige == "cenas":
+                r = {"cenas": r}
+            else:
+                r = {exige: r} if r else {}
+        if isinstance(r, dict) and (r.get(exige) or (exige == "personagens" and exige in r)):
+            return r
+        ultimo = r
+        log(f"IA devolveu um formato inesperado (sem '{exige}'); pedindo de novo")
+    raise llm.SemIA(f"a IA não devolveu '{exige}' no formato esperado: {str(ultimo)[:200]}")
+
+
 def pesquisar(livro: dict, tema: dict, fontes_livro: dict) -> dict:
     textos = "\n\n".join(fontes_livro.get("textos", []))[:40000]
     prompt = f"""Livro: "{livro['titulo']}" {('de ' + livro['autor']) if livro.get('autor') else ''}.
@@ -91,7 +112,7 @@ JSON: {{"autor":"","ano":"","ficcao":false,"dominio_publico":false,"tese":"",
 "ficha":{{"autor_bio":"","lancamento":"","no_brasil":"","impacto":"","quem_recomenda":[],"curiosidades":[]}},
 "mapa":[{{"titulo":"","essencia":"","pontos":[""],"exemplo":"","por_que_importa":""}}],
 "licoes":[""],"historias":[{{"artigo_wikipedia_en":"","conexao":""}}]}}"""
-    d = llm.perguntar(prompt, SISTEMA, json_saida=True)
+    d = _pedir(prompt, "mapa")
     d["fontes_livro"] = fontes_livro.get("urls", [])
     return d
 
@@ -118,7 +139,7 @@ cabelo, barba, roupa da época com cores, um acessório marcante), porque será 
 imagens para manter o personagem igual.
 JSON: {{"personagens":[{{"id":"p1","nome":"","papel":"","ficha":"english visual description"}}],
 "cenarios":[{{"id":"s1","nome":"","ficha":"english visual description"}}]}}"""
-    b = llm.perguntar(prompt, SISTEMA, json_saida=True)
+    b = _pedir(prompt, "personagens")
     for p in b.get("personagens", []):
         p["seed"] = _seed(livro["titulo"] + p["id"])
     b["ja_contado"] = []
@@ -146,7 +167,7 @@ Faça transições suaves entre as seções. Sem despedidas, sem pedir inscriç�
 Em cada cena, "secao" é o número da seção.
 JSON: {{"cenas":[{{"secao":{ini + 1},"narracao":"","visual":"english prompt","visuais":["english prompt","english prompt"],
 "ambiente":"","personagens":["p1"],"cenario":"s1"}}],"resumo_do_bloco":"3 frases"}}"""
-    r = llm.perguntar(prompt, SISTEMA, json_saida=True)
+    r = _pedir(prompt, "cenas")
     biblia["ja_contado"].append(r.get("resumo_do_bloco", ""))
     return r["cenas"]
 
@@ -193,7 +214,7 @@ O primeiro item de cada um dos 4 blocos leva "capitulo" com um título curto; os
 "titulo_pt": nome curto e forte da história em português (ex.: "A Batalha de Canas").
 JSON: {{"titulo_pt":"","cenas":[{{"capitulo":"","narracao":"","foto":"File:...","fotos_extra":["File:..."],
 "visual":"english prompt","ambiente":""}}]}}"""
-    return llm.perguntar(prompt, SISTEMA, json_saida=True)
+    return _pedir(prompt, "cenas")
 
 
 # ------------------------------------------------------------------ abertura
@@ -219,7 +240,7 @@ FICHA DO LIVRO (só use estes fatos; o que estiver vazio, não mencione): {dossi
    Para cada fala, "visual" em inglês mostrando aquilo que ela diz (época, lugar, objetos). {"Na fala sobre o autor, use \"foto_autor\": true (temos uma imagem real dele ou da obra)." if tem_foto_autor else ""}
 JSON: {{"gancho":[{{"id":"g1","narracao":"","imagem_de":"c05","ambiente":""}}],
 "apresentacao":[{{"narracao":"","visual":"english prompt","foto_autor":false,"ambiente":""}}]}}"""
-    ab = llm.perguntar(prompt, SISTEMA, json_saida=True)
+    ab = _pedir(prompt, "gancho")
     for i, g in enumerate(ab.get("gancho", []), 1):
         g["id"] = f"g{i}"
     for i, a in enumerate(ab.get("apresentacao", []), 1):
@@ -251,7 +272,7 @@ Roteiro: {texto}
 JSON: {{"titulo":"","descricao":"","tags":[],
 "miniaturas":[{{"texto":"","destaque":"","visual":"english prompt"}}],
 "shorts":[{{"gancho":"","narracao":"","imagens_de":["c03","c04","c05"]}}]}}"""
-    return llm.perguntar(prompt, SISTEMA, json_saida=True)
+    return _pedir(prompt, "titulo")
 
 
 # ------------------------------------------------------------------ principal
