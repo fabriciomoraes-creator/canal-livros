@@ -92,5 +92,37 @@
         "Disciplina"
       ]
     }
+  },
+  {
+    "id": "2026-11-30",
+    "data_video": "2026-11-30",
+    "tema": "Liderança e gestão para executivos",
+    "publico": "líderes, gestores e executivos",
+    "opcoes": [
+      {
+        "titulo": "O Príncipe",
+        "autor": "Nicolau Maquiavel",
+        "por_que": "Clássico atemporal sobre a pragmática do poder, tomada de decisões difíceis e a manutenção da liderança sob pressão.",
+        "historia_real": "A ascensão e queda de César Bórgia na Itália renascentista, negociando alianças e eliminando rivais para consolidar seu território.",
+        "da_fila": false
+      },
+      {
+        "titulo": "Liderança em Tempos de Crise",
+        "autor": "Nancy Koehn",
+        "por_que": "Analisa como grandes figuras históricas forjaram sua resiliência e mantiveram equipes unidas diante do colapso iminente.",
+        "historia_real": "A expedição do Endurance liderada por Ernest Shackleton na Antártica, garantindo a sobrevivência de toda a tripulação após o navio ser esmagado pelo gelo.",
+        "da_fila": false
+      },
+      {
+        "titulo": "Sonho Grande",
+        "autor": "Cristiane Correa",
+        "por_que": "Retrata a cultura implacável de meritocracia, eficiência e corte de custos que transformou uma pequena corretora em um império global.",
+        "historia_real": "A aquisição hostil e reestruturação da Budweiser (Anheuser-Busch) pelo trio brasileiro da 3G Capital (Lemann, Telles e Sicupira).",
+        "da_fila": false
+      }
+    ],
+    "escolhido": null,
+    "limite": "2026-11-28T20:00:00-03:00",
+    "status": "opcoes_enviadas"
   }
 ]
