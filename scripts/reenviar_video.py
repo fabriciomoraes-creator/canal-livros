@@ -18,12 +18,26 @@ if not videos:
     sys.exit(f"Nenhum video.mp4 em {pasta}")
 v = github.caber(videos[0])
 existe = requests.get(f"{github.API}/repos/{github._repo()}/releases/tags/{tag}", headers=github._h(), timeout=60).ok
+def avisar(link):
+    try:
+        from canal import telegram
+        telegram.enviar(f"🎥 O vídeo principal já está no link, junto com os cortes e as capas:\n{link}")
+    except Exception as e:
+        print(f"(aviso no Telegram não enviado: {e})")
+
+
+link = f"https://github.com/{github._repo()}/releases/tag/{tag}"
 if existe:
-    sys.exit(0 if github.anexar(tag, v) else 1)
+    ok = github.anexar(tag, v)
+    if ok:
+        avisar(link)
+    sys.exit(0 if ok else 1)
 pub = {}
 for p in pasta.rglob("publicacao.json"):
     pub = json.loads(p.read_text(encoding="utf-8"))
 arquivos = [v] + sorted(pasta.rglob("miniatura*.jpg")) + sorted(pasta.rglob("corte*.mp4")) + sorted(pasta.rglob("legenda.srt"))
 url = github.publicar_release(tag, f"{tag.removeprefix('video-')} — {pub.get('titulo', '')}", pub.get("descricao", ""), arquivos)
 print(url)
+if url:
+    avisar(url)
 sys.exit(0 if url else 1)
