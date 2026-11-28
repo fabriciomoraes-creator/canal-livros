@@ -1,0 +1,754 @@
+{
+  "c78": {
+    "tipo": "foto",
+    "arquivo": "File:0 Réplique du portrait de Marie-Madeleine de Castille - Charles Le Brun.jpg",
+    "autor": "Jean-Pol GRANDMONT",
+    "licenca": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:0_R%C3%A9plique_du_portrait_de_Marie-Madeleine_de_Castille_-_Charles_Le_Brun.jpg",
+    "extras": []
+  },
+  "c79": {
+    "tipo": "foto",
+    "arquivo": "File:Vaux-le-Vicomte 01.jpg",
+    "autor": "Jerome Galichon",
+    "licenca": "CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Vaux-le-Vicomte_01.jpg",
+    "extras": []
+  },
+  "c86": {
+    "tipo": "foto",
+    "arquivo": "File:0 Réplique du portrait de Marie-Madeleine de Castille - Charles Le Brun.jpg",
+    "autor": "Jean-Pol GRANDMONT",
+    "licenca": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:0_R%C3%A9plique_du_portrait_de_Marie-Madeleine_de_Castille_-_Charles_Le_Brun.jpg",
+    "extras": []
+  },
+  "c90": {
+    "tipo": "foto",
+    "arquivo": "File:Vaux-le-Vicomte 01.jpg",
+    "autor": "Jerome Galichon",
+    "licenca": "CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Vaux-le-Vicomte_01.jpg",
+    "extras": []
+  },
+  "c95": {
+    "tipo": "foto",
+    "arquivo": "File:Vaux-le-Vicomte 01.jpg",
+    "autor": "Jerome Galichon",
+    "licenca": "CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Vaux-le-Vicomte_01.jpg",
+    "extras": []
+  },
+  "c01": {
+    "tipo": "ia",
+    "seed": 1810155787,
+    "prompt": "A wide angle shot of s1 during a nighttime banquet, where p3 raises an ornate crystal goblet toward p2 seated beneath a crimson canopy, warm candlelight glinting off gilded moldings and polished marble floors. O Monarca Vaidoso: A proud 35-year-old French nobleman with long wavy dark brown locks falling over his shoulders, thin aristocratic mustache, wearing a lavish gold-trimmed crimson brocade coat, lace cravat, heavy golden medallion on his chest, and an imposing posture of absolute authority. O Ministro Ambicioso: A 38-year-old European gentleman with swept-back copper brown hair, clean-shaven, intense nervous gaze, wearing an excessively lavish emerald green satin coat with gold filigree buttons, embroidered floral silk waistcoat, and ivory lace cuffs. setting: A grand 17th-century European baroque palace throne room with towering gilded archways, crystal chandeliers dripping with light, ornate ceiling frescoes, polished checkerboard black and white marble floors reflecting candlelight. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c01_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c02": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "A medium shot in s2 where p1 bows deferentially before p2, presenting a rolled parchment while keeping his eyes lowered respectfully. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. O Monarca Vaidoso: A proud 35-year-old French nobleman with long wavy dark brown locks falling over his shoulders, thin aristocratic mustache, wearing a lavish gold-trimmed crimson brocade coat, lace cravat, heavy golden medallion on his chest, and an imposing posture of absolute authority. setting: A dimly lit aristocratic private study with floor-to-ceiling carved walnut bookshelves, a heavy mahogany table covered with wax-sealed letters and maps, heavy emerald green velvet curtains, and flickering oil lamps. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c02_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c03": {
+    "tipo": "ia",
+    "seed": 284492702,
+    "prompt": "An over the shoulder shot in s5 where p4 talks closely with an old rival in a velvet-lined alcove beneath arched stained glass windows. O Emissário Diplomata: A calm 50-year-old olive-skinned Mediterranean statesman with short grey hair, contemplative dark eyes, wearing an austere midnight blue wool overcoat lined with fur, a modest white silk cravat, and carrying an engraved silver pocket watch. setting: A long palace corridor with stone colonnades and arched stained-glass windows throwing dramatic shadows, red carpets running along the floor, secluded velvet-lined alcoves, and cold moonlight filtering through. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c03_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c04": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "A wide atmospheric shot of s3 with p1 walking along stone balustrades at twilight, heavy torches casting flickering orange reflections on wet cobblestones. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. setting: An expansive outdoor renaissance palace terrace under a deep twilight sky, stone balustrades overlooking formal manicured gardens, glowing torches casting orange reflections on wet cobblestones and distant fountains. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c04_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c05": {
+    "tipo": "ia",
+    "seed": 1810155787,
+    "prompt": "A wide dramatic shot of s3 lit by exploding fireworks in the distance, illuminating lavish outdoor banquet tables and stunned courtiers. O Monarca Vaidoso: A proud 35-year-old French nobleman with long wavy dark brown locks falling over his shoulders, thin aristocratic mustache, wearing a lavish gold-trimmed crimson brocade coat, lace cravat, heavy golden medallion on his chest, and an imposing posture of absolute authority. O Ministro Ambicioso: A 38-year-old European gentleman with swept-back copper brown hair, clean-shaven, intense nervous gaze, wearing an excessively lavish emerald green satin coat with gold filigree buttons, embroidered floral silk waistcoat, and ivory lace cuffs. setting: An expansive outdoor renaissance palace terrace under a deep twilight sky, stone balustrades overlooking formal manicured gardens, glowing torches casting orange reflections on wet cobblestones and distant fountains. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c05_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c06": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "A low angle wide shot inside s1 where courtiers whisper behind decorative fans while watching p1 converse serenely with noblemen beneath towering crystal chandeliers. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. setting: A grand 17th-century European baroque palace throne room with towering gilded archways, crystal chandeliers dripping with light, ornate ceiling frescoes, polished checkerboard black and white marble floors reflecting candlelight. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c06_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c07": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "A low-angle shot along the stone colonnades of s5, where p1 stands half-hidden in shadows, an ominous silhouette watching courtiers whisper in the distance under cold moonlight. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. setting: A long palace corridor with stone colonnades and arched stained-glass windows throwing dramatic shadows, red carpets running along the floor, secluded velvet-lined alcoves, and cold moonlight filtering through. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c07_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c08": {
+    "tipo": "ia",
+    "seed": 1773922330,
+    "prompt": "A dramatic wide shot of s1 packed with anonymous aristocrats in muted tones, parting as p3 strides purposefully forward in his brilliant emerald green satin coat. O Ministro Ambicioso: A 38-year-old European gentleman with swept-back copper brown hair, clean-shaven, intense nervous gaze, wearing an excessively lavish emerald green satin coat with gold filigree buttons, embroidered floral silk waistcoat, and ivory lace cuffs. setting: A grand 17th-century European baroque palace throne room with towering gilded archways, crystal chandeliers dripping with light, ornate ceiling frescoes, polished checkerboard black and white marble floors reflecting candlelight. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c08_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c09": {
+    "tipo": "ia",
+    "seed": 1346444542,
+    "prompt": "An interior shot of s4 bathed in morning light, showing p5 standing with arms crossed, overseeing several young apprentices chiseling marble blocks and drafting technical sketches. O Artista Visionário: A 42-year-old Italian master artisan with shoulder-length disheveled chestnut hair, full trimmed beard, intense creative eyes, wearing an ink-stained earth-toned suede vest over a loose ecru linen shirt, with leather forearm bracers. setting: A sprawling historic artist workshop filled with massive half-finished marble statues, wooden drafting tables with technical blueprints, suspended pulleys, dust motes in shafts of morning window light, and terracotta urns. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c09_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c10": {
+    "tipo": "ia",
+    "seed": 284492702,
+    "prompt": "A high-angle over-the-shoulder shot from behind p4 seated calmly at the heavy mahogany table in s2, watching a nervous messenger enter the room with damp, mud-splattered boots. O Emissário Diplomata: A calm 50-year-old olive-skinned Mediterranean statesman with short grey hair, contemplative dark eyes, wearing an austere midnight blue wool overcoat lined with fur, a modest white silk cravat, and carrying an engraved silver pocket watch. setting: A dimly lit aristocratic private study with floor-to-ceiling carved walnut bookshelves, a heavy mahogany table covered with wax-sealed letters and maps, heavy emerald green velvet curtains, and flickering oil lamps. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c10_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c11": {
+    "tipo": "ia",
+    "seed": 1346444542,
+    "prompt": "An expansive wide shot of s4 showing p5 applying the final chisel stroke to the face of a magnificent marble bust while noble patrons enter through tall arched doors in admiration. O Artista Visionário: A 42-year-old Italian master artisan with shoulder-length disheveled chestnut hair, full trimmed beard, intense creative eyes, wearing an ink-stained earth-toned suede vest over a loose ecru linen shirt, with leather forearm bracers. setting: A sprawling historic artist workshop filled with massive half-finished marble statues, wooden drafting tables with technical blueprints, suspended pulleys, dust motes in shafts of morning window light, and terracotta urns. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c11_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c12": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "A low-angle composition in s1 where p1 and p2 stand under glowing crystal chandeliers, surrounded by gilded mirrors reflecting their imposing posture while distant figures work in deep background shadows. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. O Monarca Vaidoso: A proud 35-year-old French nobleman with long wavy dark brown locks falling over his shoulders, thin aristocratic mustache, wearing a lavish gold-trimmed crimson brocade coat, lace cravat, heavy golden medallion on his chest, and an imposing posture of absolute authority. setting: A grand 17th-century European baroque palace throne room with towering gilded archways, crystal chandeliers dripping with light, ornate ceiling frescoes, polished checkerboard black and white marble floors reflecting candlelight. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c12_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c13": {
+    "tipo": "ia",
+    "seed": 284492702,
+    "prompt": "Medium close-up shot of an angry rival diplomat in court attire slamming a fist onto a mahogany table in s2, parchment letters scattering near flickering oil lamps, shadowy backdrop. O Emissário Diplomata: A calm 50-year-old olive-skinned Mediterranean statesman with short grey hair, contemplative dark eyes, wearing an austere midnight blue wool overcoat lined with fur, a modest white silk cravat, and carrying an engraved silver pocket watch. setting: A dimly lit aristocratic private study with floor-to-ceiling carved walnut bookshelves, a heavy mahogany table covered with wax-sealed letters and maps, heavy emerald green velvet curtains, and flickering oil lamps. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c13_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c14": {
+    "tipo": "ia",
+    "seed": 284492702,
+    "prompt": "Close-up of p4 in profile inside s2, calm and unbothered, eyes steady under grey hair, holding his silver pocket watch while intense voices blur around him. O Emissário Diplomata: A calm 50-year-old olive-skinned Mediterranean statesman with short grey hair, contemplative dark eyes, wearing an austere midnight blue wool overcoat lined with fur, a modest white silk cravat, and carrying an engraved silver pocket watch. setting: A dimly lit aristocratic private study with floor-to-ceiling carved walnut bookshelves, a heavy mahogany table covered with wax-sealed letters and maps, heavy emerald green velvet curtains, and flickering oil lamps. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c14_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c15": {
+    "tipo": "ia",
+    "seed": 284492702,
+    "prompt": "Wide shot of p4 standing serene in s5, cold moonlight filtering through stained-glass windows onto the red carpet as shadow figures whisper in alcoves. O Emissário Diplomata: A calm 50-year-old olive-skinned Mediterranean statesman with short grey hair, contemplative dark eyes, wearing an austere midnight blue wool overcoat lined with fur, a modest white silk cravat, and carrying an engraved silver pocket watch. setting: A long palace corridor with stone colonnades and arched stained-glass windows throwing dramatic shadows, red carpets running along the floor, secluded velvet-lined alcoves, and cold moonlight filtering through. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c15_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c16": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "Medium shot of p1 standing in s3 under a twilight sky, looking down coldly at a weeping courtier kneeling near wet cobblestones. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. setting: An expansive outdoor renaissance palace terrace under a deep twilight sky, stone balustrades overlooking formal manicured gardens, glowing torches casting orange reflections on wet cobblestones and distant fountains. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c16_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c17": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "Close-up inside s2 of p1 handing a crucial wax-sealed document to p2, whose gold medallion glints in the warm oil lamp light. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. O Monarca Vaidoso: A proud 35-year-old French nobleman with long wavy dark brown locks falling over his shoulders, thin aristocratic mustache, wearing a lavish gold-trimmed crimson brocade coat, lace cravat, heavy golden medallion on his chest, and an imposing posture of absolute authority. setting: A dimly lit aristocratic private study with floor-to-ceiling carved walnut bookshelves, a heavy mahogany table covered with wax-sealed letters and maps, heavy emerald green velvet curtains, and flickering oil lamps. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c17_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c18": {
+    "tipo": "ia",
+    "seed": 284492702,
+    "prompt": "Wide shot of s1 with high crystal chandeliers casting brilliance over p4 handing completed treaties to p2 seated on his gilded throne. O Emissário Diplomata: A calm 50-year-old olive-skinned Mediterranean statesman with short grey hair, contemplative dark eyes, wearing an austere midnight blue wool overcoat lined with fur, a modest white silk cravat, and carrying an engraved silver pocket watch. O Monarca Vaidoso: A proud 35-year-old French nobleman with long wavy dark brown locks falling over his shoulders, thin aristocratic mustache, wearing a lavish gold-trimmed crimson brocade coat, lace cravat, heavy golden medallion on his chest, and an imposing posture of absolute authority. setting: A grand 17th-century European baroque palace throne room with towering gilded archways, crystal chandeliers dripping with light, ornate ceiling frescoes, polished checkerboard black and white marble floors reflecting candlelight. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c18_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c19": {
+    "tipo": "ia",
+    "seed": 284492702,
+    "prompt": "Close-up of p4 walking away from s1, a subtle dignified smile on his face as light reflects off the checkerboard marble floor. O Emissário Diplomata: A calm 50-year-old olive-skinned Mediterranean statesman with short grey hair, contemplative dark eyes, wearing an austere midnight blue wool overcoat lined with fur, a modest white silk cravat, and carrying an engraved silver pocket watch. setting: A grand 17th-century European baroque palace throne room with towering gilded archways, crystal chandeliers dripping with light, ornate ceiling frescoes, polished checkerboard black and white marble floors reflecting candlelight. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c19_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c20": {
+    "tipo": "ia",
+    "seed": 284492702,
+    "prompt": "Medium close-up of p4 laying an open parchment map onto a dark mahogany table, pointing a steady finger at detailed borders, soft candlelight illuminating his calm facial expression in s2. O Emissário Diplomata: A calm 50-year-old olive-skinned Mediterranean statesman with short grey hair, contemplative dark eyes, wearing an austere midnight blue wool overcoat lined with fur, a modest white silk cravat, and carrying an engraved silver pocket watch. setting: A dimly lit aristocratic private study with floor-to-ceiling carved walnut bookshelves, a heavy mahogany table covered with wax-sealed letters and maps, heavy emerald green velvet curtains, and flickering oil lamps. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c20_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c21": {
+    "tipo": "ia",
+    "seed": 284492702,
+    "prompt": "Eye-level medium shot of p4 standing near emerald velvet curtains, looking strategically towards the door while holding a pocket watch in s2. O Emissário Diplomata: A calm 50-year-old olive-skinned Mediterranean statesman with short grey hair, contemplative dark eyes, wearing an austere midnight blue wool overcoat lined with fur, a modest white silk cravat, and carrying an engraved silver pocket watch. setting: A dimly lit aristocratic private study with floor-to-ceiling carved walnut bookshelves, a heavy mahogany table covered with wax-sealed letters and maps, heavy emerald green velvet curtains, and flickering oil lamps. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c21_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c22": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "Wide shot of p1 walking smoothly through s5 under cool moonlight filtering through stained glass windows, his face partially in shadow. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. setting: A long palace corridor with stone colonnades and arched stained-glass windows throwing dramatic shadows, red carpets running along the floor, secluded velvet-lined alcoves, and cold moonlight filtering through. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c22_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c23": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "Extreme wide shot of p1 standing alone in the center of s5, dramatic shadows stretching across the red carpet floor. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. setting: A long palace corridor with stone colonnades and arched stained-glass windows throwing dramatic shadows, red carpets running along the floor, secluded velvet-lined alcoves, and cold moonlight filtering through. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c23_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c24": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "Medium shot of p1 stepping out of the palace gates into s3, looking back over his shoulder at the torchlit facade. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. setting: An expansive outdoor renaissance palace terrace under a deep twilight sky, stone balustrades overlooking formal manicured gardens, glowing torches casting orange reflections on wet cobblestones and distant fountains. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c24_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c25": {
+    "tipo": "ia",
+    "seed": 284492702,
+    "prompt": "Medium wide shot of p4 standing before an opulent throne presenting a scroll to a regal figure in s1 under massive crystal chandeliers. O Emissário Diplomata: A calm 50-year-old olive-skinned Mediterranean statesman with short grey hair, contemplative dark eyes, wearing an austere midnight blue wool overcoat lined with fur, a modest white silk cravat, and carrying an engraved silver pocket watch. setting: A grand 17th-century European baroque palace throne room with towering gilded archways, crystal chandeliers dripping with light, ornate ceiling frescoes, polished checkerboard black and white marble floors reflecting candlelight. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c25_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c26": {
+    "tipo": "ia",
+    "seed": 284492702,
+    "prompt": "Medium shot of p4 sitting at a polished desk in s2, writing smoothly with a feather quill under amber oil lamps. O Emissário Diplomata: A calm 50-year-old olive-skinned Mediterranean statesman with short grey hair, contemplative dark eyes, wearing an austere midnight blue wool overcoat lined with fur, a modest white silk cravat, and carrying an engraved silver pocket watch. setting: A dimly lit aristocratic private study with floor-to-ceiling carved walnut bookshelves, a heavy mahogany table covered with wax-sealed letters and maps, heavy emerald green velvet curtains, and flickering oil lamps. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c26_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c27": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "A wide angle tracking shot in s5, where p1 walks with deliberate unpredictability down a stone colonnade corridor, flickering torchlight creating shifting silhouettes against arched stained-glass windows. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. setting: A long palace corridor with stone colonnades and arched stained-glass windows throwing dramatic shadows, red carpets running along the floor, secluded velvet-lined alcoves, and cold moonlight filtering through. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c27_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c28": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "In s2, a medium shot of p1 standing beside the heavy mahogany table covered with wax-sealed letters, deliberately knocking over an unlit brass candlestick to confuse observing aides. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. setting: A dimly lit aristocratic private study with floor-to-ceiling carved walnut bookshelves, a heavy mahogany table covered with wax-sealed letters and maps, heavy emerald green velvet curtains, and flickering oil lamps. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c28_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c29": {
+    "tipo": "ia",
+    "seed": 1815034910,
+    "prompt": "An extreme wide shot of s1, where massive gilded archways and crystal chandeliers tower over an empty checkerboard marble floor, emphasizing cold, paranoid isolation. setting: A grand 17th-century European baroque palace throne room with towering gilded archways, crystal chandeliers dripping with light, ornate ceiling frescoes, polished checkerboard black and white marble floors reflecting candlelight. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c29_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c30": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "In s2, an over the shoulder shot of p4 conversing in hushed tones with p1, their faces illuminated by warm oil lamps amidst emerald green velvet curtains. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. O Emissário Diplomata: A calm 50-year-old olive-skinned Mediterranean statesman with short grey hair, contemplative dark eyes, wearing an austere midnight blue wool overcoat lined with fur, a modest white silk cravat, and carrying an engraved silver pocket watch. setting: A dimly lit aristocratic private study with floor-to-ceiling carved walnut bookshelves, a heavy mahogany table covered with wax-sealed letters and maps, heavy emerald green velvet curtains, and flickering oil lamps. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c30_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c31": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "A wide angle shot on s3 under a deep twilight sky, where p1 stands calmly on the terrace balustrade while two opposing factions whisper in heated tension on opposite sides of the patio. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. setting: An expansive outdoor renaissance palace terrace under a deep twilight sky, stone balustrades overlooking formal manicured gardens, glowing torches casting orange reflections on wet cobblestones and distant fountains. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c31_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c32": {
+    "tipo": "ia",
+    "seed": 604502890,
+    "prompt": "In s2, a dramatic medium shot focusing on an ornate silver goblet sitting abandoned on a dark mahogany table, dark liquid spilled across forgotten war maps in the dim lamplight. setting: A dimly lit aristocratic private study with floor-to-ceiling carved walnut bookshelves, a heavy mahogany table covered with wax-sealed letters and maps, heavy emerald green velvet curtains, and flickering oil lamps. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c32_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c33": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "In s1, a striking wide angle shot of p1 walking freely across the polished black and white marble floor among groups of courtiers, engaging effortlessly while keeping his distance. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. setting: A grand 17th-century European baroque palace throne room with towering gilded archways, crystal chandeliers dripping with light, ornate ceiling frescoes, polished checkerboard black and white marble floors reflecting candlelight. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c33_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c34": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "Wide shot of p3 standing arrogantly in the middle of s1, holding a velvet scroll, while p1 stands in a shadow near a carved pillar bowing slightly with a subtle knowing smile. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. O Monarca Vaidoso: A proud 35-year-old French nobleman with long wavy dark brown locks falling over his shoulders, thin aristocratic mustache, wearing a lavish gold-trimmed crimson brocade coat, lace cravat, heavy golden medallion on his chest, and an imposing posture of absolute authority. O Ministro Ambicioso: A 38-year-old European gentleman with swept-back copper brown hair, clean-shaven, intense nervous gaze, wearing an excessively lavish emerald green satin coat with gold filigree buttons, embroidered floral silk waistcoat, and ivory lace cuffs. setting: A grand 17th-century European baroque palace throne room with towering gilded archways, crystal chandeliers dripping with light, ornate ceiling frescoes, polished checkerboard black and white marble floors reflecting candlelight. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c34_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c35": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "Medium shot of p1 sitting across a heavy mahogany desk from p4 in s2, leaning forward with a wide naive smile and open hands, acting completely harmless. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. O Emissário Diplomata: A calm 50-year-old olive-skinned Mediterranean statesman with short grey hair, contemplative dark eyes, wearing an austere midnight blue wool overcoat lined with fur, a modest white silk cravat, and carrying an engraved silver pocket watch. setting: A dimly lit aristocratic private study with floor-to-ceiling carved walnut bookshelves, a heavy mahogany table covered with wax-sealed letters and maps, heavy emerald green velvet curtains, and flickering oil lamps. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c35_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c36": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "Extreme wide shot of p1 walking away along the wet cobblestones of s3, surrounded by flickering torches, while figures in the background celebrate on a balcony. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. setting: An expansive outdoor renaissance palace terrace under a deep twilight sky, stone balustrades overlooking formal manicured gardens, glowing torches casting orange reflections on wet cobblestones and distant fountains. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c36_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c37": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "Medium shot of p1 offering a rolled parchment to p2 on the polished marble floor of s1, bowing gracefully with perfect posture and understated elegance. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. O Monarca Vaidoso: A proud 35-year-old French nobleman with long wavy dark brown locks falling over his shoulders, thin aristocratic mustache, wearing a lavish gold-trimmed crimson brocade coat, lace cravat, heavy golden medallion on his chest, and an imposing posture of absolute authority. setting: A grand 17th-century European baroque palace throne room with towering gilded archways, crystal chandeliers dripping with light, ornate ceiling frescoes, polished checkerboard black and white marble floors reflecting candlelight. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c37_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c38": {
+    "tipo": "ia",
+    "seed": 284492702,
+    "prompt": "Medium shot of p4 sitting alone in the dimly lit study s2, surrounded by detailed maps of territories spread across the wooden table under oil lamps. O Emissário Diplomata: A calm 50-year-old olive-skinned Mediterranean statesman with short grey hair, contemplative dark eyes, wearing an austere midnight blue wool overcoat lined with fur, a modest white silk cravat, and carrying an engraved silver pocket watch. setting: A dimly lit aristocratic private study with floor-to-ceiling carved walnut bookshelves, a heavy mahogany table covered with wax-sealed letters and maps, heavy emerald green velvet curtains, and flickering oil lamps. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c38_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c39": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "Low angle shot of p1 standing in the center of s5 under cold moonlight streaming through stained-glass windows, completely composed while shadows stretch along the floor. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. setting: A long palace corridor with stone colonnades and arched stained-glass windows throwing dramatic shadows, red carpets running along the floor, secluded velvet-lined alcoves, and cold moonlight filtering through. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c39_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c40": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "Medium shot of p1 in s2, dipping a feather pen in black ink to sign a parchment, candlelight catching his sharp cheekbones and dark velvet doublet. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. setting: A dimly lit aristocratic private study with floor-to-ceiling carved walnut bookshelves, a heavy mahogany table covered with wax-sealed letters and maps, heavy emerald green velvet curtains, and flickering oil lamps. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c40_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c41": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "Wide shot of p1 walking briskly through s5, his silver embroidery glittering under cold moonlight filtering through arched stained-glass windows. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. setting: A long palace corridor with stone colonnades and arched stained-glass windows throwing dramatic shadows, red carpets running along the floor, secluded velvet-lined alcoves, and cold moonlight filtering through. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c41_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c42": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "Eye-level shot of p1 standing on a small podium in s1, surrounded by courtly figures listening intently under massive dripping crystal chandeliers. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. setting: A grand 17th-century European baroque palace throne room with towering gilded archways, crystal chandeliers dripping with light, ornate ceiling frescoes, polished checkerboard black and white marble floors reflecting candlelight. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c42_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c43": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "Dramatic medium shot of p1 stepping out onto the terrace of s3 under a deep twilight sky, torchlight casting bold orange rays across his velvet coat. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. setting: An expansive outdoor renaissance palace terrace under a deep twilight sky, stone balustrades overlooking formal manicured gardens, glowing torches casting orange reflections on wet cobblestones and distant fountains. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c44": {
+    "tipo": "ia",
+    "seed": 1346444542,
+    "prompt": "Wide shot of s4 where p5 instructs young apprentices, pointing aggressively toward a giant half-finished marble sculpture under shafts of window light. O Artista Visionário: A 42-year-old Italian master artisan with shoulder-length disheveled chestnut hair, full trimmed beard, intense creative eyes, wearing an ink-stained earth-toned suede vest over a loose ecru linen shirt, with leather forearm bracers. setting: A sprawling historic artist workshop filled with massive half-finished marble statues, wooden drafting tables with technical blueprints, suspended pulleys, dust motes in shafts of morning window light, and terracotta urns. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c45": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "Extreme close-up of p1's sharp dark eyes looking directly into the camera from the shadows of s2, a single oil lamp illuminating his face. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. setting: A dimly lit aristocratic private study with floor-to-ceiling carved walnut bookshelves, a heavy mahogany table covered with wax-sealed letters and maps, heavy emerald green velvet curtains, and flickering oil lamps. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c46": {
+    "tipo": "ia",
+    "seed": 284492702,
+    "prompt": "A close-up of p4's hand with an onyx ring calmly sliding two parchment envelopes across a polished mahogany desk in s2, illuminated by flickering candle flame. O Emissário Diplomata: A calm 50-year-old olive-skinned Mediterranean statesman with short grey hair, contemplative dark eyes, wearing an austere midnight blue wool overcoat lined with fur, a modest white silk cravat, and carrying an engraved silver pocket watch. setting: A dimly lit aristocratic private study with floor-to-ceiling carved walnut bookshelves, a heavy mahogany table covered with wax-sealed letters and maps, heavy emerald green velvet curtains, and flickering oil lamps. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c47": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "Extreme wide shot of s2 where p1 stands alone late at night, examining intricate technical blueprints and sealed letters laid across the illuminated desk. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. setting: A dimly lit aristocratic private study with floor-to-ceiling carved walnut bookshelves, a heavy mahogany table covered with wax-sealed letters and maps, heavy emerald green velvet curtains, and flickering oil lamps. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c48": {
+    "tipo": "ia",
+    "seed": 1346444542,
+    "prompt": "Wide shot of s1 filled with aristocrats, where p5 stands casually talking while gesturing gracefully without showing any signs of physical fatigue. O Artista Visionário: A 42-year-old Italian master artisan with shoulder-length disheveled chestnut hair, full trimmed beard, intense creative eyes, wearing an ink-stained earth-toned suede vest over a loose ecru linen shirt, with leather forearm bracers. O Monarca Vaidoso: A proud 35-year-old French nobleman with long wavy dark brown locks falling over his shoulders, thin aristocratic mustache, wearing a lavish gold-trimmed crimson brocade coat, lace cravat, heavy golden medallion on his chest, and an imposing posture of absolute authority. setting: A grand 17th-century European baroque palace throne room with towering gilded archways, crystal chandeliers dripping with light, ornate ceiling frescoes, polished checkerboard black and white marble floors reflecting candlelight. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c49": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "Over the shoulder shot of p1 extending two sealed wax documents toward p3 in the secluded velvet alcove of s5. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. O Ministro Ambicioso: A 38-year-old European gentleman with swept-back copper brown hair, clean-shaven, intense nervous gaze, wearing an excessively lavish emerald green satin coat with gold filigree buttons, embroidered floral silk waistcoat, and ivory lace cuffs. setting: A long palace corridor with stone colonnades and arched stained-glass windows throwing dramatic shadows, red carpets running along the floor, secluded velvet-lined alcoves, and cold moonlight filtering through. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c50": {
+    "tipo": "ia",
+    "seed": 284492702,
+    "prompt": "Wide shot of s3 at twilight, torchlight casting orange glow as p4 whispers casually to a group of mesmerized court ladies along stone balustrades. O Emissário Diplomata: A calm 50-year-old olive-skinned Mediterranean statesman with short grey hair, contemplative dark eyes, wearing an austere midnight blue wool overcoat lined with fur, a modest white silk cravat, and carrying an engraved silver pocket watch. setting: An expansive outdoor renaissance palace terrace under a deep twilight sky, stone balustrades overlooking formal manicured gardens, glowing torches casting orange reflections on wet cobblestones and distant fountains. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c51": {
+    "tipo": "ia",
+    "seed": 1346444542,
+    "prompt": "Wide shot of s4 where p5 stands beside a towering finished marble statue, completely composed, hiding his chisels out of sight. O Artista Visionário: A 42-year-old Italian master artisan with shoulder-length disheveled chestnut hair, full trimmed beard, intense creative eyes, wearing an ink-stained earth-toned suede vest over a loose ecru linen shirt, with leather forearm bracers. setting: A sprawling historic artist workshop filled with massive half-finished marble statues, wooden drafting tables with technical blueprints, suspended pulleys, dust motes in shafts of morning window light, and terracotta urns. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c52": {
+    "tipo": "ia",
+    "seed": 284492702,
+    "prompt": "Medium shot of p4 in s2 confidently presenting a single finalized parchment map to p2 with absolute poise and composure. O Emissário Diplomata: A calm 50-year-old olive-skinned Mediterranean statesman with short grey hair, contemplative dark eyes, wearing an austere midnight blue wool overcoat lined with fur, a modest white silk cravat, and carrying an engraved silver pocket watch. O Monarca Vaidoso: A proud 35-year-old French nobleman with long wavy dark brown locks falling over his shoulders, thin aristocratic mustache, wearing a lavish gold-trimmed crimson brocade coat, lace cravat, heavy golden medallion on his chest, and an imposing posture of absolute authority. setting: A dimly lit aristocratic private study with floor-to-ceiling carved walnut bookshelves, a heavy mahogany table covered with wax-sealed letters and maps, heavy emerald green velvet curtains, and flickering oil lamps. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c53": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "Extreme wide shot of the long palace corridor s5 at twilight, dramatic shadows cast through tall arched stained-glass windows, p1 standing motionless beside a massive stone pillar observing courtiers in the background. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. setting: A long palace corridor with stone colonnades and arched stained-glass windows throwing dramatic shadows, red carpets running along the floor, secluded velvet-lined alcoves, and cold moonlight filtering through. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c54": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "Medium shot of p1 whispering from behind into the ear of p3 in the dimly lit study s2, emerald green velvet curtains framing the background. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. O Ministro Ambicioso: A 38-year-old European gentleman with swept-back copper brown hair, clean-shaven, intense nervous gaze, wearing an excessively lavish emerald green satin coat with gold filigree buttons, embroidered floral silk waistcoat, and ivory lace cuffs. setting: A dimly lit aristocratic private study with floor-to-ceiling carved walnut bookshelves, a heavy mahogany table covered with wax-sealed letters and maps, heavy emerald green velvet curtains, and flickering oil lamps. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c55": {
+    "tipo": "ia",
+    "seed": 1810155787,
+    "prompt": "Wide shot inside the grand throne room s1, crystal chandeliers casting golden light over checkerboard marble floors as p2 walks with slow, theatrical grandeur down the central carpet. O Monarca Vaidoso: A proud 35-year-old French nobleman with long wavy dark brown locks falling over his shoulders, thin aristocratic mustache, wearing a lavish gold-trimmed crimson brocade coat, lace cravat, heavy golden medallion on his chest, and an imposing posture of absolute authority. setting: A grand 17th-century European baroque palace throne room with towering gilded archways, crystal chandeliers dripping with light, ornate ceiling frescoes, polished checkerboard black and white marble floors reflecting candlelight. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c56": {
+    "tipo": "ia",
+    "seed": 284492702,
+    "prompt": "Medium wide shot of p4 standing on the palace terrace s3 under a dark twilight sky, torchlight reflecting on wet cobblestones as he consults an engraved silver pocket watch. O Emissário Diplomata: A calm 50-year-old olive-skinned Mediterranean statesman with short grey hair, contemplative dark eyes, wearing an austere midnight blue wool overcoat lined with fur, a modest white silk cravat, and carrying an engraved silver pocket watch. setting: An expansive outdoor renaissance palace terrace under a deep twilight sky, stone balustrades overlooking formal manicured gardens, glowing torches casting orange reflections on wet cobblestones and distant fountains. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c57": {
+    "tipo": "ia",
+    "seed": 284492702,
+    "prompt": "Medium shot of p4 turning his back with cold elegance inside the candlelit study s2, while p3 stares in stunned disbelief from across the table. O Emissário Diplomata: A calm 50-year-old olive-skinned Mediterranean statesman with short grey hair, contemplative dark eyes, wearing an austere midnight blue wool overcoat lined with fur, a modest white silk cravat, and carrying an engraved silver pocket watch. O Ministro Ambicioso: A 38-year-old European gentleman with swept-back copper brown hair, clean-shaven, intense nervous gaze, wearing an excessively lavish emerald green satin coat with gold filigree buttons, embroidered floral silk waistcoat, and ivory lace cuffs. setting: A dimly lit aristocratic private study with floor-to-ceiling carved walnut bookshelves, a heavy mahogany table covered with wax-sealed letters and maps, heavy emerald green velvet curtains, and flickering oil lamps. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c58": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "Low-angle wide shot in the gallery s5, p1 walking past an agitated courtier, not even turning his head as dramatic shadows fall across the red carpet. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. setting: A long palace corridor with stone colonnades and arched stained-glass windows throwing dramatic shadows, red carpets running along the floor, secluded velvet-lined alcoves, and cold moonlight filtering through. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c59": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "Medium shot of p1 seated calmly at a dark mahogany council table in s2, his sharp eyes fixed steadily ahead as shadows cast by oil lamps flicker against rich walnut bookshelves. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. setting: A dimly lit aristocratic private study with floor-to-ceiling carved walnut bookshelves, a heavy mahogany table covered with wax-sealed letters and maps, heavy emerald green velvet curtains, and flickering oil lamps. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c60": {
+    "tipo": "ia",
+    "seed": 1810155787,
+    "prompt": "Wide low-angle shot of s1 illuminated by hundreds of dripping crystal chandeliers, towering gilded arches reflecting dazzling golden light on checkerboard marble floors. O Monarca Vaidoso: A proud 35-year-old French nobleman with long wavy dark brown locks falling over his shoulders, thin aristocratic mustache, wearing a lavish gold-trimmed crimson brocade coat, lace cravat, heavy golden medallion on his chest, and an imposing posture of absolute authority. setting: A grand 17th-century European baroque palace throne room with towering gilded archways, crystal chandeliers dripping with light, ornate ceiling frescoes, polished checkerboard black and white marble floors reflecting candlelight. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c61": {
+    "tipo": "ia",
+    "seed": 284492702,
+    "prompt": "Medium shot of p4 walking along s5 in solemn silence, his hands clasped behind his midnight blue coat, blending seamlessly into the shadowy stone alcoves. O Emissário Diplomata: A calm 50-year-old olive-skinned Mediterranean statesman with short grey hair, contemplative dark eyes, wearing an austere midnight blue wool overcoat lined with fur, a modest white silk cravat, and carrying an engraved silver pocket watch. setting: A long palace corridor with stone colonnades and arched stained-glass windows throwing dramatic shadows, red carpets running along the floor, secluded velvet-lined alcoves, and cold moonlight filtering through. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c62": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "Wide shot of s3 at twilight, orange torches throwing aggressive flickering light onto rain-slicked cobblestones and formal stone balustrades. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. setting: An expansive outdoor renaissance palace terrace under a deep twilight sky, stone balustrades overlooking formal manicured gardens, glowing torches casting orange reflections on wet cobblestones and distant fountains. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c63": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "Close-up of a silver salver on a polished table in s2, holding an opulent ruby ring and an unsealed parchment scroll promising vast favors. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. setting: A dimly lit aristocratic private study with floor-to-ceiling carved walnut bookshelves, a heavy mahogany table covered with wax-sealed letters and maps, heavy emerald green velvet curtains, and flickering oil lamps. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c64": {
+    "tipo": "ia",
+    "seed": 1773922330,
+    "prompt": "Dramatic low-angle shot of p3 standing in s1 before an enormous gilded portrait of a legendary past king, his green coat swallowed by the massive shadow. O Ministro Ambicioso: A 38-year-old European gentleman with swept-back copper brown hair, clean-shaven, intense nervous gaze, wearing an excessively lavish emerald green satin coat with gold filigree buttons, embroidered floral silk waistcoat, and ivory lace cuffs. setting: A grand 17th-century European baroque palace throne room with towering gilded archways, crystal chandeliers dripping with light, ornate ceiling frescoes, polished checkerboard black and white marble floors reflecting candlelight. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c65": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "High-angle wide shot of s5 where guards in dark livery abruptly corner a single cloaked ringleader while the rest of the gathering scatters in panic. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. setting: A long palace corridor with stone colonnades and arched stained-glass windows throwing dramatic shadows, red carpets running along the floor, secluded velvet-lined alcoves, and cold moonlight filtering through. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c66": {
+    "tipo": "ia",
+    "seed": 284492702,
+    "prompt": "Medium two-shot in s2, showing p4 and a foreign envoy sitting face-to-face across the map-laden mahogany table, mirrors reflecting their matching profiles. O Emissário Diplomata: A calm 50-year-old olive-skinned Mediterranean statesman with short grey hair, contemplative dark eyes, wearing an austere midnight blue wool overcoat lined with fur, a modest white silk cravat, and carrying an engraved silver pocket watch. setting: A dimly lit aristocratic private study with floor-to-ceiling carved walnut bookshelves, a heavy mahogany table covered with wax-sealed letters and maps, heavy emerald green velvet curtains, and flickering oil lamps. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c67": {
+    "tipo": "ia",
+    "seed": 1824059106,
+    "prompt": "Wide shot of s4 at dawn, where an unfinished classical bust stands abandoned in dust motes while modern blueprints are rolled out across the central drafting table. setting: A sprawling historic artist workshop filled with massive half-finished marble statues, wooden drafting tables with technical blueprints, suspended pulleys, dust motes in shafts of morning window light, and terracotta urns. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c68": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "Medium wide shot of p1 walking smoothly between gilded pillars in s1, slowly adjusting his silver-embroidered doublet, candlelight playing across his sharp jawline and serene face. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. setting: A grand 17th-century European baroque palace throne room with towering gilded archways, crystal chandeliers dripping with light, ornate ceiling frescoes, polished checkerboard black and white marble floors reflecting candlelight. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c69": {
+    "tipo": "ia",
+    "seed": 284492702,
+    "prompt": "Low angle tracking shot of p4 stepping through the dimly lit archway of s2, carrying his engraved silver pocket watch with a calm, inviting gaze. O Emissário Diplomata: A calm 50-year-old olive-skinned Mediterranean statesman with short grey hair, contemplative dark eyes, wearing an austere midnight blue wool overcoat lined with fur, a modest white silk cravat, and carrying an engraved silver pocket watch. setting: A dimly lit aristocratic private study with floor-to-ceiling carved walnut bookshelves, a heavy mahogany table covered with wax-sealed letters and maps, heavy emerald green velvet curtains, and flickering oil lamps. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c70": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "Medium shot of p1 standing in s5 under cold moonlight, reflecting the posture and gaze of an opponent with a subtle, icy smirk. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. setting: A long palace corridor with stone colonnades and arched stained-glass windows throwing dramatic shadows, red carpets running along the floor, secluded velvet-lined alcoves, and cold moonlight filtering through. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c71": {
+    "tipo": "ia",
+    "seed": 1810155787,
+    "prompt": "Wide shot of p2 in s1 surrounded by bowing courtiers, wearing his lavish crimson coat while holding an ancient parchment decree. O Monarca Vaidoso: A proud 35-year-old French nobleman with long wavy dark brown locks falling over his shoulders, thin aristocratic mustache, wearing a lavish gold-trimmed crimson brocade coat, lace cravat, heavy golden medallion on his chest, and an imposing posture of absolute authority. setting: A grand 17th-century European baroque palace throne room with towering gilded archways, crystal chandeliers dripping with light, ornate ceiling frescoes, polished checkerboard black and white marble floors reflecting candlelight. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c72": {
+    "tipo": "ia",
+    "seed": 1346444542,
+    "prompt": "Medium close-up of p5 in s4, wiping sweat from his forehead with a stained linen sleeve, surrounded by marble dust and half-finished statues. O Artista Visionário: A 42-year-old Italian master artisan with shoulder-length disheveled chestnut hair, full trimmed beard, intense creative eyes, wearing an ink-stained earth-toned suede vest over a loose ecru linen shirt, with leather forearm bracers. setting: A sprawling historic artist workshop filled with massive half-finished marble statues, wooden drafting tables with technical blueprints, suspended pulleys, dust motes in shafts of morning window light, and terracotta urns. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c73": {
+    "tipo": "ia",
+    "seed": 284492702,
+    "prompt": "Medium shot of p4 in s3 at twilight, placing his hands on the wet stone balustrade, looking out at the illuminated fountains with a measured expression. O Emissário Diplomata: A calm 50-year-old olive-skinned Mediterranean statesman with short grey hair, contemplative dark eyes, wearing an austere midnight blue wool overcoat lined with fur, a modest white silk cravat, and carrying an engraved silver pocket watch. setting: An expansive outdoor renaissance palace terrace under a deep twilight sky, stone balustrades overlooking formal manicured gardens, glowing torches casting orange reflections on wet cobblestones and distant fountains. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c74": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "Extreme wide shot of s3 under a dark stormy sky, p1 walking slowly across the wet cobblestones, his dark charcoal velvet cloak swaying in the wind. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. setting: An expansive outdoor renaissance palace terrace under a deep twilight sky, stone balustrades overlooking formal manicured gardens, glowing torches casting orange reflections on wet cobblestones and distant fountains. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c75": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "Wide shot of s1 during a grand ceremony, courtiers in elaborate attire gathered under the baroque arches while p1 whispers into p2's ear. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. O Monarca Vaidoso: A proud 35-year-old French nobleman with long wavy dark brown locks falling over his shoulders, thin aristocratic mustache, wearing a lavish gold-trimmed crimson brocade coat, lace cravat, heavy golden medallion on his chest, and an imposing posture of absolute authority. setting: A grand 17th-century European baroque palace throne room with towering gilded archways, crystal chandeliers dripping with light, ornate ceiling frescoes, polished checkerboard black and white marble floors reflecting candlelight. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c76": {
+    "tipo": "ia",
+    "seed": 284492702,
+    "prompt": "Medium wide shot of p4 in s2, calmly folding a wax-sealed parchment letter by the warm glow of an oil lamp. O Emissário Diplomata: A calm 50-year-old olive-skinned Mediterranean statesman with short grey hair, contemplative dark eyes, wearing an austere midnight blue wool overcoat lined with fur, a modest white silk cravat, and carrying an engraved silver pocket watch. setting: A dimly lit aristocratic private study with floor-to-ceiling carved walnut bookshelves, a heavy mahogany table covered with wax-sealed letters and maps, heavy emerald green velvet curtains, and flickering oil lamps. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c77": {
+    "tipo": "ia",
+    "seed": 1758957261,
+    "prompt": "Wide cinematic shot of p1 standing alone in s1, looking out from the elevated throne area across the empty, grand polished marble hall. O Estrategista das Sombras: A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger. setting: A grand 17th-century European baroque palace throne room with towering gilded archways, crystal chandeliers dripping with light, ornate ceiling frescoes, polished checkerboard black and white marble floors reflecting candlelight. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c80": {
+    "tipo": "ia",
+    "seed": 1385643841,
+    "prompt": "Low angle shot of a massive stone archway of a Baroque palace, dramatic shadows cast across the courtyard, moody historical atmosphere. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c81": {
+    "tipo": "ia",
+    "seed": 1363989536,
+    "prompt": "Medium shot of a 17th-century merchant office, wooden desks covered with parchment maps, wax seals, and brass navigation instruments, dim candlelight. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c82": {
+    "tipo": "ia",
+    "seed": 1593766974,
+    "prompt": "Over the shoulder shot of a teenager in 17th-century scholar robes reading a heavy leather-bound Latin law text in a sunlit stone library. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c83": {
+    "tipo": "ia",
+    "seed": 264033722,
+    "prompt": "Close-up macro shot of a goose feather quill signing an official parchment document in French cursive script, dark wooden desk background. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c84": {
+    "tipo": "ia",
+    "seed": 591226592,
+    "prompt": "Close-up of a silver candelabra burning beside a black velvet mourning cloth in a cold stone room, soft moody flickering light. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c85": {
+    "tipo": "ia",
+    "seed": 763285636,
+    "prompt": "Silhouette of a man looking out a high arched palace window down onto a foggy, cobblestone street of 17th-century Paris at dawn. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c87": {
+    "tipo": "ia",
+    "seed": 1981800286,
+    "prompt": "Wide shot of a opulent 17th-century salon, walls lined with oil paintings and gold mirrors, artists and nobles conversing under crystal chandeliers. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c88": {
+    "tipo": "ia",
+    "seed": 1258133009,
+    "prompt": "Extreme wide shot of a stone fortress on a rocky island cliff surrounded by crashing ocean waves under a dark stormy sky. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c89": {
+    "tipo": "ia",
+    "seed": 286516931,
+    "prompt": "Medium close-up of a young French monarch sitting on a carved wooden throne, sharp intense gaze, soft directional light highlighting a golden crown. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c91": {
+    "tipo": "ia",
+    "seed": 539758129,
+    "prompt": "Low angle shot of vibrant fireworks exploding in the night sky above the dark silhouette of a Baroque palace facade. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c92": {
+    "tipo": "ia",
+    "seed": 504323013,
+    "prompt": "Close-up profile shot of the young King Louis XIV looking sternly at a crowded ballroom, his face half in shadow. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c93": {
+    "tipo": "ia",
+    "seed": 1227263646,
+    "prompt": "Medium shot of leather-gloved hands clamping heavy iron shackles onto a nobleman's wrists, harsh side lighting, stone wall background. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c94": {
+    "tipo": "ia",
+    "seed": 440874285,
+    "prompt": "Wide angle shot of a solitary stone fortress cell with a small barred window letting in a single beam of cold dusty sunlight. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c96": {
+    "tipo": "ia",
+    "seed": 1913449299,
+    "prompt": "Extreme wide shot of a solitary figure walking away on a barren, misty cliffside road at sunset, cold atmosphere. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c97": {
+    "tipo": "ia",
+    "seed": 1207225427,
+    "prompt": "Macro detail shot of a chess board, a black king piece knocking over a white bishop piece in slow dramatic movement. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c98": {
+    "tipo": "ia",
+    "seed": 785428464,
+    "prompt": "Slow zoom out from an old dusty historic book resting open on a dark mahogany table, dark moody lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c99": {
+    "tipo": "ia",
+    "seed": 48695194,
+    "prompt": "Cinematic close-up of a single candle flame flickering violently in a dark room before being blown out into thin smoke. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "a1": {
+    "tipo": "ia"
+  },
+  "a2": {
+    "tipo": "foto",
+    "arquivo": "File:Robert Greene B&W.jpg",
+    "autor": "Author Robert Greene",
+    "licenca": "CC BY-SA 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Robert_Greene_B%26W.jpg"
+  },
+  "a3": {
+    "tipo": "ia"
+  },
+  "a4": {
+    "tipo": "ia"
+  },
+  "a5": {
+    "tipo": "ia"
+  },
+  "a6": {
+    "tipo": "ia"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "personagens": [
+    {
+      "id": "p1",
+      "nome": "O Estrategista das Sombras",
+      "papel": "Cortesão veterano e conselheiro maquiavélico que manipula os bastidores",
+      "ficha": "A sharp-eyed 45-year-old European man with salt-and-pepper slicked-back hair, prominent cheekbones, trim van dyke beard, wearing an ornate 17th-century dark charcoal velvet doublet with intricate silver embroidery, stiff white ruff collar, and an onyx ring on his right index finger.",
+      "seed": 1758957261
+    },
+    {
+      "id": "p2",
+      "nome": "O Monarca Vaidoso",
+      "papel": "Soberano absolutista obcecado por controle, ostentação e bajulação",
+      "ficha": "A proud 35-year-old French nobleman with long wavy dark brown locks falling over his shoulders, thin aristocratic mustache, wearing a lavish gold-trimmed crimson brocade coat, lace cravat, heavy golden medallion on his chest, and an imposing posture of absolute authority.",
+      "seed": 1810155787
+    },
+    {
+      "id": "p3",
+      "nome": "O Ministro Ambicioso",
+      "papel": "Aristocrata audacioso que desafia as regras sutis da corte e atrai a própria ruína",
+      "ficha": "A 38-year-old European gentleman with swept-back copper brown hair, clean-shaven, intense nervous gaze, wearing an excessively lavish emerald green satin coat with gold filigree buttons, embroidered floral silk waistcoat, and ivory lace cuffs.",
+      "seed": 1773922330
+    },
+    {
+      "id": "p4",
+      "nome": "O Emissário Diplomata",
+      "papel": "Negociador pragmático que usa sutileza, espionagem e psicologia de poder",
+      "ficha": "A calm 50-year-old olive-skinned Mediterranean statesman with short grey hair, contemplative dark eyes, wearing an austere midnight blue wool overcoat lined with fur, a modest white silk cravat, and carrying an engraved silver pocket watch.",
+      "seed": 284492702
+    },
+    {
+      "id": "p5",
+      "nome": "O Artista Visionário",
+      "papel": "Mestre criativo que delega trabalhos braçais e comanda a percepção pública",
+      "ficha": "A 42-year-old Italian master artisan with shoulder-length disheveled chestnut hair, full trimmed beard, intense creative eyes, wearing an ink-stained earth-toned suede vest over a loose ecru linen shirt, with leather forearm bracers.",
+      "seed": 1346444542
+    }
+  ],
+  "cenarios": [
+    {
+      "id": "s1",
+      "nome": "Salão dos Espelhos e Douramentos",
+      "ficha": "A grand 17th-century European baroque palace throne room with towering gilded archways, crystal chandeliers dripping with light, ornate ceiling frescoes, polished checkerboard black and white marble floors reflecting candlelight."
+    },
+    {
+      "id": "s2",
+      "nome": "Gabinete Secreto do Conselho",
+      "ficha": "A dimly lit aristocratic private study with floor-to-ceiling carved walnut bookshelves, a heavy mahogany table covered with wax-sealed letters and maps, heavy emerald green velvet curtains, and flickering oil lamps."
+    },
+    {
+      "id": "s3",
+      "nome": "Pátio do Palácio Noturno",
+      "ficha": "An expansive outdoor renaissance palace terrace under a deep twilight sky, stone balustrades overlooking formal manicured gardens, glowing torches casting orange reflections on wet cobblestones and distant fountains."
+    },
+    {
+      "id": "s4",
+      "nome": "Ateliê de Invenções e Escultura",
+      "ficha": "A sprawling historic artist workshop filled with massive half-finished marble statues, wooden drafting tables with technical blueprints, suspended pulleys, dust motes in shafts of morning window light, and terracotta urns."
+    },
+    {
+      "id": "s5",
+      "nome": "Galeria das Conspirações",
+      "ficha": "A long palace corridor with stone colonnades and arched stained-glass windows throwing dramatic shadows, red carpets running along the floor, secluded velvet-lined alcoves, and cold moonlight filtering through."
+    }
+  ],
+  "ja_contado": [
+    "A fundação do poder reside no controle rigoroso do próprio ego e na reverência calculada à hierarquia existente. Ao silenciar intenções e dominar a fala, o estrategista desarma armadilhas criadas pela inveja de amigos e superiores. A queda brutal de quem busca brilhar demais exemplifica o perigo fatal da ostentação diante dos mestres.",
+    "A reputação e a visibilidade constroem a primeira linha de defesa inexpugnável contra qualquer adversário. Ao delegar o trabalho pesado e reter os créditos das realizações, consolida-se uma aura de genialidade incontestável. Atrair os outros para o próprio terreno assegura o controle absoluto sobre as decisões alheias.",
+    "A demonstração prática de resultados é infinitamente superior ao desgaste de discussões verbais. O isolamento de figuras caóticas e a criação de dependência estratégica protegem a posição do líder. Pequenos gestos de generosidade calculada desarmam defesas antes das grandes manobras.",
+    "A manipulação estratégica exige o conhecimento profundo dos interesses e vulnerabilidades alheias para guiar alianças. Neutralizar oponentes sem deixar margem para retaliação protege o terreno conquistado. O uso medido da presença e da ausência consolida o respeito e a raridade da sua figura.",
+    "A quebra calculada de padrões desorienta os rivais e impede que antecipem seus movimentos. O isolamento em busca de segurança cria uma falsa sensação de controle que cega o líder para perigos iminentes. Manter a independência estratégica garante a flexibilidade indispensável para dominar qualquer disputa.",
+    "A manipulação sutil exige camuflar a ambição sob a aparência de modéstia e total submissão. Ceder espaço e recuar estrategicamente preserva recursos valiosos para combates verdadeiramente decisivos. O domínio da etiqueta e da falsa ingenuidade assegura o controle absoluto sobre as percepções alheias.",
+    "A sétima seção revela como controlar a narrativa da própria vida ao esculpir uma persona pública magnética e usar a audácia como arma principal. O uso estratégico de intermediários garante que os erros nunca manchem a imagem do líder perante seu séquito. A hesitação é apontada como a maior inimiga da execução de qualquer plano de poder.",
+    "A oitava seção aborda a importância do planejamento meticuloso do início ao fim para evitar imprevistos fatais. Enfatiza como esconder o esforço por trás das conquistas cria uma percepção de genialidade e facilidade. Por fim, mostra como a ilusão de escolha e o apelo às fantasias alheias garantem o controle definitivo sobre as ações dos adversários.",
+    "A nona seção explora a identificação precisa das fraquezas alheias para manipular vontades com cirúrgica sutileza. Estabelece que uma presença régia e o controle absoluto do tempo impõem autoridade natural sem necessidade de conflito aberto. Demonstra que a indiferença fria diante de desfeitas desarma rivais ao negar-lhes a relevância do confronto.",
+    "A manipulação das percepções exige o uso magistral de espetáculos visuais e a mímica estratégica das atitudes do adversário para desarmar suas defesas. Rejeitar favores fáceis e romper com a sombra de predecessores lendários garante independência e autoridade autêntica. Por fim, a resolução definitiva de conflitos reside em neutralizar cirurgicamente a liderança instigadora para dispersar a oposição.",
+    "A maestria no jogo do poder exige a capacidade de conquistar mentes sem recorrer à força bruta, mantendo as aparências de tradição enquanto se promovem mudanças reais. Aqueles que evitam a ostentação da perfeição, sabem a hora exata de parar na vitória e se moldam com a flexibilidade da água tornam-se inabaláveis. O autodomínio absoluto e a adaptação estratégica são os únicos escudos permanentes contra as reviravoltas do destino."
+  ]
+}

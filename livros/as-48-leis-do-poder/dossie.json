@@ -1,0 +1,191 @@
+{
+  "autor": "Robert Greene",
+  "ano": "1998",
+  "ficcao": false,
+  "dominio_publico": false,
+  "tese": "O poder é uma dinâmica amoral e inescapável das relações humanas; dominá-lo exige autodomínio absoluto, dissimulação estratégica e a compreensão fria das fraquezas e vaidades alheias.",
+  "ficha": {
+    "autor_bio": "Nascido em Los Angeles em 1959 e formado em estudos clássicos, Robert Greene exerceu cerca de cinquenta ocupações diferentes antes de publicar sua primeira grande obra. Consagrou-se internacionalmente como ensaísta sobre estratégia, persuasão e comportamento humano, tornando-se consultor e referência cultural.",
+    "lancamento": "1998, concebido após Greene conhecer o produtor editorial Joost Elffers em 1995 na escola Fabrica, na Itália.",
+    "no_brasil": "Publicado no Brasil com o título As 48 Leis do Poder.",
+    "impacto": "Mais de 1,2 milhão de exemplares vendidos apenas nos Estados Unidos e tradução para 24 idiomas; citado em letras de rap, cultuado por executivos e banido em diversos presídios norte-americanos.",
+    "quem_recomenda": [
+      "50 Cent",
+      "Jay-Z",
+      "Busta Rhymes",
+      "Michael Jackson",
+      "Will Smith",
+      "Dov Charney"
+    ],
+    "curiosidades": [
+      "Greene quase desistiu da proposta inicial por medo da instabilidade profissional, mas decidiu arriscar após reler a passagem histórica em que Júlio César atravessa o rio Rubicão.",
+      "O livro é expressamente proibido em vários presídios dos Estados Unidos como medida de segurança contra motins e manipulação carcerária.",
+      "O rapper 50 Cent procurou Robert Greene após ler a obra, o que originou uma parceria direta no livro A 50ª Lei."
+    ]
+  },
+  "mapa": [
+    {
+      "titulo": "A Sobremesa dos Mestres",
+      "essencia": "A sobrevivência no jogo do poder começa pelo controle da própria vaidade e pelo respeito estrito à hierarquia de quem está acima.",
+      "pontos": [
+        "Lei 1: Não ofusque o brilho do mestre, fazendo os superiores parecerem sempre mais brilhantes do que são.",
+        "Lei 2: Não confie demais nos amigos e aprenda a usar os inimigos, pois a inveja de pessoas próximas é fatal.",
+        "Lei 3: Oculte as suas intenções para impedir que os adversários preparem defesas.",
+        "Lei 4: Diga sempre menos do que o necessário, pois falar demais revela fragilidades e reduz a aura de autoridade."
+      ],
+      "exemplo": "O cortesão que promove uma festa nababesca para impressionar o monarca e acaba preso por despertar a inveja e a insegurança do soberano.",
+      "por_que_importa": "Excesso de brilho pessoal em ambientes corporativos gera represálias silenciosas da liderança antes mesmo de qualquer benefício prático."
+    },
+    {
+      "titulo": "O Escudo Invisível",
+      "essencia": "Construir uma imagem pública imaculada e capturar os holofotes sem parecer desesperado por atenção.",
+      "pontos": [
+        "Lei 5: Quase tudo depende da reputação; proteja-a com a própria vida.",
+        "Lei 6: Chame a atenção a qualquer custo para nunca se perder na mediocridade da multidão.",
+        "Lei 7: Faça os outros trabalharem por você, mas fique sempre com o crédito.",
+        "Lei 8: Faça as pessoas virem até você; use uma isca irresistível se for preciso."
+      ],
+      "exemplo": "Grandes inventores e artistas que delegavam pesquisas extenuantes a assistentes de oficina e assinavam a obra final diante do público.",
+      "por_que_importa": "No ambiente digital contemporâneo, a percepção de relevância e valor dita a sobrevivência profissional muito mais do que o esforço invisível."
+    },
+    {
+      "titulo": "A Força Silenciosa",
+      "essencia": "Vencer pela constatação fática e afastar parasitas emocionais antes que suguem sua estabilidade.",
+      "pontos": [
+        "Lei 9: Vença por suas atitudes, nunca por discussões acaloradas que alimentam ressentimentos.",
+        "Lei 10: Contágio: evite pessoas infelizes e azaradas cujo caos emocional destrói quem está por perto.",
+        "Lei 11: Aprenda a manter as pessoas dependentes de você para garantir sua segurança no cargo.",
+        "Lei 12: Use de franqueza e generosidade seletivas para desarmar a desconfiança da sua vítima."
+      ],
+      "exemplo": "O diplomata que cede em um debate verbal insignificante para entregar o resultado prático pronto no dia seguinte, desarmando o oponente.",
+      "por_que_importa": "Discutir para provar razão desgasta alianças vitais, enquanto resultados concretos silenciam críticas sem gerar novos inimigos."
+    },
+    {
+      "titulo": "O Labirinto da Espionagem",
+      "essencia": "Mapear o território social e neutralizar antagonistas de forma definitiva antes que planejem uma revanche.",
+      "pontos": [
+        "Lei 13: Ao pedir ajuda, apele para o interesse próprio dos outros, nunca para a piedade ou gratidão.",
+        "Lei 14: Mostre-se como amigo, aja como espião para colher segredos sem levantar suspeitas.",
+        "Lei 15: Aniquile totalmente o inimigo; uma brasa deixada acesa causará um incêndio futuro.",
+        "Lei 16: Use a ausência para aumentar o respeito e a honra, evitando a desvalorização pelo excesso de presença."
+      ],
+      "exemplo": "Emissários antigos que, ao negociar alianças militares, ofereciam concessões territoriais vantajosas ao rei vizinho em vez de implorar por caridade moral.",
+      "por_que_importa": "Ninguém se move por pena prolongada; soluções de negócios duradouras só prosperam quando todos enxergam ganho pessoal tangível."
+    },
+    {
+      "titulo": "O Arquiteto do Imprevisível",
+      "essencia": "Quebrar os padrões de previsibilidade alheios e evitar o isolamento físico ou emocional em momentos de crise.",
+      "pontos": [
+        "Lei 17: Mantenha os outros em suspense calculado, cultivando um ar de imprevisibilidade.",
+        "Lei 18: Não construa fortalezas para se proteger; o isolamento é perigoso e corta o fluxo de informações vitais.",
+        "Lei 19: Saiba exatamente com quem está lidando; nunca ofenda a pessoa errada.",
+        "Lei 20: Não se comprometa com ninguém; mantenha-se livre para manobrar entre lados rivais."
+      ],
+      "exemplo": "Generais que se trancavam em castelos impenetráveis e acabavam envenenados por espiões internos porque perderam o contato com as ruas.",
+      "por_que_importa": "Fechar-se em bolhas executivas cega o líder contra mudanças bruscas de mercado e conspirações de corredores."
+    },
+    {
+      "titulo": "A Máscara de Ouro",
+      "essencia": "Dominar a teatralidade social, disfarçando a ambição sob um verniz de aparente docilidade e obediência refinada.",
+      "pontos": [
+        "Lei 21: Banque o simplório para pegar o esperto; faça o alvo se sentir mais inteligente do que você.",
+        "Lei 22: Use a tática da rendição: transforme a fraqueza em poder recuando para contra-atacar no momento certo.",
+        "Lei 23: Concentre as suas forças em um único ponto decisivo em vez de dispersar energia.",
+        "Lei 24: Seja o cortesão perfeito, mestre da bajulação sutil e das boas maneiras aristocráticas."
+      ],
+      "exemplo": "Políticos que aceitam um rebaixamento temporário em silêncio enquanto consolidam apoios regionais para uma retomada fulminante.",
+      "por_que_importa": "Quem tenta vencer todas as pequenas disputas simultaneamente fica exausto e perde o foco na meta essencial de longo prazo."
+    },
+    {
+      "titulo": "A Engenharia do Destino",
+      "essencia": "Assumir a autoria da própria persona pública, limpando as mãos dos atos impopulares e planejando as etapas até o fim.",
+      "pontos": [
+        "Lei 25: Reinvente a si mesmo constantemente, rejeitando os papéis medíocres impostos pela sociedade.",
+        "Lei 26: Mantenha as mãos limpas: utilize bodes expiatórios para carregar a culpa de equívocos inevitáveis.",
+        "Lei 27: Jogue com a necessidade das pessoas de acreditarem em algo para criar um séquito fervoroso.",
+        "Lei 28: Seja ousado ao entrar em ação; a hesitação contamina o plano com medo."
+      ],
+      "exemplo": "Líderes de movimentos de massa que adotavam vestimentas e rituais próprios, terceirizando punições severas a ministros impopulares.",
+      "por_que_importa": "Projetos ambiciosos falham com mais frequência pela timidez da execução do que pelo excesso de audácia planejada."
+    },
+    {
+      "titulo": "O Relógio da Paciência",
+      "essencia": "Calcular cada lance com frieza milimétrica, controlando o tempo e fazendo com que o adversário jogue com cartas pré-selecionadas.",
+      "pontos": [
+        "Lei 29: Planeje até o fim, antecipando cada obstáculo para não ser pego de surpresa.",
+        "Lei 30: Faça as suas conquistas parecerem fáceis, escondendo o suor e os truques por trás do resultado.",
+        "Lei 31: Controle as opções: faça os outros jogarem com as cartas que você distribui.",
+        "Lei 32: Jogue com as fantasias das pessoas, oferecendo ilusões sedutoras contra a dura realidade."
+      ],
+      "exemplo": "O ilusionista ou cortesão que executa tarefas complexas com um sorriso relaxado, convencendo todos de sua genialidade natural inata.",
+      "por_que_importa": "Exibir esforço excessivo passa insegurança; a aparente facilidade atrai confiança imediata de clientes e investidores."
+    },
+    {
+      "titulo": "O Teatro da Presença",
+      "essencia": "Descobrir os pontos cegos dos rivais e impor respeito pessoal por meio de uma postura digna e inabalável.",
+      "pontos": [
+        "Lei 33: Descubra o ponto fraco de cada homem, a insegurança ou desejo secreto que o governa.",
+        "Lei 34: Seja régio em suas atitudes: aja como um rei para ser tratado como um rei.",
+        "Lei 35: Domine a arte do tempo, identificando o momento exato de atacar, recuar ou aguardar.",
+        "Lei 36: Despreze as coisas que não pode ter: ignorar o que incomoda é a melhor vingança."
+      ],
+      "exemplo": "O pretendente que, ao ser esnobado em uma negociação, vira as costas sem rancor e desvaloriza a exigência do outro lado imediatamente.",
+      "por_que_importa": "Reagir com fúria a insultos confere relevância ao agressor; a indiferença elegante desarma qualquer provocação barata."
+    },
+    {
+      "titulo": "O Efeito de Espelho",
+      "essencia": "Seduzir os sentidos do público, desestabilizar inimigos imitando seus movimentos e golpear o pastor para dispersar o rebanho.",
+      "pontos": [
+        "Lei 37: Crie espetáculos atraentes usando símbolos visuais e rituais que fascinem a multidão.",
+        "Lei 38: Pense como quiser, mas comporte-se como os outros para evitar perseguições desnecessárias.",
+        "Lei 39: Agite as águas para pegar os peixes, mantendo a calma enquanto irrita o oponente.",
+        "Lei 40: Despreze o almoço grátis; o que vem de graça quase sempre cobra um preço oculto perigoso.",
+        "Lei 41: Evite seguir os passos de um homem grandioso, pois a sombra dele diminuirá seu valor.",
+        "Lei 42: Fira o pastor e as ovelhas se dispersarão; neutralize a fonte geradora do problema."
+      ],
+      "exemplo": "Estrategistas que refletem fielmente o comportamento dos adversários em reuniões, fazendo-os acreditar em afinidade total até o golpe final.",
+      "por_que_importa": "Herdeiros diretos de gestões idolatradas fracassam quase sempre que tentam manter o mesmo roteiro em vez de traçar novo caminho."
+    },
+    {
+      "titulo": "O Vento da Adaptação",
+      "essencia": "Trabalhar as emoções humanas sem forçar a submissão, pregando mudanças superficiais e assumindo a maleabilidade da água.",
+      "pontos": [
+        "Lei 43: Trabalhe o coração e a mente dos outros, conquistando simpatia em vez de coerção.",
+        "Lei 44: Desarme e enfureça com o efeito espelho.",
+        "Lei 45: Pregue a necessidade de reforma, mas nunca mude muita coisa de uma só vez para não provocar pânico.",
+        "Lei 46: Nunca pareça perfeito demais, pois a ausência de defeitos aparentes atrai um ódio invejoso silencioso.",
+        "Lei 47: Não ultrapasse a meta estabelecida; na vitória, saiba a hora exata de parar.",
+        "Lei 48: Não tenha forma definida: seja flexível e adaptável como a água às mudanças circunstanciais."
+      ],
+      "exemplo": "Reformadores habilidosos que mantinham as roupagens, títulos e liturgias tradicionais intactos enquanto alteravam radicalmente as leis do reino.",
+      "por_que_importa": "A rigidez dogmática destrói carreiras; sobrevivem apenas os profissionais que adaptam sua casca às reviravoltas da época."
+    }
+  ],
+  "licoes": [
+    "A vaidade alheia é o terreno mais perigoso: nunca faça superiores se sentirem ameaçados pelo seu talento.",
+    "O silêncio é uma arma: falar menos do que o necessário protege segredos e multiplica sua autoridade natural.",
+    "Resultados concretos superam debates: vencer discussões é uma vitória oca que só cria ressentimentos ocultos.",
+    "Planejamento exige enxergar o desfecho: quem não calcula o custo final da vitória acaba destruído pelo próprio êxito.",
+    "A rigidez é a morte do estrategista: manter-se mutável e sem forma impede que adversários encontrem um alvo fixo."
+  ],
+  "historias": [
+    {
+      "artigo_wikipedia_en": "Nicolas Fouquet",
+      "conexao": "Fouquet financiou uma das festas mais deslumbrantes da história no Castelo de Vaux-le-Vicomte para impressionar Luís XIV, violando a Lei 1 ao ofuscar o rei e terminando a vida encarcerado."
+    },
+    {
+      "artigo_wikipedia_en": "Alcibiades",
+      "conexao": "O brilhante e polêmico general ateniense encarna a Lei 48 ao mudar de alianças entre Atenas, Esparta e a Pérsia, adaptando sua conduta e vestimenta a cada corte para manter a sobrevivência política."
+    },
+    {
+      "artigo_wikipedia_en": "Talleyrand",
+      "conexao": "O diplomata francês sobreviveu ileso e no centro das decisões através da Monarquia, da Revolução Francesa, do Terror Jacobino, do Império de Napoleão e da Restauração aplicando com maestria a dissimulação e o efeito espelho."
+    }
+  ],
+  "fontes_livro": [
+    "https://pt.wikipedia.org/wiki/As_48_Leis_do_Poder",
+    "https://en.wikipedia.org/wiki/The_48_Laws_of_Power",
+    "https://pt.wikipedia.org/wiki/Robert_Greene_(escritor_estadunidense)",
+    "https://en.wikipedia.org/wiki/Robert_Greene_(American_author)"
+  ]
+}
