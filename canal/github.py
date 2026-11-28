@@ -74,10 +74,16 @@ def publicar_release(tag: str, nome: str, texto: str, arquivos: list[Path]) -> s
     r = requests.get(f"{API}/repos/{_repo()}/releases/tags/{tag}", headers=_h(), timeout=60)
     if r.ok:
         requests.delete(f"{API}/repos/{_repo()}/releases/{r.json()['id']}", headers=_h(), timeout=60)
-        requests.delete(f"{API}/repos/{_repo()}/git/refs/tags/{tag}", headers=_h(), timeout=60)
-    r = requests.post(f"{API}/repos/{_repo()}/releases", headers=_h(), timeout=60,
-                      json={"tag_name": tag, "name": nome, "body": texto[:20000], "prerelease": True,
-                            "target_commitish": os.environ.get("GITHUB_SHA", "main")})
+    # a etiqueta (tag) pode sobrar de uma versão anterior mesmo sem a Release: apaga sempre
+    requests.delete(f"{API}/repos/{_repo()}/git/refs/tags/{tag}", headers=_h(), timeout=60)
+    for _ in range(2):
+        r = requests.post(f"{API}/repos/{_repo()}/releases", headers=_h(), timeout=60,
+                          json={"tag_name": tag, "name": nome, "body": texto[:20000], "prerelease": True,
+                                "target_commitish": "main"})
+        if r.ok:
+            break
+        log(f"Release: nova tentativa ({r.status_code}: {r.text[:200]})")
+        __import__("time").sleep(5)
     if not r.ok:
         log(f"Não consegui criar a Release ({r.status_code}): {r.text[:300]}\n"
             "Confira em Settings > Actions > General > Workflow permissions: 'Read and write permissions'. "
