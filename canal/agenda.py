@@ -160,8 +160,22 @@ def escolher_vencidos() -> None:
 def a_produzir() -> list[dict]:
     """Produções escolhidas cujo vídeo é hoje (produz cedo, com as cotas grátis do dia renovadas)."""
     hoje = agora().date()
-    return [p for p in producoes() if p["status"] == "escolhido" and not p.get("teste")
+    return [p for p in producoes() if livre_para_produzir(p) and not p.get("teste")
             and (dt.date.fromisoformat(p["data_video"]) - hoje).days <= 0]
+
+
+def livre_para_produzir(p: dict) -> bool:
+    """Escolhida e ninguém produzindo agora. "produzindo" só libera se falhou ou travou (mais de 6 h)."""
+    if p.get("status") == "escolhido":
+        return True
+    if p.get("status") != "produzindo":
+        return False
+    if p.get("falhou"):
+        return True
+    try:
+        return agora() - dt.datetime.fromisoformat(p.get("inicio", "")) > dt.timedelta(hours=6)
+    except ValueError:
+        return True
 
 
 def marcar(pid: str, **campos) -> None:

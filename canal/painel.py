@@ -106,7 +106,8 @@ def tratar_comandos() -> set[str]:
             telegram.enviar(f"🎬 Fazendo um vídeo de teste de <b>{arg.strip()}</b>. Leva uns 30 a 60 minutos; "
                             "te mando a prévia aqui. Não vai para o YouTube.")
         elif cmd == "/agora":
-            p = _pendente("escolhido")
+            ps = sorted([x for x in agenda.producoes() if agenda.livre_para_produzir(x)], key=lambda x: x["data_video"])
+            p = ps[0] if ps else None
             if p:
                 forcar.add(p["id"])
                 telegram.enviar(f"🎬 Começando a produção de {p['data_video']} agora.")
@@ -157,6 +158,14 @@ def tick() -> None:
     produzir = sorted(set(produzir) | forcar)
     if os.environ.get("PRODUZIR_ID"):
         produzir = [os.environ["PRODUZIR_ID"]]
+    if produzir:
+        # marca já aqui (o tick grava o estado antes da produção começar): assim um clique no Telegram
+        # durante a produção não dispara uma segunda produção do mesmo vídeo
+        p = next((x for x in agenda.producoes() if x["id"] == produzir[0]), None)
+        if p and p.get("status") == "produzindo" and not agenda.livre_para_produzir(p):
+            produzir = []
+        else:
+            agenda.marcar(produzir[0], status="produzindo", inicio=agora().isoformat(), falhou=False)
     _saida("produzir", produzir[0] if produzir else "")
     aprovados = [p["id"] for p in agenda.producoes() if p["status"] == "aprovado"]
     _saida("publicar", aprovados[0] if aprovados else "")
@@ -165,11 +174,11 @@ def tick() -> None:
 def produzir(pid: str) -> None:
     p = next(x for x in agenda.producoes() if x["id"] == pid)
     livro = p["opcoes"][p["escolhido"]]
-    agenda.marcar(pid, status="produzindo")
+    agenda.marcar(pid, status="produzindo", inicio=agora().isoformat(), falhou=False)
     try:
         res = pipeline.produzir(livro, {"tema": p["tema"], "publico": p["publico"]}, p["slug"])
     except Exception as e:
-        agenda.marcar(pid, status="escolhido")
+        agenda.marcar(pid, status="produzindo", falhou=True)   # libera para a próxima tentativa
         telegram.enviar(f"⚠️ A produção de <b>{livro['titulo']}</b> falhou: <code>{str(e)[:500]}</code>\n"
                         "Vou tentar de novo na próxima rodada da manhã (ou mande /agora).")
         raise

@@ -202,6 +202,66 @@ def _asset(nome: str) -> Path | None:
         return None
 
 
+MAX_SEG_POR_TOMADA = 7.5
+
+
+def _recortes(img: Path, W: int, H: int, quantos: int, usados: set) -> list[Path]:
+    """Cortes de câmera ("punch-in") de uma imagem: os trechos com mais detalhe, ampliados.
+    Como na edição de cinema, um corte para um plano mais fechado do mesmo momento."""
+    import cv2
+    src = cv2.imread(str(img))
+    if src is None:
+        return []
+    h, w = src.shape[:2]
+    cinza = cv2.cvtColor(cv2.resize(src, (w // 4, h // 4)), cv2.COLOR_BGR2GRAY)
+    lap = np.abs(cv2.Laplacian(cinza, cv2.CV_32F))
+    candidatos = []
+    for esc in (0.6, 0.48):
+        cw, ch = int(w * esc), int(h * esc)
+        for fx in (0.0, 0.5, 1.0):
+            for fy in (0.15, 0.5, 0.85):
+                x, y = int((w - cw) * fx), int((h - ch) * fy)
+                nota = float(lap[y // 4:(y + ch) // 4, x // 4:(x + cw) // 4].mean())
+                candidatos.append((nota, esc, x, y, cw, ch))
+    candidatos.sort(reverse=True)
+    saida, escolhidos = [], []
+    for nota, esc, x, y, cw, ch in candidatos:
+        if len(saida) >= quantos:
+            break
+        # não repete um enquadramento quase igual a outro já usado
+        if any(abs(x - a) < cw * 0.35 and abs(y - b) < ch * 0.35 for a, b in escolhidos):
+            continue
+        destino = img.with_name(f"{img.stem}_z{len(escolhidos) + 1}.jpg")
+        if destino in usados:
+            continue
+        cv2.imwrite(str(destino), cv2.resize(src[y:y + ch, x:x + cw], (W, H), interpolation=cv2.INTER_LANCZOS4),
+                    [cv2.IMWRITE_JPEG_QUALITY, 92])
+        escolhidos.append((x, y))
+        saida.append(destino)
+    return saida
+
+
+def variar_tomadas(imgs: list[Path], dur: float, W: int, H: int) -> list[Path]:
+    """Nenhuma imagem fica mais de ~7,5 s parada: se faltam imagens, cria cortes de câmera das que existem."""
+    imgs = [i for i in imgs if Path(i).exists()]
+    if not imgs:
+        return imgs
+    import math
+    precisa = min(6, math.ceil(dur / MAX_SEG_POR_TOMADA))
+    if len(imgs) >= precisa:
+        return imgs
+    faltam = precisa - len(imgs)
+    extras = {i: _recortes(Path(i), W, H, math.ceil(faltam / len(imgs)), set()) for i in imgs}
+    # intercala: plano aberto, plano fechado, próximo plano aberto, ...
+    ordem = []
+    for i in imgs:
+        ordem.append(i)
+        ordem += extras[i][:1]
+    resto = [e for i in imgs for e in extras[i][1:]]
+    ordem += resto
+    return ordem[:max(precisa, len(imgs))]
+
+
 def montar(roteiro: dict, pasta_aud: Path, pasta_img: Path, manifesto: dict, pasta_out: Path) -> dict:
     from concurrent.futures import ProcessPoolExecutor
     from . import sons
@@ -309,6 +369,8 @@ def montar(roteiro: dict, pasta_aud: Path, pasta_img: Path, manifesto: dict, pas
             continue
         ant = seq[i - 1]["tipo"] if i else "asset"
         prox = seq[i + 1]["tipo"] if i + 1 < len(seq) else "asset"
+        if it["id"] != "livro" and not it["id"].startswith("parte") and not it.get("titulo"):
+            it["imgs"] = variar_tomadas(it["imgs"], it["dur"], W, H)
         kw = {"imagens": it["imgs"], "dur": it["dur"], "destino": destino, "chave": it["id"],
               "ambiente": it.get("ambiente", ""), "fade_in": ant == "asset" or it["id"].startswith("parte"),
               "fade_out": prox == "asset" or (i + 1 < len(seq) and seq[i + 1]["id"].startswith("parte")),
