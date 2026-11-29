@@ -27,11 +27,12 @@ def disponivel() -> bool:
     return bool(os.environ.get("GITHUB_TOKEN") and os.environ.get("GITHUB_REPOSITORY"))
 
 
-LIMITE = 1_900_000_000     # o GitHub não aceita arquivos acima de 2 GB numa Release
+LIMITE = 1_150_000_000     # o GitHub aceita até 2 GB, mas arquivo menor baixa no celular sem corromper
 
 
 def caber(video: Path) -> Path:
-    """Se o vídeo passar do limite da Release, recomprime para caber (mesma resolução, sem perder o áudio)."""
+    """Se o vídeo passar de ~1,1 GB, recomprime (mesma resolução e duração, áudio intacto).
+    Arquivos gigantes chegaram corrompidos no download pelo celular (trechos sumiram)."""
     import subprocess
     video = Path(video)
     if video.suffix.lower() != ".mp4" or video.stat().st_size <= LIMITE:
@@ -40,10 +41,10 @@ def caber(video: Path) -> Path:
                                 str(video)], capture_output=True, text=True).stdout.strip() or 0)
     if dur <= 0:
         return video
-    kbps = int((LIMITE * 0.95 * 8 / dur - 200_000) / 1000)
+    kbps = max(2500, int((LIMITE * 0.95 * 8 / dur - 200_000) / 1000))
     destino = video.with_name(video.stem + "_comprimido.mp4")
-    log(f"Vídeo com {video.stat().st_size / 1e9:.2f} GB (limite 2 GB): recomprimindo a {kbps} kbps...")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-c:v", "libx264", "-preset", "veryfast",
+    log(f"Vídeo com {video.stat().st_size / 1e9:.2f} GB: recomprimindo a {kbps} kbps para baixar com segurança...")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-c:v", "libx264", "-preset", "fast",
                     "-b:v", f"{kbps}k", "-maxrate", f"{int(kbps * 1.4)}k", "-bufsize", f"{kbps * 2}k",
                     "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", str(destino)], check=True)
     destino.replace(video)
