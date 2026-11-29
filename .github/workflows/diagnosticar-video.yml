@@ -1,0 +1,32 @@
+name: Diagnosticar vídeo
+on:
+  workflow_dispatch:
+    inputs:
+      tag: { description: "Release (ex.: video-2026-11-27)", required: true }
+      run_id: { description: "(opcional) execução cujo artifact também será analisado", required: false }
+      id: { description: "(opcional) id da produção do artifact (ex.: 2026-11-27)", required: false }
+permissions:
+  contents: read
+  actions: read
+jobs:
+  diagnosticar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Vídeo da Release
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          gh release download "${{ inputs.tag }}" -p video.mp4 -D rel
+          bash scripts/diagnosticar_video.sh rel/video.mp4
+      - uses: actions/download-artifact@v4
+        if: inputs.run_id != ''
+        with:
+          name: video-${{ inputs.id }}
+          path: art
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Vídeo original (artifact)
+        if: inputs.run_id != ''
+        run: bash scripts/diagnosticar_video.sh "$(find art -name video.mp4 | head -1)"
