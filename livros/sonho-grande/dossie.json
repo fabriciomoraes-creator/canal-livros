@@ -1,0 +1,160 @@
+{
+  "autor": "Cristiane Correa",
+  "ano": "2013",
+  "ficcao": false,
+  "dominio_publico": false,
+  "tese": "A criação de um império empresarial global é impulsionada por uma cultura implacável de meritocracia, redução obsessiva de custos, metas extremamente agressivas e a atração diária de talentos superiores.",
+  "ficha": {
+    "autor_bio": "Cristiane Correa é uma jornalista e escritora brasileira especializada em negócios e gestão. Atuou por anos na revista Exame cobrindo grandes corporações e se tornou referência na publicação de bastidores de grandes impérios empresariais.",
+    "lancamento": "Lançado em 2013 no Brasil pela Editora Sextante.",
+    "no_brasil": "Editora Sextante, 2013.",
+    "impacto": "Tornou-se um dos livros de negócios mais vendidos da história do Brasil, com centenas de milhares de exemplares vendidos, sendo traduzido para diversos idiomas e adotado como leitura obrigatória por executivos e investidores.",
+    "quem_recomenda": [
+      "Jorge Paulo Lemann",
+      "Executivos do mercado financeiro e de private equity"
+    ],
+    "curiosidades": [
+      "O livro detalha como os três sócios brasileiros (Lemann, Telles e Sicupira) compraram marcas americanas icônicas como Budweiser, Burger King e Heinz.",
+      "A cultura da 3G Capital influenciou fortemente a gestão corporativa no Brasil, popularizando o Orçamento Base Zero (OBZ).",
+      "Warren Buffett se tornou parceiro de investimentos do trio brasileiro após admirar a eficiência operacional e a disciplina do grupo."
+    ]
+  },
+  "mapa": [
+    {
+      "titulo": "As Origens no Banco Garantia",
+      "essencia": "O início de um modelo de negócios baseado em jovens talentos, remuneração por desempenho e pouca hierarquia.",
+      "pontos": [
+        "Criação do Banco Garantia inspirada na cultura de parceria do Goldman Sachs",
+        "Contratação de jovens famintos por resultados em vez de currículos tradicionais",
+        "Eliminação de privilégios executivos e salas fechadas"
+      ],
+      "exemplo": "A escolha de contratar profissionais sem experiência bancária prévia, mas com extrema ambição e energia de execução.",
+      "por_que_importa": "Demonstra que a cultura corporativa e a atração dos talentos certos valem mais do que estruturas tradicionais."
+    },
+    {
+      "titulo": "A Filosofia PSD: Poor, Smart, Desire to get Rich",
+      "essencia": "A fórmula usada para selecionar os perfis com maior potencial de entrega sob pressão.",
+      "pontos": [
+        "Foco em pessoas inteligentes, dedicadas e com sede de crescimento",
+        "Alinhamento total de interesses por meio de remuneração variável alta",
+        "Ambiente de extrema cobrança e transparência nos resultados"
+      ],
+      "exemplo": "Jovens recém-formados recebendo responsabilidade de grandes operações desde o primeiro dia de trabalho.",
+      "por_que_importa": "Ensina como construir equipes focadas em alta performance e responsabilidade individual."
+    },
+    {
+      "titulo": "Entrada na Economia Real: A Compra da Brahma",
+      "essencia": "A transição do mercado financeiro para a gestão operacional de indústrias pesadas.",
+      "pontos": [
+        "Aquisição da cervejaria Brahma e a surpresa com a ineficiência interna",
+        "Corte radical de custos redundantes e privilégios da antiga diretoria",
+        "Implementação de metas claras e mensuráveis para cada fábrica"
+      ],
+      "exemplo": "A venda de carros executivos e o fim de escritórios luxuosos para direcionar capital à eficiência fabril.",
+      "por_que_importa": "Mostra como aplicar rigor financeiro em setores tradicionais para destravar valor."
+    },
+    {
+      "titulo": "Meritocracia e o Sistema 20-70-10",
+      "essencia": "A avaliação contínua de desempenho como motor de renovação e excelência.",
+      "pontos": [
+        "Recompensar generosamente os 20% melhores desempenhos",
+        "Manter e desenvolver os 70% intermediários",
+        "Desligar sistematicamente os 10% de menor rendimento"
+      ],
+      "exemplo": "Reuniões periódicas de avaliação onde metas atingidas determinam bônus milionários ou demissões.",
+      "por_que_importa": "Define a meritocracia radical como mecanismo para evitar a complacência corporativa."
+    },
+    {
+      "titulo": "Criação da Ambev e o Domínio Nacional",
+      "essencia": "A fusão histórica entre Brahma e Antarctica para criar um gigante de bebidas.",
+      "pontos": [
+        "Superação de disputas regulatórias com órgãos de concorrência",
+        "Unificação cultural entre duas empresas rivais de origens opostas",
+        "Escala operacional como vantagem competitiva insuperável"
+      ],
+      "exemplo": "A integração de redes de distribuição concorrentes para reduzir custos logísticos drásticos.",
+      "por_que_importa": "Exemplifica o poder de consolidação de mercado através da eficiência operacional."
+    },
+    {
+      "titulo": "A Conquista Global: Interbrew e Anheuser-Busch",
+      "essencia": "A expansão internacional via grandes aquisições até chegar ao topo do mercado mundial de cerveja.",
+      "pontos": [
+        "Fusão com a belga Interbrew formando a InBev",
+        "Oferta hostil e aquisição da americana Anheuser-Busch, dona da Budweiser",
+        "Exportação do modelo de gestão brasileiro para gigantes globais"
+      ],
+      "exemplo": "A aplicação do Orçamento Base Zero nos escritórios da tradicional fabricante da Budweiser nos EUA.",
+      "por_que_importa": "Revela como uma gestão disciplinada permite a empresas de países emergentes adquirir ícones mundiais."
+    },
+    {
+      "titulo": "Orçamento Base Zero (OBZ)",
+      "essencia": "A ferramenta de controle financeiro onde todas as despesas devem ser justificadas do zero a cada ano.",
+      "pontos": [
+        "Proibição de reajustar orçamentos anteriores apenas pela inflação",
+        "Questionamento diário e minucioso de cada centro de custos",
+        "Obsessão por margens operacionais elevadas em todos os negócios"
+      ],
+      "exemplo": "A checagem de gastos com cópias de papel, viagens de negócios e copos descartáveis em toda a companhia.",
+      "por_que_importa": "Oferece um método prático para eliminar desperdícios estruturais em qualquer organização."
+    },
+    {
+      "titulo": "A Criação da 3G Capital e a Parceria com Warren Buffett",
+      "essencia": "A consolidação do fundo de investimentos para comprar gigantes do setor alimentício.",
+      "pontos": [
+        "Parceria estratégica com a Berkshire Hathaway de Warren Buffett",
+        "Aquisição do Burger King, Heinz e Kraft Foods",
+        "Foco na retenção de valor a longo prazo por meio de controle acionário"
+      ],
+      "exemplo": "Buffet investindo bilhões no grupo por confiar exclusivamente na capacidade de execução dos sócios.",
+      "por_que_importa": "Ilustra como a reputação de excelente gestor atrai os maiores capitais do planeta."
+    },
+    {
+      "titulo": "Simplicidade e Foco Obsessivo",
+      "essencia": "Estilo de vida sóbrio e liderança pelo exemplo dos fundadores.",
+      "pontos": [
+        "Líderes sem ostentação corporativa, vestindo-se de forma simples",
+        "Comunicação direta, sem burocracia ou jargões complexos",
+        "Foco absoluto no negócio principal em vez de distrações colaterais"
+      ],
+      "exemplo": "Os fundadores voando de classe econômica e compartilhando salas pequenas mesmo sendo bilionários.",
+      "por_que_importa": "Reforça que o foco no essencial e o exemplo no topo mantêm a cultura viva."
+    },
+    {
+      "titulo": "Desafios, Críticas e a Resiliência do Modelo",
+      "essencia": "Os limites do corte extremo de custos e a necessidade de inovação contínua.",
+      "pontos": [
+        "Desafios de manter o crescimento quando os custos já foram cortados ao máximo",
+        "A necessidade de equilibrar eficiência operacional com inovação de produto",
+        "Adaptabilidade da liderança diante de mudanças no consumo global"
+      ],
+      "exemplo": "A necessidade de responder à ascensão das cervejas artesanais e novos hábitos alimentares.",
+      "por_que_importa": "Alertar executivos que a eficiência é vital, mas precisa coexistir com a visão estratégica de longo prazo."
+    }
+  ],
+  "licoes": [
+    "Contrate pessoas melhores e mais famintas do que você para formar uma equipe imbatível.",
+    "Cultive uma obsessão diária pelo controle de custos; cada centavo economizado vai direto para o resultado.",
+    "Estabeleça uma meritocracia real: premie fortemente quem entrega resultados e seja rápido ao corrigir quem não perfaz.",
+    "Defina poucas metas, mas garanta que sejam extremamente claras, mensuráveis e agressivas.",
+    "Lidere pelo exemplo praticando a simplicidade na rotina diária e eliminando privilégios corporativos."
+  ],
+  "historias": [
+    {
+      "artigo_wikipedia_en": "Abilio Diniz",
+      "conexao": "Empresário brasileiro que transformou o Grupo Pão de Açúcar aplicando reformulações profundas de cortes de custos e reestruturação operacional nos anos 1990, alinhando-se aos princípios de gestão focados em eficiência contados no livro."
+    },
+    {
+      "artigo_wikipedia_en": "Anitta (singer)",
+      "conexao": "Artista brasileira que aplicou conceitos de planejamento estratégico rigoroso, gestão direta da própria carreira corporativa e busca por expansão internacional acelerada baseada em metas agressivas."
+    },
+    {
+      "artigo_wikipedia_en": "Assassinato de Daniel Corrêa",
+      "conexao": "Caso judicial e policial brasileiro que evidencia o impacto devastador da falta de governança, controle e conduta em ambientes marcados por decisões sem processos definidos."
+    }
+  ],
+  "fontes_livro": [
+    "https://en.wikipedia.org/wiki/Anitta_(singer)",
+    "https://pt.wikipedia.org/wiki/Assassinato_de_Daniel_Corr%C3%AAa",
+    "https://en.wikipedia.org/wiki/Abilio_Diniz"
+  ]
+}
