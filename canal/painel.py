@@ -206,14 +206,17 @@ def roteirizar(pid: str) -> None:
         log(f"Roteiro ainda não ficou pronto ({e}); tento de novo mais tarde")
         if 3 <= agora().hour < 5:
             telegram.enviar(f"⚠️ O Gemini ficou sobrecarregado a noite toda e o roteiro de <b>{livro['titulo']}</b> "
-                            "não ficou pronto. Às 5h25 eu termino o que falta com a IA reserva (qualidade menor) "
-                            "e a prévia vai mostrar quanto ela escreveu. Se não gostar, é só tocar em 🔁 Refazer.")
+                            "ainda não ficou pronto (a IA reserva não escreve roteiro, para não perder qualidade). "
+                            "Às 5h25 eu tento de novo com o Gemini; se ele continuar fora, o vídeo atrasa e eu te aviso.")
 
 
 def produzir(pid: str) -> None:
     p = next(x for x in agenda.producoes() if x["id"] == pid)
     livro = p["opcoes"][p["escolhido"]]
     agenda.marcar(pid, status="produzindo", inicio=agora().isoformat(), falhou=False)
+    from . import llm
+    # sem permissão, a IA reserva não escreve roteiro (qualidade menor): se o Gemini estiver fora, espera
+    llm.SO_GEMINI = not config()["roteiro"].get("reserva_permitida", False)
     try:
         res = pipeline.produzir(livro, {"tema": p["tema"], "publico": p["publico"]}, p["slug"])
     except Exception as e:

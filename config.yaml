@@ -65,6 +65,7 @@ musica:
 roteiro:
   palavras_livro: 3300            # ~22 min: o livro inteiro, seção por seção, sem lacunas
   palavras_historia: 1100         # ~7 min: a história real
+  reserva_permitida: false        # a IA reserva (Groq) NÃO escreve roteiro; só o Gemini (qualidade)
   # deixe vazio para o sistema escolher sozinho o melhor modelo grátis disponível
   modelo_gemini: ""
   modelo_groq: ""

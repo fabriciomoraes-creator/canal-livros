@@ -144,32 +144,10 @@
     ],
     "escolhido": 2,
     "limite": "2026-11-28T20:00:00-03:00",
-    "status": "aguardando_aprovacao",
+    "status": "escolhido",
     "slug": "sonho-grande",
     "inicio": "2026-11-30T08:53:43.675881-03:00",
-    "falhou": false,
-    "release": "https://github.com/fabriciomoraes-creator/canal-livros/releases/tag/video-2026-11-30",
-    "publicacao": {
-      "titulo": "Sonho Grande: O Nascimento da Ambev",
-      "descricao": "Neste vídeo, desvendamos como três visionários transformaram uma pequena cervejaria em um império global. Acompanhamos a primeira reunião no antigo armazém de São Paulo, a definição da visão de competir com marcas internacionais e os primeiros R$30 mil que deram vida ao sonho.\n\nExploramos a disciplina meritocrática que eles implantaram: avaliações trimestrais rigorosas, bônus por desempenho e a cultura de cortar custos a partir do zero. Veja como o zero‑based budgeting e a negociação agressiva com fornecedores impulsionaram a expansão da Ambev.\n\nPor fim, entendemos como a estratégia de propriedade distribuída e transparência de resultados mantém a empresa ágil até hoje, servindo de modelo para startups e organizações que buscam crescer em tempos de crise.\n\n⏱️ Capítulos\n00:00 Abertura\n00:33 O livro e o autor\n01:51 A Semente de um Sonho\n04:27 A Fórmula da Meritocracia\n06:06 Corte de Custos como Estratégia\n08:35 Aquisições de Alto Impacto\n11:29 Cultura de “Owner‑Ship”\n17:22 Gestão de Pessoas – O “Talent Pool”\n22:56 Simplicidade Operacional\n27:39 Internacionalização Estratégica\n29:57 Liderança pelo Exemplo\n32:21 Resiliência e Reinvenção\n33:51 Legado e Sustentabilidade\n36:34 O Futuro da Liderança\n39:24 Abertura - O Grito da Ambição\n40:18 A Conquista de Territórios\n41:07 A Grande Jogada – Anheuser‑Busch\n41:52 Corte de Custos – O Motor do Capital\n42:22 Propriedade Compartilhada – A Cultura do Stakeholder\n42:51 Expansão Global – Adaptar Sem Perder a Essência\n43:19 Desafios Recentes – A Crise Bud Light\n43:36 Lição 1 – Visão Ousada\n43:49 Lição 2 – Meritocracia Real\n44:04 Lição 3 – Obsessão por Corte de Custos\n44:28 Lição 5 – Cultura Adaptável\n44:42 Fechamento – O Que Você Faz Com Seu Sonho Grande?\n\n📖 Livro: Sonho Grande — Cristiane Correa\nEste vídeo é um resumo com palavras próprias, feito para estimular a leitura da obra original.\n\n📚 Fontes da história real:\n• https://en.wikipedia.org/wiki/AB_InBev\n\n🎨 Cenas marcadas como \"Recriação ilustrativa\" foram geradas por inteligência artificial.\n\n🎵 Trilha sonora original composta para o canal.\n\n#SonhoGrande #Ambev #JorgeLemann #MarcelTelles #CarlosSicupira",
-      "tags": [
-        "Sonho Grande",
-        "Ambev",
-        "Jorge Lemann",
-        "Marcel Telles",
-        "Carlos Sicupira",
-        "zero based budgeting",
-        "meritocracia",
-        "empreendedorismo brasileiro",
-        "história da cerveja",
-        "livro resumo",
-        "business strategy",
-        "liderança",
-        "cultura corporativa",
-        "startup",
-        "gestão de custos"
-      ]
-    }
+    "release": "https://github.com/fabriciomoraes-creator/canal-livros/releases/tag/video-2026-11-30"
   },
   {
     "id": "2026-12-02",
