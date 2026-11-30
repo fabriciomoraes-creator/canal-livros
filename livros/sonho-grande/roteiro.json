@@ -1,0 +1,2431 @@
+{
+  "livro": {
+    "titulo": "Sonho Grande",
+    "autor": "Cristiane Correa",
+    "ano": "2013"
+  },
+  "partes": [
+    {
+      "tipo": "livro",
+      "nome": "O livro",
+      "cenas": [
+        {
+          "secao": 1,
+          "narracao": "Um sol tímido atravessa as janelas altas do antigo armazém em São Paulo. Jorge Lemann, de terno azul‑marinho, observa o chão de concreto enquanto Marcel Telles desenrola um esboço de tanques de aço. Carlos Sicupira, com o relógio de bolso antigo, conta moedas em uma mesa improvisada. O ar cheira a lúpulo e a possibilidade. Cada um sente o peso da família, mas também a urgência de algo maior.",
+          "visual": "wide shot of an industrial warehouse interior, early noon light streaming through tall windows, concrete floor, old steel brewing vats, three men in period clothing standing around a wooden desk with a vintage cash register",
+          "visuais": [
+            "close‑up of Lemann's navy tailored suit and silver tie, hand gripping a leather briefcase",
+            "over‑the‑shoulder view of Telles holding a folded blueprint of a brewery, ink lines visible"
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "cenario": "s1",
+          "capitulo": "A Semente de um Sonho",
+          "id": "c01"
+        },
+        {
+          "secao": 1,
+          "narracao": "A ideia que os une é simples, porém poderosa: transformar a cerveja brasileira em algo global. Não basta querer; é preciso definir uma visão que ultrapasse a tradição familiar. Essa visão funciona como um norte, guiando decisões quando o dinheiro é escasso e os riscos, altos. É o ponto de partida que o livro chama de “semente de um sonho”.",
+          "visual": "medium shot of the three founders seated around the wooden desk, heads leaned forward, intense expressions, sunlight casting long shadows",
+          "visuais": [
+            "close‑up of a hand placing a small stack of coins on the desk",
+            "detail of a vintage cash register’s brass lever being pulled"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "cenario": "s1",
+          "capitulo": "A Semente de um Sonho",
+          "id": "c02"
+        },
+        {
+          "secao": 1,
+          "narracao": "O primeiro ponto – ambição de transformar a cerveja brasileira – surge quando Lemann menciona a necessidade de competir com as marcas internacionais que dominam o mercado. Eles sabem que a cultura da cerveja local tem potencial, mas precisam de escala. Assim, a ambição deixa de ser um desejo e vira meta mensurável: produzir 10 mil litros nos primeiros seis meses.",
+          "visual": "close‑up of a chalkboard where “10,000 L” is written in bold, hand of Telles tracing the number with a piece of charcoal",
+          "visuais": [
+            "tight shot of Lemann’s eyes reflecting the chalk dust",
+            "macro detail of a steel brewing vat’s rivet, glinting under light"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p2"
+          ],
+          "cenario": "s1",
+          "capitulo": "A Semente de um Sonho",
+          "id": "c03"
+        },
+        {
+          "secao": 1,
+          "narracao": "O segundo ponto – formação de uma parceria de confiança – se materializa quando os três trocam apertos de mão, cada um assumindo um papel claro: Lemann cuida das finanças, Telles da operação, Sicupira do mercado. Essa divisão cria meritocracia desde o início; o sucesso de um depende da excelência do outro. A confiança não é sentimental, mas baseada em competências complementares.",
+          "visual": "over‑the‑shoulder shot of the three men shaking hands, their hands crisp and firm, background of brewing equipment blurred",
+          "visuais": [
+            "close‑up of Sicupira’s vintage pocket watch ticking",
+            "detail of Telles’ blueprint edges, showing precise measurements"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "cenario": "s1",
+          "capitulo": "A Semente de um Sonho",
+          "id": "c04"
+        },
+        {
+          "secao": 1,
+          "narracao": "O terceiro ponto – primeiros investimentos modestos – aparece quando Sicupira coloca na mesa um envelope com 30 mil reais, o capital inicial. Não há grandes investidores nem fundos de venture; o dinheiro vem das próprias economias e de um pequeno empréstimo familiar. Essa limitação obriga a equipe a ser disciplinada, a cortar desperdícios e a validar cada centavo gasto antes de avançar.",
+          "visual": "close‑up of an envelope stamped “30,000 R$”, being opened by Lemann’s hand, cash fanning out onto the wooden desk",
+          "visuais": [
+            "macro shot of a single coin landing on the desk, crisp detail",
+            "wide shot of the three founders leaning over the opened envelope, light highlighting their focused faces"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p3"
+          ],
+          "cenario": "s1",
+          "capitulo": "A Semente de um Sonho",
+          "id": "c05"
+        },
+        {
+          "secao": 1,
+          "narracao": "Por que tudo isso importa hoje? Em um mundo onde startups surgem com bilhões de dólares de investimento, a lição da semente mostra que a clareza de visão e a disciplina financeira ainda são diferenciais competitivos. Líderes modernos podem aplicar o mesmo princípio: definir um objetivo audacioso, montar uma equipe baseada em competências complementares e começar com recursos reais, não imaginários. Essa fundação cria resiliência para escalar sem perder o controle.",
+          "visual": "medium shot of a modern coworking space, a young trainee (p4) looking at a wall of post‑its with bold goals, sunlight pouring through large windows",
+          "visuais": [
+            "close‑up of the trainee’s hand placing a new post‑it that reads “Global Vision”",
+            "detail of a coffee mug with the 3G logo, steam rising"
+          ],
+          "ambiente": "neve",
+          "personagens": [
+            "p4"
+          ],
+          "cenario": "s2",
+          "capitulo": "A Semente de um Sonho",
+          "id": "c06"
+        },
+        {
+          "secao": 2,
+          "narracao": "A luz fria da manhã atravessa o vidro da sala de reuniões da Ambev. Jorge Lemann, de pé ao lado da mesa de vidro, fixa o olhar nos relatórios espalhados. Marcel Telles, segurando a prancheta com metas, faz um gesto brusco, como se cortasse o ar. O silêncio pesa, mas a expectativa de mudança pulsa entre os três fundadores.",
+          "visual": "wide shot of a modern glass conference room at sunrise, long polished table, three men in business attire, one with a navy tailored suit, another in charcoal blazer, third in double‑breasted coat, sunlight streaming through floor‑to‑ceiling windows, shadows on the floor",
+          "visuais": [
+            "close‑up of Lemann's hand gripping a leather briefcase, fingers tense",
+            "over‑the‑shoulder view of Telles pointing at a KPI chart on a digital screen, red arrows highlighting underperformance"
+          ],
+          "ambiente": "smoke",
+          "personagens": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "cenario": "s2",
+          "capitulo": "A Fórmula da Meritocracia",
+          "id": "c07"
+        },
+        {
+          "secao": 2,
+          "narracao": "Lemann explica a fórmula que vai transformar a empresa: avaliações trimestrais rigorosas, remuneração atrelada a resultados e corte de quem não entrega. Cada avaliação tem metas numéricas claras; quem falha tem seu contrato revisado. O bônus só chega ao que supera a meta, independentemente de tempo de casa. Essa disciplina cria um clima onde a única moeda aceita é o desempenho.",
+          "visual": "medium shot of Lemann standing by a whiteboard, writing 'Quarterly Review – 100% Target' in bold black marker, charts behind him",
+          "visuais": [
+            "close‑up of a performance chart with green bars rising and red bars dropping",
+            "detail of a contract document with a pen poised over a termination clause"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s2",
+          "capitulo": "A Fórmula da Meritocracia",
+          "id": "c08"
+        },
+        {
+          "secao": 2,
+          "narracao": "Na prática, a Ambev adotou o modelo na primeira grande fábrica. Os gerentes, como o p5, recebiam bônus só se a produção superasse 105 % da meta e o lucro líquido batesse o plano. Quando a linha ficou abaixo, o mesmo gerente viu seu contrato encerrado, apesar da longa carreira. O exemplo mostrou que a meritocracia não perdoa senioridade, só resultados.",
+          "visual": "close‑up of a factory manager in an orange high‑visibility vest holding a clipboard, his eyes scanning a digital display showing production numbers",
+          "visuais": [
+            "medium shot of the manager receiving a congratulatory handshake from Lemann, background of bottling line humming",
+            "detail of a termination letter stamped 'RESCINDED' next to a stack of bonus checks"
+          ],
+          "ambiente": "dust",
+          "personagens": [
+            "p5",
+            "p1"
+          ],
+          "cenario": "s3",
+          "capitulo": "A Fórmula da Meritocracia",
+          "id": "c09"
+        },
+        {
+          "secao": 2,
+          "narracao": "Hoje, a disciplina meritocrática ainda impulsiona startups brasileiras. Empresas que adotam avaliações trimestrais claras reduzem turnover e aumentam produtividade, porque cada colaborador sabe exatamente o que precisa fazer para ser recompensado. No mundo de trabalho remoto, métricas objetivas substituem a presença física, mantendo a cultura de alta performance viva e escalável.",
+          "visual": "wide shot of a modern co‑working space, diverse young professionals at desks, large screen showing real‑time performance dashboards",
+          "visuais": [
+            "close‑up of a laptop screen with a quarterly KPI dashboard, green checkmarks",
+            "over‑the‑shoulder view of a young trainee (p4) reviewing his own metrics, focused expression"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p4"
+          ],
+          "cenario": "s5",
+          "capitulo": "A Fórmula da Meritocracia",
+          "id": "c10"
+        },
+        {
+          "secao": 3,
+          "narracao": "A luz fria dos fluorescentes corta o ritmo acelerado da fábrica. Jorge Lemann, de pé ao lado de um quadro branco repleto de números vermelhos, aponta para uma linha de custos que ainda respira. Marcel Telles, segurando o plano da cervejaria, revê cada gasto: energia, manutenção, campanhas de marketing que não trazem retorno.",
+          "visual": "wide shot of a modern brewery production floor under harsh fluorescent lights, three middle-aged Brazilian men in business attire standing around a whiteboard covered with red numbers, a young mixed‑race trainee with a laptop taking notes, industrial steel vats and bottling lines in the background",
+          "visuais": [
+            "close‑up of Jorge Lemann pointing at a red cost line on the whiteboard, his navy pinstripe suit crisp, expression intense",
+            "medium shot of Marcel Telles holding a folded blueprint, gesturing toward a row of outdated machines, his charcoal blazer contrasted with the factory gray"
+          ],
+          "ambiente": "smoke",
+          "personagens": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "cenario": "s3",
+          "capitulo": "Corte de Custos como Estratégia",
+          "id": "c11"
+        },
+        {
+          "secao": 3,
+          "narracao": "Carlos Alberto Sicupira observa a reação dos gerentes, enquanto um jovem trainee anota tudo em seu laptop, atento ao detalhe.",
+          "visual": "close‑up of Jorge Lemann pointing at a red cost line on the whiteboard, his navy pinstripe suit crisp, expression intense",
+          "visuais": [
+            "wide shot of a modern brewery production floor under harsh fluorescent lights, three middle-aged Brazilian men in business attire standing around a whiteboard covered with red numbers, a young mixed‑race trainee with a laptop taking notes, industrial steel vats and bottling lines in the background",
+            "medium shot of Marcel Telles holding a folded blueprint, gesturing toward a row of outdated machines, his charcoal blazer contrasted with the factory gray"
+          ],
+          "ambiente": "smoke",
+          "personagens": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "cenario": "s3",
+          "capitulo": "Corte de Custos como Estratégia",
+          "id": "c12"
+        },
+        {
+          "secao": 3,
+          "narracao": "O ambiente vibra com tensão; cada decisão pode significar milhões a mais ou a menos no próximo trimestre.\\n\\nZero‑based budgeting entra como regra de ouro: ao invés de ajustar o orçamento do ano anterior, eles reiniciam a planilha do zero, exigindo que cada departamento justifique cada centavo.",
+          "visual": "medium shot of Marcel Telles holding a folded blueprint, gesturing toward a row of outdated machines, his charcoal blazer contrasted with the factory gray",
+          "visuais": [
+            "wide shot of a modern brewery production floor under harsh fluorescent lights, three middle-aged Brazilian men in business attire standing around a whiteboard covered with red numbers, a young mixed‑race trainee with a laptop taking notes, industrial steel vats and bottling lines in the background",
+            "close‑up of Jorge Lemann pointing at a red cost line on the whiteboard, his navy pinstripe suit crisp, expression intense"
+          ],
+          "ambiente": "smoke",
+          "personagens": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "cenario": "s3",
+          "capitulo": "Corte de Custos como Estratégia",
+          "id": "c13"
+        },
+        {
+          "secao": 3,
+          "narracao": "Não há espaço para despesas habituais que não provam valor imediato. Em seguida, o desinvestimento de ativos não‑essenciais ganha forma: máquinas antigas, linhas de produção subutilizadas e até imóveis que não contribuem para a cadeia de valor são vendidos ou desativadas, liberando capital.",
+          "visual": "wide shot of a modern brewery production floor under harsh fluorescent lights, three middle-aged Brazilian men in business attire standing around a whiteboard covered with red numbers, a young mixed‑race trainee with a laptop taking notes, industrial steel vats and bottling lines in the background",
+          "visuais": [
+            "close‑up of Jorge Lemann pointing at a red cost line on the whiteboard, his navy pinstripe suit crisp, expression intense",
+            "medium shot of Marcel Telles holding a folded blueprint, gesturing toward a row of outdated machines, his charcoal blazer contrasted with the factory gray"
+          ],
+          "ambiente": "smoke",
+          "personagens": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "cenario": "s3",
+          "capitulo": "Corte de Custos como Estratégia",
+          "id": "c14"
+        },
+        {
+          "secao": 3,
+          "narracao": "Por fim, a negociação agressiva com fornecedores se torna rotina; contratos são reabertos, prazos são renegociados e descontos são exigidos como se fossem parte da estratégia de crescimento.\\n\\nO livro relata que, quando a Ambev decidiu adquirir a Brahma, a equipe revisou cada linha de custo da operação recém‑adquirida.",
+          "visual": "close‑up of Jorge Lemann pointing at a red cost line on the whiteboard, his navy pinstripe suit crisp, expression intense",
+          "visuais": [
+            "wide shot of a modern brewery production floor under harsh fluorescent lights, three middle-aged Brazilian men in business attire standing around a whiteboard covered with red numbers, a young mixed‑race trainee with a laptop taking notes, industrial steel vats and bottling lines in the background",
+            "medium shot of Marcel Telles holding a folded blueprint, gesturing toward a row of outdated machines, his charcoal blazer contrasted with the factory gray"
+          ],
+          "ambiente": "smoke",
+          "personagens": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "cenario": "s3",
+          "capitulo": "Corte de Custos como Estratégia",
+          "id": "c15"
+        },
+        {
+          "secao": 3,
+          "narracao": "Gastos supérfluos em marketing, como campanhas regionais duplicadas, foram cortados. O time de compras renegociou contratos de matéria‑prima, reduzindo margens de lucro mas aumentando a competitividade.",
+          "visual": "medium shot of Marcel Telles holding a folded blueprint, gesturing toward a row of outdated machines, his charcoal blazer contrasted with the factory gray",
+          "visuais": [
+            "wide shot of a modern brewery production floor under harsh fluorescent lights, three middle-aged Brazilian men in business attire standing around a whiteboard covered with red numbers, a young mixed‑race trainee with a laptop taking notes, industrial steel vats and bottling lines in the background",
+            "close‑up of Jorge Lemann pointing at a red cost line on the whiteboard, his navy pinstripe suit crisp, expression intense"
+          ],
+          "ambiente": "smoke",
+          "personagens": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "cenario": "s3",
+          "capitulo": "Corte de Custos como Estratégia",
+          "id": "c16"
+        },
+        {
+          "secao": 3,
+          "narracao": "Essa obsessão por enxugar despesas criou um colchão financeiro que permitiu reinvestir em expansão, tecnologia e novos mercados.\\n\\nHoje, em um cenário onde a inflação corrói margens e a concorrência digital pressiona preços, a disciplina de cortar custos não é mais opcional.",
+          "visual": "wide shot of a modern brewery production floor under harsh fluorescent lights, three middle-aged Brazilian men in business attire standing around a whiteboard covered with red numbers, a young mixed‑race trainee with a laptop taking notes, industrial steel vats and bottling lines in the background",
+          "visuais": [
+            "close‑up of Jorge Lemann pointing at a red cost line on the whiteboard, his navy pinstripe suit crisp, expression intense",
+            "medium shot of Marcel Telles holding a folded blueprint, gesturing toward a row of outdated machines, his charcoal blazer contrasted with the factory gray"
+          ],
+          "ambiente": "smoke",
+          "personagens": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "cenario": "s3",
+          "capitulo": "Corte de Custos como Estratégia",
+          "id": "c17"
+        },
+        {
+          "secao": 3,
+          "narracao": "Empresas que mantêm uma cultura de zero‑based budgeting conseguem realocar recursos para inovação, melhorar a experiência do cliente e sustentar crescimento mesmo em crises. O exemplo da Ambev mostra que a redução inteligente de despesas gera capital livre, essencial para investir em tecnologia, sustentabilidade e expansão internacional, mantendo a empresa ágil e resiliente.",
+          "visual": "close‑up of Jorge Lemann pointing at a red cost line on the whiteboard, his navy pinstripe suit crisp, expression intense",
+          "visuais": [
+            "wide shot of a modern brewery production floor under harsh fluorescent lights, three middle-aged Brazilian men in business attire standing around a whiteboard covered with red numbers, a young mixed‑race trainee with a laptop taking notes, industrial steel vats and bottling lines in the background",
+            "medium shot of Marcel Telles holding a folded blueprint, gesturing toward a row of outdated machines, his charcoal blazer contrasted with the factory gray"
+          ],
+          "ambiente": "smoke",
+          "personagens": [
+            "p1",
+            "p2",
+            "p3",
+            "p4"
+          ],
+          "cenario": "s3",
+          "capitulo": "Corte de Custos como Estratégia",
+          "id": "c18"
+        },
+        {
+          "secao": 4,
+          "narracao": "A câmera abre em um amanhecer nublado sobre a fábrica da Anheuser‑Busch em St. Louis. O vento levanta a bandeira da empresa enquanto caminhões carregam barris vazios. Jorge Lemann, de pé ao lado da doca, observa a linha de produção parada, a mão firme segurando a alça da mala de couro.",
+          "visual": "wide shot of Anheuser-Busch brewery exterior at dawn, mist rolling, American flag fluttering, trucks lined up, a businessman in a navy tailored suit holding a leather briefcase standing near the loading dock",
+          "visuais": [
+            "close-up of the businessman’s hand gripping the briefcase strap, rain droplets on the leather, focused expression",
+            "medium shot of the loading dock with stacked pallets and a vintage truck, soft morning light highlighting the brick façade"
+          ],
+          "ambiente": "neve",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s4",
+          "capitulo": "Aquisições de Alto Impacto",
+          "id": "c19"
+        },
+        {
+          "secao": 4,
+          "narracao": "Ele sente o peso da decisão: comprar uma gigante americana para transformar a Ambev. A tensão é palpável – o futuro da companhia depende de um único contrato, e o relógio marca cada minuto que a concorrência avança.",
+          "visual": "close-up of the businessman’s hand gripping the briefcase strap, rain droplets on the leather, focused expression",
+          "visuais": [
+            "wide shot of Anheuser-Busch brewery exterior at dawn, mist rolling, American flag fluttering, trucks lined up, a businessman in a navy tailored suit holding a leather briefcase standing near the loading dock",
+            "medium shot of the loading dock with stacked pallets and a vintage truck, soft morning light highlighting the brick façade"
+          ],
+          "ambiente": "neve",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s4",
+          "capitulo": "Aquisições de Alto Impacto",
+          "id": "c20"
+        },
+        {
+          "secao": 4,
+          "narracao": "Lemann explica a lógica da compra: primeiro, focar em marcas consolidadas. Anheuser‑Busch não era apenas uma cervejaria; era um portfólio de marcas globais com presença em todos os continentes. Segundo, usar dívida de baixo custo. Na época, os juros internacionais estavam em mínimos históricos, permitindo financiar a operação sem comprometer o caixa da Ambev.",
+          "visual": "over‑the‑shoulder view of Lemann presenting a slide on a digital screen showing a world map with Anheuser‑Busch brand icons, low‑interest loan documents, and flowcharts of integration steps",
+          "visuais": [
+            "close‑up of the slide highlighting the bullet points: \"Consolidated Brands\", \"Low‑Cost Debt\", \"Rapid Integration\"",
+            "medium shot of Lemann pointing to the map, his silhouette against the glowing screen, background of a modern glass conference room"
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "cenario": "s2",
+          "capitulo": "Aquisições de Alto Impacto",
+          "id": "c21"
+        },
+        {
+          "secao": 4,
+          "narracao": "Por fim, garantir integração rápida de processos – unificar sistemas de distribuição, finanças e controle de qualidade para evitar atritos operacionais. Cada ponto funciona como uma peça de um quebra‑cabeça: a marca traz reconhecimento, a dívida fornece capital e a integração assegura sinergia imediata.",
+          "visual": "close‑up of the slide highlighting the bullet points: \"Consolidated Brands\", \"Low‑Cost Debt\", \"Rapid Integration\"",
+          "visuais": [
+            "over‑the‑shoulder view of Lemann presenting a slide on a digital screen showing a world map with Anheuser‑Busch brand icons, low‑interest loan documents, and flowcharts of integration steps",
+            "medium shot of Lemann pointing to the map, his silhouette against the glowing screen, background of a modern glass conference room"
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "cenario": "s2",
+          "capitulo": "Aquisições de Alto Impacto",
+          "id": "c22"
+        },
+        {
+          "secao": 4,
+          "narracao": "O exemplo concreto acontece em 2008. Após meses de negociações intensas, Lemann, Telles e Sicupira chegam a um acordo para adquirir a Anheuser‑Busch por US$ 52 bilhões. A transação é financiada quase que totalmente por dívida emitida a juros recorde‑baixos, enquanto a Ambev mantém seu caixa operacional intacto.",
+          "visual": "dramatic wide shot of Lemann, Telles and Sicupira shaking hands with Anheuser‑Busch executives in front of the brewery entrance, American and Brazilian flags side by side",
+          "visuais": [
+            "close‑up of the handshake, focus on the clasped hands, background of the brick façade blurred",
+            "medium shot of the three Brazilian founders walking into the brewery, briefcases in hand, sunrise lighting the scene"
+          ],
+          "ambiente": "chuva",
+          "personagens": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "cenario": "s4",
+          "capitulo": "Aquisições de Alto Impacto",
+          "id": "c23"
+        },
+        {
+          "secao": 4,
+          "narracao": "Em poucos meses, as equipes de controle de qualidade da Ambev visitam as instalações americanas, ajustam parâmetros de produção e alinham as normas de segurança. O resultado? A Ambev passa de líder regional a potência global, com presença em mais de 100 países e um portfólio que inclui Budweiser, Stella Artois e Corona.",
+          "visual": "close‑up of the handshake, focus on the clasped hands, background of the brick façade blurred",
+          "visuais": [
+            "dramatic wide shot of Lemann, Telles and Sicupira shaking hands with Anheuser‑Busch executives in front of the brewery entrance, American and Brazilian flags side by side",
+            "medium shot of the three Brazilian founders walking into the brewery, briefcases in hand, sunrise lighting the scene"
+          ],
+          "ambiente": "chuva",
+          "personagens": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "cenario": "s4",
+          "capitulo": "Aquisições de Alto Impacto",
+          "id": "c24"
+        },
+        {
+          "secao": 4,
+          "narracao": "Por que isso importa hoje? A estratégia de aquisições de alto impacto mostra que crescimento agressivo não precisa ser descontrolado. Empresas que combinam marcas fortes, financiamento inteligente e integração veloz conseguem escalar sem sacrificar a disciplina financeira.",
+          "visual": "close‑up of a modern dashboard showing global sales growth, debt ratios and integration milestones, with a faint overlay of the Ambev logo",
+          "visuais": [
+            "medium shot of a diverse team of analysts reviewing the dashboard on a large screen, focused expressions",
+            "extreme close‑up of the debt ratio indicator sliding down, green light signaling healthy financing"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p6"
+          ],
+          "cenario": "s2",
+          "capitulo": "Aquisições de Alto Impacto",
+          "id": "c25"
+        },
+        {
+          "secao": 4,
+          "narracao": "No cenário atual, onde juros podem subir rapidamente, replicar o modelo de dívida de baixo custo exige monitorar o mercado de capitais e manter rating sólido. Além disso, a integração rápida evita perdas de produtividade que costumam acompanhar fusões.",
+          "visual": "medium shot of a diverse team of analysts reviewing the dashboard on a large screen, focused expressions",
+          "visuais": [
+            "close‑up of a modern dashboard showing global sales growth, debt ratios and integration milestones, with a faint overlay of the Ambev logo",
+            "extreme close‑up of the debt ratio indicator sliding down, green light signaling healthy financing"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p6"
+          ],
+          "cenario": "s2",
+          "capitulo": "Aquisições de Alto Impacto",
+          "id": "c26"
+        },
+        {
+          "secao": 4,
+          "narracao": "Assim, líderes modernos podem usar aquisições como alavanca para entrar em novos mercados, ganhar escala e preservar a saúde financeira – exatamente o que a Ambev fez ao virar a página de cervejaria regional para império global.",
+          "visual": "extreme close‑up of the debt ratio indicator sliding down, green light signaling healthy financing",
+          "visuais": [
+            "close‑up of a modern dashboard showing global sales growth, debt ratios and integration milestones, with a faint overlay of the Ambev logo",
+            "medium shot of a diverse team of analysts reviewing the dashboard on a large screen, focused expressions"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p6"
+          ],
+          "cenario": "s2",
+          "capitulo": "Aquisições de Alto Impacto",
+          "id": "c27"
+        },
+        {
+          "secao": 5,
+          "narracao": "A câmera entra pela porta de ferro da primeira fábrica artesanal, onde o sol da manhã atravessa as janelas altas e projeta listras de luz sobre tanques de cobre. Jorge Lemann, de terno navy impecável, caminha entre os operários, segurando um caderno de anotações.",
+          "visual": "wide shot of an early 1970s industrial warehouse interior with high noon light streaming through tall windows, copper brewing vats, workers in white overalls, a senior businessman in a navy tailored suit holding a notebook, standing beside a young trainee with an open laptop, tension in the air",
+          "visuais": [
+            "close-up of the businessman’s hand handing a small stock certificate to the trainee, the paper glinting in the light",
+            "over‑the‑shoulder view of the factory manager in an orange high‑visibility vest holding a production report, background of machinery"
+          ],
+          "ambiente": "dust",
+          "personagens": [
+            "p1",
+            "p4",
+            "p5"
+          ],
+          "cenario": "s1",
+          "capitulo": "Cultura de “Owner‑Ship”",
+          "id": "c28"
+        },
+        {
+          "secao": 5,
+          "narracao": "Ele para ao lado de um jovem trainee, que segura um laptop aberto mostrando o balanço da empresa. Lemann aponta para a planilha e, em voz baixa, pergunta: “Se cada um aqui fosse dono, quem cuidaria dos números quando eu não estiver?” O trainee sente o peso da pergunta, mas também a oportunidade de responder.",
+          "visual": "close-up of the businessman’s hand handing a small stock certificate to the trainee, the paper glinting in the light",
+          "visuais": [
+            "wide shot of an early 1970s industrial warehouse interior with high noon light streaming through tall windows, copper brewing vats, workers in white overalls, a senior businessman in a navy tailored suit holding a notebook, standing beside a young trainee with an open laptop, tension in the air",
+            "over‑the‑shoulder view of the factory manager in an orange high‑visibility vest holding a production report, background of machinery"
+          ],
+          "ambiente": "dust",
+          "personagens": [
+            "p1",
+            "p4",
+            "p5"
+          ],
+          "cenario": "s1",
+          "capitulo": "Cultura de “Owner‑Ship”",
+          "id": "c29"
+        },
+        {
+          "secao": 5,
+          "narracao": "A tensão cresce quando o gerente de fábrica, de colete laranja, chega com um relatório de produção atrasada e pede mais recursos. Lemann, sem perder a calma, devolve o relatório e, em vez de prometer investimentos, distribui ações simbólicas aos funcionários presentes, explicando que a propriedade real vem da responsabilidade diária.",
+          "visual": "over‑the‑shoulder view of the factory manager in an orange high‑visibility vest holding a production report, background of machinery",
+          "visuais": [
+            "wide shot of an early 1970s industrial warehouse interior with high noon light streaming through tall windows, copper brewing vats, workers in white overalls, a senior businessman in a navy tailored suit holding a notebook, standing beside a young trainee with an open laptop, tension in the air",
+            "close-up of the businessman’s hand handing a small stock certificate to the trainee, the paper glinting in the light"
+          ],
+          "ambiente": "dust",
+          "personagens": [
+            "p1",
+            "p4",
+            "p5"
+          ],
+          "cenario": "s1",
+          "capitulo": "Cultura de “Owner‑Ship”",
+          "id": "c30"
+        },
+        {
+          "secao": 5,
+          "narracao": "O gesto transforma a atmosfera: os rostos antes cansados se iluminam, e o som da maquinaria parece ganhar um ritmo de colaboração. Essa cena dramatiza o ponto central da cultura de “owner‑ship”: a participação acionária dos funcionários não é um bônus, mas um contrato implícito de cuidado e iniciativa.",
+          "visual": "wide shot of an early 1970s industrial warehouse interior with high noon light streaming through tall windows, copper brewing vats, workers in white overalls, a senior businessman in a navy tailored suit holding a notebook, standing beside a young trainee with an open laptop, tension in the air",
+          "visuais": [
+            "close-up of the businessman’s hand handing a small stock certificate to the trainee, the paper glinting in the light",
+            "over‑the‑shoulder view of the factory manager in an orange high‑visibility vest holding a production report, background of machinery"
+          ],
+          "ambiente": "dust",
+          "personagens": [
+            "p1",
+            "p4",
+            "p5"
+          ],
+          "cenario": "s1",
+          "capitulo": "Cultura de “Owner‑Ship”",
+          "id": "c31"
+        },
+        {
+          "secao": 5,
+          "narracao": "A ideia se desdobra em três pilares. Primeiro, a participação acionária: ao receber ações, cada colaborador tem um pedaço do lucro e, mais importante, do risco. Isso cria um incentivo alinhado, onde cortar desperdício ou melhorar processos passa a ser um ato pessoal, não apenas corporativo.",
+          "visual": "close-up of the businessman’s hand handing a small stock certificate to the trainee, the paper glinting in the light",
+          "visuais": [
+            "wide shot of an early 1970s industrial warehouse interior with high noon light streaming through tall windows, copper brewing vats, workers in white overalls, a senior businessman in a navy tailored suit holding a notebook, standing beside a young trainee with an open laptop, tension in the air",
+            "over‑the‑shoulder view of the factory manager in an orange high‑visibility vest holding a production report, background of machinery"
+          ],
+          "ambiente": "dust",
+          "personagens": [
+            "p1",
+            "p4",
+            "p5"
+          ],
+          "cenario": "s1",
+          "capitulo": "Cultura de “Owner‑Ship”",
+          "id": "c32"
+        },
+        {
+          "secao": 5,
+          "narracao": "Segundo, a comunicação transparente de resultados: as reuniões semanais são abertas, com telas mostrando receitas, custos e metas em tempo real. Não há segredos; todos sabem exatamente como a empresa está performando, o que permite ajustes rápidos e decisões informadas.",
+          "visual": "over‑the‑shoulder view of the factory manager in an orange high‑visibility vest holding a production report, background of machinery",
+          "visuais": [
+            "wide shot of an early 1970s industrial warehouse interior with high noon light streaming through tall windows, copper brewing vats, workers in white overalls, a senior businessman in a navy tailored suit holding a notebook, standing beside a young trainee with an open laptop, tension in the air",
+            "close-up of the businessman’s hand handing a small stock certificate to the trainee, the paper glinting in the light"
+          ],
+          "ambiente": "dust",
+          "personagens": [
+            "p1",
+            "p4",
+            "p5"
+          ],
+          "cenario": "s1",
+          "capitulo": "Cultura de “Owner‑Ship”",
+          "id": "c33"
+        },
+        {
+          "secao": 5,
+          "narracao": "Terceiro, o empoderamento das equipes locais: cada unidade tem autonomia para negociar fornecedores, adaptar promoções ao mercado regional e até ajustar o layout da produção. Essa descentralização gera agilidade, porque quem conhece o chão de fábrica tem poder de decisão imediato. O livro cita a experiência da Burger King Brasil em 2015.",
+          "visual": "wide shot of an early 1970s industrial warehouse interior with high noon light streaming through tall windows, copper brewing vats, workers in white overalls, a senior businessman in a navy tailored suit holding a notebook, standing beside a young trainee with an open laptop, tension in the air",
+          "visuais": [
+            "close-up of the businessman’s hand handing a small stock certificate to the trainee, the paper glinting in the light",
+            "over‑the‑shoulder view of the factory manager in an orange high‑visibility vest holding a production report, background of machinery"
+          ],
+          "ambiente": "dust",
+          "personagens": [
+            "p1",
+            "p4",
+            "p5"
+          ],
+          "cenario": "s1",
+          "capitulo": "Cultura de “Owner‑Ship”",
+          "id": "c34"
+        },
+        {
+          "secao": 5,
+          "narracao": "Cada gerente de restaurante recebeu um pacote de ações da Ambev e, junto a isso, um “kit de autonomia”: a liberdade de reduzir custos operacionais, como renegociar contratos de energia ou otimizar o estoque de ingredientes, sem precisar de aprovação da matriz.",
+          "visual": "close-up of the businessman’s hand handing a small stock certificate to the trainee, the paper glinting in the light",
+          "visuais": [
+            "wide shot of an early 1970s industrial warehouse interior with high noon light streaming through tall windows, copper brewing vats, workers in white overalls, a senior businessman in a navy tailored suit holding a notebook, standing beside a young trainee with an open laptop, tension in the air",
+            "over‑the‑shoulder view of the factory manager in an orange high‑visibility vest holding a production report, background of machinery"
+          ],
+          "ambiente": "dust",
+          "personagens": [
+            "p1",
+            "p4",
+            "p5"
+          ],
+          "cenario": "s1",
+          "capitulo": "Cultura de “Owner‑Ship”",
+          "id": "c35"
+        },
+        {
+          "secao": 5,
+          "narracao": "Um gerente, ao perceber que o consumo de energia estava alto, instalou sensores de luz que diminuíam a iluminação após o horário de pico, gerando economia que se refletiu diretamente no seu bônus de acionista. Esse exemplo ilustra como a propriedade distribuída transforma decisões cotidianas em investimentos de longo prazo. Por que isso importa hoje?",
+          "visual": "over‑the‑shoulder view of the factory manager in an orange high‑visibility vest holding a production report, background of machinery",
+          "visuais": [
+            "wide shot of an early 1970s industrial warehouse interior with high noon light streaming through tall windows, copper brewing vats, workers in white overalls, a senior businessman in a navy tailored suit holding a notebook, standing beside a young trainee with an open laptop, tension in the air",
+            "close-up of the businessman’s hand handing a small stock certificate to the trainee, the paper glinting in the light"
+          ],
+          "ambiente": "dust",
+          "personagens": [
+            "p1",
+            "p4",
+            "p5"
+          ],
+          "cenario": "s1",
+          "capitulo": "Cultura de “Owner‑Ship”",
+          "id": "c36"
+        },
+        {
+          "secao": 5,
+          "narracao": "Em um mercado saturado, a velocidade de resposta ao cliente determina quem sobrevive. Empresas que ainda centralizam decisões perdem tempo valioso; já as que adotam o “owner‑ship” criam milhares de mini‑líderes que agem como CEOs de suas áreas. Isso se traduz em maior inovação, menor rotatividade e, sobretudo, em resultados financeiros consistentes, mesmo em crises.",
+          "visual": "wide shot of an early 1970s industrial warehouse interior with high noon light streaming through tall windows, copper brewing vats, workers in white overalls, a senior businessman in a navy tailored suit holding a notebook, standing beside a young trainee with an open laptop, tension in the air",
+          "visuais": [
+            "close-up of the businessman’s hand handing a small stock certificate to the trainee, the paper glinting in the light",
+            "over‑the‑shoulder view of the factory manager in an orange high‑visibility vest holding a production report, background of machinery"
+          ],
+          "ambiente": "dust",
+          "personagens": [
+            "p1",
+            "p4",
+            "p5"
+          ],
+          "cenario": "s1",
+          "capitulo": "Cultura de “Owner‑Ship”",
+          "id": "c37"
+        },
+        {
+          "secao": 5,
+          "narracao": "Em tempos de trabalho remoto e equipes dispersas, a sensação de propriedade mantém o engajamento e a responsabilidade, evitando a cultura de “passivo‑agente”.",
+          "visual": "close-up of the businessman’s hand handing a small stock certificate to the trainee, the paper glinting in the light",
+          "visuais": [
+            "wide shot of an early 1970s industrial warehouse interior with high noon light streaming through tall windows, copper brewing vats, workers in white overalls, a senior businessman in a navy tailored suit holding a notebook, standing beside a young trainee with an open laptop, tension in the air",
+            "over‑the‑shoulder view of the factory manager in an orange high‑visibility vest holding a production report, background of machinery"
+          ],
+          "ambiente": "dust",
+          "personagens": [
+            "p1",
+            "p4",
+            "p5"
+          ],
+          "cenario": "s1",
+          "capitulo": "Cultura de “Owner‑Ship”",
+          "id": "c38"
+        },
+        {
+          "secao": 5,
+          "narracao": "Corta para o escritório da Burger King Brasil, 2015. A luz natural inunda o espaço aberto, onde paredes de vidro revelam a cidade ao fundo. No centro, um gerente de restaurante, de camisa branca e gravata laranja, revisa um painel digital que mostra consumo de energia, custos e lucro líquido.",
+          "visual": "wide shot of a modern open‑plan office with bright natural light, orange and white branding, glass walls, a wall of employee stock certificates, a manager reviewing a digital KPI screen",
+          "visuais": [
+            "close‑up of the manager’s hand holding a stock certificate envelope, fingers slightly trembling",
+            "medium shot of the digital screen showing a drop in energy consumption and a rise in profit, with the manager’s face reflected in the glass"
+          ],
+          "ambiente": "none",
+          "personagens": [
+            "p2",
+            "p4"
+          ],
+          "cenario": "s5",
+          "capitulo": "Cultura de “Owner‑Ship”",
+          "id": "c39"
+        },
+        {
+          "secao": 5,
+          "narracao": "Ao seu lado, um colega segura um envelope contendo ações da Ambev. O gerente levanta a vista, respira fundo e decide mudar o horário de funcionamento das luzes externas, ajustando o sistema de sensores.",
+          "visual": "close‑up of the manager’s hand holding a stock certificate envelope, fingers slightly trembling",
+          "visuais": [
+            "wide shot of a modern open‑plan office with bright natural light, orange and white branding, glass walls, a wall of employee stock certificates, a manager reviewing a digital KPI screen",
+            "medium shot of the digital screen showing a drop in energy consumption and a rise in profit, with the manager’s face reflected in the glass"
+          ],
+          "ambiente": "none",
+          "personagens": [
+            "p2",
+            "p4"
+          ],
+          "cenario": "s5",
+          "capitulo": "Cultura de “Owner‑Ship”",
+          "id": "c40"
+        },
+        {
+          "secao": 5,
+          "narracao": "Enquanto ele faz a alteração, a câmera foca no sorriso satisfeito de um colaborador que observa o número de economia subir no monitor. O gesto simples gera um efeito cascata: a equipe inteira sente que aquele ajuste foi fruto de sua própria iniciativa, não de uma diretiva distante.",
+          "visual": "medium shot of the digital screen showing a drop in energy consumption and a rise in profit, with the manager’s face reflected in the glass",
+          "visuais": [
+            "wide shot of a modern open‑plan office with bright natural light, orange and white branding, glass walls, a wall of employee stock certificates, a manager reviewing a digital KPI screen",
+            "close‑up of the manager’s hand holding a stock certificate envelope, fingers slightly trembling"
+          ],
+          "ambiente": "none",
+          "personagens": [
+            "p2",
+            "p4"
+          ],
+          "cenario": "s5",
+          "capitulo": "Cultura de “Owner‑Ship”",
+          "id": "c41"
+        },
+        {
+          "secao": 5,
+          "narracao": "A cena reforça o terceiro ponto da seção – empoderamento das equipes locais – mostrando que decisões antes reservadas à alta administração agora são tomadas no nível do ponto de venda, com impacto direto nos resultados. A explicação se aprofunda: ao dar ações, a empresa cria um “circuito de responsabilidade”.",
+          "visual": "wide shot of a modern open‑plan office with bright natural light, orange and white branding, glass walls, a wall of employee stock certificates, a manager reviewing a digital KPI screen",
+          "visuais": [
+            "close‑up of the manager’s hand holding a stock certificate envelope, fingers slightly trembling",
+            "medium shot of the digital screen showing a drop in energy consumption and a rise in profit, with the manager’s face reflected in the glass"
+          ],
+          "ambiente": "none",
+          "personagens": [
+            "p2",
+            "p4"
+          ],
+          "cenario": "s5",
+          "capitulo": "Cultura de “Owner‑Ship”",
+          "id": "c42"
+        },
+        {
+          "secao": 5,
+          "narracao": "Cada colaborador vê seu nome no registro de acionistas e entende que o sucesso da empresa é também seu sucesso pessoal. A transparência dos resultados, exibida em telas de KPI, elimina rumores e cria um ambiente de confiança onde os números são discussões abertas, não segredos.",
+          "visual": "close‑up of the manager’s hand holding a stock certificate envelope, fingers slightly trembling",
+          "visuais": [
+            "wide shot of a modern open‑plan office with bright natural light, orange and white branding, glass walls, a wall of employee stock certificates, a manager reviewing a digital KPI screen",
+            "medium shot of the digital screen showing a drop in energy consumption and a rise in profit, with the manager’s face reflected in the glass"
+          ],
+          "ambiente": "none",
+          "personagens": [
+            "p2",
+            "p4"
+          ],
+          "cenario": "s5",
+          "capitulo": "Cultura de “Owner‑Ship”",
+          "id": "c43"
+        },
+        {
+          "secao": 5,
+          "narracao": "O empoderamento local permite que gerentes ajustem estratégias de preço, campanhas de marketing ou processos operacionais sem esperar aprovação de camadas hierárquicas, reduzindo o tempo de resposta de semanas para horas. Esse modelo se aplica a startups de tecnologia, fábricas de produção e até organizações sem fins lucrativos.",
+          "visual": "medium shot of the digital screen showing a drop in energy consumption and a rise in profit, with the manager’s face reflected in the glass",
+          "visuais": [
+            "wide shot of a modern open‑plan office with bright natural light, orange and white branding, glass walls, a wall of employee stock certificates, a manager reviewing a digital KPI screen",
+            "close‑up of the manager’s hand holding a stock certificate envelope, fingers slightly trembling"
+          ],
+          "ambiente": "none",
+          "personagens": [
+            "p2",
+            "p4"
+          ],
+          "cenario": "s5",
+          "capitulo": "Cultura de “Owner‑Ship”",
+          "id": "c44"
+        },
+        {
+          "secao": 5,
+          "narracao": "Quando cada membro tem participação real nos resultados e acesso total às métricas, a cultura de “owner‑ship” impulsiona a eficiência e a inovação. Em tempos de transformação digital, a propriedade distribuída é a ponte entre estratégia corporativa e execução ágil, garantindo que a empresa continue competitiva mesmo diante de disrupções de mercado.",
+          "visual": "wide shot of a modern open‑plan office with bright natural light, orange and white branding, glass walls, a wall of employee stock certificates, a manager reviewing a digital KPI screen",
+          "visuais": [
+            "close‑up of the manager’s hand holding a stock certificate envelope, fingers slightly trembling",
+            "medium shot of the digital screen showing a drop in energy consumption and a rise in profit, with the manager’s face reflected in the glass"
+          ],
+          "ambiente": "none",
+          "personagens": [
+            "p2",
+            "p4"
+          ],
+          "cenario": "s5",
+          "capitulo": "Cultura de “Owner‑Ship”",
+          "id": "c45"
+        },
+        {
+          "secao": 6,
+          "narracao": "A câmera abre num corredor iluminado por luz de néon que reflete no piso de cimento da primeira fábrica artesanal. O som de máquinas antigas ecoa, mas o foco está no jovem trainee, mochila nas costas, observando atentamente um veterano operário ajustar a válvula de um tanque.",
+          "visual": "wide shot of an industrial warehouse corridor with neon lighting, concrete floor reflecting the light, old brewing vats in the background, a young mixed‑race trainee in a navy polo and denim jacket walking with a backpack, senior executive in a navy tailored suit watching from a distance",
+          "visuais": [
+            "close‑up of the trainee's hands gripping the backpack strap, focus on the logo of 3G on the jacket, soft depth of field",
+            "over‑the‑shoulder view of Lemann's perspective, showing the trainee and the old steel tank, ambient neon glow"
+          ],
+          "ambiente": "neon glow",
+          "personagens": [
+            "p1",
+            "p4"
+          ],
+          "cenario": "s1",
+          "capitulo": "Gestão de Pessoas – O “Talent Pool”",
+          "id": "c46"
+        },
+        {
+          "secao": 6,
+          "narracao": "O trainee sente o peso da expectativa: ele precisa provar que pode absorver tudo em dias, não em anos. Ao fundo, Jorge Lemann, em seu terno navy, observa a cena de longe, anotando mentalmente quem demonstra rapidez de aprendizado. O clima é de urgência; a meritocracia ainda não foi dita, mas já pulsa nos olhares.",
+          "visual": "close‑up of the trainee's hands gripping the backpack strap, focus on the logo of 3G on the jacket, soft depth of field",
+          "visuais": [
+            "wide shot of an industrial warehouse corridor with neon lighting, concrete floor reflecting the light, old brewing vats in the background, a young mixed‑race trainee in a navy polo and denim jacket walking with a backpack, senior executive in a navy tailored suit watching from a distance",
+            "over‑the‑shoulder view of Lemann's perspective, showing the trainee and the old steel tank, ambient neon glow"
+          ],
+          "ambiente": "neon glow",
+          "personagens": [
+            "p1",
+            "p4"
+          ],
+          "cenario": "s1",
+          "capitulo": "Gestão de Pessoas – O “Talent Pool”",
+          "id": "c47"
+        },
+        {
+          "secao": 6,
+          "narracao": "Lemann se aproxima, coloca a mão no ombro do trainee e indica a sala de treinamento. Lá, um cronômetro marca 30 minutos enquanto o grupo de jovens gira entre três estações: produção, logística e finanças. Cada parada tem um desafio prático que deve ser resolvido antes do próximo toque.",
+          "visual": "over‑the‑shoulder view of Lemann's perspective, showing the trainee and the old steel tank, ambient neon glow",
+          "visuais": [
+            "wide shot of an industrial warehouse corridor with neon lighting, concrete floor reflecting the light, old brewing vats in the background, a young mixed‑race trainee in a navy polo and denim jacket walking with a backpack, senior executive in a navy tailored suit watching from a distance",
+            "close‑up of the trainee's hands gripping the backpack strap, focus on the logo of 3G on the jacket, soft depth of field"
+          ],
+          "ambiente": "neon glow",
+          "personagens": [
+            "p1",
+            "p4"
+          ],
+          "cenario": "s1",
+          "capitulo": "Gestão de Pessoas – O “Talent Pool”",
+          "id": "c48"
+        },
+        {
+          "secao": 6,
+          "narracao": "O método de rotação expõe o talento a diferentes áreas, forçando adaptação e revelando quem tem visão sistêmica. A ideia central é simples: ao mover pessoas rapidamente, a empresa cria um “Talent Pool” onde o melhor surge naturalmente. O programa de trainee da Ambev, descrito no livro, funciona exatamente assim.",
+          "visual": "wide shot of an industrial warehouse corridor with neon lighting, concrete floor reflecting the light, old brewing vats in the background, a young mixed‑race trainee in a navy polo and denim jacket walking with a backpack, senior executive in a navy tailored suit watching from a distance",
+          "visuais": [
+            "close‑up of the trainee's hands gripping the backpack strap, focus on the logo of 3G on the jacket, soft depth of field",
+            "over‑the‑shoulder view of Lemann's perspective, showing the trainee and the old steel tank, ambient neon glow"
+          ],
+          "ambiente": "neon glow",
+          "personagens": [
+            "p1",
+            "p4"
+          ],
+          "cenario": "s1",
+          "capitulo": "Gestão de Pessoas – O “Talent Pool”",
+          "id": "c49"
+        },
+        {
+          "secao": 6,
+          "narracao": "Jovens promissores são inseridos em ciclos de três meses, passando por funções distintas dentro da companhia. Aqueles que superam as métricas – velocidade, qualidade e iniciativa – recebem promoções aceleradas, muitas vezes pulando cargos que levariam anos para serem alcançados. Essa dinâmica gera líderes que conhecem a operação de dentro para fora.",
+          "visual": "close‑up of the trainee's hands gripping the backpack strap, focus on the logo of 3G on the jacket, soft depth of field",
+          "visuais": [
+            "wide shot of an industrial warehouse corridor with neon lighting, concrete floor reflecting the light, old brewing vats in the background, a young mixed‑race trainee in a navy polo and denim jacket walking with a backpack, senior executive in a navy tailored suit watching from a distance",
+            "over‑the‑shoulder view of Lemann's perspective, showing the trainee and the old steel tank, ambient neon glow"
+          ],
+          "ambiente": "neon glow",
+          "personagens": [
+            "p1",
+            "p4"
+          ],
+          "cenario": "s1",
+          "capitulo": "Gestão de Pessoas – O “Talent Pool”",
+          "id": "c50"
+        },
+        {
+          "secao": 6,
+          "narracao": "Por que isso importa hoje? No mercado de tecnologia e consumo, a escassez de talentos críticos exige respostas rápidas. Empresas que cultivam um pool interno evitam a dependência de recrutamento externo caro e ainda garantem que os gestores já compartilhem a cultura de alta performance.",
+          "visual": "over‑the‑shoulder view of Lemann's perspective, showing the trainee and the old steel tank, ambient neon glow",
+          "visuais": [
+            "wide shot of an industrial warehouse corridor with neon lighting, concrete floor reflecting the light, old brewing vats in the background, a young mixed‑race trainee in a navy polo and denim jacket walking with a backpack, senior executive in a navy tailored suit watching from a distance",
+            "close‑up of the trainee's hands gripping the backpack strap, focus on the logo of 3G on the jacket, soft depth of field"
+          ],
+          "ambiente": "neon glow",
+          "personagens": [
+            "p1",
+            "p4"
+          ],
+          "cenario": "s1",
+          "capitulo": "Gestão de Pessoas – O “Talent Pool”",
+          "id": "c51"
+        },
+        {
+          "secao": 6,
+          "narracao": "O resultado é uma força‑trabaho que se adapta a mudanças bruscas, como crises econômicas ou novas regulamentações, mantendo a competitividade.",
+          "visual": "wide shot of an industrial warehouse corridor with neon lighting, concrete floor reflecting the light, old brewing vats in the background, a young mixed‑race trainee in a navy polo and denim jacket walking with a backpack, senior executive in a navy tailored suit watching from a distance",
+          "visuais": [
+            "close‑up of the trainee's hands gripping the backpack strap, focus on the logo of 3G on the jacket, soft depth of field",
+            "over‑the‑shoulder view of Lemann's perspective, showing the trainee and the old steel tank, ambient neon glow"
+          ],
+          "ambiente": "neon glow",
+          "personagens": [
+            "p1",
+            "p4"
+          ],
+          "cenario": "s1",
+          "capitulo": "Gestão de Pessoas – O “Talent Pool”",
+          "id": "c52"
+        },
+        {
+          "secao": 6,
+          "narracao": "Corta para a moderna sala de reuniões da Ambev, início dos anos 2000. Uma mesa de vidro reluzente ocupa o centro, rodeada por cadeiras de couro preto. No centro, um grande ecrã digital exibe gráficos de desempenho em tempo real.",
+          "visual": "medium shot of a sleek glass conference room with floor‑to‑ceiling windows showing a city skyline, a digital screen displaying colorful KPI charts, Marcel Telles in a charcoal blazer holding a folded blueprint, a young trainee in a navy polo seated at the polished table",
+          "visuais": [
+            "close‑up of the digital screen showing performance graphs, vibrant colors, clear numbers",
+            "over‑the‑shoulder view of Marcel pointing at the blueprint while the trainee watches attentively"
+          ],
+          "ambiente": "soft daylight",
+          "personagens": [
+            "p2",
+            "p4"
+          ],
+          "cenario": "s2",
+          "capitulo": "Gestão de Pessoas – O “Talent Pool”",
+          "id": "c53"
+        },
+        {
+          "secao": 6,
+          "narracao": "O trainee, agora com a camisa azul aberta, senta ao lado de Marcel Telles, que segura um blueprint dobrado da fábrica. A tensão aumenta quando o gestor pede que cada participante avalie o colega usando métricas claras: produção por hora, taxa de erro e iniciativa de melhoria. A avaliação baseada em métricas elimina subjetividade.",
+          "visual": "close‑up of the digital screen showing performance graphs, vibrant colors, clear numbers",
+          "visuais": [
+            "medium shot of a sleek glass conference room with floor‑to‑ceiling windows showing a city skyline, a digital screen displaying colorful KPI charts, Marcel Telles in a charcoal blazer holding a folded blueprint, a young trainee in a navy polo seated at the polished table",
+            "over‑the‑shoulder view of Marcel pointing at the blueprint while the trainee watches attentively"
+          ],
+          "ambiente": "soft daylight",
+          "personagens": [
+            "p2",
+            "p4"
+          ],
+          "cenario": "s2",
+          "capitulo": "Gestão de Pessoas – O “Talent Pool”",
+          "id": "c54"
+        },
+        {
+          "secao": 6,
+          "narracao": "Cada ponto é quantificado; quem supera a meta de 110% ganha bônus imediato, quem fica abaixo de 80% entra em plano de desenvolvimento ou é desligado. O processo é transparente: os números aparecem no ecrã, todos veem quem está progredindo. Essa clareza cria uma competição saudável e reforça a disciplina.",
+          "visual": "over‑the‑shoulder view of Marcel pointing at the blueprint while the trainee watches attentively",
+          "visuais": [
+            "medium shot of a sleek glass conference room with floor‑to‑ceiling windows showing a city skyline, a digital screen displaying colorful KPI charts, Marcel Telles in a charcoal blazer holding a folded blueprint, a young trainee in a navy polo seated at the polished table",
+            "close‑up of the digital screen showing performance graphs, vibrant colors, clear numbers"
+          ],
+          "ambiente": "soft daylight",
+          "personagens": [
+            "p2",
+            "p4"
+          ],
+          "cenario": "s2",
+          "capitulo": "Gestão de Pessoas – O “Talent Pool”",
+          "id": "c55"
+        },
+        {
+          "secao": 6,
+          "narracao": "No exemplo do livro, a Ambev implementou um sistema de avaliação trimestral onde as métricas são definidas por cada área, mas alinhadas ao objetivo global de crescimento. Funcionários que entregam resultados excepcionais recebem promoções rápidas – alguns passam de analista a gerente em menos de um ano.",
+          "visual": "medium shot of a sleek glass conference room with floor‑to‑ceiling windows showing a city skyline, a digital screen displaying colorful KPI charts, Marcel Telles in a charcoal blazer holding a folded blueprint, a young trainee in a navy polo seated at the polished table",
+          "visuais": [
+            "close‑up of the digital screen showing performance graphs, vibrant colors, clear numbers",
+            "over‑the‑shoulder view of Marcel pointing at the blueprint while the trainee watches attentively"
+          ],
+          "ambiente": "soft daylight",
+          "personagens": [
+            "p2",
+            "p4"
+          ],
+          "cenario": "s2",
+          "capitulo": "Gestão de Pessoas – O “Talent Pool”",
+          "id": "c56"
+        },
+        {
+          "secao": 6,
+          "narracao": "O programa também inclui feedback 360°, mas sempre ancorado em dados. Hoje, com o trabalho remoto e equipes distribuídas, métricas objetivas são ainda mais cruciais. Elas permitem que líderes avaliem desempenho independentemente da localização, garantindo que o talento seja reconhecido e recompensado de forma justa.",
+          "visual": "close‑up of the digital screen showing performance graphs, vibrant colors, clear numbers",
+          "visuais": [
+            "medium shot of a sleek glass conference room with floor‑to‑ceiling windows showing a city skyline, a digital screen displaying colorful KPI charts, Marcel Telles in a charcoal blazer holding a folded blueprint, a young trainee in a navy polo seated at the polished table",
+            "over‑the‑shoulder view of Marcel pointing at the blueprint while the trainee watches attentively"
+          ],
+          "ambiente": "soft daylight",
+          "personagens": [
+            "p2",
+            "p4"
+          ],
+          "cenario": "s2",
+          "capitulo": "Gestão de Pessoas – O “Talent Pool”",
+          "id": "c57"
+        },
+        {
+          "secao": 6,
+          "narracao": "Empresas que adotam essa prática mantêm alta motivação e evitam o risco de favoritismo, essencial para atrair e reter os melhores profissionais em um mercado competitivo.",
+          "visual": "over‑the‑shoulder view of Marcel pointing at the blueprint while the trainee watches attentively",
+          "visuais": [
+            "medium shot of a sleek glass conference room with floor‑to‑ceiling windows showing a city skyline, a digital screen displaying colorful KPI charts, Marcel Telles in a charcoal blazer holding a folded blueprint, a young trainee in a navy polo seated at the polished table",
+            "close‑up of the digital screen showing performance graphs, vibrant colors, clear numbers"
+          ],
+          "ambiente": "soft daylight",
+          "personagens": [
+            "p2",
+            "p4"
+          ],
+          "cenario": "s2",
+          "capitulo": "Gestão de Pessoas – O “Talent Pool”",
+          "id": "c58"
+        },
+        {
+          "secao": 6,
+          "narracao": "A última cena mostra o corredor da fábrica ao entardecer, luz dourada filtrando pelas janelas altas. O gerente de fábrica, p5, caminha ao lado do trainee, segurando um clipboard com gráficos de produção.",
+          "visual": "wide shot of an industrial production floor at sunset, golden light streaming through high windows, the factory manager in an orange high‑visibility vest holding a clipboard, the trainee in a navy polo standing beside him, rows of bottling machines in the background",
+          "visuais": [
+            "close‑up of the clipboard showing a graph with a rising curve, hand of the manager pointing at the peak",
+            "medium shot of the trainee's face, half‑lit by the sunset, expression of confidence"
+          ],
+          "ambiente": "golden hour",
+          "personagens": [
+            "p5",
+            "p4"
+          ],
+          "cenario": "s3",
+          "capitulo": "Gestão de Pessoas – O “Talent Pool”",
+          "id": "c59"
+        },
+        {
+          "secao": 6,
+          "narracao": "Ele explica que, após a rotação, o talento recém‑formado lidera uma equipe de operários, aplicando melhorias que reduzem o tempo de ciclo em 12%. A promoção rápida não é um presente, mas a consequência de métricas consistentes.",
+          "visual": "close‑up of the clipboard showing a graph with a rising curve, hand of the manager pointing at the peak",
+          "visuais": [
+            "wide shot of an industrial production floor at sunset, golden light streaming through high windows, the factory manager in an orange high‑visibility vest holding a clipboard, the trainee in a navy polo standing beside him, rows of bottling machines in the background",
+            "medium shot of the trainee's face, half‑lit by the sunset, expression of confidence"
+          ],
+          "ambiente": "golden hour",
+          "personagens": [
+            "p5",
+            "p4"
+          ],
+          "cenario": "s3",
+          "capitulo": "Gestão de Pessoas – O “Talent Pool”",
+          "id": "c60"
+        },
+        {
+          "secao": 6,
+          "narracao": "A promoção acelerada funciona como um reforço imediato: quem entrega resultados tangíveis sobe de nível, ganha mais autonomia e responsabilidade. Esse ciclo cria um efeito de bola de neve – mais talentos emergem, mais inovação acontece, mais a empresa cresce.",
+          "visual": "medium shot of the trainee's face, half‑lit by the sunset, expression of confidence",
+          "visuais": [
+            "wide shot of an industrial production floor at sunset, golden light streaming through high windows, the factory manager in an orange high‑visibility vest holding a clipboard, the trainee in a navy polo standing beside him, rows of bottling machines in the background",
+            "close‑up of the clipboard showing a graph with a rising curve, hand of the manager pointing at the peak"
+          ],
+          "ambiente": "golden hour",
+          "personagens": [
+            "p5",
+            "p4"
+          ],
+          "cenario": "s3",
+          "capitulo": "Gestão de Pessoas – O “Talent Pool”",
+          "id": "c61"
+        },
+        {
+          "secao": 6,
+          "narracao": "O livro relata que, ao aplicar esse modelo, a Ambev formou dezenas de diretores que hoje comandam unidades globais. O “Talent Pool” tornou‑se a principal fonte de liderança, substituindo a prática de contratar executivos externos caros.",
+          "visual": "wide shot of an industrial production floor at sunset, golden light streaming through high windows, the factory manager in an orange high‑visibility vest holding a clipboard, the trainee in a navy polo standing beside him, rows of bottling machines in the background",
+          "visuais": [
+            "close‑up of the clipboard showing a graph with a rising curve, hand of the manager pointing at the peak",
+            "medium shot of the trainee's face, half‑lit by the sunset, expression of confidence"
+          ],
+          "ambiente": "golden hour",
+          "personagens": [
+            "p5",
+            "p4"
+          ],
+          "cenario": "s3",
+          "capitulo": "Gestão de Pessoas – O “Talent Pool”",
+          "id": "c62"
+        },
+        {
+          "secao": 6,
+          "narracao": "No cenário atual, onde a transformação digital exige líderes que compreendam tecnologia e operações, cultivar talentos internos garante que a cultura de alta performance seja preservada. Empresas que investem em rotatividade, métricas claras e promoções rápidas mantêm uma vantagem competitiva sustentável, pois desenvolvem líderes que já vivem a realidade do negócio.",
+          "visual": "close‑up of the clipboard showing a graph with a rising curve, hand of the manager pointing at the peak",
+          "visuais": [
+            "wide shot of an industrial production floor at sunset, golden light streaming through high windows, the factory manager in an orange high‑visibility vest holding a clipboard, the trainee in a navy polo standing beside him, rows of bottling machines in the background",
+            "medium shot of the trainee's face, half‑lit by the sunset, expression of confidence"
+          ],
+          "ambiente": "golden hour",
+          "personagens": [
+            "p5",
+            "p4"
+          ],
+          "cenario": "s3",
+          "capitulo": "Gestão de Pessoas – O “Talent Pool”",
+          "id": "c63"
+        },
+        {
+          "secao": 7,
+          "narracao": "A luz fria da manhã atravessa as janelas altas da fábrica artesanal de São Paulo. Jorge Lemann, de pé ao lado da velha bancada de cobre, observa a fila de operários que ainda ajustam as válvulas da primeira linha de produção.",
+          "visual": "wide shot of an early‑morning industrial warehouse interior, high windows letting cold light, concrete floor, old steel brewing vats, workers in white overalls, Jorge Lemann standing near a copper bench, Marcel Telles holding a simplified org chart, tension in faces",
+          "visuais": [
+            "close‑up of Lemann’s face, sharp eyes, navy tailored suit, thin silver tie, briefcase at his side",
+            "over‑the‑shoulder view of Telles showing the blueprint, medium‑length graying hair, charcoal blazer, hands holding the paper"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "cenario": "s1",
+          "capitulo": "Simplicidade Operacional",
+          "id": "c64"
+        },
+        {
+          "secao": 7,
+          "narracao": "O ruído dos motores parece um relógio que marca cada segundo perdido em processos desnecessários. Ele troca um olhar rápido com Marcel Telles, que segura um esboço de um organograma simplificado.",
+          "visual": "close‑up of Lemann’s face, sharp eyes, navy tailored suit, thin silver tie, briefcase at his side",
+          "visuais": [
+            "wide shot of an early‑morning industrial warehouse interior, high windows letting cold light, concrete floor, old steel brewing vats, workers in white overalls, Jorge Lemann standing near a copper bench, Marcel Telles holding a simplified org chart, tension in faces",
+            "over‑the‑shoulder view of Telles showing the blueprint, medium‑length graying hair, charcoal blazer, hands holding the paper"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "cenario": "s1",
+          "capitulo": "Simplicidade Operacional",
+          "id": "c65"
+        },
+        {
+          "secao": 7,
+          "narracao": "O clima é de tensão: a empresa precisa dobrar a velocidade de decisão ou será engolida pelos concorrentes que já operam com estruturas enxutas.\\n\\nLemann explica ao trainee que a simplicidade operacional não é “fazer menos”, mas “fazer só o que importa”.",
+          "visual": "over‑the‑shoulder view of Telles showing the blueprint, medium‑length graying hair, charcoal blazer, hands holding the paper",
+          "visuais": [
+            "wide shot of an early‑morning industrial warehouse interior, high windows letting cold light, concrete floor, old steel brewing vats, workers in white overalls, Jorge Lemann standing near a copper bench, Marcel Telles holding a simplified org chart, tension in faces",
+            "close‑up of Lemann’s face, sharp eyes, navy tailored suit, thin silver tie, briefcase at his side"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "cenario": "s1",
+          "capitulo": "Simplicidade Operacional",
+          "id": "c66"
+        },
+        {
+          "secao": 7,
+          "narracao": "Primeiro, uma estrutura organizacional plana elimina camadas de aprovação; cada chefe responde direto ao próximo nível, reduzindo o tempo de resposta de dias para horas. Segundo, as reuniões curtas e focadas são programadas em blocos de quinze minutos, com agenda fixa – apenas métricas de vendas e obstáculos críticos.",
+          "visual": "macro detail of a digital LED screen on the factory floor displaying a simple sales metric, red numbers on black background",
+          "visuais": [
+            "wide shot of an early‑morning industrial warehouse interior, high windows letting cold light, concrete floor, old steel brewing vats, workers in white overalls, Jorge Lemann standing near a copper bench, Marcel Telles holding a simplified org chart, tension in faces",
+            "close‑up of Lemann’s face, sharp eyes, navy tailored suit, thin silver tie, briefcase at his side"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "cenario": "s1",
+          "capitulo": "Simplicidade Operacional",
+          "id": "c67"
+        },
+        {
+          "secao": 7,
+          "narracao": "Qualquer assunto fora desse escopo é deixado para um canal de mensagens instantâneas. Por fim, indicadores simples – como taxa de conversão por ponto de venda ou custo por litro produzido – substituem dashboards cheios de gráficos que confundem.",
+          "visual": "wide shot of an early‑morning industrial warehouse interior, high windows letting cold light, concrete floor, old steel brewing vats, workers in white overalls, Jorge Lemann standing near a copper bench, Marcel Telles holding a simplified org chart, tension in faces",
+          "visuais": [
+            "close‑up of Lemann’s face, sharp eyes, navy tailored suit, thin silver tie, briefcase at his side",
+            "over‑the‑shoulder view of Telles showing the blueprint, medium‑length graying hair, charcoal blazer, hands holding the paper"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "cenario": "s1",
+          "capitulo": "Simplicidade Operacional",
+          "id": "c68"
+        },
+        {
+          "secao": 7,
+          "narracao": "Esses números são exibidos em telas de LED no chão da fábrica, visíveis a todos, permitindo correções em tempo real.\\n\\nNa prática, a Heinz aplicou exatamente esse modelo. A equipe reduziu as reuniões semanais de doze para três, concentrando‑se nas métricas de vendas diárias.",
+          "visual": "close‑up of Lemann’s face, sharp eyes, navy tailored suit, thin silver tie, briefcase at his side",
+          "visuais": [
+            "wide shot of an early‑morning industrial warehouse interior, high windows letting cold light, concrete floor, old steel brewing vats, workers in white overalls, Jorge Lemann standing near a copper bench, Marcel Telles holding a simplified org chart, tension in faces",
+            "over‑the‑shoulder view of Telles showing the blueprint, medium‑length graying hair, charcoal blazer, hands holding the paper"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "cenario": "s1",
+          "capitulo": "Simplicidade Operacional",
+          "id": "c69"
+        },
+        {
+          "secao": 7,
+          "narracao": "Cada reunião começa com um quadro branco onde os números são atualizados em tempo real; se a meta não é atingida, o plano de ação surge ali, na hora.",
+          "visual": "over‑the‑shoulder view of Telles showing the blueprint, medium‑length graying hair, charcoal blazer, hands holding the paper",
+          "visuais": [
+            "wide shot of an early‑morning industrial warehouse interior, high windows letting cold light, concrete floor, old steel brewing vats, workers in white overalls, Jorge Lemann standing near a copper bench, Marcel Telles holding a simplified org chart, tension in faces",
+            "close‑up of Lemann’s face, sharp eyes, navy tailored suit, thin silver tie, briefcase at his side"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "cenario": "s1",
+          "capitulo": "Simplicidade Operacional",
+          "id": "c70"
+        },
+        {
+          "secao": 7,
+          "narracao": "Essa mudança cortou em 30% o tempo gasto em discussões e liberou horas de pauta para experimentação de novos sabores.\\n\\nHoje, a lição é vital: em um mercado onde a velocidade de resposta determina a sobrevivência, burocracias mortas são inimigas mortais.",
+          "visual": "macro detail of a digital LED screen on the factory floor displaying a simple sales metric, red numbers on black background",
+          "visuais": [
+            "wide shot of an early‑morning industrial warehouse interior, high windows letting cold light, concrete floor, old steel brewing vats, workers in white overalls, Jorge Lemann standing near a copper bench, Marcel Telles holding a simplified org chart, tension in faces",
+            "close‑up of Lemann’s face, sharp eyes, navy tailored suit, thin silver tie, briefcase at his side"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "cenario": "s1",
+          "capitulo": "Simplicidade Operacional",
+          "id": "c71"
+        },
+        {
+          "secao": 7,
+          "narracao": "Empresas que adotam estruturas planas, reuniões enxutas e indicadores claros conseguem pivotar rapidamente, atender demandas emergentes e manter custos operacionais baixos, garantindo vantagem competitiva sustentável.",
+          "visual": "wide shot of an early‑morning industrial warehouse interior, high windows letting cold light, concrete floor, old steel brewing vats, workers in white overalls, Jorge Lemann standing near a copper bench, Marcel Telles holding a simplified org chart, tension in faces",
+          "visuais": [
+            "close‑up of Lemann’s face, sharp eyes, navy tailored suit, thin silver tie, briefcase at his side",
+            "over‑the‑shoulder view of Telles showing the blueprint, medium‑length graying hair, charcoal blazer, hands holding the paper"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p2",
+            "p4"
+          ],
+          "cenario": "s1",
+          "capitulo": "Simplicidade Operacional",
+          "id": "c72"
+        },
+        {
+          "secao": 7,
+          "narracao": "A câmera se desloca para a sala de reuniões da Ambev, início dos anos 2000. O ambiente moderno de vidro reflete a silhueta da cidade enquanto uma mesa polida ocupa o centro. Jorge Lemann, agora já acostumado a cortar a burocracia, lidera a sessão.",
+          "visual": "wide angle of a modern glass conference room, long polished table, city skyline through floor‑to‑ceiling windows, digital screen showing three KPI numbers",
+          "visuais": [
+            "close‑up of the manager of the factory holding a clipboard, orange safety vest, steel‑toed boots, simple chart printed",
+            "over‑the‑shoulder of Lemann watching a red alert light on the wall, navy tailored suit, focused expression"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p5"
+          ],
+          "cenario": "s2",
+          "capitulo": "Simplicidade Operacional",
+          "id": "c73"
+        },
+        {
+          "secao": 7,
+          "narracao": "Ao redor, o gerente de fábrica segura um clipboard com gráficos simplificados; não há planilhas complexas, apenas três indicadores: produção por hora, defeitos por lote e vendas diárias.",
+          "visual": "close‑up of the manager of the factory holding a clipboard, orange safety vest, steel‑toed boots, simple chart printed",
+          "visuais": [
+            "wide angle of a modern glass conference room, long polished table, city skyline through floor‑to‑ceiling windows, digital screen showing three KPI numbers",
+            "over‑the‑shoulder of Lemann watching a red alert light on the wall, navy tailored suit, focused expression"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p5"
+          ],
+          "cenario": "s2",
+          "capitulo": "Simplicidade Operacional",
+          "id": "c74"
+        },
+        {
+          "secao": 7,
+          "narracao": "A reunião dura quinze minutos, e ao sinal de término, todos levantam‑se em silêncio, já cientes das próximas ações.\\n\\nLemann detalha como a estrutura plana elimina intermediários: cada líder de área reporta direto ao CEO, permitindo decisões em minutos, não em dias.",
+          "visual": "over‑the‑shoulder of Lemann watching a red alert light on the wall, navy tailored suit, focused expression",
+          "visuais": [
+            "wide angle of a modern glass conference room, long polished table, city skyline through floor‑to‑ceiling windows, digital screen showing three KPI numbers",
+            "close‑up of the manager of the factory holding a clipboard, orange safety vest, steel‑toed boots, simple chart printed"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p5"
+          ],
+          "cenario": "s2",
+          "capitulo": "Simplicidade Operacional",
+          "id": "c75"
+        },
+        {
+          "secao": 7,
+          "narracao": "As reuniões curtas são guiadas por um cronômetro visível, forçando foco absoluto nas métricas críticas. Qualquer desvio dispara um alerta no painel da parede, que acende em vermelho, e a equipe já tem um protocolo de resposta pré‑definido.",
+          "visual": "macro shot of a timer on the table counting down from 15 minutes, metallic finish, clear numbers",
+          "visuais": [
+            "wide angle of a modern glass conference room, long polished table, city skyline through floor‑to‑ceiling windows, digital screen showing three KPI numbers",
+            "close‑up of the manager of the factory holding a clipboard, orange safety vest, steel‑toed boots, simple chart printed"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p5"
+          ],
+          "cenario": "s2",
+          "capitulo": "Simplicidade Operacional",
+          "id": "c76"
+        },
+        {
+          "secao": 7,
+          "narracao": "O uso de indicadores simples transforma dados em linguagem universal; ao invés de analisar dez gráficos, todos leem um único número que indica se a meta foi batida.\\n\\nO exemplo da Heinz reforça a eficácia: ao reduzir de doze para três encontros semanais, a equipe concentrou‑se nas vendas diárias, eliminando discussões paralelas.",
+          "visual": "wide angle of a modern glass conference room, long polished table, city skyline through floor‑to‑ceiling windows, digital screen showing three KPI numbers",
+          "visuais": [
+            "close‑up of the manager of the factory holding a clipboard, orange safety vest, steel‑toed boots, simple chart printed",
+            "over‑the‑shoulder of Lemann watching a red alert light on the wall, navy tailored suit, focused expression"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p5"
+          ],
+          "cenario": "s2",
+          "capitulo": "Simplicidade Operacional",
+          "id": "c77"
+        },
+        {
+          "secao": 7,
+          "narracao": "Cada reunião começava com o quadro branco já preenchido; se a meta não era atingida, o plano de ação surgia ali, naquele instante, economizando horas preciosas.",
+          "visual": "close‑up of the manager of the factory holding a clipboard, orange safety vest, steel‑toed boots, simple chart printed",
+          "visuais": [
+            "wide angle of a modern glass conference room, long polished table, city skyline through floor‑to‑ceiling windows, digital screen showing three KPI numbers",
+            "over‑the‑shoulder of Lemann watching a red alert light on the wall, navy tailored suit, focused expression"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p5"
+          ],
+          "cenario": "s2",
+          "capitulo": "Simplicidade Operacional",
+          "id": "c78"
+        },
+        {
+          "secao": 7,
+          "narracao": "Essa disciplina gerou um aumento de 12% na velocidade de lançamento de novos produtos, porque as decisões não ficavam mais aprisionadas em cadeias de aprovação.\\n\\nNo cenário atual, onde a transformação digital exige respostas em segundos, a simplicidade operacional é a espinha dorsal da agilidade.",
+          "visual": "over‑the‑shoulder of Lemann watching a red alert light on the wall, navy tailored suit, focused expression",
+          "visuais": [
+            "wide angle of a modern glass conference room, long polished table, city skyline through floor‑to‑ceiling windows, digital screen showing three KPI numbers",
+            "close‑up of the manager of the factory holding a clipboard, orange safety vest, steel‑toed boots, simple chart printed"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p5"
+          ],
+          "cenario": "s2",
+          "capitulo": "Simplicidade Operacional",
+          "id": "c79"
+        },
+        {
+          "secao": 7,
+          "narracao": "Empresas que mantêm hierarquias planas, reuniões relâmpago e indicadores claros conseguem adaptar‑se a crises, lançar inovações e reduzir custos operacionais, garantindo que cada minuto economizado seja convertido em valor para o cliente e para o acionista.",
+          "visual": "macro shot of a timer on the table counting down from 15 minutes, metallic finish, clear numbers",
+          "visuais": [
+            "wide angle of a modern glass conference room, long polished table, city skyline through floor‑to‑ceiling windows, digital screen showing three KPI numbers",
+            "close‑up of the manager of the factory holding a clipboard, orange safety vest, steel‑toed boots, simple chart printed"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p5"
+          ],
+          "cenario": "s2",
+          "capitulo": "Simplicidade Operacional",
+          "id": "c80"
+        },
+        {
+          "secao": 8,
+          "narracao": "Um mapa-múndi gigantesco está estendido sobre a mesa de madeira rústica de um hangar industrial. Jorge Lemann segura um marcador azul e traça linhas firmes que saem da América Latina em direção à América do Norte e à Europa. O vento lá fora balança as portas de ferro, trazendo o barulho das máquinas. Ele não está buscando apenas vender mais produtos em outros países; a ambição aqui é levar uma engrenagem inteira de gestão para o resto do planeta.",
+          "visual": "Wide angle shot of p1 standing over a massive world map spread out on a wooden table inside scene s1, industrial warehouse dusk light through windows, p1 holding a blue marker pen pointing at global trade routes",
+          "visuais": [
+            "Close-up of p1 hands drawing bold blue arrows across a weathered world map, thin silver tie hanging slightly, dust particles floating in late noon sunbeams",
+            "Low angle shot looking up at p1 in pinstripe navy suit, serious expression, warm rim light from warehouse windows illuminating dark hair"
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s1",
+          "capitulo": "Internacionalização Estratégica",
+          "id": "c81"
+        },
+        {
+          "secao": 8,
+          "narracao": "A estratégia de internacionalização do grupo nunca foi sobre se adaptar cegamente aos costumes locais, mas sim sobre aplicar uma disciplina inflexível em novos territórios. Primeiro, a entrada em mercados emergentes priorizou marcas de alto volume e baixo custo de produção. A ideia central era entrar rapidamente em países com grande população consumidora, estabelecendo uma base operacional enxuta que permitisse gerar caixa imediato sem grandes ostentações.",
+          "visual": "Extreme wide shot of scene s4, morning mist over brick façade of American brewery exterior, vintage truck parked, crisp morning shadows",
+          "visuais": [
+            "Medium shot of p2 holding a folded blueprint of a brewery, standing near loading docks of scene s4, dark charcoal blazer over white polo, autumn light",
+            "Macro detail of heavy wooden crates being stacked onto pallets by automated forklifts inside factory perimeter, morning dust in light"
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p2"
+          ],
+          "cenario": "s4",
+          "capitulo": "Internacionalização Estratégica",
+          "id": "c82"
+        },
+        {
+          "secao": 8,
+          "narracao": "Em segundo lugar, veio a capacidade de adaptar os produtos às preferências de cada região sem alterar a fórmula financeira do negócio. Em cada país, a embalagem ou o sabor podiam mudar para agradar ao paladar do consumidor local, mas a estrutura de custos continuava exatamente a mesma. O controle de despesas não era negociável, independentemente de a fábrica estar instalada no interior do Brasil ou no coração dos Estados Unidos.",
+          "visual": "Medium close-up of p5 in orange safety vest holding clipboard inside scene s3, reviewing automated bottling lines, harsh fluorescent lighting reflecting on safety glasses",
+          "visuais": [
+            "Close-up of conveyor belt in scene s3 moving glass bottles at high speed, blurry background of production floor, cool industrial blue tones",
+            "Over the shoulder shot of p5 writing cost metrics on a large whiteboard filled with charts inside scene s3, low angle"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p5"
+          ],
+          "cenario": "s3",
+          "capitulo": "Internacionalização Estratégica",
+          "id": "c83"
+        },
+        {
+          "secao": 8,
+          "narracao": "Por fim, a manutenção dessa cultura de baixo custo serviu como a grande espinha dorsal em todas as fronteiras. Quando a operação se expandiu para a América do Norte com a fusão da Kraft Heinz, os novos gestores aplicaram a exata mesma política de corte de gastos que já havia sido testada na América Latina. Ar-condicionado desligado em salas vazias, viagens em classe econômica e metas agressivas de orçamento base zero foram impostos em escritórios americanos tradicionais.",
+          "visual": "Wide shot of scene s5, open-plan office bright natural light, orange and white branding, corporate executives working silently at minimalist wooden desks",
+          "visuais": [
+            "Close-up of p4 in navy polo and denim jacket looking intently at laptop screen inside scene s5, soft daylight pouring through glass walls",
+            "Detail shot of a simple reusable mug sitting next to a row of employee stock certificates on a glass wall in scene s5"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p4"
+          ],
+          "cenario": "s5",
+          "capitulo": "Internacionalização Estratégica",
+          "id": "c84"
+        },
+        {
+          "secao": 8,
+          "narracao": "Essa expansão global ensina uma lição valiosa para qualquer negócio que deseja crescer além de suas fronteiras originais: a verdadeira escala só acontece quando você consegue adaptar o produto à cultura local sem diluir os valores fundamentais da sua gestão. Cruzar oceanos exige flexibilidade comercial, mas sem perder o rigor operacional que fez a empresa dar certo no primeiro dia.",
+          "visual": "Medium shot of p6 holding leather-bound book inside scene s2, modern glass conference room, city skyline at sunset through windows",
+          "visuais": [
+            "Close-up of p6 speaking calmly to camera, charcoal sweater over collared shirt, warm indoor ambient lighting",
+            "Wide shot of p6 standing by long polished table in scene s2, digital screen displaying glowing growth charts in background"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p6"
+          ],
+          "cenario": "s2",
+          "capitulo": "Internacionalização Estratégica",
+          "id": "c85"
+        },
+        {
+          "secao": 9,
+          "narracao": "Às cinco horas da manhã, as luzes do chão de fábrica ainda piscavam contra o orvalho frio da madrugada. Enquanto muitos executivos de terno descansavam em suas casas, a alta liderança já caminhava entre as esteiras barulhentas de envasamento. O ar cheirava a cevada e metal frio. Jorge Lemann observava cada detalhe do processo, conversando de igual para igual com quem operava as máquinas pesadas.",
+          "visual": "Low angle shot of Jorge Lemann (p1) in his navy suit walking along a dimly lit production floor at dawn, harsh fluorescent lighting reflecting on metallic brewing tanks",
+          "visuais": [
+            "Close-up of Jorge Lemann's (p1) polished leather shoes stepping over wet concrete next to automated bottling lines",
+            "Over the shoulder view of Jorge Lemann (p1) speaking with a factory worker in white overalls inside the industrial warehouse"
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s1",
+          "capitulo": "Liderança pelo Exemplo",
+          "id": "c86"
+        },
+        {
+          "secao": 9,
+          "narracao": "A verdadeira autoridade de um líder não nasce de um título impresso no cartão de visitas, mas da coerência entre o que se prega e o que se vive no cotidiano. O primeiro pilar dessa conduta é a pontualidade e o horário exemplar. Chegar antes de todos e sair por último estabelece um padrão silencioso, porém inquestionável, de compromisso para toda a organização.",
+          "visual": "Wide shot of an empty glass conference room early in the morning, high contrast sunlight streaming through windows, Jorge Lemann (p1) seated alone at the head of the table reviewing papers",
+          "visuais": [
+            "Macro detail of a thin silver tie clip resting on documents next to a steaming coffee cup on a polished wooden desk",
+            "Profile view of Jorge Lemann (p1) checking his watch calmly while looking out at the city skyline before dawn"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s2",
+          "capitulo": "Liderança pelo Exemplo",
+          "id": "c87"
+        },
+        {
+          "secao": 9,
+          "narracao": "O segundo ponto é a participação ativa em projetos operacionais. Os fundadores se recusavam a ficar trancados em gabinetes isolados da realidade. Eles desciam até a base, sujavam as mãos e entendiam gargalos práticos do negócio. Quando a liderança vivencia a rotina da operação, o respeito dos funcionários é conquistado de forma genuína.",
+          "visual": "Medium shot of Marcel Telles (p2) holding a folded blueprint, leaning over a cluttered workbench alongside the factory manager (p5) wearing an orange safety vest",
+          "visuais": [
+            "Close-up of Marcel Telles' (p2) hands pointing at line diagrams on a paper chart over a metal table",
+            "Over the shoulder shot of the factory manager (p5) nodding attentively as Marcel Telles (p2) explains a structural adjustment"
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p2",
+            "p5"
+          ],
+          "cenario": "s3",
+          "capitulo": "Liderança pelo Exemplo",
+          "id": "c88"
+        },
+        {
+          "secao": 9,
+          "narracao": "O terceiro pilar é o feedback direto e transparente com as equipes. Não havia espaço para rodeios, politicagens ou meias-verdades nas reuniões de alinhamento. Elogios pelo bom desempenho eram públicos e recompensados com rapidez, enquanto correções de rota aconteciam sem hesitação. Essa clareza absoluta garantia que todos soubessem exatamente o que era esperado.",
+          "visual": "Medium close-up of Carlos Alberto Sicupira (p3) wearing gold-frame glasses, speaking directly across a meeting table with a serious, focused expression",
+          "visuais": [
+            "Over the shoulder shot of a young trainee (p4) listening intently, notebook open on the table in front of Carlos Alberto Sicupira (p3)",
+            "Tight shot of Carlos Alberto Sicupira's (p3) vintage pocket watch resting open on top of sales report spreadsheets"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p3",
+            "p4"
+          ],
+          "cenario": "s2",
+          "capitulo": "Liderança pelo Exemplo",
+          "id": "c89"
+        },
+        {
+          "secao": 9,
+          "narracao": "Um exemplo marcante dessa cultura ocorria quando Jorge Lemann visitava pessoalmente as fábricas de cerveja durante os períodos mais intensos de operação. Ele caminhava ao longo da linha de produção, pausava para ouvir os operadores e perguntava diretamente sobre as dificuldades cotidianas. Essa presença física eliminava o distanciamento entre a diretoria e a fábrica.",
+          "visual": "Wide angle shot of Jorge Lemann (p1) walking between massive automated bottling lines, surrounded by crates and high-capacity equipment",
+          "visuais": [
+            "Close-up of Jorge Lemann (p1) listening attentively to a line worker, with loud conveyor belts blurring in the background",
+            "Low angle shot of conveyor belts moving glass bottles rapidly while Jorge Lemann (p1) observes from the side walkway"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s3",
+          "capitulo": "Liderança pelo Exemplo",
+          "id": "c90"
+        },
+        {
+          "secao": 9,
+          "narracao": "No cenário corporativo atual, discursos motivacionais e manuais de etiqueta perdem o valor se não houver demonstração prática por parte dos gestores. A credibilidade de uma liderança é construída no dia a dia, através de atitudes concretas e sacrifícios compartilhados. Quando os líderes vivenciam as próprias regras, a cultura interna se fortalece e a equipe engaja com total confiança.",
+          "visual": "Wide cinematic shot of the modern open-plan office at dusk, glowing overhead lights reflecting on glass partitions as employees work collaboratively",
+          "visuais": [
+            "Silhouetted view of a team leader standing near glass windows looking over a bright workspace filled with focused employees",
+            "Extreme close-up of a hand placing a wooden desk marker alongside crisp project documents under warm lamp light"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p4",
+            "p6"
+          ],
+          "cenario": "s5",
+          "capitulo": "Liderança pelo Exemplo",
+          "id": "c91"
+        },
+        {
+          "secao": 10,
+          "narracao": "Em 2008, o mercado financeiro mundial parecia desabar. Enquanto a maioria das grandes corporações congelava investimentos e buscava abrigo contra a tempestade, os líderes da 3G mantiveram os olhos abertos para oportunidades que só surgem no caos.",
+          "visual": "Wide shot of a dimly lit high-rise board room during a thunderstorm, rainy windows reflecting dynamic neon city lights outside, static atmosphere",
+          "visuais": [
+            "Close-up of a hand tightly holding a pen over market reports on a wooden table, intense focused lighting",
+            "Over the shoulder shot of p1 looking through a tall rain-streaked glass window at a stormy skyline"
+          ],
+          "ambiente": "chuva",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s2",
+          "capitulo": "Resiliência e Reinvenção",
+          "id": "c92"
+        },
+        {
+          "secao": 10,
+          "narracao": "A resiliência de um modelo de gestão se prova na capacidade de reconhecer erros e ajustar o rumo sem perder a essência. Quando uma estratégia falha, a revisão precisa ser rápida, cirúrgica e livre de egos. O foco se volta imediatamente para a inovação de produtos e eficiência.",
+          "visual": "Medium shot of p2 reviewing financial charts on a large digital screen inside s2, warm key light casting soft shadows",
+          "visuais": [
+            "Macro detail shot of a digital chart displaying sharp trend lines on a high-resolution display",
+            "Low angle shot of p2 standing in front of a modern glass board, making clean notes with a dry-erase marker"
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p2"
+          ],
+          "cenario": "s2",
+          "capitulo": "Resiliência e Reinvenção",
+          "id": "c93"
+        },
+        {
+          "secao": 10,
+          "narracao": "Além do ajuste interno, a reinvenção exige coragem para continuar expandindo. Mesmo após eventuais perdas ou oscilações de mercado, a empresa mantém a disciplina para avaliar novas aquisições de grande porte com precisão absoluta, buscando ativos valiosos que possam ser transformados pela sua cultura.",
+          "visual": "Extreme wide shot of the exterior of s4 during morning mist, dramatic sunrise light breaking through clouds",
+          "visuais": [
+            "Close-up of industrial machinery valves glistening under early morning light inside a brewing facility",
+            "Silhouette of p3 looking at a fleet of delivery trucks parked near a large loading dock"
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s4",
+          "capitulo": "Resiliência e Reinvenção",
+          "id": "c94"
+        },
+        {
+          "secao": 10,
+          "narracao": "Foi exatamente durante a turbulência global de 2008 que a 3G executou um dos seus movimentos mais ousados, culminando anos mais tarde na compra de marcas icônicas globais como a Heinz. Em vez de recuar, eles usaram a crise para adquirir ativos lendários a preços atrativos.",
+          "visual": "Medium shot of p1 and p3 standing side-by-side inside s4, sunbeams illuminating floating dust particles",
+          "visuais": [
+            "Detail shot of a historic food processing facility conveyor belt operating smoothly",
+            "Low angle shot of p1 holding a leather briefcase, looking up at an impressive industrial structure"
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p1",
+            "p3"
+          ],
+          "cenario": "s4",
+          "capitulo": "Resiliência e Reinvenção",
+          "id": "c95"
+        },
+        {
+          "secao": 10,
+          "narracao": "Para executivos e empreendedores, a lição é clara: crises não são o fim do caminho, mas filtros de eficiência. Quem possui um modelo operacional sólido e caixa disciplinado consegue enxergar as fases de retração do mercado como a oportunidade perfeita para recalibrar a rota e crescer.",
+          "visual": "Over the shoulder shot of p4 and p5 observing operations inside s5, bright sunlight filtering through glass partitions",
+          "visuais": [
+            "Close-up of p4 taking precise notes on a digital tablet in an open-plan corporate setting",
+            "Wide shot of a clean modern corporate office space in s5 with workers walking with purpose"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p4",
+            "p5"
+          ],
+          "cenario": "s5",
+          "capitulo": "Resiliência e Reinvenção",
+          "id": "c96"
+        },
+        {
+          "secao": 11,
+          "narracao": "A câmera abre em um plano geral da comunidade rural ao entardecer, onde a luz dourada dos lampiões se mistura ao vapor suave que sobe da nova estação de tratamento de água. O som de crianças brincando ao fundo contrasta com a seriedade dos rostos dos moradores que observam a obra concluída.",
+          "visual": "wide shot of a rural community at dusk, lanterns glowing, steam rising from a new water treatment plant, distant hills under a purple sky",
+          "visuais": [
+            "close-up of Jorge Lemann holding an approval document, navy suit, serious expression",
+            "over‑the‑shoulder view of a young trainee holding a tablet showing water usage graphs, focused eyes"
+          ],
+          "ambiente": "brasa",
+          "personagens": [
+            "p1",
+            "p4"
+          ],
+          "cenario": "s6",
+          "capitulo": "Legado e Sustentabilidade",
+          "id": "c97"
+        },
+        {
+          "secao": 11,
+          "narracao": "Jorge Lemann, de pé ao lado do tanque de filtragem, segura um documento de aprovação enquanto troca um olhar firme com um jovem trainee, que segura um tablet mostrando os indicadores de consumo de água antes e depois da intervenção.",
+          "visual": "close-up of Jorge Lemann holding an approval document, navy suit, serious expression",
+          "visuais": [
+            "wide shot of a rural community at dusk, lanterns glowing, steam rising from a new water treatment plant, distant hills under a purple sky",
+            "over‑the‑shoulder view of a young trainee holding a tablet showing water usage graphs, focused eyes"
+          ],
+          "ambiente": "brasa",
+          "personagens": [
+            "p1",
+            "p4"
+          ],
+          "cenario": "s6",
+          "capitulo": "Legado e Sustentabilidade",
+          "id": "c98"
+        },
+        {
+          "secao": 11,
+          "narracao": "A tensão está na expectativa: será que aquele investimento vai realmente mudar a vida da gente? Lemmann explica que o legado de uma empresa não se mede apenas em lucro, mas na capacidade de gerar valor sustentável para as pessoas ao redor. Primeiro ponto: compromisso com a sustentabilidade ambiental.",
+          "visual": "over‑the‑shoulder view of a young trainee holding a tablet showing water usage graphs, focused eyes",
+          "visuais": [
+            "wide shot of a rural community at dusk, lanterns glowing, steam rising from a new water treatment plant, distant hills under a purple sky",
+            "close-up of Jorge Lemann holding an approval document, navy suit, serious expression"
+          ],
+          "ambiente": "brasa",
+          "personagens": [
+            "p1",
+            "p4"
+          ],
+          "cenario": "s6",
+          "capitulo": "Legado e Sustentabilidade",
+          "id": "c99"
+        },
+        {
+          "secao": 11,
+          "narracao": "Ele descreve como a Ambev adotou metas de redução de emissão de CO₂, uso de energia renovável e reciclagem de embalagens, criando um sistema de métricas que acompanha cada tonelada de cerveja produzida. Segundo ponto: programas de desenvolvimento comunitário.",
+          "visual": "wide shot of a rural community at dusk, lanterns glowing, steam rising from a new water treatment plant, distant hills under a purple sky",
+          "visuais": [
+            "close-up of Jorge Lemann holding an approval document, navy suit, serious expression",
+            "over‑the‑shoulder view of a young trainee holding a tablet showing water usage graphs, focused eyes"
+          ],
+          "ambiente": "brasa",
+          "personagens": [
+            "p1",
+            "p4"
+          ],
+          "cenario": "s6",
+          "capitulo": "Legado e Sustentabilidade",
+          "id": "c100"
+        },
+        {
+          "secao": 11,
+          "narracao": "Ele conta que a companhia financiou escolas, centros de saúde e projetos de agricultura regenerativa, integrando a cadeia de suprimentos às necessidades locais. Terceiro ponto: planejamento sucessório. Lemann enfatiza que, para que a visão persista, os fundadores criam um “owner‑ship” distribuído, formando lideranças internas que compartilham os mesmos valores de meritocracia e responsabilidade social.",
+          "visual": "close-up of Jorge Lemann holding an approval document, navy suit, serious expression",
+          "visuais": [
+            "wide shot of a rural community at dusk, lanterns glowing, steam rising from a new water treatment plant, distant hills under a purple sky",
+            "over‑the‑shoulder view of a young trainee holding a tablet showing water usage graphs, focused eyes"
+          ],
+          "ambiente": "brasa",
+          "personagens": [
+            "p1",
+            "p4"
+          ],
+          "cenario": "s6",
+          "capitulo": "Legado e Sustentabilidade",
+          "id": "c101"
+        },
+        {
+          "secao": 11,
+          "narracao": "O exemplo que o livro traz é o projeto de água limpa em 2020. A Ambev instalou uma planta de tratamento que fornece água potável a mais de 5 mil famílias, reduzindo a dependência de fontes contaminadas.",
+          "visual": "over‑the‑shoulder view of a young trainee holding a tablet showing water usage graphs, focused eyes",
+          "visuais": [
+            "wide shot of a rural community at dusk, lanterns glowing, steam rising from a new water treatment plant, distant hills under a purple sky",
+            "close-up of Jorge Lemann holding an approval document, navy suit, serious expression"
+          ],
+          "ambiente": "brasa",
+          "personagens": [
+            "p1",
+            "p4"
+          ],
+          "cenario": "s6",
+          "capitulo": "Legado e Sustentabilidade",
+          "id": "c102"
+        },
+        {
+          "secao": 11,
+          "narracao": "O investimento custou R$ 12 milhões, mas gerou economia de saúde pública e aumentou a produtividade agrícola local, demonstrando que lucro e impacto podem andar juntos. Por que isso importa hoje?",
+          "visual": "wide shot of a rural community at dusk, lanterns glowing, steam rising from a new water treatment plant, distant hills under a purple sky",
+          "visuais": [
+            "close-up of Jorge Lemann holding an approval document, navy suit, serious expression",
+            "over‑the‑shoulder view of a young trainee holding a tablet showing water usage graphs, focused eyes"
+          ],
+          "ambiente": "brasa",
+          "personagens": [
+            "p1",
+            "p4"
+          ],
+          "cenario": "s6",
+          "capitulo": "Legado e Sustentabilidade",
+          "id": "c103"
+        },
+        {
+          "secao": 11,
+          "narracao": "Em um mundo onde consumidores exigem transparência e empresas são cobradas por suas pegadas ecológicas, a capacidade de alinhar metas financeiras a objetivos sociais se tornou diferencial competitivo.",
+          "visual": "close-up of Jorge Lemann holding an approval document, navy suit, serious expression",
+          "visuais": [
+            "wide shot of a rural community at dusk, lanterns glowing, steam rising from a new water treatment plant, distant hills under a purple sky",
+            "over‑the‑shoulder view of a young trainee holding a tablet showing water usage graphs, focused eyes"
+          ],
+          "ambiente": "brasa",
+          "personagens": [
+            "p1",
+            "p4"
+          ],
+          "cenario": "s6",
+          "capitulo": "Legado e Sustentabilidade",
+          "id": "c104"
+        },
+        {
+          "secao": 11,
+          "narracao": "Executivos que incorporam esses três pilares – ambiente, comunidade e sucessão – conseguem atrair investidores ESG, reduzir riscos regulatórios e construir uma reputação que garante crescimento de longo prazo.",
+          "visual": "over‑the‑shoulder view of a young trainee holding a tablet showing water usage graphs, focused eyes",
+          "visuais": [
+            "wide shot of a rural community at dusk, lanterns glowing, steam rising from a new water treatment plant, distant hills under a purple sky",
+            "close-up of Jorge Lemann holding an approval document, navy suit, serious expression"
+          ],
+          "ambiente": "brasa",
+          "personagens": [
+            "p1",
+            "p4"
+          ],
+          "cenario": "s6",
+          "capitulo": "Legado e Sustentabilidade",
+          "id": "c105"
+        },
+        {
+          "secao": 11,
+          "narracao": "O futuro da liderança, portanto, depende de transformar cada decisão de negócios em uma escolha que beneficie o planeta e as pessoas, garantindo que o sucesso de hoje seja a base sólida para o amanhã.",
+          "visual": "wide shot of a rural community at dusk, lanterns glowing, steam rising from a new water treatment plant, distant hills under a purple sky",
+          "visuais": [
+            "close-up of Jorge Lemann holding an approval document, navy suit, serious expression",
+            "over‑the‑shoulder view of a young trainee holding a tablet showing water usage graphs, focused eyes"
+          ],
+          "ambiente": "brasa",
+          "personagens": [
+            "p1",
+            "p4"
+          ],
+          "cenario": "s6",
+          "capitulo": "Legado e Sustentabilidade",
+          "id": "c106"
+        },
+        {
+          "secao": 12,
+          "narracao": "A luz fria do amanhecer entra pelas janelas de vidro da sala de reuniões da Ambev, mas o clima dentro é quente de expectativa.",
+          "visual": "wide shot of a modern glass conference room at sunrise, three older Brazilian men in tailored suits and a young mixed‑race trainee in a navy polo sitting around a polished table, digital dashboard glowing on the wall showing cost‑per‑customer metrics, soft morning light filtering through floor‑to‑ceiling windows",
+          "visuais": [
+            "close‑up of the trainee's hands gripping a laptop, screen displaying a real‑time cost analytics dashboard, background slightly out of focus",
+            "over‑the‑shoulder view of Jorge Lemann pointing at a highlighted cost reduction chart on the digital screen, his navy suit and silver tie crisp, subtle steam from the air‑conditioner swirling"
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p6"
+          ],
+          "cenario": "s2",
+          "capitulo": "O Futuro da Liderança",
+          "id": "c107"
+        },
+        {
+          "secao": 12,
+          "narracao": "O jovem trainee, ainda com o crachá ainda novo, senta-se na ponta da mesa, rodeado pelos três fundadores que, apesar da idade, mantêm a postura de quem ainda dirige a fábrica no chão.",
+          "visual": "close‑up of the trainee's hands gripping a laptop, screen displaying a real‑time cost analytics dashboard, background slightly out of focus",
+          "visuais": [
+            "wide shot of a modern glass conference room at sunrise, three older Brazilian men in tailored suits and a young mixed‑race trainee in a navy polo sitting around a polished table, digital dashboard glowing on the wall showing cost‑per‑customer metrics, soft morning light filtering through floor‑to‑ceiling windows",
+            "over‑the‑shoulder view of Jorge Lemann pointing at a highlighted cost reduction chart on the digital screen, his navy suit and silver tie crisp, subtle steam from the air‑conditioner swirling"
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p6"
+          ],
+          "cenario": "s2",
+          "capitulo": "O Futuro da Liderança",
+          "id": "c108"
+        },
+        {
+          "secao": 12,
+          "narracao": "Eles olham para um painel digital que mostra, em tempo real, o custo‑por‑cliente de uma fintech brasileira que acabou de fechar parceria com a 3G. A tensão nasce do desafio: transformar a disciplina de custos que salvou uma cervejaria em um modelo ágil para negócios digitais.",
+          "visual": "over‑the‑shoulder view of Jorge Lemann pointing at a highlighted cost reduction chart on the digital screen, his navy suit and silver tie crisp, subtle steam from the air‑conditioner swirling",
+          "visuais": [
+            "wide shot of a modern glass conference room at sunrise, three older Brazilian men in tailored suits and a young mixed‑race trainee in a navy polo sitting around a polished table, digital dashboard glowing on the wall showing cost‑per‑customer metrics, soft morning light filtering through floor‑to‑ceiling windows",
+            "close‑up of the trainee's hands gripping a laptop, screen displaying a real‑time cost analytics dashboard, background slightly out of focus"
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p6"
+          ],
+          "cenario": "s2",
+          "capitulo": "O Futuro da Liderança",
+          "id": "c109"
+        },
+        {
+          "secao": 12,
+          "narracao": "O narrador, com a cópia de \"Sonho Grande\" sob o braço, interrompe o silêncio e começa a destrinchar o que vem a seguir.",
+          "visual": "wide shot of a modern glass conference room at sunrise, three older Brazilian men in tailored suits and a young mixed‑race trainee in a navy polo sitting around a polished table, digital dashboard glowing on the wall showing cost‑per‑customer metrics, soft morning light filtering through floor‑to‑ceiling windows",
+          "visuais": [
+            "close‑up of the trainee's hands gripping a laptop, screen displaying a real‑time cost analytics dashboard, background slightly out of focus",
+            "over‑the‑shoulder view of Jorge Lemann pointing at a highlighted cost reduction chart on the digital screen, his navy suit and silver tie crisp, subtle steam from the air‑conditioner swirling"
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p6"
+          ],
+          "cenario": "s2",
+          "capitulo": "O Futuro da Liderança",
+          "id": "c110"
+        },
+        {
+          "secao": 12,
+          "narracao": "Primeiro, a digitalização de processos de custo: ele explica que, ao mapear cada centavo gasto – da matéria‑prima ao marketing – em plataformas de big data, as decisões deixam de ser baseadas em intuição e passam a ser acionadas por alertas automáticos.",
+          "visual": "close‑up of the trainee's hands gripping a laptop, screen displaying a real‑time cost analytics dashboard, background slightly out of focus",
+          "visuais": [
+            "wide shot of a modern glass conference room at sunrise, three older Brazilian men in tailored suits and a young mixed‑race trainee in a navy polo sitting around a polished table, digital dashboard glowing on the wall showing cost‑per‑customer metrics, soft morning light filtering through floor‑to‑ceiling windows",
+            "over‑the‑shoulder view of Jorge Lemann pointing at a highlighted cost reduction chart on the digital screen, his navy suit and silver tie crisp, subtle steam from the air‑conditioner swirling"
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p6"
+          ],
+          "cenario": "s2",
+          "capitulo": "O Futuro da Liderança",
+          "id": "c111"
+        },
+        {
+          "secao": 12,
+          "narracao": "Em seguida, a cultura de dados para decisões rápidas: cada líder emergente recebe um dashboard personalizado que mostra, a cada minuto, a variação de métricas como CAC, churn e margem de contribuição, permitindo ajustes instantâneos.",
+          "visual": "over‑the‑shoulder view of Jorge Lemann pointing at a highlighted cost reduction chart on the digital screen, his navy suit and silver tie crisp, subtle steam from the air‑conditioner swirling",
+          "visuais": [
+            "wide shot of a modern glass conference room at sunrise, three older Brazilian men in tailored suits and a young mixed‑race trainee in a navy polo sitting around a polished table, digital dashboard glowing on the wall showing cost‑per‑customer metrics, soft morning light filtering through floor‑to‑ceiling windows",
+            "close‑up of the trainee's hands gripping a laptop, screen displaying a real‑time cost analytics dashboard, background slightly out of focus"
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p6"
+          ],
+          "cenario": "s2",
+          "capitulo": "O Futuro da Liderança",
+          "id": "c112"
+        },
+        {
+          "secao": 12,
+          "narracao": "Por último, a mentoria de líderes emergentes: o trainee observa enquanto Jorge Lemann, Marcel Telles e Carlos Alberto Sicupira se revezam oferecendo conselhos práticos, mostrando como alinhar metas individuais ao objetivo de redução de custos sem perder a inovação.",
+          "visual": "wide shot of a modern glass conference room at sunrise, three older Brazilian men in tailored suits and a young mixed‑race trainee in a navy polo sitting around a polished table, digital dashboard glowing on the wall showing cost‑per‑customer metrics, soft morning light filtering through floor‑to‑ceiling windows",
+          "visuais": [
+            "close‑up of the trainee's hands gripping a laptop, screen displaying a real‑time cost analytics dashboard, background slightly out of focus",
+            "over‑the‑shoulder view of Jorge Lemann pointing at a highlighted cost reduction chart on the digital screen, his navy suit and silver tie crisp, subtle steam from the air‑conditioner swirling"
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p6"
+          ],
+          "cenario": "s2",
+          "capitulo": "O Futuro da Liderança",
+          "id": "c113"
+        },
+        {
+          "secao": 12,
+          "narracao": "O exemplo do livro ganha vida quando o narrador cita a fintech \"NexoPay\", que adotou a métrica de custo‑por‑cliente inspirada nas práticas da 3G, reduzindo seu gasto em 22% no primeiro trimestre e escalando para mais de 500 mil usuários. Por que isso importa hoje?",
+          "visual": "close‑up of the trainee's hands gripping a laptop, screen displaying a real‑time cost analytics dashboard, background slightly out of focus",
+          "visuais": [
+            "wide shot of a modern glass conference room at sunrise, three older Brazilian men in tailored suits and a young mixed‑race trainee in a navy polo sitting around a polished table, digital dashboard glowing on the wall showing cost‑per‑customer metrics, soft morning light filtering through floor‑to‑ceiling windows",
+            "over‑the‑shoulder view of Jorge Lemann pointing at a highlighted cost reduction chart on the digital screen, his navy suit and silver tie crisp, subtle steam from the air‑conditioner swirling"
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p6"
+          ],
+          "cenario": "s2",
+          "capitulo": "O Futuro da Liderança",
+          "id": "c114"
+        },
+        {
+          "secao": 12,
+          "narracao": "Porque o mercado digital exige velocidade e controle ao mesmo tempo; aplicar a rigidez da meritocracia clássica em ambientes de alta volatilidade cria uma vantagem competitiva que poucos conseguem replicar.",
+          "visual": "over‑the‑shoulder view of Jorge Lemann pointing at a highlighted cost reduction chart on the digital screen, his navy suit and silver tie crisp, subtle steam from the air‑conditioner swirling",
+          "visuais": [
+            "wide shot of a modern glass conference room at sunrise, three older Brazilian men in tailored suits and a young mixed‑race trainee in a navy polo sitting around a polished table, digital dashboard glowing on the wall showing cost‑per‑customer metrics, soft morning light filtering through floor‑to‑ceiling windows",
+            "close‑up of the trainee's hands gripping a laptop, screen displaying a real‑time cost analytics dashboard, background slightly out of focus"
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p6"
+          ],
+          "cenario": "s2",
+          "capitulo": "O Futuro da Liderança",
+          "id": "c115"
+        },
+        {
+          "secao": 12,
+          "narracao": "O trainee, agora confiante, levanta a mão, pronto para liderar a próxima rodada de experimentos, enquanto a fumaça leve do ar‑condicionado desenha linhas suaves sobre a mesa, simbolizando a fusão entre tradição e inovação.",
+          "visual": "wide shot of a modern glass conference room at sunrise, three older Brazilian men in tailored suits and a young mixed‑race trainee in a navy polo sitting around a polished table, digital dashboard glowing on the wall showing cost‑per‑customer metrics, soft morning light filtering through floor‑to‑ceiling windows",
+          "visuais": [
+            "close‑up of the trainee's hands gripping a laptop, screen displaying a real‑time cost analytics dashboard, background slightly out of focus",
+            "over‑the‑shoulder view of Jorge Lemann pointing at a highlighted cost reduction chart on the digital screen, his navy suit and silver tie crisp, subtle steam from the air‑conditioner swirling"
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p1",
+            "p2",
+            "p3",
+            "p4",
+            "p6"
+          ],
+          "cenario": "s2",
+          "capitulo": "O Futuro da Liderança",
+          "id": "c116"
+        }
+      ]
+    },
+    {
+      "tipo": "historia",
+      "nome": "AB InBev",
+      "cenas": [
+        {
+          "capitulo": "Abertura - O Grito da Ambição",
+          "narracao": "Em 2008, duas potências cervejeiras se encontraram num leilão que parecia cena de filme de ação. Uma empresa belga, ainda jovem, mas já gigante, lançou um cheque de 52 bilhões para comprar a lenda americana que dominava os bares de St. Louis. O mundo assistia, sem saber que aquele acordo seria a primeira pedra de um império global.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "wide shot of a massive conference table with a glowing pile of cash, low angle, dramatic lighting, modern office interior",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "id": "c117"
+        },
+        {
+          "capitulo": "",
+          "narracao": "O público sentiu o choque: a cerveja que era sinônimo de festas nos EUA agora teria um dono europeu. A câmera foca nas mãos de executivos belgas apertando o braço de um executivo americano, selando o futuro da marca.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "close‑up of two hands shaking, one with a Belgian flag cufflink, the other with an American flag cufflink, soft focus, warm indoor lighting",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "id": "c118"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Mas a história não era só dinheiro. Era a materialização de uma visão ousada: transformar uma série de cervejarias regionais em um único gigante que falasse todas as línguas do planeta. O narrador sussurra: \"Sonho grande, risco maior\".",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "over‑the‑shoulder view of a whiteboard with a world map and bold red arrows connecting continents, marker scribbles, daylight streaming through office windows",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "id": "c119"
+        },
+        {
+          "capitulo": "A Conquista de Territórios",
+          "narracao": "A jornada começa na Bélgica, onde Interbrew, nascida da fusão de Artois e Piedboeuf, já colecionava rótulos históricos. Cada aquisição – da Hungria ao Canadá, da Alemanha à China – era um passo calculado, como peças de um tabuleiro de xadrez.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "medium shot of a vintage European brewery façade, morning fog, cobblestones, workers loading barrels",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "id": "c120"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Em 1999, ao sul do Atlântico, AmBev surgia da união de Antarctica e Brahma. A câmera desliza pelos corredores de São Paulo, mostrando funcionários celebrando com copos de cerveja nas mãos, simbolizando a primeira grande fusão da América Latina.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "wide angle of a bustling São Paulo office, colorful posters of beer brands, people raising glasses, natural daylight",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "id": "c121"
+        },
+        {
+          "capitulo": "",
+          "narracao": "2004: Interbrew e AmBev se fundem, criando a InBev. O nome surge em um letreiro de néon sobre a sede de Leuven, enquanto a narração destaca a estratégia de unir forças para dominar mercados antes inacessíveis.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "night shot of a modern office building in Leuven, neon sign \"InBev\" glowing, street lights reflecting on wet pavement",
+          "ambiente": "chuva",
+          "visuais": [],
+          "personagens": [],
+          "id": "c122"
+        },
+        {
+          "capitulo": "A Grande Jogada – Anheuser‑Busch",
+          "narracao": "Chega o 2008. InBev, já a maior cervejeira do mundo, mira o titã americano. O acordo de US$ 52 bilhões não é apenas compra; é a declaração de que a ambição pode atravessar continentes.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "extreme wide shot of the St. Louis skyline at sunset, a massive billboard of Budweiser fades into a Belgian flag, dramatic clouds",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "id": "c123"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Dentro da sala de reunião, executivos belgas apresentam um modelo financeiro projetado em projeções 3D. Cada slide mostra margens de lucro que só se tornam realidade quando a cultura de meritocracia entra em cena.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "over‑the‑shoulder view of a presentation screen displaying 3D bar charts, low lighting, focused faces in silhouette",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "id": "c124"
+        },
+        {
+          "capitulo": "",
+          "narracao": "A compra desencadeia a primeira grande mudança cultural: a introdução de bônus vinculados a resultados globais, forçando equipes a entregarem números ou perderem cargos. A câmera captura um executivo assinando um contrato de performance.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "close‑up of a hand signing a contract, pen glinting, background of stacked folders labeled \"KPIs\"",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "id": "c125"
+        },
+        {
+          "capitulo": "Corte de Custos – O Motor do Capital",
+          "narracao": "Logo após a fusão, a nova AB InBev inicia um programa de corte de custos que lembra um bisturi. Fechamento de fábricas redundantes, renegociação de contratos de matéria‑prima e otimização logística geram bilhões de euros de fluxo de caixa.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "medium shot of a massive industrial brewery floor, workers turning off large valves, steam rising, industrial lighting",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "id": "c126"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Os números economizados são reinvestidos em novas marcas e em tecnologia de produção. A narração destaca como a disciplina financeira alimenta a expansão, mantendo a empresa ágil como um atleta de alta performance.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "macro detail of a digital dashboard showing cost‑saving metrics, green arrows rising, cold LED light",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "id": "c127"
+        },
+        {
+          "capitulo": "Propriedade Compartilhada – A Cultura do Stakeholder",
+          "narracao": "Para garantir que todos sintam o peso da decisão, a AB InBev lança planos de ações para funcionários. A câmera acompanha um operário da fábrica de Budweiser recebendo seu primeiro certificado de participação acionária, olhos brilhando de orgulho.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "close‑up of a hand holding a certificate with a stylized share logo, background of brewery equipment blurred",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "id": "c128"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Essa prática cria um senso de propriedade que ultrapassa fronteiras. Em São Paulo, um gerente de vendas revisa metas com sua equipe, enquanto o logotipo da AB InBev brilha no telão atrás dele.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "wide shot of a modern conference room in São Paulo, large screen displaying AB InBev logo, diverse team discussing, daylight",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "id": "c129"
+        },
+        {
+          "capitulo": "Expansão Global – Adaptar Sem Perder a Essência",
+          "narracao": "A empresa entra em mercados como a China e a Rússia, mas não tenta impor um modelo único. Em Pequim, gerentes locais ajustam rótulos e sabores para o paladar chinês, enquanto mantêm padrões de qualidade europeus.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "medium shot of a Chinese brewery line, workers in white coats adding local ingredients, traditional lanterns hanging, soft ambient light",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "id": "c130"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Em 2012, a compra de uma participação majoritária na Cervecería Nacional Dominicana demonstra a estratégia de adaptar processos ao ritmo latino, mantendo a disciplina de custos que já havia provado seu valor.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "wide angle of a Dominican beachside bar, bottles of local beer with AB InBev branding, sunset glow",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "id": "c131"
+        },
+        {
+          "capitulo": "Desafios Recentes – A Crise Bud Light",
+          "narracao": "Em 2023, a campanha publicitária envolvendo um influenciador gera uma onda de boicote. A empresa responde rapidamente, cortando campanhas e reposicionando a marca. O episódio mostra a necessidade de correção ágil quando resultados não aparecem.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "over‑the‑shoulder view of a crisis command center, screens displaying social media backlash, red alert lights",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "id": "c132"
+        },
+        {
+          "capitulo": "Lição 1 – Visão Ousada",
+          "narracao": "A AB InBev provou que definir uma visão grandiosa – ser a cervejeira mundial – e comunicá‑la incessantemente cria um norte que orienta cada decisão, do chão de fábrica ao conselho de administração.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "close‑up of a corporate manifesto pinned on a wall, bold lettering \"World’s Largest Brewer\", soft focus background of employees reading",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "id": "c133"
+        },
+        {
+          "capitulo": "Lição 2 – Meritocracia Real",
+          "narracao": "Bônus atrelados a metas globais, avaliações transparentes e demissões rápidas de quem não entrega reforçam a cultura de performance. A câmera acompanha um painel de resultados trimestrais, onde nomes aparecem em verde ou vermelho.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "medium shot of a digital leaderboard displaying employee names in green and red, office lights dimmed, focused faces",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "id": "c134"
+        },
+        {
+          "capitulo": "Lição 3 – Obsessão por Corte de Custos",
+          "narracao": "Cada euro economizado vira capital para novos investimentos. O exemplo do fechamento de fábricas redundantes mostra como a disciplina financeira alimenta inovação e expansão.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "wide shot of a decommissioned brewery site, demolition cranes at work, sunrise casting long shadows",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "id": "c135"
+        },
+        {
+          "capitulo": "Lição 4 – Senso de Propriedade",
+          "narracao": "Planos de ações para funcionários criam um vínculo emocional e financeiro. A cena de um operário recebendo seu primeiro pacote de ações simboliza a democratização da riqueza corporativa.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "close‑up of hands opening a sleek envelope containing stock certificates, background of production line blurred",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "id": "c136"
+        },
+        {
+          "capitulo": "Lição 5 – Cultura Adaptável",
+          "narracao": "Ao entrar em novos continentes, a AB InBev preserva a disciplina que a tornou líder, mas adapta processos locais – como formulações de sabor e estratégias de marketing – sem perder a essência da marca.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "medium shot of a multicultural team tasting beer samples, flags of different countries on the table, warm indoor lighting",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "id": "c137"
+        },
+        {
+          "capitulo": "Fechamento – O Que Você Faz Com Seu Sonho Grande?",
+          "narracao": "AB InBev transformou ambição em realidade ao alinhar visão, meritocracia, corte de custos, propriedade e adaptação cultural. E você, qual grande sonho está pronto para transformar em um império?",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "silhouette of a person standing on a rooftop overlooking a cityscape at night, stars above, soft ambient glow",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "id": "c138"
+        }
+      ],
+      "fontes": [
+        "https://en.wikipedia.org/wiki/AB_InBev"
+      ],
+      "titulo_cartao": "AB InBev: O Sonho Grande em Copos"
+    }
+  ],
+  "fontes_livro": [
+    "https://en.wikipedia.org/wiki/Anitta_(singer)",
+    "https://pt.wikipedia.org/wiki/Assassinato_de_Daniel_Corr%C3%AAa",
+    "https://en.wikipedia.org/wiki/Abilio_Diniz"
+  ],
+  "abertura": {
+    "gancho": [
+      {
+        "id": "g1",
+        "narracao": "Um envelope de 30 mil reais desliza sobre a mesa, enquanto três olhares se cruzam. O futuro da cerveja brasileira está à beira de uma decisão que mudará o mercado.",
+        "imagem_de": "c05",
+        "ambiente": ""
+      },
+      {
+        "id": "g2",
+        "narracao": "Lemann, de pé diante de um quadro branco repleto de números vermelhos, aponta para a linha que pode dobrar a margem da empresa. O relógio marca o último minuto da negociação.",
+        "imagem_de": "c11",
+        "ambiente": ""
+      },
+      {
+        "id": "g3",
+        "narracao": "A luz fria da manhã atravessa a sala de reuniões da Ambev; um aperto de mão selará a compra da gigante americana, e o risco de falhar paira como uma sombra.",
+        "imagem_de": "c07",
+        "ambiente": ""
+      }
+    ],
+    "apresentacao": [
+      {
+        "narracao": "Sonho Grande, de Cristiane Correa, é a biografia que revelou os bastidores da ascensão da 3G e da Ambev, escrita por uma jornalista premiada que viveu a história de perto.",
+        "visual": "close-up of a leather-bound book titled \"Sonho Grande\" on a wooden desk, with a vintage typewriter and a journalist's notebook beside it, soft morning light streaming through a window",
+        "foto_autor": false,
+        "ambiente": "",
+        "id": "a1",
+        "capa": true
+      },
+      {
+        "narracao": "Correa, ex‑correspondente da Folha e da Exame, ganhou o Jabuti de não‑ficção em 2014, consolidando seu nome como a cronista das maiores conquistas empresariais brasileiras.",
+        "visual": "portrait of a woman in her 40s wearing a blazer, standing in a newsroom with stacked newspapers and a world map on the wall, dramatic side lighting",
+        "foto_autor": false,
+        "ambiente": "",
+        "id": "a2"
+      },
+      {
+        "narracao": "Lançado em 2013 pela Companhia das Letras, o livro rapidamente se tornou best‑seller, foi traduzido para inglês e espanhol, e virou leitura obrigatória em programas de MBA ao redor do mundo.",
+        "visual": "wide shot of a bustling São Paulo bookstore shelf, rows of copies of \"Sonho Grande\" in Portuguese, English and Spanish, customers reaching for the books, neon sign of Companhia das Letras above",
+        "foto_autor": false,
+        "ambiente": "",
+        "id": "a3"
+      },
+      {
+        "narracao": "A obra, baseada em mais de cem entrevistas, mostrou como a cultura de meritocracia e disciplina financeira pode transformar uma cervejaria local em potência global.",
+        "visual": "over‑the‑shoulder view of a notebook filled with handwritten interview notes, photos of Lemann, Telles and Sicupira pinned on a corkboard, a coffee cup steaming on a conference table",
+        "foto_autor": false,
+        "ambiente": "",
+        "id": "a4"
+      },
+      {
+        "narracao": "Curiosidade: Correa passou três meses dentro da sede da Ambev, observando cada reunião e anotando cada detalhe, para garantir que o relato fosse tão preciso quanto um filme documental.",
+        "visual": "medium shot of a journalist wearing headphones, seated among executives in a modern glass-walled office, a wall of monitors displaying production data, daylight filtering through blinds",
+        "foto_autor": false,
+        "ambiente": "",
+        "id": "a5"
+      },
+      {
+        "narracao": "Neste filme, você vai entender como visão, meritocracia e cortes de custos criaram um império, e verá a história real que comprova que sonhos gigantes nascem de decisões simples.",
+        "visual": "dramatic low angle of a massive brewery plant at dusk, steam rising from vats, silhouettes of workers moving in sync, the setting sun casting a golden halo over the facility",
+        "foto_autor": false,
+        "ambiente": "",
+        "id": "a6"
+      }
+    ]
+  },
+  "titulo": "Sonho Grande: O Nascimento da Ambev",
+  "descricao": "Neste vídeo, desvendamos como três visionários transformaram uma pequena cervejaria em um império global. Acompanhamos a primeira reunião no antigo armazém de São Paulo, a definição da visão de competir com marcas internacionais e os primeiros R$30 mil que deram vida ao sonho.\n\nExploramos a disciplina meritocrática que eles implantaram: avaliações trimestrais rigorosas, bônus por desempenho e a cultura de cortar custos a partir do zero. Veja como o zero‑based budgeting e a negociação agressiva com fornecedores impulsionaram a expansão da Ambev.\n\nPor fim, entendemos como a estratégia de propriedade distribuída e transparência de resultados mantém a empresa ágil até hoje, servindo de modelo para startups e organizações que buscam crescer em tempos de crise.",
+  "tags": [
+    "Sonho Grande",
+    "Ambev",
+    "Jorge Lemann",
+    "Marcel Telles",
+    "Carlos Sicupira",
+    "zero based budgeting",
+    "meritocracia",
+    "empreendedorismo brasileiro",
+    "história da cerveja",
+    "livro resumo",
+    "business strategy",
+    "liderança",
+    "cultura corporativa",
+    "startup",
+    "gestão de custos"
+  ],
+  "miniaturas": [
+    {
+      "texto": "A SEMENTE DO IMPÉRIO",
+      "destaque": "SEMENTE",
+      "visual": "close-up of a hand holding a crumpled sketch of steel tanks, dramatic chiaroscuro lighting, subject on the right side, dark empty left side for text"
+    },
+    {
+      "texto": "MÉRITOCRACIA OU MORTO",
+      "destaque": "MÉRITOCRACIA",
+      "visual": "medium shot of a stern businessman in a navy suit pointing at a red performance chart on a glass table, high contrast cinematic lighting, subject on the right, left side empty for text"
+    },
+    {
+      "texto": "CORTA CUSTOS, GANHA MUNDO",
+      "destaque": "CORTA",
+      "visual": "close-up of a calculator displaying zero‑based budgeting numbers, intense side lighting, focus on the screen, subject on the right, dark left area for text"
+    }
+  ],
+  "shorts": [
+    {
+      "gancho": "30 mil reais mudaram tudo",
+      "narracao": "Em 1989, três empresários sentaram‑se num armazém de São Paulo com apenas R$30 mil no bolso. Essa quantia mínima virou o combustível para criar a maior cervejaria da América Latina. Eles dividiram funções: Lemann cuidava das finanças, Telles da operação e Sicupira das vendas. Cada centavo era justificado, nenhum gasto passava despercebido. O resultado? Em menos de um ano, 10 mil litros de cerveja produzidos e a base de um império que hoje domina mercados globais. Quer saber como essa pequena semente virou um colosso? O filme completo, com o livro inteiro e a história real, está no canal. Toque no link aqui embaixo.",
+      "imagens_de": [
+        "c01",
+        "c02",
+        "c03"
+      ]
+    },
+    {
+      "gancho": "A regra que destruiu a senioridade",
+      "narracao": "Na primeira grande fábrica da Ambev, um quadro branco cheio de números vermelhos marcou a nova lei: desempenho acima de 105 % garante bônus, abaixo, contrato revisado. Não importava quantos anos você tinha na empresa, só os resultados. Gerentes que não atingiam a meta foram dispensados, mesmo com décadas de carreira. Essa meritocracia implacável criou uma cultura onde a única moeda aceita é a produtividade. Hoje, startups brasileiras copiam esse modelo para reduzir turnover e elevar a eficiência. Quer ver o impacto dessa disciplina na prática? O filme completo, com o livro inteiro e a história real, está no canal. Toque no link aqui embaixo.",
+      "imagens_de": [
+        "c04",
+        "c05",
+        "c06"
+      ]
+    },
+    {
+      "gancho": "Zero‑based budgeting salvou a Ambev",
+      "narracao": "Quando a Ambev decidiu comprar a Brahma, os executivos abriram a planilha do zero. Cada departamento teve que justificar cada centavo, sem herdar despesas do ano anterior. Campanhas de marketing duplicadas foram cortadas, contratos de fornecedores renegociados, máquinas antigas vendidas. O resultado foi um colchão financeiro que permitiu reinvestir em tecnologia e expansão internacional. Essa prática de orçamento do zero ainda protege empresas contra crises inflacionárias e pressões digitais. Quer descobrir como aplicar essa estratégia no seu negócio? O filme completo, com o livro inteiro e a história real, está no canal. Toque no link aqui embaixo.",
+      "imagens_de": [
+        "c07",
+        "c08",
+        "c09"
+      ]
+    }
+  ]
+}
