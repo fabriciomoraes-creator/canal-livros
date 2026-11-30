@@ -177,8 +177,9 @@
         "da_fila": false
       }
     ],
-    "escolhido": null,
+    "escolhido": 0,
     "limite": "2026-11-30T20:00:00-03:00",
-    "status": "opcoes_enviadas"
+    "status": "escolhido",
+    "slug": "o-poder-do-habito"
   }
 ]
