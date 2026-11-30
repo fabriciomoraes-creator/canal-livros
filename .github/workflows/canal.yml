@@ -101,6 +101,7 @@ jobs:
       - run: python -m canal.painel produzir "${{ needs.tick.outputs.produzir }}"
       - name: Guardar o vídeo também como artifact (reserva)
         if: always()
+        continue-on-error: true      # se a cota de artifacts encher, o vídeo já está na Release
         uses: actions/upload-artifact@v4
         with:
           name: video-${{ needs.tick.outputs.produzir }}
@@ -110,7 +111,7 @@ jobs:
             saida/*/miniatura*.jpg
             saida/*/legenda.srt
             saida/*/publicacao.json
-          retention-days: 14
+          retention-days: 4
           if-no-files-found: ignore
       - name: Salvar estado
         if: always()

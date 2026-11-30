@@ -39,7 +39,7 @@ def cloudflare(prompt: str, seed: int) -> bytes | None:
     base = f"https://api.cloudflare.com/client/v4/accounts/{conta}/ai/run/@cf/black-forest-labs/"
     h = {"Authorization": f"Bearer {token}"}
     for tentativa in range(2):
-        r = requests.post(base + "flux-2-klein-4b", headers=h, timeout=180,
+        r = requests.post(base + "flux-2-klein-4b", headers=h, timeout=70,
                           files={"prompt": (None, prompt[:2000]), "width": (None, "1344"),
                                  "height": (None, "768"), "seed": (None, str(seed))})
         if r.status_code == 200 and r.json().get("success"):
@@ -52,7 +52,7 @@ def cloudflare(prompt: str, seed: int) -> bytes | None:
             time.sleep(10)
             continue
         break
-    r = requests.post(base + "flux-1-schnell", headers=h, json={"prompt": prompt[:2000], "steps": 8}, timeout=120)
+    r = requests.post(base + "flux-1-schnell", headers=h, json={"prompt": prompt[:2000], "steps": 8}, timeout=70)
     if r.status_code == 200 and r.json().get("success"):
         return base64.b64decode(r.json()["result"]["image"])
     log(f"Cloudflare schnell {r.status_code}: {r.text[:200]}")

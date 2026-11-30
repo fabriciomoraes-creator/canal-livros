@@ -382,7 +382,7 @@ def montar(roteiro: dict, pasta_aud: Path, pasta_img: Path, manifesto: dict, pas
         trabalhos.append(("cena", kw))
     log(f"Renderizando {len(trabalhos)} cenas animadas ({total / 60:.1f} min)...")
     import os
-    with ProcessPoolExecutor(max_workers=max(1, min(3, (os.cpu_count() or 2)))) as ex:
+    with ProcessPoolExecutor(max_workers=max(1, min(4, (os.cpu_count() or 2)))) as ex:
         list(ex.map(_render_trabalho, trabalhos))
     lista = tmp / "lista.txt"
     lista.write_text("".join(f"file '{it['clip'].name}'\n" for it in seq))

@@ -44,7 +44,7 @@ def caber(video: Path) -> Path:
     kbps = max(2500, int((LIMITE * 0.95 * 8 / dur - 200_000) / 1000))
     destino = video.with_name(video.stem + "_comprimido.mp4")
     log(f"Vídeo com {video.stat().st_size / 1e9:.2f} GB: recomprimindo a {kbps} kbps para baixar com segurança...")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-c:v", "libx264", "-preset", "fast",
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-c:v", "libx264", "-preset", "veryfast",
                     "-b:v", f"{kbps}k", "-maxrate", f"{int(kbps * 1.4)}k", "-bufsize", f"{kbps * 2}k",
                     "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", str(destino)], check=True)
     destino.replace(video)

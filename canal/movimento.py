@@ -21,7 +21,8 @@ from .util import config, log
 
 _SESSAO = None
 # mesma codificação em todos os clipes: o vídeo final é só a junção deles (sem recodificar de novo)
-CODIFICACAO = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-maxrate", "9M", "-bufsize", "18M",
+# teto de 3 Mbit/s: 45 min de vídeo ficam com ~1 GB direto, sem precisar recomprimir no fim (economiza ~1 h)
+CODIFICACAO = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-maxrate", "3M", "-bufsize", "6M",
                "-pix_fmt", "yuv420p", "-r", "30", "-g", "60"]
 
 

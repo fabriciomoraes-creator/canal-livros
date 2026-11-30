@@ -16,6 +16,7 @@ foi contado), para que personagens e lugares fiquem idênticos do começo ao fim
 from __future__ import annotations
 
 import hashlib
+import re
 
 from . import fontes, llm
 from .util import LIVROS, config, gravar_json, ler_json, log
@@ -36,6 +37,9 @@ NARRAÇÃO:
 - Quem assiste precisa ENTENDER o livro de verdade, mesmo sem nunca tê-lo lido.
 - Conte como filme: cenas concretas, lugares, pessoas, conflito, virada, consequência.
 - Cada cena tem de 30 a 70 palavras de narração.
+- A narração é o texto que o locutor LÊ em voz alta. Nunca descreva o vídeo nem fale da produção:
+  proibido "a câmera mostra/foca", "a cena", "o narrador", "nesta seção", "o terceiro ponto", "a explicação
+  se aprofunda", "vemos na tela". Conte a história e explique as ideias diretamente.
 
 IMAGENS (cada cena tem 3: "visual" + 2 em "visuais", em INGLÊS):
 - Mostre LITERALMENTE o que a frase narra: o objeto, a ação, o gesto, o lugar, a emoção daquele
@@ -66,6 +70,16 @@ def _cfg() -> dict:
 def _nota(r: dict) -> int:
     """Tamanho de uma resposta (para escolher a mais completa entre tentativas)."""
     return _palavras(r.get("cenas")) + 50 * len(r.get("mapa") or [])
+
+
+_META = re.compile(r"\b(a câmera|câmera (?:mostra|foca|desliza|se aproxima)|a cena (?:mostra|reforça)|o narrador|"
+                   r"nesta seção|desta seção|da seção|o (?:primeiro|segundo|terceiro|quarto) ponto|"
+                   r"a explicação se aprofunda|vemos na tela)\b", re.I)
+
+
+def _metalinguagem(cenas) -> int:
+    """Quantas cenas falam do vídeo em vez de contar a história (sinal de texto mal escrito)."""
+    return sum(1 for c in cenas or [] if isinstance(c, dict) and _META.search(str(c.get("narracao", ""))))
 
 
 def _palavras(cenas) -> int:
@@ -132,6 +146,12 @@ def _pedir(prompt: str, exige: str, tentativas: int = 3, valida=None) -> dict:
                 r = {exige: r} if r else {}
         if isinstance(r, dict) and exige == "cenas" and isinstance(r.get("cenas"), list):
             r["cenas"] = _normalizar_cenas(r["cenas"])
+            if r["cenas"] and _metalinguagem(r["cenas"]):
+                ultimo = ultimo or r
+                log(f"Narração falando do vídeo em {_metalinguagem(r['cenas'])} cenas (\"a câmera\", \"a cena\"...); pedindo de novo")
+                prompt = prompt + ("\n\nATENÇÃO: a narração é lida pelo locutor. Não escreva \"a câmera\", \"a cena\", "
+                                   "\"o narrador\", \"a seção\", \"o ponto\": conte e explique diretamente.")
+                continue
             if r["cenas"] and sum(1 for c in r["cenas"] if c.get("visual")) < 0.7 * len(r["cenas"]):
                 ultimo = ultimo or r
                 log("Resposta da IA sem as descrições de imagem das cenas; pedindo de novo")
