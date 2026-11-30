@@ -19,9 +19,10 @@ Para um vídeo de **segunda**, por exemplo:
 |---|---|
 | **Sábado, 7h** | O bot manda **3 opções de livro** no Telegram. Pedidos seus da fila (`/livro`) aparecem primeiro. |
 | **Sábado, até 20h** | Você toca no botão do livro que quer. Se não escolher, ele fica com a opção 1. |
-| **Domingo, 2h da manhã** | O robô escreve o roteiro, narra, cria as imagens, monta o vídeo e os cortes (~25 min). |
-| **Domingo de manhã** | Você recebe no Telegram: a miniatura, uma prévia do vídeo, os cortes e o texto da descrição, com os botões **✅ Aprovar / 🔁 Refazer / 🗑 Descartar**. |
-| **Depois do seu ✅** | O robô envia ao YouTube como **privado e agendado** para **segunda, 12h**. Os cortes são agendados para os dias seguintes. |
+| **Domingo à noite (20h–4h)** | O robô escreve o roteiro **só com o Gemini**, com calma; se o Gemini estiver sobrecarregado, tenta de novo de 2 em 2 horas. |
+| **Segunda, 5h25** | Narra, cria as imagens, monta o vídeo e os cortes (~2h30 a 3h). Se o roteiro não ficou pronto à noite, a IA reserva termina o que falta e a prévia avisa quanto ela escreveu. |
+| **Segunda de manhã** | Você recebe no Telegram as 3 capas, a prévia, os cortes e o texto, com **✅ Aprovar / 🔁 Refazer / 🗑 Descartar**. |
+| **Depois do seu ✅** | O robô manda o link do vídeo (arquivo de ~1 GB) e o título, a descrição e as tags prontos para você publicar às 12h. |
 
 O robô nunca repete um livro: o histórico fica em `dados/historico.json`.
 
