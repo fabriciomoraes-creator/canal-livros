@@ -406,15 +406,16 @@ Roteiro: {texto}
   imagem da capa: UM assunto forte e dramático em close ou plano médio — um rosto com emoção intensa,
   um objeto icônico, um momento decisivo —, alto contraste, luz cinematográfica, o assunto ocupando o
   LADO DIREITO e o lado esquerdo escuro e vazio para o texto, sem nenhum texto na imagem).
-- "shorts": 3 Shorts de 45 a 55 segundos, cada um um MINI-ROTEIRO próprio (110 a 135 palavras):
+- "shorts": 3 Shorts de cerca de 1 minuto e meio (85 a 100 segundos), cada um um MINI-ROTEIRO próprio
+  (210 a 250 palavras), com começo, meio e fim:
   1ª frase = gancho fortíssimo (pergunta ou fato chocante); depois a revelação mais interessante do
   livro ou da história, contada de um jeito completo e satisfatório; última frase = convite natural para
   o filme completo no canal (ex.: "O filme completo, com o livro inteiro e a história real, está no
   canal. Toque no link aqui embaixo."). Cada um com "gancho" (até 7 palavras para o topo da tela),
-  "narracao" e "imagens_de" (3 a 5 ids de cenas cujas imagens combinam com o que é dito).
+  "narracao" e "imagens_de" (7 a 10 ids de cenas, na ordem da fala, cujas imagens combinam com o que é dito).
 JSON: {{"titulo":"","descricao":"","tags":[],
 "miniaturas":[{{"texto":"","destaque":"","visual":"english prompt"}}],
-"shorts":[{{"gancho":"","narracao":"","imagens_de":["c03","c04","c05"]}}]}}"""
+"shorts":[{{"gancho":"","narracao":"","imagens_de":["c03","c04","c05","c06","c07","c08","c09"]}}]}}"""
     meta = _pedir(prompt, "titulo")
     return revisar_textos(meta)
 

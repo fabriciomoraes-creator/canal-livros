@@ -166,7 +166,8 @@ def gerar_short(roteiro: dict, short: dict, n: int, pasta_img: Path, manifesto: 
     if not imgs:
         return None
     por = max(2.2, min(5.0, dur_voz / max(1, len(imgs))))
-    imgs = (imgs * 3)[: max(1, int(np.ceil(dur_voz / por)))]
+    precisa = max(1, int(np.ceil(dur_voz / por)))
+    imgs = (imgs * (precisa // len(imgs) + 1))[:precisa]     # repete as imagens se a fala for longa
     clipes = []
     for i, img in enumerate(imgs):
         q = _quadro_vertical(img, tmp / f"q{i}.jpg")

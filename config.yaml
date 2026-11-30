@@ -34,7 +34,7 @@ video:
 
 cortes:
   quantidade: 3
-  segundos_max: 58
+  segundos_max: 110              # Shorts de ~1min30 (o YouTube aceita até 3 min)
 
 narracao:
   motor: "edge"                   # "edge" (grátis, sem conta) ou "gemini" (voz Orus, usa a chave do Gemini)
