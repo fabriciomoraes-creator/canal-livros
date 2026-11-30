@@ -1,0 +1,87 @@
+{
+  "personagens": [
+    {
+      "id": "p1",
+      "nome": "Jorge Lemann",
+      "papel": "Co‑fundador da 3G, estrategista financeiro",
+      "ficha": "late 40s, Brazilian white male, short dark hair, clean‑shaven, wearing a navy tailored suit with a subtle pinstripe, thin silver tie, classic leather briefcase in hand",
+      "seed": 890444048
+    },
+    {
+      "id": "p2",
+      "nome": "Marcel Telles",
+      "papel": "Co‑fundador, especialista em operações",
+      "ficha": "early 50s, Brazilian white male, medium length graying hair, trimmed beard, dark charcoal blazer over a white polo, black leather shoes, holding a folded blueprint of a brewery",
+      "seed": 1409552750
+    },
+    {
+      "id": "p3",
+      "nome": "Carlos Alberto Sicupira",
+      "papel": "Co‑fundador, visionário de mercado",
+      "ficha": "mid 50s, Brazilian white male, slicked back silver hair, no facial hair, light gray double‑breasted coat over a red shirt, gold‑frame glasses, carrying a vintage pocket watch",
+      "seed": 232595894
+    },
+    {
+      "id": "p4",
+      "nome": "Jovem trainee",
+      "papel": "Representante dos talentos emergentes",
+      "ficha": "mid 20s, mixed‑race Brazilian, short curly black hair, clean‑shaven, casual navy polo, denim jacket with the 3G logo, backpack with a laptop visible",
+      "seed": 940824120
+    },
+    {
+      "id": "p5",
+      "nome": "Gerente de fábrica",
+      "papel": "Executivo de linha de produção",
+      "ficha": "late 30s, Brazilian white male, shaved head, light stubble, orange high‑visibility safety vest over a white shirt, steel‑toed boots, holding a clipboard with production charts",
+      "seed": 994646499
+    },
+    {
+      "id": "p6",
+      "nome": "Narrador (autor)",
+      "papel": "Guia da história, recriação de Flávio Augusto da Silva",
+      "ficha": "early 40s, Brazilian mixed‑race male, short wavy brown hair, slight beard, wearing a charcoal sweater over a collared shirt, holding a leather‑bound copy of “Sonho Grande”",
+      "seed": 714035706
+    }
+  ],
+  "cenarios": [
+    {
+      "id": "s1",
+      "nome": "Primeira fábrica artesanal em São Paulo, 1975",
+      "ficha": "industrial warehouse interior, low noon light through high windows, concrete floors, old steel brewing vats, workers in white overalls, a small wooden desk with a vintage cash register"
+    },
+    {
+      "id": "s2",
+      "nome": "Sala de reuniões da Ambev, início dos anos 2000",
+      "ficha": "modern glass conference room, long polished table, leather chairs, city skyline visible through floor‑to‑ceiling windows, a large digital screen displaying KPI charts"
+    },
+    {
+      "id": "s3",
+      "nome": "Fábrica de cerveja durante aquisição da Brahma, 2004",
+      "ficha": "large production floor, rows of automated bottling lines, harsh fluorescent lighting, crates of raw materials, a whiteboard with cost‑cutting notes"
+    },
+    {
+      "id": "s4",
+      "nome": "Visita ao site da Anheuser‑Busch, 2008",
+      "ficha": "American brewery exterior, brick façade, morning mist, company flag fluttering, a loading dock with stacked pallets, a vintage truck parked nearby"
+    },
+    {
+      "id": "s5",
+      "nome": "Escritório da Burger King Brasil, 2015",
+      "ficha": "open‑plan office, bright natural light, orange and white branding, glass walls, a wall of employee stock certificates, a coffee station with reusable mugs"
+    },
+    {
+      "id": "s6",
+      "nome": "Projeto de água limpa em comunidade rural, 2020",
+      "ficha": "rural landscape at dusk, small concrete water treatment plant, community members gathering, lanterns casting warm glow, a banner with the Ambev logo on a wooden pole"
+    }
+  ],
+  "ja_contado": [
+    "A seção abre com a fundação da primeira fábrica artesanal, mostrando a visão ousada dos três fundadores. Cada ponto – ambição, parceria de confiança e investimento modesto – é explicado em detalhe, revelando como disciplina e meritocracia nascem da escassez. O aprendizado se conecta ao presente, provando que grandes sonhos ainda podem nascer de recursos limitados.",
+    "A meritocracia rígida transforma metas em disciplina diária. Avaliações trimestrais, bônus por desempenho e desligamento de quem não entrega criam um ambiente de responsabilidade. Essa cultura ainda serve de modelo para empresas que buscam alta performance em tempos de trabalho remoto.",
+    "A obsessão por cortar custos transforma despesas em oportunidades de investimento. Zero‑based budgeting, desinvestimento e negociação agressiva são aplicados na aquisição da Brahma. Essa disciplina cria capital livre para crescimento sustentável.",
+    "Aquisições de alto impacto são movidas por marcas consolidadas, dívida barata e integração ágil. O caso Anheuser‑Busch ilustra como disciplina financeira sustenta expansão global. Essa fórmula permanece vital para líderes que buscam crescimento rápido sem perder controle.",
+    "A cultura de “owner‑ship” transforma colaboradores em verdadeiros donos, alinhando incentivos e responsabilidade. Transparência nos resultados e autonomia local permitem decisões rápidas e inovadoras. Essa abordagem é essencial para manter agilidade e engajamento nas empresas contemporâneas.",
+    "A gestão de pessoas vira um poço de talento ao rotacionar funções, medir desempenho com métricas claras e premiar rapidamente quem entrega. O exemplo da Ambev demonstra como o programa de trainee cria líderes que conhecem toda a cadeia. Hoje, essa estratégia garante agilidade e retenção de talentos críticos.",
+    "A simplicidade operacional corta camadas e acelera decisões. Estruturas planas, reuniões curtas e indicadores claros transformam burocracia em agilidade. O modelo provou seu valor na Heinz e na Ambev, garantindo rapidez e eficiência nos negócios."
+  ]
+}

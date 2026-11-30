@@ -146,8 +146,8 @@
     "limite": "2026-11-28T20:00:00-03:00",
     "status": "produzindo",
     "slug": "sonho-grande",
-    "inicio": "2026-11-30T08:19:00.092728-03:00",
-    "falhou": false
+    "inicio": "2026-11-30T08:19:33.879833-03:00",
+    "falhou": true
   },
   {
     "id": "2026-12-02",

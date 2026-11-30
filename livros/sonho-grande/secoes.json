@@ -1,0 +1,375 @@
+{
+  "1": [
+    {
+      "secao": 1,
+      "narracao": "Um sol tímido atravessa as janelas altas do antigo armazém em São Paulo. Jorge Lemann, de terno azul‑marinho, observa o chão de concreto enquanto Marcel Telles desenrola um esboço de tanques de aço. Carlos Sicupira, com o relógio de bolso antigo, conta moedas em uma mesa improvisada. O ar cheira a lúpulo e a possibilidade. Cada um sente o peso da família, mas também a urgência de algo maior.",
+      "visual": "wide shot of an industrial warehouse interior, early noon light streaming through tall windows, concrete floor, old steel brewing vats, three men in period clothing standing around a wooden desk with a vintage cash register",
+      "visuais": [
+        "close‑up of Lemann's navy tailored suit and silver tie, hand gripping a leather briefcase",
+        "over‑the‑shoulder view of Telles holding a folded blueprint of a brewery, ink lines visible"
+      ],
+      "ambiente": "fumaca",
+      "personagens": [
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "cenario": "s1",
+      "capitulo": "A Semente de um Sonho"
+    },
+    {
+      "secao": 1,
+      "narracao": "A ideia que os une é simples, porém poderosa: transformar a cerveja brasileira em algo global. Não basta querer; é preciso definir uma visão que ultrapasse a tradição familiar. Essa visão funciona como um norte, guiando decisões quando o dinheiro é escasso e os riscos, altos. É o ponto de partida que o livro chama de “semente de um sonho”.",
+      "visual": "medium shot of the three founders seated around the wooden desk, heads leaned forward, intense expressions, sunlight casting long shadows",
+      "visuais": [
+        "close‑up of a hand placing a small stack of coins on the desk",
+        "detail of a vintage cash register’s brass lever being pulled"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "cenario": "s1",
+      "capitulo": "A Semente de um Sonho"
+    },
+    {
+      "secao": 1,
+      "narracao": "O primeiro ponto – ambição de transformar a cerveja brasileira – surge quando Lemann menciona a necessidade de competir com as marcas internacionais que dominam o mercado. Eles sabem que a cultura da cerveja local tem potencial, mas precisam de escala. Assim, a ambição deixa de ser um desejo e vira meta mensurável: produzir 10 mil litros nos primeiros seis meses.",
+      "visual": "close‑up of a chalkboard where “10,000 L” is written in bold, hand of Telles tracing the number with a piece of charcoal",
+      "visuais": [
+        "tight shot of Lemann’s eyes reflecting the chalk dust",
+        "macro detail of a steel brewing vat’s rivet, glinting under light"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p1",
+        "p2"
+      ],
+      "cenario": "s1",
+      "capitulo": "A Semente de um Sonho"
+    },
+    {
+      "secao": 1,
+      "narracao": "O segundo ponto – formação de uma parceria de confiança – se materializa quando os três trocam apertos de mão, cada um assumindo um papel claro: Lemann cuida das finanças, Telles da operação, Sicupira do mercado. Essa divisão cria meritocracia desde o início; o sucesso de um depende da excelência do outro. A confiança não é sentimental, mas baseada em competências complementares.",
+      "visual": "over‑the‑shoulder shot of the three men shaking hands, their hands crisp and firm, background of brewing equipment blurred",
+      "visuais": [
+        "close‑up of Sicupira’s vintage pocket watch ticking",
+        "detail of Telles’ blueprint edges, showing precise measurements"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "cenario": "s1",
+      "capitulo": "A Semente de um Sonho"
+    },
+    {
+      "secao": 1,
+      "narracao": "O terceiro ponto – primeiros investimentos modestos – aparece quando Sicupira coloca na mesa um envelope com 30 mil reais, o capital inicial. Não há grandes investidores nem fundos de venture; o dinheiro vem das próprias economias e de um pequeno empréstimo familiar. Essa limitação obriga a equipe a ser disciplinada, a cortar desperdícios e a validar cada centavo gasto antes de avançar.",
+      "visual": "close‑up of an envelope stamped “30,000 R$”, being opened by Lemann’s hand, cash fanning out onto the wooden desk",
+      "visuais": [
+        "macro shot of a single coin landing on the desk, crisp detail",
+        "wide shot of the three founders leaning over the opened envelope, light highlighting their focused faces"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p1",
+        "p3"
+      ],
+      "cenario": "s1",
+      "capitulo": "A Semente de um Sonho"
+    },
+    {
+      "secao": 1,
+      "narracao": "Por que tudo isso importa hoje? Em um mundo onde startups surgem com bilhões de dólares de investimento, a lição da semente mostra que a clareza de visão e a disciplina financeira ainda são diferenciais competitivos. Líderes modernos podem aplicar o mesmo princípio: definir um objetivo audacioso, montar uma equipe baseada em competências complementares e começar com recursos reais, não imaginários. Essa fundação cria resiliência para escalar sem perder o controle.",
+      "visual": "medium shot of a modern coworking space, a young trainee (p4) looking at a wall of post‑its with bold goals, sunlight pouring through large windows",
+      "visuais": [
+        "close‑up of the trainee’s hand placing a new post‑it that reads “Global Vision”",
+        "detail of a coffee mug with the 3G logo, steam rising"
+      ],
+      "ambiente": "neve",
+      "personagens": [
+        "p4"
+      ],
+      "cenario": "s2",
+      "capitulo": "A Semente de um Sonho"
+    }
+  ],
+  "2": [
+    {
+      "secao": 2,
+      "narracao": "A luz fria da manhã atravessa o vidro da sala de reuniões da Ambev. Jorge Lemann, de pé ao lado da mesa de vidro, fixa o olhar nos relatórios espalhados. Marcel Telles, segurando a prancheta com metas, faz um gesto brusco, como se cortasse o ar. O silêncio pesa, mas a expectativa de mudança pulsa entre os três fundadores.",
+      "visual": "wide shot of a modern glass conference room at sunrise, long polished table, three men in business attire, one with a navy tailored suit, another in charcoal blazer, third in double‑breasted coat, sunlight streaming through floor‑to‑ceiling windows, shadows on the floor",
+      "visuais": [
+        "close‑up of Lemann's hand gripping a leather briefcase, fingers tense",
+        "over‑the‑shoulder view of Telles pointing at a KPI chart on a digital screen, red arrows highlighting underperformance"
+      ],
+      "ambiente": "smoke",
+      "personagens": [
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "cenario": "s2",
+      "capitulo": "A Fórmula da Meritocracia"
+    },
+    {
+      "secao": 2,
+      "narracao": "Lemann explica a fórmula que vai transformar a empresa: avaliações trimestrais rigorosas, remuneração atrelada a resultados e corte de quem não entrega. Cada avaliação tem metas numéricas claras; quem falha tem seu contrato revisado. O bônus só chega ao que supera a meta, independentemente de tempo de casa. Essa disciplina cria um clima onde a única moeda aceita é o desempenho.",
+      "visual": "medium shot of Lemann standing by a whiteboard, writing 'Quarterly Review – 100% Target' in bold black marker, charts behind him",
+      "visuais": [
+        "close‑up of a performance chart with green bars rising and red bars dropping",
+        "detail of a contract document with a pen poised over a termination clause"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s2",
+      "capitulo": "A Fórmula da Meritocracia"
+    },
+    {
+      "secao": 2,
+      "narracao": "Na prática, a Ambev adotou o modelo na primeira grande fábrica. Os gerentes, como o p5, recebiam bônus só se a produção superasse 105 % da meta e o lucro líquido batesse o plano. Quando a linha ficou abaixo, o mesmo gerente viu seu contrato encerrado, apesar da longa carreira. O exemplo mostrou que a meritocracia não perdoa senioridade, só resultados.",
+      "visual": "close‑up of a factory manager in an orange high‑visibility vest holding a clipboard, his eyes scanning a digital display showing production numbers",
+      "visuais": [
+        "medium shot of the manager receiving a congratulatory handshake from Lemann, background of bottling line humming",
+        "detail of a termination letter stamped 'RESCINDED' next to a stack of bonus checks"
+      ],
+      "ambiente": "dust",
+      "personagens": [
+        "p5",
+        "p1"
+      ],
+      "cenario": "s3",
+      "capitulo": "A Fórmula da Meritocracia"
+    },
+    {
+      "secao": 2,
+      "narracao": "Hoje, a disciplina meritocrática ainda impulsiona startups brasileiras. Empresas que adotam avaliações trimestrais claras reduzem turnover e aumentam produtividade, porque cada colaborador sabe exatamente o que precisa fazer para ser recompensado. No mundo de trabalho remoto, métricas objetivas substituem a presença física, mantendo a cultura de alta performance viva e escalável.",
+      "visual": "wide shot of a modern co‑working space, diverse young professionals at desks, large screen showing real‑time performance dashboards",
+      "visuais": [
+        "close‑up of a laptop screen with a quarterly KPI dashboard, green checkmarks",
+        "over‑the‑shoulder view of a young trainee (p4) reviewing his own metrics, focused expression"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p4"
+      ],
+      "cenario": "s5",
+      "capitulo": "A Fórmula da Meritocracia"
+    }
+  ],
+  "3": [
+    {
+      "secao": 3,
+      "narracao": "A luz fria dos fluorescentes corta o ritmo acelerado da fábrica. Jorge Lemann, de pé ao lado de um quadro branco repleto de números vermelhos, aponta para uma linha de custos que ainda respira. Marcel Telles, segurando o plano da cervejaria, revê cada gasto: energia, manutenção, campanhas de marketing que não trazem retorno. Carlos Alberto Sicupira observa a reação dos gerentes, enquanto um jovem trainee anota tudo em seu laptop, atento ao detalhe. O ambiente vibra com tensão; cada decisão pode significar milhões a mais ou a menos no próximo trimestre.\\n\\nZero‑based budgeting entra como regra de ouro: ao invés de ajustar o orçamento do ano anterior, eles reiniciam a planilha do zero, exigindo que cada departamento justifique cada centavo. Não há espaço para despesas habituais que não provam valor imediato. Em seguida, o desinvestimento de ativos não‑essenciais ganha forma: máquinas antigas, linhas de produção subutilizadas e até imóveis que não contribuem para a cadeia de valor são vendidos ou desativadas, liberando capital. Por fim, a negociação agressiva com fornecedores se torna rotina; contratos são reabertos, prazos são renegociados e descontos são exigidos como se fossem parte da estratégia de crescimento.\\n\\nO livro relata que, quando a Ambev decidiu adquirir a Brahma, a equipe revisou cada linha de custo da operação recém‑adquirida. Gastos supérfluos em marketing, como campanhas regionais duplicadas, foram cortados. O time de compras renegociou contratos de matéria‑prima, reduzindo margens de lucro mas aumentando a competitividade. Essa obsessão por enxugar despesas criou um colchão financeiro que permitiu reinvestir em expansão, tecnologia e novos mercados.\\n\\nHoje, em um cenário onde a inflação corrói margens e a concorrência digital pressiona preços, a disciplina de cortar custos não é mais opcional. Empresas que mantêm uma cultura de zero‑based budgeting conseguem realocar recursos para inovação, melhorar a experiência do cliente e sustentar crescimento mesmo em crises. O exemplo da Ambev mostra que a redução inteligente de despesas gera capital livre, essencial para investir em tecnologia, sustentabilidade e expansão internacional, mantendo a empresa ágil e resiliente.",
+      "visual": "wide shot of a modern brewery production floor under harsh fluorescent lights, three middle-aged Brazilian men in business attire standing around a whiteboard covered with red numbers, a young mixed‑race trainee with a laptop taking notes, industrial steel vats and bottling lines in the background",
+      "visuais": [
+        "close‑up of Jorge Lemann pointing at a red cost line on the whiteboard, his navy pinstripe suit crisp, expression intense",
+        "medium shot of Marcel Telles holding a folded blueprint, gesturing toward a row of outdated machines, his charcoal blazer contrasted with the factory gray"
+      ],
+      "ambiente": "smoke",
+      "personagens": [
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ],
+      "cenario": "s3",
+      "capitulo": "Corte de Custos como Estratégia"
+    }
+  ],
+  "4": [
+    {
+      "secao": 4,
+      "narracao": "A câmera abre em um amanhecer nublado sobre a fábrica da Anheuser‑Busch em St. Louis. O vento levanta a bandeira da empresa enquanto caminhões carregam barris vazios. Jorge Lemann, de pé ao lado da doca, observa a linha de produção parada, a mão firme segurando a alça da mala de couro. Ele sente o peso da decisão: comprar uma gigante americana para transformar a Ambev. A tensão é palpável – o futuro da companhia depende de um único contrato, e o relógio marca cada minuto que a concorrência avança.",
+      "visual": "wide shot of Anheuser-Busch brewery exterior at dawn, mist rolling, American flag fluttering, trucks lined up, a businessman in a navy tailored suit holding a leather briefcase standing near the loading dock",
+      "visuais": [
+        "close-up of the businessman’s hand gripping the briefcase strap, rain droplets on the leather, focused expression",
+        "medium shot of the loading dock with stacked pallets and a vintage truck, soft morning light highlighting the brick façade"
+      ],
+      "ambiente": "neve",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s4",
+      "capitulo": "Aquisições de Alto Impacto"
+    },
+    {
+      "secao": 4,
+      "narracao": "Lemann explica a lógica da compra: primeiro, focar em marcas consolidadas. Anheuser‑Busch não era apenas uma cervejaria; era um portfólio de marcas globais com presença em todos os continentes. Segundo, usar dívida de baixo custo. Na época, os juros internacionais estavam em mínimos históricos, permitindo financiar a operação sem comprometer o caixa da Ambev. Por fim, garantir integração rápida de processos – unificar sistemas de distribuição, finanças e controle de qualidade para evitar atritos operacionais. Cada ponto funciona como uma peça de um quebra‑cabeça: a marca traz reconhecimento, a dívida fornece capital e a integração assegura sinergia imediata.",
+      "visual": "over‑the‑shoulder view of Lemann presenting a slide on a digital screen showing a world map with Anheuser‑Busch brand icons, low‑interest loan documents, and flowcharts of integration steps",
+      "visuais": [
+        "close‑up of the slide highlighting the bullet points: \"Consolidated Brands\", \"Low‑Cost Debt\", \"Rapid Integration\"",
+        "medium shot of Lemann pointing to the map, his silhouette against the glowing screen, background of a modern glass conference room"
+      ],
+      "ambiente": "fumaca",
+      "personagens": [
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "cenario": "s2",
+      "capitulo": "Aquisições de Alto Impacto"
+    },
+    {
+      "secao": 4,
+      "narracao": "O exemplo concreto acontece em 2008. Após meses de negociações intensas, Lemann, Telles e Sicupira chegam a um acordo para adquirir a Anheuser‑Busch por US$ 52 bilhões. A transação é financiada quase que totalmente por dívida emitida a juros recorde‑baixos, enquanto a Ambev mantém seu caixa operacional intacto. Em poucos meses, as equipes de controle de qualidade da Ambev visitam as instalações americanas, ajustam parâmetros de produção e alinham as normas de segurança. O resultado? A Ambev passa de líder regional a potência global, com presença em mais de 100 países e um portfólio que inclui Budweiser, Stella Artois e Corona.",
+      "visual": "dramatic wide shot of Lemann, Telles and Sicupira shaking hands with Anheuser‑Busch executives in front of the brewery entrance, American and Brazilian flags side by side",
+      "visuais": [
+        "close‑up of the handshake, focus on the clasped hands, background of the brick façade blurred",
+        "medium shot of the three Brazilian founders walking into the brewery, briefcases in hand, sunrise lighting the scene"
+      ],
+      "ambiente": "chuva",
+      "personagens": [
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "cenario": "s4",
+      "capitulo": "Aquisições de Alto Impacto"
+    },
+    {
+      "secao": 4,
+      "narracao": "Por que isso importa hoje? A estratégia de aquisições de alto impacto mostra que crescimento agressivo não precisa ser descontrolado. Empresas que combinam marcas fortes, financiamento inteligente e integração veloz conseguem escalar sem sacrificar a disciplina financeira. No cenário atual, onde juros podem subir rapidamente, replicar o modelo de dívida de baixo custo exige monitorar o mercado de capitais e manter rating sólido. Além disso, a integração rápida evita perdas de produtividade que costumam acompanhar fusões. Assim, líderes modernos podem usar aquisições como alavanca para entrar em novos mercados, ganhar escala e preservar a saúde financeira – exatamente o que a Ambev fez ao virar a página de cervejaria regional para império global.",
+      "visual": "close‑up of a modern dashboard showing global sales growth, debt ratios and integration milestones, with a faint overlay of the Ambev logo",
+      "visuais": [
+        "medium shot of a diverse team of analysts reviewing the dashboard on a large screen, focused expressions",
+        "extreme close‑up of the debt ratio indicator sliding down, green light signaling healthy financing"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p6"
+      ],
+      "cenario": "s2",
+      "capitulo": "Aquisições de Alto Impacto"
+    }
+  ],
+  "5": [
+    {
+      "secao": 5,
+      "narracao": "A câmera entra pela porta de ferro da primeira fábrica artesanal, onde o sol da manhã atravessa as janelas altas e projeta listras de luz sobre tanques de cobre. Jorge Lemann, de terno navy impecável, caminha entre os operários, segurando um caderno de anotações. Ele para ao lado de um jovem trainee, que segura um laptop aberto mostrando o balanço da empresa. Lemann aponta para a planilha e, em voz baixa, pergunta: “Se cada um aqui fosse dono, quem cuidaria dos números quando eu não estiver?” O trainee sente o peso da pergunta, mas também a oportunidade de responder. A tensão cresce quando o gerente de fábrica, de colete laranja, chega com um relatório de produção atrasada e pede mais recursos. Lemann, sem perder a calma, devolve o relatório e, em vez de prometer investimentos, distribui ações simbólicas aos funcionários presentes, explicando que a propriedade real vem da responsabilidade diária. O gesto transforma a atmosfera: os rostos antes cansados se iluminam, e o som da maquinaria parece ganhar um ritmo de colaboração. Essa cena dramatiza o ponto central da cultura de “owner‑ship”: a participação acionária dos funcionários não é um bônus, mas um contrato implícito de cuidado e iniciativa.\n\nA ideia se desdobra em três pilares. Primeiro, a participação acionária: ao receber ações, cada colaborador tem um pedaço do lucro e, mais importante, do risco. Isso cria um incentivo alinhado, onde cortar desperdício ou melhorar processos passa a ser um ato pessoal, não apenas corporativo. Segundo, a comunicação transparente de resultados: as reuniões semanais são abertas, com telas mostrando receitas, custos e metas em tempo real. Não há segredos; todos sabem exatamente como a empresa está performando, o que permite ajustes rápidos e decisões informadas. Terceiro, o empoderamento das equipes locais: cada unidade tem autonomia para negociar fornecedores, adaptar promoções ao mercado regional e até ajustar o layout da produção. Essa descentralização gera agilidade, porque quem conhece o chão de fábrica tem poder de decisão imediato.\n\nO livro cita a experiência da Burger King Brasil em 2015. Cada gerente de restaurante recebeu um pacote de ações da Ambev e, junto a isso, um “kit de autonomia”: a liberdade de reduzir custos operacionais, como renegociar contratos de energia ou otimizar o estoque de ingredientes, sem precisar de aprovação da matriz. Um gerente, ao perceber que o consumo de energia estava alto, instalou sensores de luz que diminuíam a iluminação após o horário de pico, gerando economia que se refletiu diretamente no seu bônus de acionista. Esse exemplo ilustra como a propriedade distribuída transforma decisões cotidianas em investimentos de longo prazo.\n\nPor que isso importa hoje? Em um mercado saturado, a velocidade de resposta ao cliente determina quem sobrevive. Empresas que ainda centralizam decisões perdem tempo valioso; já as que adotam o “owner‑ship” criam milhares de mini‑líderes que agem como CEOs de suas áreas. Isso se traduz em maior inovação, menor rotatividade e, sobretudo, em resultados financeiros consistentes, mesmo em crises. Em tempos de trabalho remoto e equipes dispersas, a sensação de propriedade mantém o engajamento e a responsabilidade, evitando a cultura de “passivo‑agente”.",
+      "visual": "wide shot of an early 1970s industrial warehouse interior with high noon light streaming through tall windows, copper brewing vats, workers in white overalls, a senior businessman in a navy tailored suit holding a notebook, standing beside a young trainee with an open laptop, tension in the air",
+      "visuais": [
+        "close-up of the businessman’s hand handing a small stock certificate to the trainee, the paper glinting in the light",
+        "over‑the‑shoulder view of the factory manager in an orange high‑visibility vest holding a production report, background of machinery"
+      ],
+      "ambiente": "dust",
+      "personagens": [
+        "p1",
+        "p4",
+        "p5"
+      ],
+      "cenario": "s1",
+      "capitulo": "Cultura de “Owner‑Ship”"
+    },
+    {
+      "secao": 5,
+      "narracao": "Corta para o escritório da Burger King Brasil, 2015. A luz natural inunda o espaço aberto, onde paredes de vidro revelam a cidade ao fundo. No centro, um gerente de restaurante, de camisa branca e gravata laranja, revisa um painel digital que mostra consumo de energia, custos e lucro líquido. Ao seu lado, um colega segura um envelope contendo ações da Ambev. O gerente levanta a vista, respira fundo e decide mudar o horário de funcionamento das luzes externas, ajustando o sistema de sensores. Enquanto ele faz a alteração, a câmera foca no sorriso satisfeito de um colaborador que observa o número de economia subir no monitor. O gesto simples gera um efeito cascata: a equipe inteira sente que aquele ajuste foi fruto de sua própria iniciativa, não de uma diretiva distante. A cena reforça o terceiro ponto da seção – empoderamento das equipes locais – mostrando que decisões antes reservadas à alta administração agora são tomadas no nível do ponto de venda, com impacto direto nos resultados.\n\nA explicação se aprofunda: ao dar ações, a empresa cria um “circuito de responsabilidade”. Cada colaborador vê seu nome no registro de acionistas e entende que o sucesso da empresa é também seu sucesso pessoal. A transparência dos resultados, exibida em telas de KPI, elimina rumores e cria um ambiente de confiança onde os números são discussões abertas, não segredos. O empoderamento local permite que gerentes ajustem estratégias de preço, campanhas de marketing ou processos operacionais sem esperar aprovação de camadas hierárquicas, reduzindo o tempo de resposta de semanas para horas.\n\nEsse modelo se aplica a startups de tecnologia, fábricas de produção e até organizações sem fins lucrativos. Quando cada membro tem participação real nos resultados e acesso total às métricas, a cultura de “owner‑ship” impulsiona a eficiência e a inovação. Em tempos de transformação digital, a propriedade distribuída é a ponte entre estratégia corporativa e execução ágil, garantindo que a empresa continue competitiva mesmo diante de disrupções de mercado.",
+      "visual": "wide shot of a modern open‑plan office with bright natural light, orange and white branding, glass walls, a wall of employee stock certificates, a manager reviewing a digital KPI screen",
+      "visuais": [
+        "close‑up of the manager’s hand holding a stock certificate envelope, fingers slightly trembling",
+        "medium shot of the digital screen showing a drop in energy consumption and a rise in profit, with the manager’s face reflected in the glass"
+      ],
+      "ambiente": "none",
+      "personagens": [
+        "p2",
+        "p4"
+      ],
+      "cenario": "s5",
+      "capitulo": "Cultura de “Owner‑Ship”"
+    }
+  ],
+  "6": [
+    {
+      "secao": 6,
+      "narracao": "A câmera abre num corredor iluminado por luz de néon que reflete no piso de cimento da primeira fábrica artesanal. O som de máquinas antigas ecoa, mas o foco está no jovem trainee, mochila nas costas, observando atentamente um veterano operário ajustar a válvula de um tanque. O trainee sente o peso da expectativa: ele precisa provar que pode absorver tudo em dias, não em anos. Ao fundo, Jorge Lemann, em seu terno navy, observa a cena de longe, anotando mentalmente quem demonstra rapidez de aprendizado. O clima é de urgência; a meritocracia ainda não foi dita, mas já pulsa nos olhares.\n\nLemann se aproxima, coloca a mão no ombro do trainee e indica a sala de treinamento. Lá, um cronômetro marca 30 minutos enquanto o grupo de jovens gira entre três estações: produção, logística e finanças. Cada parada tem um desafio prático que deve ser resolvido antes do próximo toque. O método de rotação expõe o talento a diferentes áreas, forçando adaptação e revelando quem tem visão sistêmica. A ideia central é simples: ao mover pessoas rapidamente, a empresa cria um “Talent Pool” onde o melhor surge naturalmente.\n\nO programa de trainee da Ambev, descrito no livro, funciona exatamente assim. Jovens promissores são inseridos em ciclos de três meses, passando por funções distintas dentro da companhia. Aqueles que superam as métricas – velocidade, qualidade e iniciativa – recebem promoções aceleradas, muitas vezes pulando cargos que levariam anos para serem alcançados. Essa dinâmica gera líderes que conhecem a operação de dentro para fora.\n\nPor que isso importa hoje? No mercado de tecnologia e consumo, a escassez de talentos críticos exige respostas rápidas. Empresas que cultivam um pool interno evitam a dependência de recrutamento externo caro e ainda garantem que os gestores já compartilhem a cultura de alta performance. O resultado é uma força‑trabaho que se adapta a mudanças bruscas, como crises econômicas ou novas regulamentações, mantendo a competitividade.",
+      "visual": "wide shot of an industrial warehouse corridor with neon lighting, concrete floor reflecting the light, old brewing vats in the background, a young mixed‑race trainee in a navy polo and denim jacket walking with a backpack, senior executive in a navy tailored suit watching from a distance",
+      "visuais": [
+        "close‑up of the trainee's hands gripping the backpack strap, focus on the logo of 3G on the jacket, soft depth of field",
+        "over‑the‑shoulder view of Lemann's perspective, showing the trainee and the old steel tank, ambient neon glow"
+      ],
+      "ambiente": "neon glow",
+      "personagens": [
+        "p1",
+        "p4"
+      ],
+      "cenario": "s1",
+      "capitulo": "Gestão de Pessoas – O “Talent Pool”"
+    },
+    {
+      "secao": 6,
+      "narracao": "Corta para a moderna sala de reuniões da Ambev, início dos anos 2000. Uma mesa de vidro reluzente ocupa o centro, rodeada por cadeiras de couro preto. No centro, um grande ecrã digital exibe gráficos de desempenho em tempo real. O trainee, agora com a camisa azul aberta, senta ao lado de Marcel Telles, que segura um blueprint dobrado da fábrica. A tensão aumenta quando o gestor pede que cada participante avalie o colega usando métricas claras: produção por hora, taxa de erro e iniciativa de melhoria.\n\nA avaliação baseada em métricas elimina subjetividade. Cada ponto é quantificado; quem supera a meta de 110% ganha bônus imediato, quem fica abaixo de 80% entra em plano de desenvolvimento ou é desligado. O processo é transparente: os números aparecem no ecrã, todos veem quem está progredindo. Essa clareza cria uma competição saudável e reforça a disciplina.\n\nNo exemplo do livro, a Ambev implementou um sistema de avaliação trimestral onde as métricas são definidas por cada área, mas alinhadas ao objetivo global de crescimento. Funcionários que entregam resultados excepcionais recebem promoções rápidas – alguns passam de analista a gerente em menos de um ano. O programa também inclui feedback 360°, mas sempre ancorado em dados.\n\nHoje, com o trabalho remoto e equipes distribuídas, métricas objetivas são ainda mais cruciais. Elas permitem que líderes avaliem desempenho independentemente da localização, garantindo que o talento seja reconhecido e recompensado de forma justa. Empresas que adotam essa prática mantêm alta motivação e evitam o risco de favoritismo, essencial para atrair e reter os melhores profissionais em um mercado competitivo.",
+      "visual": "medium shot of a sleek glass conference room with floor‑to‑ceiling windows showing a city skyline, a digital screen displaying colorful KPI charts, Marcel Telles in a charcoal blazer holding a folded blueprint, a young trainee in a navy polo seated at the polished table",
+      "visuais": [
+        "close‑up of the digital screen showing performance graphs, vibrant colors, clear numbers",
+        "over‑the‑shoulder view of Marcel pointing at the blueprint while the trainee watches attentively"
+      ],
+      "ambiente": "soft daylight",
+      "personagens": [
+        "p2",
+        "p4"
+      ],
+      "cenario": "s2",
+      "capitulo": "Gestão de Pessoas – O “Talent Pool”"
+    },
+    {
+      "secao": 6,
+      "narracao": "A última cena mostra o corredor da fábrica ao entardecer, luz dourada filtrando pelas janelas altas. O gerente de fábrica, p5, caminha ao lado do trainee, segurando um clipboard com gráficos de produção. Ele explica que, após a rotação, o talento recém‑formado lidera uma equipe de operários, aplicando melhorias que reduzem o tempo de ciclo em 12%. A promoção rápida não é um presente, mas a consequência de métricas consistentes.\n\nA promoção acelerada funciona como um reforço imediato: quem entrega resultados tangíveis sobe de nível, ganha mais autonomia e responsabilidade. Esse ciclo cria um efeito de bola de neve – mais talentos emergem, mais inovação acontece, mais a empresa cresce.\n\nO livro relata que, ao aplicar esse modelo, a Ambev formou dezenas de diretores que hoje comandam unidades globais. O “Talent Pool” tornou‑se a principal fonte de liderança, substituindo a prática de contratar executivos externos caros.\n\nNo cenário atual, onde a transformação digital exige líderes que compreendam tecnologia e operações, cultivar talentos internos garante que a cultura de alta performance seja preservada. Empresas que investem em rotatividade, métricas claras e promoções rápidas mantêm uma vantagem competitiva sustentável, pois desenvolvem líderes que já vivem a realidade do negócio.",
+      "visual": "wide shot of an industrial production floor at sunset, golden light streaming through high windows, the factory manager in an orange high‑visibility vest holding a clipboard, the trainee in a navy polo standing beside him, rows of bottling machines in the background",
+      "visuais": [
+        "close‑up of the clipboard showing a graph with a rising curve, hand of the manager pointing at the peak",
+        "medium shot of the trainee's face, half‑lit by the sunset, expression of confidence"
+      ],
+      "ambiente": "golden hour",
+      "personagens": [
+        "p5",
+        "p4"
+      ],
+      "cenario": "s3",
+      "capitulo": "Gestão de Pessoas – O “Talent Pool”"
+    }
+  ],
+  "7": [
+    {
+      "secao": 7,
+      "narracao": "A luz fria da manhã atravessa as janelas altas da fábrica artesanal de São Paulo. Jorge Lemann, de pé ao lado da velha bancada de cobre, observa a fila de operários que ainda ajustam as válvulas da primeira linha de produção. O ruído dos motores parece um relógio que marca cada segundo perdido em processos desnecessários. Ele troca um olhar rápido com Marcel Telles, que segura um esboço de um organograma simplificado. O clima é de tensão: a empresa precisa dobrar a velocidade de decisão ou será engolida pelos concorrentes que já operam com estruturas enxutas.\\n\\nLemann explica ao trainee que a simplicidade operacional não é “fazer menos”, mas “fazer só o que importa”. Primeiro, uma estrutura organizacional plana elimina camadas de aprovação; cada chefe responde direto ao próximo nível, reduzindo o tempo de resposta de dias para horas. Segundo, as reuniões curtas e focadas são programadas em blocos de quinze minutos, com agenda fixa – apenas métricas de vendas e obstáculos críticos. Qualquer assunto fora desse escopo é deixado para um canal de mensagens instantâneas. Por fim, indicadores simples – como taxa de conversão por ponto de venda ou custo por litro produzido – substituem dashboards cheios de gráficos que confundem. Esses números são exibidos em telas de LED no chão da fábrica, visíveis a todos, permitindo correções em tempo real.\\n\\nNa prática, a Heinz aplicou exatamente esse modelo. A equipe reduziu as reuniões semanais de doze para três, concentrando‑se nas métricas de vendas diárias. Cada reunião começa com um quadro branco onde os números são atualizados em tempo real; se a meta não é atingida, o plano de ação surge ali, na hora. Essa mudança cortou em 30% o tempo gasto em discussões e liberou horas de pauta para experimentação de novos sabores.\\n\\nHoje, a lição é vital: em um mercado onde a velocidade de resposta determina a sobrevivência, burocracias mortas são inimigas mortais. Empresas que adotam estruturas planas, reuniões enxutas e indicadores claros conseguem pivotar rapidamente, atender demandas emergentes e manter custos operacionais baixos, garantindo vantagem competitiva sustentável.",
+      "visual": "wide shot of an early‑morning industrial warehouse interior, high windows letting cold light, concrete floor, old steel brewing vats, workers in white overalls, Jorge Lemann standing near a copper bench, Marcel Telles holding a simplified org chart, tension in faces",
+      "visuais": [
+        "close‑up of Lemann’s face, sharp eyes, navy tailored suit, thin silver tie, briefcase at his side",
+        "over‑the‑shoulder view of Telles showing the blueprint, medium‑length graying hair, charcoal blazer, hands holding the paper",
+        "macro detail of a digital LED screen on the factory floor displaying a simple sales metric, red numbers on black background"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p1",
+        "p2",
+        "p4"
+      ],
+      "cenario": "s1",
+      "capitulo": "Simplicidade Operacional"
+    },
+    {
+      "secao": 7,
+      "narracao": "A câmera se desloca para a sala de reuniões da Ambev, início dos anos 2000. O ambiente moderno de vidro reflete a silhueta da cidade enquanto uma mesa polida ocupa o centro. Jorge Lemann, agora já acostumado a cortar a burocracia, lidera a sessão. Ao redor, o gerente de fábrica segura um clipboard com gráficos simplificados; não há planilhas complexas, apenas três indicadores: produção por hora, defeitos por lote e vendas diárias. A reunião dura quinze minutos, e ao sinal de término, todos levantam‑se em silêncio, já cientes das próximas ações.\\n\\nLemann detalha como a estrutura plana elimina intermediários: cada líder de área reporta direto ao CEO, permitindo decisões em minutos, não em dias. As reuniões curtas são guiadas por um cronômetro visível, forçando foco absoluto nas métricas críticas. Qualquer desvio dispara um alerta no painel da parede, que acende em vermelho, e a equipe já tem um protocolo de resposta pré‑definido. O uso de indicadores simples transforma dados em linguagem universal; ao invés de analisar dez gráficos, todos leem um único número que indica se a meta foi batida.\\n\\nO exemplo da Heinz reforça a eficácia: ao reduzir de doze para três encontros semanais, a equipe concentrou‑se nas vendas diárias, eliminando discussões paralelas. Cada reunião começava com o quadro branco já preenchido; se a meta não era atingida, o plano de ação surgia ali, naquele instante, economizando horas preciosas. Essa disciplina gerou um aumento de 12% na velocidade de lançamento de novos produtos, porque as decisões não ficavam mais aprisionadas em cadeias de aprovação.\\n\\nNo cenário atual, onde a transformação digital exige respostas em segundos, a simplicidade operacional é a espinha dorsal da agilidade. Empresas que mantêm hierarquias planas, reuniões relâmpago e indicadores claros conseguem adaptar‑se a crises, lançar inovações e reduzir custos operacionais, garantindo que cada minuto economizado seja convertido em valor para o cliente e para o acionista.",
+      "visual": "wide angle of a modern glass conference room, long polished table, city skyline through floor‑to‑ceiling windows, digital screen showing three KPI numbers",
+      "visuais": [
+        "close‑up of the manager of the factory holding a clipboard, orange safety vest, steel‑toed boots, simple chart printed",
+        "over‑the‑shoulder of Lemann watching a red alert light on the wall, navy tailored suit, focused expression",
+        "macro shot of a timer on the table counting down from 15 minutes, metallic finish, clear numbers"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p1",
+        "p5"
+      ],
+      "cenario": "s2",
+      "capitulo": "Simplicidade Operacional"
+    }
+  ]
+}
