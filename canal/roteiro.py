@@ -145,14 +145,26 @@ JSON: {{"autor":"","ano":"","ficcao":false,"dominio_publico":false,"tese":"",
 
 
 def escolher_historia(dossie: dict) -> dict:
+    """1ª escolha: história com bom artigo e 4+ fotos livres. Se nenhuma tiver fotos (ex.: empresas,
+    cujas fotos costumam ter direitos), fica com a de melhor artigo e as imagens viram recriações."""
+    candidatas = []
     for h in dossie.get("historias", []):
-        art = fontes.artigo(h["artigo_wikipedia_en"])
-        if art and len(art["texto"]) > 3000:
-            fotos = fontes.fotos_do_artigo(art["titulo"])
-            if len(fotos) >= 4:
-                log(f"História real: {art['titulo']} ({len(fotos)} fotos livres)")
-                return {"artigo": art, "conexao": h["conexao"], "fotos": fotos}
-    raise RuntimeError("Nenhuma história real com fontes e fotos livres suficientes.")
+        titulo = str(h.get("artigo_wikipedia_en", "")).replace("_", " ").strip()
+        if not titulo:
+            continue
+        art = fontes.artigo(titulo) or fontes.buscar_artigo(titulo)
+        if not art or len(art.get("texto", "")) < 2000:
+            continue
+        fotos = fontes.fotos_do_artigo(art["titulo"])
+        if len(fotos) >= 4 and len(art["texto"]) > 3000:
+            log(f"História real: {art['titulo']} ({len(fotos)} fotos livres)")
+            return {"artigo": art, "conexao": h.get("conexao", ""), "fotos": fotos}
+        candidatas.append((len(fotos), len(art["texto"]), art, h, fotos))
+    if candidatas:
+        _, _, art, h, fotos = max(candidatas, key=lambda c: (c[0], c[1]))
+        log(f"História real: {art['titulo']} ({len(fotos)} fotos livres; o resto em recriação ilustrativa)")
+        return {"artigo": art, "conexao": h.get("conexao", ""), "fotos": fotos}
+    raise RuntimeError("Nenhuma história real com artigo na Wikipédia encontrada.")
 
 
 def criar_biblia(livro: dict, dossie: dict) -> dict:
