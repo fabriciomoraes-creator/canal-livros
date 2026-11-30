@@ -72,6 +72,51 @@ def _palavras(cenas) -> int:
     return sum(len(str(c.get("narracao", "")).split()) for c in cenas or [] if isinstance(c, dict))
 
 
+def _normalizar_cenas(cenas: list) -> list[dict]:
+    """Cena tem de ser um objeto com narração; texto solto vira cena (sem visual)."""
+    saida = []
+    for c in cenas:
+        if isinstance(c, str) and c.strip():
+            c = {"narracao": c.strip()}
+        if isinstance(c, dict) and str(c.get("narracao", "")).strip():
+            c["narracao"] = str(c["narracao"]).strip()
+            if not isinstance(c.get("visuais"), list):
+                c["visuais"] = []
+            c["visuais"] = [v for v in c["visuais"] if isinstance(v, str) and v.strip()]
+            if not isinstance(c.get("personagens"), list):
+                c["personagens"] = []
+            saida.append(c)
+    return saida
+
+
+def dividir_cenas_longas(cenas: list[dict], maximo: int = 85, alvo: int = 55) -> list[dict]:
+    """Cena longa demais vira várias (cada uma com sua imagem): ninguém merece um minuto na mesma tela."""
+    import re as _re
+    saida = []
+    for c in cenas:
+        palavras = str(c.get("narracao", "")).split()
+        if len(palavras) <= maximo:
+            saida.append(c)
+            continue
+        frases = _re.split(r"(?<=[.!?…])\s+", c["narracao"].strip())
+        pedacos, atual = [], []
+        for f in frases:
+            if atual and len(" ".join(atual + [f]).split()) > alvo:
+                pedacos.append(" ".join(atual))
+                atual = []
+            atual.append(f)
+        if atual:
+            pedacos.append(" ".join(atual))
+        visuais = [c.get("visual")] + list(c.get("visuais") or [])
+        visuais = [v for v in visuais if v] or [""]
+        for k, texto in enumerate(pedacos):
+            nova = {**c, "narracao": texto}
+            nova["visual"] = visuais[k % len(visuais)]
+            nova["visuais"] = [v for v in visuais if v != nova["visual"]][:2]
+            saida.append(nova)
+    return saida
+
+
 def _pedir(prompt: str, exige: str, tentativas: int = 3, valida=None) -> dict:
     """Pede um JSON à IA e confere se veio no formato certo (às vezes vem uma lista solta
     ou falta a chave principal). Arruma o que dá e, se não der, pede de novo."""
@@ -85,6 +130,13 @@ def _pedir(prompt: str, exige: str, tentativas: int = 3, valida=None) -> dict:
                 r = {"cenas": r}
             else:
                 r = {exige: r} if r else {}
+        if isinstance(r, dict) and exige == "cenas" and isinstance(r.get("cenas"), list):
+            r["cenas"] = _normalizar_cenas(r["cenas"])
+            if r["cenas"] and sum(1 for c in r["cenas"] if c.get("visual")) < 0.7 * len(r["cenas"]):
+                ultimo = ultimo or r
+                log("Resposta da IA sem as descrições de imagem das cenas; pedindo de novo")
+                prompt = prompt + "\n\nATENÇÃO: cada cena PRECISA ser um objeto JSON com \"narracao\" e \"visual\"."
+                continue
         if isinstance(r, dict) and (r.get(exige) or (exige == "personagens" and exige in r)):
             problema = valida(r) if valida else ""
             if not problema:
@@ -249,7 +301,8 @@ def parte_livro(livro, dossie, biblia, palavras, pasta=None) -> list[dict]:
                 gravar_json(pasta / "secoes.json", feitas)
                 gravar_json(pasta / "biblia.json", biblia)
         cenas += feitas[chave]
-    log(f"Roteiro: livro com {_palavras(cenas)} palavras em {len(mapa)} seções")
+    cenas = dividir_cenas_longas(_normalizar_cenas(cenas))
+    log(f"Roteiro: livro com {_palavras(cenas)} palavras em {len(mapa)} seções, {len(cenas)} cenas")
     return cenas
 
 
@@ -395,6 +448,7 @@ def gerar(livro: dict, tema: dict, slug_livro: str) -> dict:
     gravar_json(pasta / "biblia.json", biblia)
     log("Roteiro: história real")
     hist = parte_historia(livro, dossie, historia, cfg["palavras_historia"])
+    hist["cenas"] = dividir_cenas_longas(hist["cenas"])
 
     roteiro = {
         "livro": {"titulo": livro["titulo"], "autor": dossie.get("autor") or livro.get("autor", ""),

@@ -88,7 +88,7 @@ def montar_prompt(cena: dict, biblia: dict) -> tuple[str, int]:
     cfg = config()["visual"]
     pers = {p["id"]: p for p in biblia.get("personagens", [])}
     cens = {s["id"]: s for s in biblia.get("cenarios", [])}
-    partes = [cena.get("visual", "")]
+    partes = [cena.get("visual") or cena.get("narracao", "")[:300]]
     ids = [i for i in cena.get("personagens", []) if i in pers]
     for i in ids:
         partes.append(f"{pers[i]['nome']}: {pers[i]['ficha']}")
