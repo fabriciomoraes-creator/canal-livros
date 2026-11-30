@@ -23,7 +23,7 @@ horarios:
 
 video:
   minutos_min: 15
-  minutos_max: 60                 # livro grande = vídeo maior (o tamanho segue o livro)
+  minutos_max: 75                 # livro grande = vídeo maior (o tamanho segue o livro e a história)
   minutos_alvo: 28                # o livro completo (~20 min) + a história real (~7 min)
   largura: 1920
   altura: 1080

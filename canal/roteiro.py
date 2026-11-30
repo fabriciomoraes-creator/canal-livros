@@ -34,7 +34,8 @@ DIREITOS AUTORAIS (obrigatório):
   recomendações de famosos nem citações. Se não tiver certeza, não diga.
 
 NARRAÇÃO:
-- Quem assiste precisa ENTENDER o livro de verdade, mesmo sem nunca tê-lo lido.
+- Quem assiste precisa ENTENDER o livro de verdade, mesmo sem nunca tê-lo lido: profundo, detalhado,
+  com as histórias e os exemplos do livro contados por inteiro, e emocionante do começo ao fim.
 - Conte como filme: cenas concretas, lugares, pessoas, conflito, virada, consequência.
 - Cada cena tem de 30 a 70 palavras de narração.
 - A narração é o texto que o locutor LÊ em voz alta. Nunca descreva o vídeo nem fale da produção:
@@ -191,7 +192,7 @@ Monte o dossiê do livro:
    - impacto: vendas, traduções, listas de mais vendidos, influência.
    - quem_recomenda: pessoas/instituições conhecidas que usam ou recomendam o livro (só se constar).
    - curiosidades: 2 a 4 curiosidades surpreendentes.
-2) "mapa": o livro INTEIRO dividido em 10 a 14 seções, na ordem do livro, cobrindo TODOS os capítulos,
+2) "mapa": o livro INTEIRO dividido em 10 a 16 seções (livros grandes e densos merecem mais seções), na ordem do livro, cobrindo TODOS os capítulos,
    ideias e viradas: quem assistir precisa sair sabendo o livro inteiro, sem lacunas. Se o livro é uma
    lista (leis, regras, hábitos, princípios, estratagemas...), agrupe os itens em seções e NOMEIE CADA
    ITEM nos "pontos" (ex.: as 48 leis distribuídas em 12 seções, 4 leis por seção, todas citadas).
@@ -279,7 +280,9 @@ SEÇÕES DESTE BLOCO (narre todas, na ordem): {lista}
 BÍBLIA (use exatamente estes personagens e cenários pelos ids): {biblia['personagens']} {biblia['cenarios']}
 O que JÁ foi contado (não repita, continue daí): {biblia['ja_contado'][-4:]}
 
-Para CADA seção, NO MÍNIMO {palavras_por_secao} palavras de narração (soma das cenas), nesta ordem natural:
+Para CADA seção, NO MÍNIMO {palavras_por_secao} palavras de narração (soma das cenas). Se a seção tiver
+muito conteúdo (vários itens, histórias, viradas), use quantas palavras forem necessárias (até o dobro):
+profundidade vale mais que pressa. Nesta ordem natural:
 - uma cena dramatizada que coloca quem assiste dentro da ideia (pessoas, lugar, tensão);
 - a explicação clara da ideia do livro, com os pontos importantes, como se ensinasse um amigo;
 - o exemplo que o próprio livro usa, contado com suas palavras;
@@ -307,7 +310,7 @@ def parte_livro(livro, dossie, biblia, palavras, pasta=None) -> list[dict]:
     mapa = dossie.get("mapa") or [{"titulo": i.get("nome", ""), "essencia": i.get("explicacao", ""),
                                    "exemplo": i.get("caso", "")} for i in dossie.get("ideias", [])]
     dossie["mapa"] = mapa
-    por_secao = max(150, palavras // max(1, len(mapa)))
+    por_secao = max(260, palavras // max(1, len(mapa)))
     # uma seção por pedido: respostas menores saem mais completas e cabem em qualquer IA de reserva.
     # Cada seção pronta fica guardada; se a produção cair, a próxima tentativa continua de onde parou.
     feitas = (ler_json(pasta / "secoes.json") if pasta else None) or {}
@@ -339,7 +342,9 @@ Conexão: {historia['conexao']}
 FONTE (use SÓ fatos desta fonte; não invente números, datas ou falas):
 {historia['artigo']['texto'][:25000]}
 Fotos reais disponíveis (domínio público/licença livre): {fotos}
-Tamanho: NO MÍNIMO {palavras} palavras de narração (soma das cenas), em 15 a 25 cenas. Estrutura:
+Tamanho: NO MÍNIMO {palavras} palavras de narração (soma das cenas), em 18 a 35 cenas; se a fonte for rica,
+use mais, para percorrer a história inteira com calma. Ela tem de EMOCIONAR: pessoas reais, o que estava em
+jogo, o medo, a aposta, o preço pago, a virada. Estrutura:
 1) ABERTURA DA HISTÓRIA (2 ou 3 cenas): por que essa história é fascinante e o que ela tem a ver com o
    livro, sem contar o final; quem assiste precisa pensar "eu preciso ver isso".
 2) A HISTÓRIA, como filme: personagens, contexto, tensão, virada, desfecho.
@@ -471,7 +476,10 @@ def gerar(livro: dict, tema: dict, slug_livro: str) -> dict:
     cenas_livro = parte_livro(livro, dossie, biblia, cfg["palavras_livro"], pasta)
     gravar_json(pasta / "biblia.json", biblia)
     log("Roteiro: história real")
-    hist = parte_historia(livro, dossie, historia, cfg["palavras_historia"])
+    # história rica (artigo longo) ganha mais tempo: até ~2x
+    tam = len(historia["artigo"].get("texto", ""))
+    palavras_hist = int(cfg["palavras_historia"] * (1.8 if tam > 40000 else 1.4 if tam > 20000 else 1.0))
+    hist = parte_historia(livro, dossie, historia, palavras_hist)
     for c in hist["cenas"]:
         c["_ia"] = llm.ULTIMO
     hist["cenas"] = dividir_cenas_longas(hist["cenas"])
