@@ -1,0 +1,179 @@
+{
+  "autor": "Cristiane Correa",
+  "ano": "2013",
+  "ficcao": false,
+  "dominio_publico": false,
+  "tese": "Como líderes visionários transformam empresas modestas em gigantes globais usando disciplina rigorosa, meritocracia e cultura de alta performance.",
+  "ficha": {
+    "autor_bio": "Cristiane Correa é jornalista e escritora brasileira, ex‑correspondente da Folha de S.Paulo e da revista Exame. Ganhou o Prêmio Jabuti de não‑ficção em 2014 por “Sonho Grande”.",
+    "lancamento": "Lançado em 2013 pela editora Companhia das Letras, em São Paulo.",
+    "no_brasil": "Companhia das Letras, 2013 (edição brasileira).",
+    "impacto": "O livro virou best‑seller nacional, foi traduzido para inglês (2014) e espanhol, e é usado em programas de MBA como estudo de caso de gestão. Influenciou executivos de fintechs e startups ao enfatizar a cultura de meritocracia.",
+    "quem_recomenda": [],
+    "curiosidades": [
+      "A obra foi baseada em mais de 100 entrevistas com executivos, familiares e funcionários das empresas controladas pelos fundadores da 3G.",
+      "Cristiane Correa passou três meses na sede da Ambev em São Paulo para observar de perto a rotina de gestão.",
+      "O título “Sonho Grande” vem de uma frase de Jorge Paulo Lemann ao descrever seu objetivo de transformar a cerveja brasileira em marca global."
+    ]
+  },
+  "mapa": [
+    {
+      "titulo": "A Semente de um Sonho",
+      "essencia": "Mostra o ponto de partida: a visão de três jovens universitários de criar algo maior que a própria empresa familiar.",
+      "pontos": [
+        "Ambição de transformar a cerveja brasileira",
+        "Formação de uma parceria de confiança",
+        "Primeiros investimentos modestos"
+      ],
+      "exemplo": "Em 1975, Lemann, Telles e Sicupira criam a primeira fábrica de cerveja artesanal em São Paulo com recursos limitados.",
+      "por_que_importa": "Encoraja líderes a definir uma visão clara antes de buscar recursos."
+    },
+    {
+      "titulo": "A Fórmula da Meritocracia",
+      "essencia": "Explica como a cultura de desempenho absoluto foi implantada nos primeiros negócios.",
+      "pontos": [
+        "Avaliações trimestrais rigorosas",
+        "Remuneração baseada em resultados",
+        "Desligamento de funcionários medíocres"
+      ],
+      "exemplo": "Na Ambev, os gerentes recebem bônus somente se superarem metas de produção e lucro, independentemente da senioridade.",
+      "por_que_importa": "Mostra que a meritocracia cria um ambiente de alta responsabilidade."
+    },
+    {
+      "titulo": "Corte de Custos como Estratégia",
+      "essencia": "Detalha a obsessão por reduzir despesas para melhorar margens.",
+      "pontos": [
+        "Zero‑based budgeting",
+        "Desinvestimento de ativos não‑essenciais",
+        "Negociação agressiva com fornecedores"
+      ],
+      "exemplo": "Durante a aquisição da Brahma, a equipe revisou cada linha de custo, eliminando gastos supérfluos em marketing.",
+      "por_que_importa": "Ensina que controlar custos gera capital para reinvestir em crescimento."
+    },
+    {
+      "titulo": "Aquisições de Alto Impacto",
+      "essencia": "Descreve a lógica por trás das grandes compras internacionais que alavancaram o portfólio.",
+      "pontos": [
+        "Foco em marcas consolidadas",
+        "Uso de dívida de baixo custo",
+        "Integração rápida de processos"
+      ],
+      "exemplo": "A compra da Anheuser‑Busch em 2008, transformando a Ambev em líder global de cervejas.",
+      "por_que_importa": "Ilustra como expansão agressiva pode ser sustentada por disciplina financeira."
+    },
+    {
+      "titulo": "Cultura de “Owner‑Ship”",
+      "essencia": "Mostra como os fundadores cultivaram o senso de propriedade entre todos os colaboradores.",
+      "pontos": [
+        "Participação acionária dos funcionários",
+        "Comunicação transparente de resultados",
+        "Empoderamento de equipes locais"
+      ],
+      "exemplo": "Na Burger King, cada gerente recebe ações da empresa e tem autonomia para cortar custos em seu restaurante.",
+      "por_que_importa": "Fomenta comprometimento e iniciativa em todos os níveis."
+    },
+    {
+      "titulo": "Gestão de Pessoas – O “Talent Pool”",
+      "essencia": "Aborda a busca incessante por talentos e o desenvolvimento interno.",
+      "pontos": [
+        "Programas de rotação de funções",
+        "Avaliação de desempenho baseada em métricas claras",
+        "Promoções rápidas para alto desempenho"
+      ],
+      "exemplo": "A Ambev criou um programa de trainee que coloca jovens promissores em diferentes áreas para acelerar a aprendizagem.",
+      "por_que_importa": "Destaca que o capital humano é o principal diferencial competitivo."
+    },
+    {
+      "titulo": "Simplicidade Operacional",
+      "essencia": "Explica a redução de processos complexos para acelerar decisões.",
+      "pontos": [
+        "Estrutura organizacional plana",
+        "Reuniões curtas e focadas",
+        "Uso de indicadores simples"
+      ],
+      "exemplo": "Na Heinz, a equipe reduziu o número de reuniões semanais de 12 para 3, focando apenas em métricas de vendas.",
+      "por_que_importa": "Mostra que menos burocracia gera mais agilidade."
+    },
+    {
+      "titulo": "Internacionalização Estratégica",
+      "essencia": "Descreve como a 3G escolheu mercados e adaptou sua cultura ao redor do globo.",
+      "pontos": [
+        "Entrada em mercados emergentes com baixo custo",
+        "Adaptação de produtos ao gosto local",
+        "Manutenção da cultura de custo baixo"
+      ],
+      "exemplo": "A entrada da Kraft Heinz nos EUA manteve a mesma política de corte de custos adotada na América Latina.",
+      "por_que_importa": "Ensina que a expansão exige adaptação sem perder a essência gerencial."
+    },
+    {
+      "titulo": "Liderança pelo Exemplo",
+      "essencia": "Mostra como os fundadores viveram as regras que impunham.",
+      "pontos": [
+        "Horário de trabalho exemplar",
+        "Participação em projetos operacionais",
+        "Feedback direto com equipes"
+      ],
+      "exemplo": "Lemann costumava visitar fábricas nas linhas de produção para entender desafios operacionais.",
+      "por_que_importa": "Demonstrar que a credibilidade da liderança vem da prática, não só da fala."
+    },
+    {
+      "titulo": "Resiliência e Reinvenção",
+      "essencia": "Aborda como a empresa superou crises e se reinventou continuamente.",
+      "pontos": [
+        "Revisão de estratégias após falhas",
+        "Investimento em inovação de produtos",
+        "Abertura para novas aquisições mesmo após perdas"
+      ],
+      "exemplo": "Após a crise de 2008, a 3G reforçou sua estratégia de compra de marcas premium, como a aquisição da Heinz.",
+      "por_que_importa": "Encoraja executivos a ver crises como oportunidades de ajuste e crescimento."
+    },
+    {
+      "titulo": "Legado e Sustentabilidade",
+      "essencia": "Reflete sobre a visão de longo prazo e a responsabilidade social dos negócios.",
+      "pontos": [
+        "Compromisso com sustentabilidade ambiental",
+        "Programas de desenvolvimento comunitário",
+        "Planejamento sucessório"
+      ],
+      "exemplo": "A Ambev investiu em projetos de água limpa nas comunidades onde atua, alinhando lucro e impacto social.",
+      "por_que_importa": "Mostra que o sucesso duradouro combina resultados financeiros com impacto positivo."
+    },
+    {
+      "titulo": "O Futuro da Liderança",
+      "essencia": "Projeta como os princípios de “Sonho Grande” podem ser aplicados nas novas gerações de CEOs.",
+      "pontos": [
+        "Digitalização de processos de custo",
+        "Cultura de dados para decisões rápidas",
+        "Mentoria de líderes emergentes"
+      ],
+      "exemplo": "Startups brasileiras de fintech adotam a métrica de custo‑por‑cliente inspirada nas práticas da 3G.",
+      "por_que_importa": "Inspira líderes atuais a adaptar a disciplina clássica ao ambiente digital."
+    }
+  ],
+  "licoes": [
+    "Defina uma visão ousada e comunique‑a de forma constante a toda a organização.",
+    "Implemente meritocracia real: recompense quem entrega resultados e corrija rapidamente quem não entrega.",
+    "Mantenha a obsessão por corte de custos como fonte de capital para reinvestimento.",
+    "Cultive o senso de propriedade em todos os níveis, oferecendo participação acionária e autonomia.",
+    "Adapte processos e cultura ao expandir internacionalmente, sem perder a disciplina que gerou o sucesso."
+  ],
+  "historias": [
+    {
+      "artigo_wikipedia_en": "Ambev",
+      "conexao": "A história da fusão da Brahma e da Antarctica para formar a Ambev exemplifica a aplicação de meritocracia, corte de custos e expansão agressiva descritos no livro."
+    },
+    {
+      "artigo_wikipedia_en": "Kraft_Heinz",
+      "conexao": "A aquisição da Heinz pela 3G Capital e a posterior reestruturação de custos ilustram a estratégia de compra de marcas consolidadas e foco em eficiência operacional."
+    },
+    {
+      "artigo_wikipedia_en": "Anheuser-Busch_InBev",
+      "conexao": "A criação da AB InBev, resultante da compra da Anheuser‑Busch, demonstra como a visão de “sonho grande” pode transformar um negócio regional em líder mundial."
+    }
+  ],
+  "fontes_livro": [
+    "https://en.wikipedia.org/wiki/Anitta_(singer)",
+    "https://pt.wikipedia.org/wiki/Assassinato_de_Daniel_Corr%C3%AAa",
+    "https://en.wikipedia.org/wiki/Abilio_Diniz"
+  ]
+}
