@@ -128,8 +128,12 @@ Monte o dossiê do livro:
    com suas palavras), por_que_importa (aplicação hoje).
 3) "licoes": as 5 lições práticas mais importantes.
 4) Diga se é ficção e se está em domínio público.
-5) "historias": 3 HISTÓRIAS REAIS famosas e bem documentadas (com artigo na Wikipédia em inglês) que
-   provam as ideias do livro na vida real. Título EXATO do artigo em inglês e por que se conecta.
+5) "historias": 3 HISTÓRIAS REAIS famosas, grandiosas e bem documentadas (com artigo na Wikipédia em
+   inglês) que provam as ideias CENTRAIS do livro na vida real. Prefira, nesta ordem: um caso que o
+   próprio livro conta ou que envolve os protagonistas do livro; um episódio histórico clássico (batalha,
+   império, descoberta, grande empresa, grande virada); uma trajetória célebre diretamente ligada à tese.
+   NUNCA: crimes ou tragédias envolvendo pessoas comuns, casos policiais, fatos muito recentes ou
+   celebridades sem ligação clara com o livro. Título EXATO do artigo em inglês e a conexão concreta.
 JSON: {{"autor":"","ano":"","ficcao":false,"dominio_publico":false,"tese":"",
 "ficha":{{"autor_bio":"","lancamento":"","no_brasil":"","impacto":"","quem_recomenda":[],"curiosidades":[]}},
 "mapa":[{{"titulo":"","essencia":"","pontos":[""],"exemplo":"","por_que_importa":""}}],
@@ -163,7 +167,19 @@ imagens para manter o personagem igual.
 JSON: {{"personagens":[{{"id":"p1","nome":"","papel":"","ficha":"english visual description"}}],
 "cenarios":[{{"id":"s1","nome":"","ficha":"english visual description"}}]}}"""
     b = _pedir(prompt, "personagens")
-    for p in b.get("personagens", []):
+    # às vezes a IA devolve só nomes (texto) em vez de fichas: transforma em fichas mínimas
+    for chave, prefixo in (("personagens", "p"), ("cenarios", "s")):
+        itens = []
+        for i, x in enumerate(b.get(chave) or [], 1):
+            if isinstance(x, str):
+                x = {"id": f"{prefixo}{i}", "nome": x, "ficha": x}
+            if isinstance(x, dict):
+                x.setdefault("id", f"{prefixo}{i}")
+                x.setdefault("nome", x["id"])
+                x.setdefault("ficha", x.get("nome", ""))
+                itens.append(x)
+        b[chave] = itens
+    for p in b["personagens"]:
         p["seed"] = _seed(livro["titulo"] + p["id"])
     b["ja_contado"] = []
     return b
