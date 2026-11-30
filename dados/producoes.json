@@ -146,5 +146,37 @@
     "limite": "2026-11-28T20:00:00-03:00",
     "status": "escolhido",
     "slug": "sonho-grande"
+  },
+  {
+    "id": "2026-12-02",
+    "data_video": "2026-12-02",
+    "tema": "Mente, hábitos e produtividade",
+    "publico": "adultos que querem melhorar a vida",
+    "opcoes": [
+      {
+        "titulo": "O Poder do Hábito",
+        "autor": "Charles Duhigg",
+        "por_que": "Explica como os hábitos funcionam no cérebro e como podemos transformá-los para mudar nossa vida pessoal e profissional.",
+        "historia_real": "A rotina de treinamento da equipe de natação de Michael Phelps e como hábitos angulares o levaram ao recorde de medalhas olímpicas.",
+        "da_fila": false
+      },
+      {
+        "titulo": "Hábitos Atômicos",
+        "autor": "James Clear",
+        "por_que": "Mostra como pequenas mudanças de 1% todos os dias geram resultados gigantescos no longo prazo.",
+        "historia_real": "A revolução da equipe de ciclismo britânico (British Cycling), que passou de décadas de fracasso ao domínio mundial aplicando a agregação de ganhos marginais.",
+        "da_fila": false
+      },
+      {
+        "titulo": "Rápido e Devagar: Duas Formas de Pensar",
+        "autor": "Daniel Kahneman",
+        "por_que": "Revela os dois sistemas que moldam nosso julgamento e tomada de decisão, ajudando a evitar armadilhas mentais.",
+        "historia_real": "O desastre de Chernobyl, onde vieses de confirmação, excesso de confiança e decisões sob estresse do Sistema 1 levaram ao pior acidente nuclear da história.",
+        "da_fila": false
+      }
+    ],
+    "escolhido": null,
+    "limite": "2026-11-30T20:00:00-03:00",
+    "status": "opcoes_enviadas"
   }
 ]
