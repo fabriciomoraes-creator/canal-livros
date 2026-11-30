@@ -167,8 +167,47 @@ def tick() -> None:
         else:
             agenda.marcar(produzir[0], status="produzindo", inicio=agora().isoformat(), falhou=False)
     _saida("produzir", produzir[0] if produzir else "")
+    _saida("roteirizar", "" if produzir else (a_roteirizar() or ""))
     aprovados = [p["id"] for p in agenda.producoes() if p["status"] == "aprovado"]
     _saida("publicar", aprovados[0] if aprovados else "")
+
+
+def a_roteirizar() -> str | None:
+    """À noite (20h-5h), escreve com calma o roteiro do vídeo do dia seguinte, só com o Gemini."""
+    h = agora().hour
+    if not (h >= 20 or h < 5):
+        return None
+    from .util import LIVROS
+    amanha = (agora() + dt.timedelta(hours=10)).date()
+    for p in agenda.producoes():
+        if p.get("status") != "escolhido" or p.get("teste") or p.get("escolhido") is None:
+            continue
+        if dt.date.fromisoformat(p["data_video"]) > amanha or (LIVROS / p["slug"] / "roteiro.json").exists():
+            continue
+        try:
+            if agora() - dt.datetime.fromisoformat(p.get("roteiro_tentativa", "")) < dt.timedelta(minutes=50):
+                continue
+        except ValueError:
+            pass
+        agenda.marcar(p["id"], roteiro_tentativa=agora().isoformat())
+        return p["id"]
+    return None
+
+
+def roteirizar(pid: str) -> None:
+    from . import llm, roteiro as rot
+    p = next(x for x in agenda.producoes() if x["id"] == pid)
+    livro = p["opcoes"][p["escolhido"]]
+    llm.SO_GEMINI = True
+    try:
+        rot.gerar(livro, {"tema": p["tema"], "publico": p["publico"]}, p["slug"])
+        log(f"Roteiro de {livro['titulo']} pronto (100% Gemini)")
+    except Exception as e:
+        log(f"Roteiro ainda não ficou pronto ({e}); tento de novo mais tarde")
+        if 3 <= agora().hour < 5:
+            telegram.enviar(f"⚠️ O Gemini ficou sobrecarregado a noite toda e o roteiro de <b>{livro['titulo']}</b> "
+                            "não ficou pronto. Às 5h25 eu termino o que falta com a IA reserva (qualidade menor) "
+                            "e a prévia vai mostrar quanto ela escreveu. Se não gostar, é só tocar em 🔁 Refazer.")
 
 
 def produzir(pid: str) -> None:
@@ -201,6 +240,11 @@ def enviar_para_aprovacao(pid: str, res: dict, url: str | None) -> None:
     for c in res["cortes"]:
         telegram.enviar_arquivo(c, f"✂️ Corte: {c.name}", "video")
     aviso = ""
+    pct = (res.get("autoria") or {}).get("reserva_pct")
+    if pct is not None:
+        aviso += ("✍️ Roteiro: 100% escrito pelo Gemini.\n\n" if pct == 0 else
+                  f"⚠️ Roteiro: <b>{pct}% escrito pela IA reserva</b> (o Gemini estava fora; o texto pode estar "
+                  "menos caprichado). Se não gostar, toque em 🔁 Refazer.\n\n")
     if res.get("sem_imagem"):
         aviso = (f"⚠️ <b>{res['sem_imagem']} cenas ficaram sem imagem</b> (cartão escuro com texto): a cota grátis "
                  "diária de imagens acabou. Se não gostar, toque em 🔁 Refazer e eu faço de novo amanhã com a cota renovada.\n\n")
@@ -310,4 +354,5 @@ if __name__ == "__main__":
     acao = sys.argv[1] if len(sys.argv) > 1 else "tick"
     arg = sys.argv[2] if len(sys.argv) > 2 else ""
     {"tick": tick, "produzir": lambda: produzir(arg), "publicar": lambda: publicar(arg),
+     "roteirizar": lambda: roteirizar(arg),
      "teste": lambda: teste(arg), "autorizar": autorizar}[acao]()

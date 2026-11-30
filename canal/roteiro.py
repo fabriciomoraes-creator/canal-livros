@@ -276,6 +276,9 @@ JSON: {{"cenas":[{{"secao":{ini + 1},"narracao":"","visual":"english prompt","vi
     r = _pedir(prompt, "cenas", tentativas=2, valida=lambda r: "" if _palavras(r.get("cenas")) >= minimo else
                f"a narração somou {_palavras(r.get('cenas'))} palavras; precisa de pelo menos "
                f"{palavras_por_secao * len(secoes)}, aprofundando cada ponto")
+    for c in r["cenas"]:
+        if isinstance(c, dict):
+            c["_ia"] = llm.ULTIMO
     biblia["ja_contado"].append(r.get("resumo_do_bloco", ""))
     return r["cenas"]
 
@@ -448,6 +451,8 @@ def gerar(livro: dict, tema: dict, slug_livro: str) -> dict:
     gravar_json(pasta / "biblia.json", biblia)
     log("Roteiro: história real")
     hist = parte_historia(livro, dossie, historia, cfg["palavras_historia"])
+    for c in hist["cenas"]:
+        c["_ia"] = llm.ULTIMO
     hist["cenas"] = dividir_cenas_longas(hist["cenas"])
 
     roteiro = {
@@ -464,8 +469,13 @@ def gerar(livro: dict, tema: dict, slug_livro: str) -> dict:
     try:
         roteiro["abertura"] = abertura(livro, dossie, roteiro, bool(fontes_livro.get("fotos_autor")))
     except Exception as e:
+        if llm.SO_GEMINI:
+            raise
         log(f"Abertura não gerada ({e}); o vídeo começa direto na vinheta.")
     roteiro.update(metadados(livro, roteiro))
+    total = sum(len(c["narracao"].split()) for p in roteiro["partes"] for c in p["cenas"]) or 1
+    reserva = sum(len(c["narracao"].split()) for p in roteiro["partes"] for c in p["cenas"] if c.get("_ia") == "reserva")
+    roteiro["autoria"] = {"reserva_pct": round(100 * reserva / total)}
     gravar_json(pasta / "roteiro.json", roteiro)
     gravar_json(pasta / "fotos_disponiveis.json", historia["fotos"])
     gravar_json(pasta / "fotos_autor.json", fontes_livro.get("fotos_autor", []))

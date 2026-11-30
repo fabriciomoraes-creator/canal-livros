@@ -180,9 +180,16 @@ def _gemini_sem_cota() -> bool:
         return False
 
 
+# SO_GEMINI: na véspera o roteiro é escrito só pelo Gemini (a reserva escreve pior); se ele estiver fora,
+# a tentativa falha e o robô tenta de novo mais tarde. ULTIMO diz quem respondeu o último pedido.
+SO_GEMINI = False
+ULTIMO = ""
+
+
 def perguntar(prompt: str, sistema: str = "Você é um roteirista brasileiro.", json_saida=False,
               tentativas: int = 3):
-    """Tenta o Gemini; se falhar (cota, erro), cai para o Groq. Repete algumas vezes."""
+    """Tenta o Gemini; se falhar (cota, erro), cai para o Groq (exceto em SO_GEMINI). Repete algumas vezes."""
+    global ULTIMO
     if not (segredo("GEMINI_API_KEY") or segredo("GROQ_API_KEY")):
         raise SemIA("nenhuma chave de IA configurada (GEMINI_API_KEY / GROQ_API_KEY)")
     erros = []
@@ -197,13 +204,19 @@ def perguntar(prompt: str, sistema: str = "Você é um roteirista brasileiro.", 
                 time.sleep(espera)
             try:
                 txt = _gemini(prompt, sistema, json_saida)
-                return extrair_json(txt) if json_saida else txt
+                res = extrair_json(txt) if json_saida else txt
+                ULTIMO = "gemini"
+                return res
             except (SemIA, requests.RequestException, KeyError, ValueError) as e:
                 erros.append(f"Gemini: {e}")
                 log(f"IA Gemini falhou: {str(e)[:200]}")
+        if SO_GEMINI:
+            continue
         try:
             txt = _groq(prompt, sistema, json_saida)
-            return extrair_json(txt) if json_saida else txt
+            res = extrair_json(txt) if json_saida else txt
+            ULTIMO = "reserva"
+            return res
         except (SemIA, requests.RequestException, KeyError, ValueError) as e:
             erros.append(f"Groq: {e}")
             log(f"IA Groq falhou: {str(e)[:200]}")

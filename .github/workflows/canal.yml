@@ -11,6 +11,7 @@ on:
   schedule:
     - cron: "5 10,16,23 * * *"                # 07h05, 13h05 e 20h05 (limite da escolha): opções e escolhas
     - cron: "25 8 * * *"                      # 05h25: produção (logo depois de a cota do Gemini renovar, 08h UTC)
+    - cron: "35 0,2,4,6 * * *"                # 21h35, 23h35, 1h35, 3h35: escreve o roteiro de amanhã (só Gemini)
   workflow_dispatch:
     inputs:
       acao:
@@ -49,6 +50,7 @@ jobs:
     outputs:
       produzir: ${{ steps.t.outputs.produzir }}
       publicar: ${{ steps.t.outputs.publicar }}
+      roteirizar: ${{ steps.t.outputs.roteirizar }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -61,6 +63,23 @@ jobs:
         run: python -m canal.painel tick
       - name: Salvar estado
         run: bash scripts/salvar.sh "robô - atualiza agenda"
+
+  roteirizar:
+    needs: tick
+    if: needs.tick.outputs.roteirizar != ''
+    concurrency: { group: "canal-roteiro-${{ needs.tick.outputs.roteirizar }}", cancel-in-progress: false }
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - run: python -m canal.painel roteirizar "${{ needs.tick.outputs.roteirizar }}"
+      - name: Salvar estado
+        if: always()
+        run: bash scripts/salvar.sh "robô - roteiro ${{ needs.tick.outputs.roteirizar }}"
 
   produzir:
     needs: tick
