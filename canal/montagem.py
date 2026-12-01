@@ -213,14 +213,24 @@ def _recortes(img: Path, W: int, H: int, quantos: int, usados: set) -> list[Path
     if src is None:
         return []
     h, w = src.shape[:2]
+    # só corta se sobrar resolução: ampliar demais deixa a imagem borrada/estourada
+    if w < 1100:
+        return []
     cinza = cv2.cvtColor(cv2.resize(src, (w // 4, h // 4)), cv2.COLOR_BGR2GRAY)
     lap = np.abs(cv2.Laplacian(cinza, cv2.CV_32F))
     candidatos = []
-    for esc in (0.6, 0.48):
-        cw, ch = int(w * esc), int(h * esc)
+    for esc in (0.82, 0.72):
+        cw = int(w * esc)
+        ch = int(cw * H / W)                 # sempre 16:9: nada esticado
+        if ch > h or cw < 900:
+            continue
         for fx in (0.0, 0.5, 1.0):
-            for fy in (0.15, 0.5, 0.85):
+            for fy in (0.2, 0.5, 0.8):
                 x, y = int((w - cw) * fx), int((h - ch) * fy)
+                janela = cinza[y // 4:(y + ch) // 4, x // 4:(x + cw) // 4]
+                brilho = float(janela.mean())
+                if brilho < 25 or brilho > 225:  # trecho escuro demais ou estourado: não serve
+                    continue
                 nota = float(lap[y // 4:(y + ch) // 4, x // 4:(x + cw) // 4].mean())
                 candidatos.append((nota, esc, x, y, cw, ch))
     candidatos.sort(reverse=True)
@@ -229,13 +239,15 @@ def _recortes(img: Path, W: int, H: int, quantos: int, usados: set) -> list[Path
         if len(saida) >= quantos:
             break
         # não repete um enquadramento quase igual a outro já usado
-        if any(abs(x - a) < cw * 0.35 and abs(y - b) < ch * 0.35 for a, b in escolhidos):
+        if any(abs(x - a) < cw * 0.2 and abs(y - b) < ch * 0.2 for a, b in escolhidos):
             continue
         destino = img.with_name(f"{img.stem}_z{len(escolhidos) + 1}.jpg")
         if destino in usados:
             continue
-        cv2.imwrite(str(destino), cv2.resize(src[y:y + ch, x:x + cw], (W, H), interpolation=cv2.INTER_LANCZOS4),
-                    [cv2.IMWRITE_JPEG_QUALITY, 92])
+        ampliada = cv2.resize(src[y:y + ch, x:x + cw], (W, H), interpolation=cv2.INTER_CUBIC)
+        suave = cv2.GaussianBlur(ampliada, (0, 0), 1.2)
+        nitida = cv2.addWeighted(ampliada, 1.35, suave, -0.35, 0)   # devolve a nitidez perdida na ampliação
+        cv2.imwrite(str(destino), nitida, [cv2.IMWRITE_JPEG_QUALITY, 93])
         escolhidos.append((x, y))
         saida.append(destino)
     return saida

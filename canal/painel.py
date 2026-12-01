@@ -230,7 +230,7 @@ def produzir(pid: str) -> None:
                                   [res["video"], *(res.get("miniaturas") or [res["miniatura"]]), res["srt"],
                                    *res["cortes"], res["pasta"] / "publicacao.json"])
     agenda.marcar(pid, status="aguardando_aprovacao", release=url,
-                  publicacao={k: pub[k] for k in ("titulo", "descricao", "tags", "shorts") if k in pub})
+                  publicacao={k: pub[k] for k in ("titulo", "descricao", "tags", "shorts", "comentario") if k in pub})
     enviar_para_aprovacao(pid, res, url)
 
 
@@ -327,6 +327,9 @@ def publicar_manual(p: dict) -> None:
         telegram.enviar(f"📝 <b>DESCRIÇÃO</b>:\n\n<code>{pub.get('descricao', '')[:3800]}</code>")
         if pub.get("tags"):
             telegram.enviar(f"🏷 <b>TAGS</b>:\n\n<code>{', '.join(pub['tags'])}</code>")
+    if pub.get("comentario"):
+        telegram.enviar("💬 <b>COMENTÁRIO PARA FIXAR</b> (depois de publicar, comente no vídeo e toque em ⋮ → Fixar):"
+                        f"\n\n<code>{pub['comentario']}</code>")
     for i, sh in enumerate(pub.get("shorts") or [], 1):
         telegram.enviar(f"📱 <b>SHORT {i}</b> ({sh.get('arquivo', f'corte{i}.mp4')}) — publique "
                         + ("hoje" if i == 1 else "amanhã" if i == 2 else f"daqui a {i - 1} dias")

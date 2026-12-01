@@ -114,7 +114,7 @@ def produzir(livro: dict, tema: dict, slug_livro: str) -> dict:
     desc = descricao(r, res["capitulos"], manifesto)
     pub_shorts = textos_shorts(r)
     pub = {"titulo": r.get("titulo") or r["livro"]["titulo"], "descricao": desc, "tags": r.get("tags", []),
-           "shorts": pub_shorts,
+           "shorts": pub_shorts, "comentario": r.get("comentario", ""),
            "cortes": clips, "duracao": res["duracao"], "gerado_em": dt.datetime.now().isoformat(timespec="minutes")}
     gravar_json(out / "publicacao.json", pub)
     gravar_json(pasta_livro / "publicacao.json", pub)

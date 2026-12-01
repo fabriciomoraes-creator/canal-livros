@@ -404,6 +404,8 @@ Roteiro: {texto}
 - "titulo": até 70 caracteres, curioso e honesto (sem clickbait enganoso), com o nome do livro.
 - "descricao": 3 parágrafos curtos sobre o vídeo (o livro completo + a história real), sem links.
 - "tags": 15 tags.
+- "comentario": o comentário que o canal fixa logo depois de publicar: 2 a 4 frases, tom de conversa,
+  uma pergunta instigante sobre o livro ou a história real que dê vontade de responder (sem pedir like).
 - "miniaturas": 3 conceitos DIFERENTES de capa (thumbnail) que dão vontade irresistível de clicar,
   sem mentir. Cada um com: "texto" (2 a 4 palavras em português IMPECÁVEL, impactantes, que não repetem
   o título; confira concordância de gênero e número: "O REI", "OS SEGREDOS", nunca "O REIS"),
@@ -421,7 +423,7 @@ Roteiro: {texto}
   e os dados para publicar o Short: "titulo" (até 80 caracteres, curioso, terminando com #shorts),
   "descricao" (2 ou 3 frases que contam o essencial sem entregar tudo + "🎬 O filme completo, com o livro
   inteiro e a história real, está no canal Livros em Cena." + 5 hashtags) e "tags" (10 tags, incluindo "shorts").
-JSON: {{"titulo":"","descricao":"","tags":[],
+JSON: {{"titulo":"","descricao":"","tags":[],"comentario":"",
 "miniaturas":[{{"texto":"","destaque":"","visual":"english prompt"}}],
 "shorts":[{{"gancho":"","narracao":"","imagens_de":["c03","c04","c05","c06","c07","c08","c09"],
 "titulo":"","descricao":"","tags":[]}}]}}"""
