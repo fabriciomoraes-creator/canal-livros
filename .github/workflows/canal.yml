@@ -58,7 +58,7 @@ jobs:
       - run: pip install -r requirements.txt
       - id: t
         env:
-          FORCAR_PRODUCAO: ${{ (github.event.schedule == '25 8 * * *' || inputs.acao == 'produzir-agora') && '1' || '0' }}
+          FORCAR_PRODUCAO: ${{ inputs.acao == 'produzir-agora' && '1' || '0' }}   # o horário das 5h25 usa a janela 5h-9h (cron atrasado não força)
           PRODUZIR_ID: ${{ inputs.id }}
         run: python -m canal.painel tick
       - name: Salvar estado

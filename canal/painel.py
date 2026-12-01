@@ -180,7 +180,7 @@ def a_roteirizar() -> str | None:
     from .util import LIVROS
     amanha = (agora() + dt.timedelta(hours=10)).date()
     for p in agenda.producoes():
-        if p.get("status") != "escolhido" or p.get("teste") or p.get("escolhido") is None:
+        if not agenda.livre_para_produzir(p) or p.get("teste") or p.get("escolhido") is None:
             continue
         if dt.date.fromisoformat(p["data_video"]) > amanha or (LIVROS / p["slug"] / "roteiro.json").exists():
             continue
