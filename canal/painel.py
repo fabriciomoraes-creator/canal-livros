@@ -154,7 +154,8 @@ def tick() -> None:
     agenda.escolher_vencidos()
     # 05h-09h: a cota do Gemini (08h UTC) e a das imagens (00h UTC) já renovaram e dá tempo antes das 12h
     madrugada = 5 <= agora().hour < 9 or os.environ.get("FORCAR_PRODUCAO") == "1"
-    produzir = [p["id"] for p in agenda.a_produzir()] if madrugada else []
+    # fora da janela da manhã, só produz o que foi segurado de propósito até um horário (produzir_apos)
+    produzir = [p["id"] for p in agenda.a_produzir() if madrugada or p.get("produzir_apos")]
     produzir = sorted(set(produzir) | forcar)
     if os.environ.get("PRODUZIR_ID"):
         produzir = [os.environ["PRODUZIR_ID"]]
@@ -180,7 +181,7 @@ def a_roteirizar() -> str | None:
     from .util import LIVROS
     amanha = (agora() + dt.timedelta(hours=10)).date()
     for p in agenda.producoes():
-        if not agenda.livre_para_produzir(p) or p.get("teste") or p.get("escolhido") is None:
+        if not agenda.livre_para_produzir(p, ignorar_horario=True) or p.get("teste") or p.get("escolhido") is None:
             continue
         if dt.date.fromisoformat(p["data_video"]) > amanha or (LIVROS / p["slug"] / "roteiro.json").exists():
             continue

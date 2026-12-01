@@ -164,8 +164,14 @@ def a_produzir() -> list[dict]:
             and (dt.date.fromisoformat(p["data_video"]) - hoje).days <= 0]
 
 
-def livre_para_produzir(p: dict) -> bool:
-    """Escolhida e ninguém produzindo agora. "produzindo" só libera se falhou ou travou (mais de 6 h)."""
+def livre_para_produzir(p: dict, ignorar_horario: bool = False) -> bool:
+    """Escolhida e ninguém produzindo agora. "produzindo" só libera se falhou ou travou (mais de 6 h).
+    "produzir_apos" (opcional) segura a produção até um horário (ex.: esperar a cota de imagens)."""
+    try:
+        if not ignorar_horario and p.get("produzir_apos") and agora() < dt.datetime.fromisoformat(p["produzir_apos"]):
+            return False
+    except ValueError:
+        pass
     if p.get("status") == "escolhido":
         return True
     if p.get("status") != "produzindo":
