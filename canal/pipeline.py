@@ -56,6 +56,9 @@ def produzir(livro: dict, tema: dict, slug_livro: str) -> dict:
     fotos_disp = ler_json(pasta_livro / "fotos_disponiveis.json", []) or []
     fotos_autor = ler_json(pasta_livro / "fotos_autor.json", []) or []
 
+    if config()["visual"].get("estilo") == "ia" and not imagens.cota_cloudflare_ok():
+        raise RuntimeError("a cota grátis diária de imagens (Cloudflare) está esgotada agora; "
+                           "o vídeo sairia cheio de cartões escuros. Tento de novo mais tarde.")
     narracao.narrar(r, out / "audio")
     manifesto = imagens.gerar(r, biblia, out / "img", fotos_disp, fotos_autor)
     from . import curadoria

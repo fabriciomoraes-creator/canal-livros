@@ -59,6 +59,21 @@ def cloudflare(prompt: str, seed: int) -> bytes | None:
     return None
 
 
+def cota_cloudflare_ok() -> bool:
+    """Teste barato (imagem pequena) antes de produzir: sem cota, o vídeo sairia cheio de cartões escuros."""
+    conta, token = segredo("CLOUDFLARE_ACCOUNT_ID"), segredo("CLOUDFLARE_API_TOKEN")
+    if not (conta and token):
+        return True
+    try:
+        r = requests.post(f"https://api.cloudflare.com/client/v4/accounts/{conta}/ai/run/@cf/black-forest-labs/flux-2-klein-4b",
+                          headers={"Authorization": f"Bearer {token}"}, timeout=70,
+                          files={"prompt": (None, "a small red book on a wooden table"), "width": (None, "256"),
+                                 "height": (None, "256"), "seed": (None, "1")})
+    except requests.RequestException:
+        return True        # rede instável não é falta de cota
+    return "daily free allocation" not in r.text
+
+
 def pollinations(prompt: str, seed: int) -> bytes | None:
     chave = segredo("POLLINATIONS_KEY")
     q = urllib.parse.quote(prompt[:1500])
