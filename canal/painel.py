@@ -230,7 +230,7 @@ def produzir(pid: str) -> None:
                                   [res["video"], *(res.get("miniaturas") or [res["miniatura"]]), res["srt"],
                                    *res["cortes"], res["pasta"] / "publicacao.json"])
     agenda.marcar(pid, status="aguardando_aprovacao", release=url,
-                  publicacao={k: pub[k] for k in ("titulo", "descricao", "tags") if k in pub})
+                  publicacao={k: pub[k] for k in ("titulo", "descricao", "tags", "shorts") if k in pub})
     enviar_para_aprovacao(pid, res, url)
 
 
@@ -327,6 +327,15 @@ def publicar_manual(p: dict) -> None:
         telegram.enviar(f"📝 <b>DESCRIÇÃO</b>:\n\n<code>{pub.get('descricao', '')[:3800]}</code>")
         if pub.get("tags"):
             telegram.enviar(f"🏷 <b>TAGS</b>:\n\n<code>{', '.join(pub['tags'])}</code>")
+    for i, sh in enumerate(pub.get("shorts") or [], 1):
+        telegram.enviar(f"📱 <b>SHORT {i}</b> ({sh.get('arquivo', f'corte{i}.mp4')}) — publique "
+                        + ("hoje" if i == 1 else "amanhã" if i == 2 else f"daqui a {i - 1} dias")
+                        + f". No app: + → Criar um Short → escolha o arquivo → cole o título; em "
+                          "<b>Vídeo relacionado</b> escolha o vídeo completo. Depois, no YouTube Studio, cole a descrição e as tags.")
+        telegram.enviar(f"📌 Título do Short {i}:\n\n<code>{sh.get('titulo', '')}</code>")
+        telegram.enviar(f"📝 Descrição do Short {i}:\n\n<code>{sh.get('descricao', '')}</code>")
+        if sh.get("tags"):
+            telegram.enviar(f"🏷 Tags do Short {i}:\n\n<code>{', '.join(sh['tags'])}</code>")
     agenda.marcar(p["id"], status="publicar_manual")
     if not p.get("teste"):
         agenda.registrar_historico(p)

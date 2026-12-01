@@ -44,6 +44,24 @@ def descricao(r: dict, capitulos: list, manifesto: dict) -> str:
     return "\n".join(partes)
 
 
+def textos_shorts(r: dict) -> list[dict]:
+    """Título, descrição e tags de cada Short (prontos para copiar); completa o que a IA não mandou."""
+    livro = r["livro"]["titulo"]
+    tag_livro = "#" + "".join(ch for ch in livro.title() if ch.isalnum())
+    saida = []
+    for i, s in enumerate(r.get("shorts") or [], 1):
+        titulo = s.get("titulo") or f"{s.get('gancho', livro)} #shorts"
+        if "#shorts" not in titulo.lower():
+            titulo = f"{titulo} #shorts"
+        desc = s.get("descricao") or (
+            f"{s.get('gancho', '')}: um trecho de \"{livro}\".\n\n"
+            "🎬 O filme completo, com o livro inteiro e a história real, está no canal Livros em Cena.\n\n"
+            f"#shorts {tag_livro} #livros #resumodelivros #livrosemcena")
+        tags = s.get("tags") or [*(r.get("tags") or [])[:9], "shorts"]
+        saida.append({"arquivo": f"corte{i}.mp4", "titulo": titulo, "descricao": desc, "tags": tags})
+    return saida
+
+
 def produzir(livro: dict, tema: dict, slug_livro: str) -> dict:
     pasta_livro = LIVROS / slug_livro
     out = SAIDA / slug_livro
@@ -94,7 +112,9 @@ def produzir(livro: dict, tema: dict, slug_livro: str) -> dict:
     mini = minis[0] if minis else cortes.miniatura(r["livro"]["titulo"], r.get("titulo", ""),
                                                     out / "img" / "c01.jpg", out / "miniatura.jpg")
     desc = descricao(r, res["capitulos"], manifesto)
+    pub_shorts = textos_shorts(r)
     pub = {"titulo": r.get("titulo") or r["livro"]["titulo"], "descricao": desc, "tags": r.get("tags", []),
+           "shorts": pub_shorts,
            "cortes": clips, "duracao": res["duracao"], "gerado_em": dt.datetime.now().isoformat(timespec="minutes")}
     gravar_json(out / "publicacao.json", pub)
     gravar_json(pasta_livro / "publicacao.json", pub)

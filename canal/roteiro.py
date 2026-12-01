@@ -417,10 +417,14 @@ Roteiro: {texto}
   livro ou da história, contada de um jeito completo e satisfatório; última frase = convite natural para
   o filme completo no canal (ex.: "O filme completo, com o livro inteiro e a história real, está no
   canal. Toque no link aqui embaixo."). Cada um com "gancho" (até 7 palavras para o topo da tela),
-  "narracao" e "imagens_de" (7 a 10 ids de cenas, na ordem da fala, cujas imagens combinam com o que é dito).
+  "narracao", "imagens_de" (7 a 10 ids de cenas, na ordem da fala, cujas imagens combinam com o que é dito)
+  e os dados para publicar o Short: "titulo" (até 80 caracteres, curioso, terminando com #shorts),
+  "descricao" (2 ou 3 frases que contam o essencial sem entregar tudo + "🎬 O filme completo, com o livro
+  inteiro e a história real, está no canal Livros em Cena." + 5 hashtags) e "tags" (10 tags, incluindo "shorts").
 JSON: {{"titulo":"","descricao":"","tags":[],
 "miniaturas":[{{"texto":"","destaque":"","visual":"english prompt"}}],
-"shorts":[{{"gancho":"","narracao":"","imagens_de":["c03","c04","c05","c06","c07","c08","c09"]}}]}}"""
+"shorts":[{{"gancho":"","narracao":"","imagens_de":["c03","c04","c05","c06","c07","c08","c09"],
+"titulo":"","descricao":"","tags":[]}}]}}"""
     meta = _pedir(prompt, "titulo")
     return revisar_textos(meta)
 
