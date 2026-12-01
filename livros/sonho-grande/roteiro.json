@@ -1,0 +1,1417 @@
+{
+  "livro": {
+    "titulo": "Sonho Grande",
+    "autor": "Cristiane Correa",
+    "ano": "2013"
+  },
+  "partes": [
+    {
+      "tipo": "livro",
+      "nome": "O livro",
+      "cenas": [
+        {
+          "secao": 1,
+          "narracao": "Rio de Janeiro, década de 1970. No coração financeiro da cidade, um escritório rompe completamente com a tradição da época. Não existem salas fechadas, portas de madeira nobre ou divisórias de vidro. Jorge Paulo Lemann caminha por um salão amplo e barulhento, onde todos se olham nos olhos. Ele não busca executivos com currículos impecáveis ou sobrenomes tradicionais da elite. Seu objetivo é outro: encontrar mentes famintas, dispostas a abrir mão de quase tudo em troca de um futuro extraordinário.",
+          "visual": "Wide angle shot of a 1970s bustling trading floor in Rio de Janeiro, open space without partitions, p1 standing near wooden desks piled with papers and analogue phones, bright fluorescent lights overhead.",
+          "visuais": [
+            "Medium shot of p1 in a vintage navy suit, looking across a room filled with young analysts working intensely at clustered desks.",
+            "Close-up of p1's calm, focused face, silver-gray hair neatly combed back, sharp eyes reflecting the ambient glow of CRT monitors."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "A Gênese do Garantia e o Modelo PSD",
+          "id": "c01"
+        },
+        {
+          "secao": 1,
+          "narracao": "Foi nesse ambiente incandescente que nasceu a Corretora Garantia e o lendário conceito conhecido pela sigla PSD: Poor, Smart, Deep Desire to Get Rich. Em bom português: jovens de origem modesta, extremamente inteligentes e com um desejo incontrolável de enriquecer. Para a firma, a origem social ou os diplomas pomposos não valiam nada. O que importava era a sede de vitória e a disposição para suportar jornadas exaustivas.",
+          "visual": "Medium close-up of p4 working intensely at a wooden desk, rumpled beige shirt, typing fast on an analogue calculator under harsh overhead light.",
+          "visuais": [
+            "Over the shoulder shot of p4 taking notes furiously on a paper ledger while holding a black telephone handset to his ear.",
+            "Extreme close-up of p4's determined eyes, sweat beads on his forehead, reflecting the drive of a young ambitious analyst."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p4"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "A Gênese do Garantia e o Modelo PSD",
+          "id": "c02"
+        },
+        {
+          "secao": 1,
+          "narracao": "Para fazer essa engrenagem funcionar, a hierarquia tradicional foi sumariamente destruída. Em vez de apadrinhamentos políticos ou redes de contatos familiares, o Garantia instalou a meritocracia radical. Todos no mesmo salão, sem privilégios de espaço. A métrica era simples e implacável: se você entrega resultados mensuráveis acima da média, ganha participação no negócio e sobe na estrutura. Se falha consistentemente, cede seu lugar para o próximo da fila.",
+          "visual": "Low angle wide shot of the open plan office floor s1, showing dozens of young men in shirtsleeves working tightly packed together without cubicles.",
+          "visuais": [
+            "Detail macro shot of hands shuffling paper financial reports and marking figures with red ink pens on desks.",
+            "Side view of p1 talking directly to a young analyst over a shared desk, pointing at a paper report with no hierarchical distance."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p4"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "A Gênese do Garantia e o Modelo PSD",
+          "id": "c03"
+        },
+        {
+          "secao": 1,
+          "narracao": "A prática era levada ao extremo no dia a dia. Recém-formados sem nenhuma herança acumulada entravam no prédio de manhã cedo e só saíam na madrugada seguinte. Eles trabalhavam dezesseis horas por dia, de segunda a domingo. A força que os movia não era um salário fixo alto, mas a promessa real de bônus agressivos no fim do ano e a chance concreta de se tornarem sócios do banco.",
+          "visual": "Night scene inside s1, quiet floor illuminated only by desktop lamps and CRT monitor screens, p4 sitting alone late at night surrounded by stacked folders.",
+          "visuais": [
+            "Close-up of a vintage wall clock showing 2:00 AM, framed against the soft glow of fluorescent lights in the background.",
+            "Medium shot of p4 loosening his tie, rubbing his eyes, but continuing to analyze financial spreadsheets with intense focus."
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p4"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "A Gênese do Garantia e o Modelo PSD",
+          "id": "c04"
+        },
+        {
+          "secao": 1,
+          "narracao": "A grande lição desse início é clara e atemporal: o alinhamento absoluto entre a ambição do indivíduo e a cultura da empresa é o único combustível capaz de gerar crescimento exponencial. Quando você contrata pessoas com talento e fome de realização, dando a elas espaço total e recompensas alinhadas ao desempenho, cria um motor operacional impossível de ser superado pelos concorrentes acomodados.",
+          "visual": "Silhouette shot of p1 standing in front of a high window of s1 at dawn, watching the sun rise over Rio de Janeiro as early morning workers arrive.",
+          "visuais": [
+            "Medium shot of p1 turning around, looking at the early morning team arriving at their desks ready for work.",
+            "Close-up of p1's hand wearing a silver wristwatch resting on a wooden desk, symbolizing discipline and time management."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "A Gênese do Garantia e o Modelo PSD",
+          "id": "c05"
+        },
+        {
+          "secao": 2,
+          "narracao": "Jorge Paulo Lemann, Marcel Telles e Beto Sicupira formavam um trio com temperamentos diferentes, mas unidos por uma obsessão idêntica: encontrar jovens famintos por vencer e dar a eles um motivo real para produzir sem parar. No ambiente que construíram, não havia espaço para herdeiros, privilégios familiares ou diplomas sem resultados práticos. O pacto entre os três era direto e transparente: entregue números extraordinários e você se tornará dono do negócio junto conosco.",
+          "visual": "Medium close-up of p1, p2, and p3 sitting around a dark wooden desk late at night in s1, intense focused expressions, warm dim overhead light contrasting with cool monitor glow.",
+          "visuais": [
+            "Over-the-shoulder shot looking at p1 leaning over financial ledgers while p2 types on a vintage calculator in background of s1.",
+            "Low-angle wide shot of p1, p2, and p3 standing together in the quiet trading floor s1 at night, silhouetted against illuminated desk lamps."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "Meritocracia Radical e Sociedade",
+          "id": "c06"
+        },
+        {
+          "secao": 2,
+          "narracao": "A engrenagem do modelo baseava-se em uma distribuição contínua de sociedade. Enquanto no mercado tradicional a diretoria mantinha o controle fechado, ali a fatia do bolo era repartida anualmente com quem superava metas insanas. Porém, o topo nunca estava garantido. Existia uma avaliação implacável e contínua: quem parava de performar era substituído sem hesitação. O alinhamento político e a proteção de velhos conhecidos cederam lugar a métricas numéricas frias, onde apenas a entrega determinava o destino de cada um.",
+          "visual": "Medium shot of p4 standing in front of a glass whiteboard filled with handwritten performance figures in s1, looking determined under bright office lights.",
+          "visuais": [
+            "Close-up macro detail of a pen ticking off target metrics on a printed performance ranking sheet on a desk in s1.",
+            "Wide shot of the bustling open-plan trading floor s1 as p4 discusses numbers with colleagues over paper reports."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p4"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "Meritocracia Radical e Sociedade",
+          "id": "c07"
+        },
+        {
+          "secao": 2,
+          "narracao": "O livro ilustra essa mecânica com o formato de recompensa aos talentos de ponta. Ao final do exercício anual, os profissionais no topo do ranking de performance não ganhavam apenas prêmios em dinheiro para consumo imediato. A maior parte do bônus vinha em opções de compra de ações da própria empresa. O executivo aplicava seu ganho para virar dono. Isso garantia que a mente dos melhores talentos estivesse totalmente focada na valorização da companhia pelos anos seguintes.",
+          "visual": "Close-up shot of hands wearing a silver wristwatch signing stock ownership option papers on a wooden desk inside s1.",
+          "visuais": [
+            "Over-the-shoulder shot of p4 looking down at official equity distribution documents stamped with approval inside s1.",
+            "Low angle shot of p4 holding a leather folder tightly with an ambitious posture in s1."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p4"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "Meritocracia Radical e Sociedade",
+          "id": "c08"
+        },
+        {
+          "secao": 2,
+          "narracao": "Essa meritocracia radical importa porque altera a própria psicologia de uma organização. Quando o funcionário se torna sócio de fato, ele deixa de pensar como um empregado preocupado apenas com o salário do mês. Ele passa a vigiar cada custo com rigor extremo, a buscar eficiências escondidas e a tomar decisões pensando no valor do negócio daqui a dez anos. Pessoas com mentalidade de dono não apenas cuidam do patrimônio; elas expandem o império.",
+          "visual": "High angle extreme wide shot of s1 packed with energetic young analysts focused on their desks under bright fluorescent grid lights.",
+          "visuais": [
+            "Medium close-up of a young analyst meticulously reviewing budget sheets with a marker in s1.",
+            "Eye-level shot of p1 standing in the back of s1, quietly observing the bustling floor with a subtle confident posture."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "Meritocracia Radical e Sociedade",
+          "id": "c09"
+        },
+        {
+          "secao": 3,
+          "narracao": "Na década de oitenta, os mercados financeiros pareciam pequenos demais para a ambição do grupo. Eles decidiram que era hora de testar suas ideias em uma empresa real, de carne e osso. A oportunidade surgiu quando adquiriram o controle de uma gigante do varejo popular, as Lojas Americanas. Não era apenas um investimento financeiro, mas um laboratório vivo.",
+          "visual": "Extreme wide shot of a 1980s Brazilian department store exterior with bustling pedestrians, vintage cars parked outside, golden afternoon light.",
+          "visuais": [
+            "Medium shot of p1 wearing a tailored navy blue vintage suit, looking sternly at a financial contract over a wooden desk.",
+            "Close-up detail of p1's hand signing a acquisition document with a black fountain pen."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "A Entrada no Setor Produtivo: As Lojas Americanas",
+          "id": "c10"
+        },
+        {
+          "secao": 3,
+          "narracao": "Para comandar essa virada, Beto Sicupira assumiu a frente da operação. O cenário encontrado era de puro caos: prateleiras lotadas de produtos que ninguém comprava, estoques empacados e decisões tomadas por intuição, sem nenhum controle numérico. A cultura do mercado financeiro colidia frontalmente com a burocracia do varejo tradicional.",
+          "visual": "Wide shot inside s2 showing cluttered wooden shelves packed with random home items under flickering fluorescent tubes.",
+          "visuais": [
+            "Medium shot of p3 standing in a busy aisle, taking notes on a clipboard with a focused expression.",
+            "Low angle shot of p3 walking past endless rows of disorganized boxes stacked high in a dusty warehouse room."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "A Entrada no Setor Produtivo: As Lojas Americanas",
+          "id": "c11"
+        },
+        {
+          "secao": 3,
+          "narracao": "A resposta foi um choque de gestão violento. Eles reduziram radicalmente o número de itens à venda, mantendo apenas o que girava rápido e gerava caixa. Paralelamente, cortaram custos de forma implacável e renegociaram prazos com fornecedores com uma agressividade nunca vista, transformando a eficiência de estoque na grande fonte de margem da empresa.",
+          "visual": "Macro detail shot of a hand removing old price tags from items on a shelf, replacing them with systematic codes.",
+          "visuais": [
+            "Over the shoulder shot of p3 pointing at an analytical sales chart spread over a plain desk.",
+            "Wide shot of empty shelf sections being cleaned and streamlined by store workers."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "A Entrada no Setor Produtivo: As Lojas Americanas",
+          "id": "c12"
+        },
+        {
+          "secao": 3,
+          "narracao": "Sicupira não ficou apenas no ar-condicionado da diretoria. Para entender onde o dinheiro estava sendo jogado fora, ele vestiu o uniforme vermelho da loja e trabalhou no chão de fábrica como vendedor e caixa. Ele queria sentir a dor da ponta, ver os gargalos com os próprios olhos e ouvir os clientes reais antes de tomar qualquer decisão.",
+          "visual": "Medium shot of p3 wearing a retail uniform shirt over his blue denim shirt, helping a customer in a crowded aisle.",
+          "visuais": [
+            "Close-up of p3's hands operating an old analogue cash register, counting change with quick precision.",
+            "Silhouette of p3 sweeping a retail aisle late at night after store closure under dim lighting."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "A Entrada no Setor Produtivo: As Lojas Americanas",
+          "id": "c13"
+        },
+        {
+          "secao": 3,
+          "narracao": "Essa experiência provou que nenhuma estratégia de corte de custos funciona sem o conhecimento minucioso do processo operacional. Entender o chão de fábrica ou a rotina da loja é o único caminho para eliminar ineficiências sem destruir o negócio. Foi a prova definitiva de que o modelo do trio funcionava fora da Faria Lima.",
+          "visual": "Low angle shot of p3 standing confident in the center of a brightly lit, perfectly organized store aisle.",
+          "visuais": [
+            "Close-up of p1 and p3 looking over store performance reports, smiling with subtle satisfaction.",
+            "Extreme wide shot of the bustling store floor running like a clockwork machine with active shoppers."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p3"
+          ],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "A Entrada no Setor Produtivo: As Lojas Americanas",
+          "id": "c14"
+        },
+        {
+          "secao": 4,
+          "narracao": "Em 1989, o grupo surpreendeu o mercado financeiro ao comprar a centenária cervejaria Brahma. Eles não sabiam nada sobre fazer cerveja, mas conheciam como ninguém a física dos custos. Ao cruzar o portão da fábrica no Rio de Janeiro, o trio encontrou uma estrutura pesada, repleta de privilégios executivos, salas carpetadas e desperdício acumulado ao longo de décadas.",
+          "visual": "Low angle medium shot of p2 walking past massive stainless steel brewing tanks in s3, wearing a rolled-up white shirt, holding a leather folder, stern look",
+          "visuais": [
+            "Close-up of p2 hands gripping a rusty metal railing inside s3, steam rising in the background, sharp industrial lighting",
+            "Wide shot of p2 standing small beside enormous industrial beer pipes and valves, dirty concrete floor, harsh yellow ambient lights"
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p2"
+          ],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "A Compra da Brahma e a Obsessão por Custos",
+          "id": "c15"
+        },
+        {
+          "secao": 4,
+          "narracao": "Marcel Telles assumiu a operação da cervejaria e instalou sua mesa de trabalho no meio do galpão, eliminando qualquer barreira entre a diretoria e os operários. As salas fechadas de executivos foram destruídas. Carros corporativos, vagas reservadas no estacionamento e almoços executivos custeados pela empresa foram sumariamente extintos no primeiro mês de gestão.",
+          "visual": "Wide shot of p2 sitting at a simple wooden desk right on the dusty factory floor of s3, surrounded by industrial workers and conveyor belts",
+          "visuais": [
+            "Close-up profile of p2 talking directly to a blue-collar worker in a hardhat inside s3, dark shadows, gritty textures",
+            "Over the shoulder shot of p2 looking over paper budget sheets on a metal table, background blurry with moving green glass bottles"
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p2"
+          ],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "A Compra da Brahma e a Obsessão por Custos",
+          "id": "c16"
+        },
+        {
+          "secao": 4,
+          "narracao": "A verdadeira revolução veio com a implantação rigorosa do Orçamento Base Zero. Em vez de simplesmente ajustar os números do ano anterior pela inflação, cada gerente era obrigado a justificar do zero cada centavo solicitado para o ano seguinte. Se um departamento precisava de um lápis, de uma viagem ou de um software, tinha que provar a necessidade absoluta daquela despesa.",
+          "visual": "Close-up of p4 staring intensely at a blank paper ledger on a desk in s1, pen poised, high contrast desk lamp lighting",
+          "visuais": [
+            "Medium shot of p4 crossing out line items on a financial document with a red pen, tense expression, dim office surroundings",
+            "Detail macro shot of a fountain pen scratching out figures on a white accounting sheet, paper grain visible"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p4"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "A Compra da Brahma e a Obsessão por Custos",
+          "id": "c17"
+        },
+        {
+          "secao": 4,
+          "narracao": "Custos fixos passaram a ser tratados como unhas: algo que precisa ser cortado continuamente, pois não para de crescer. O modelo provou que a única variável sobre a qual o gestor tem controle total dentro de uma empresa é a sua planilha de despesas. Reduzir custos de forma implacável criou a margem necessária para suportar crises econômicas e financiar futuras expansões.",
+          "visual": "Extreme wide shot of thousands of green glass beer bottles moving along an automated conveyor belt in s3, high contrast industrial aesthetic",
+          "visuais": [
+            "Close-up macro of beer bottles clinking together on a fast belt line, water droplets on glass, cold bright light",
+            "Low angle shot of p1 and p2 standing side-by-side in dark suits inside s3, looking up at the high factory ceiling with determination"
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p1",
+            "p2"
+          ],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "A Compra da Brahma e a Obsessão por Custos",
+          "id": "c18"
+        },
+        {
+          "secao": 5,
+          "narracao": "Em uma sala silenciosa, dois relatórios financeiros repousam sobre uma mesa de madeira. De um lado, a marca que revolucionou a produção de cerveja no Brasil. Do outro, a rival histórica Antarctica, com suas fábricas tradicionais e frota gigantesca. Unir essas duas forças parecia impossível para o mercado, um pesadelo regulatório que desafiava as leis de concorrência.",
+          "visual": "Low angle medium shot of p1 standing near a dark wooden conference table, looking down at two thick financial dossiers side by side, bright daylight streaming through window",
+          "visuais": [
+            "Macro detail shot of two printed corporate reports on a dark oak table, one showing red folder spine, another green, morning sunlight catching dust motes",
+            "Over the shoulder shot of p1 from behind, looking out over a city landscape with industrial brewery chimneys in the distant background"
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "A Fusão com a Antarctica e o Nascimento da Ambev",
+          "id": "c19"
+        },
+        {
+          "secao": 5,
+          "narracao": "Para que a fusão saísse do papel, foi preciso enfrentar tempestades no conselho de defesa econômica. Os advogados trabalhavam até de madrugada contestando acusações de monopólio. Enquanto a concorrência tentava barrar o negócio, a liderança do Garantia desenhava o nascimento da Ambev, provando que a união não sufocaria o consumidor, mas criaria uma gigante capaz de brigar fora do país.",
+          "visual": "Medium shot of p1 sitting at a conference table late at night, tie loosened, reviewing legal documents surrounded by stacks of paper files under warm desk lamps",
+          "visuais": [
+            "Close up of p1's tired eyes reflecting warm light as he flips a white legal document page, silver wristwatch visible",
+            "Wide shot of a dimly lit executive office at night, silhouette of p1 against tall glass window looking at city skyline"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "A Fusão com a Antarctica e o Nascimento da Ambev",
+          "id": "c20"
+        },
+        {
+          "secao": 5,
+          "narracao": "Quando as portas das duas empresas se abriram para a integração, o choque de culturas foi imediato. De um lado, a tradição secular da Antarctica; do outro, a obsessão fabril implantada por Marcel Telles. O modelo do Garantia não aceitou concessões: velhos vícios corporativos foram varridos para dar lugar à meritocracia e metas implacáveis em todas as plantas.",
+          "visual": "Wide shot inside s3 with p2 walking down a high metal catwalk, looking down sternly at industrial beer bottling lines below",
+          "visuais": [
+            "Close up profile shot of p2 with rolled-up sleeves, intense gaze overlooking heavy stainless steel tanks and steam",
+            "Low angle shot of conveyor belts moving thousands of green glass bottles rapidly under bright industrial lights"
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p2"
+          ],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "A Fusão com a Antarctica e o Nascimento da Ambev",
+          "id": "c21"
+        },
+        {
+          "secao": 5,
+          "narracao": "A verdadeira mágica da operação veio com as sinergias em escala sem precedentes. Compras de malte, alumínio e garrafas passaram a ser negociadas em volumes monumentais, reduzindo centavos cruciais no custo de cada unidade. Fábricas duplicadas foram reestruturadas, transformando redundância em margem de lucro e gerando uma montanha de caixa livre.",
+          "visual": "Extreme wide shot of thousands of aluminum beer cans moving on automated industrial conveyers inside s3",
+          "visuais": [
+            "Macro detail of cold glass beer bottle sweating condensation on a high-speed assembly line",
+            "Medium shot of p2 talking with plant technicians in gray uniforms, pointing towards large steel fermentation tanks"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p2"
+          ],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "A Fusão com a Antarctica e o Nascimento da Ambev",
+          "id": "c22"
+        },
+        {
+          "secao": 5,
+          "narracao": "O passo final foi redesenhar a malha logística de ponta a ponta. Em vez de duas frotas paralelas cruzando as mesmas estradas para entregar às mesmas lanchonetes, as rotas foram unificadas. O caminhão agora saía lotado com produtos de ambas as marcas, espremendo o custo de frete por litro ao menor nível da história do setor.",
+          "visual": "Extreme wide shot of a fleet of yellow and red delivery trucks lined up outside a massive industrial warehouse at dawn",
+          "visuais": [
+            "Low angle shot of wooden pallets loaded with crate boxes of glass bottles being loaded into a truck container by a forklift",
+            "Close up of a driver's hands gripping the steering wheel of a heavy transport truck on a sunlit Brazilian highway"
+          ],
+          "ambiente": "poeira",
+          "personagens": [],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "A Fusão com a Antarctica e o Nascimento da Ambev",
+          "id": "c23"
+        },
+        {
+          "secao": 5,
+          "narracao": "Essa consolidação provou uma tese fundamental do grupo: dominar o mercado interno com eficiência imbatível não é o fim da linha, mas o combustível necessário para qualquer ambição maior. Sem o monopólio de eficiência construído com a Ambev no Brasil, os passos seguintes para conquistar o planeta teriam sido impossíveis.",
+          "visual": "Wide shot of p1 and p2 standing side by side in s4, looking out high-rise glass windows over a sprawling metropolis",
+          "visuais": [
+            "Medium shot of p1 in tailored suit looking confident, sunlight highlighting his silver hair",
+            "Close up of p2 folding his arms with an intense relaxed expression inside the modern boardroom"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p2"
+          ],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "A Fusão com a Antarctica e o Nascimento da Ambev",
+          "id": "c24"
+        },
+        {
+          "secao": 6,
+          "narracao": "Em outubro de 1997, os telefones da mesa de operações não paravam de tocar. A crise asiática atingia os mercados emergentes como um maremoto, e os títulos públicos brasileiros despencavam em questão de minutos. O Banco Garantia, famoso por suas apostas ousadas e alavancadas, viu suas margens evaporarem quase da noite para o dia, acumulando perdas milionárias imprevisíveis.",
+          "visual": "Close-up of Jorge Paulo Lemann p1 standing in a tense trading room s1, light from CRT monitors reflecting on his face, telephone handsets left off hooks on desks.",
+          "visuais": [
+            "Wide shot of trading floor s1 with traders in panic around wooden desks, paper sheets cluttering the floor under harsh fluorescent lights.",
+            "Macro detail of a vintage desk calculator displaying negative figures beside a trembling hand holding a ballpoint pen."
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "O Fim do Banco Garantia e a Transição de Foco",
+          "id": "c25"
+        },
+        {
+          "secao": 6,
+          "narracao": "A tempestade escancarou a vulnerabilidade do modelo bancário tradicional frente à volatilidade global. Sem a solidez de depósitos de varejo para amortecer a queda, o Garantia sofreu o maior golpe de sua história. Jorge Paulo Lemann e seus sócios tomaram uma decisão dolorosa, mas rápida: era hora de vender o banco para o suíço Credit Suisse First Boston, encerrando uma era lendária nas finanças nacionais.",
+          "visual": "Medium shot of Jorge Paulo Lemann p1 signing corporate legal documents on a dark desk, looking serious and resolute in his navy blue vintage suit.",
+          "visuais": [
+            "Over the shoulder shot of p1 placing a heavy leather folder onto a wooden conference table in front of European banking executives.",
+            "Low angle shot of p1 gazing out a high-rise office window into the gloomy gray sky over Rio de Janeiro."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "O Fim do Banco Garantia e a Transição de Foco",
+          "id": "c26"
+        },
+        {
+          "secao": 6,
+          "narracao": "O colapso do banco ensinou uma lição amarga sobre os perigos da alavancagem financeira extrema. Os sócios perceberam que o mercado de papéis e especulação era instável demais. A partir daquele momento, todo o capital e a atenção do grupo seriam redirecionados para a economia real, investindo em marcas consolidadas e empresas de consumo com fluxo de caixa forte e previsível.",
+          "visual": "Low angle shot of Marcel Telles p2 standing inside brewery s3 beside massive stainless steel tanks, inspecting production operations with a clipboard.",
+          "visuais": [
+            "Wide shot of brewery s3 conveyor belts moving thousands of amber beer bottles under high industrial metal rafters.",
+            "Medium shot of Beto Sicupira p3 inside retail store s2 checking shelf inventory and operational layout."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p2",
+            "p3"
+          ],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "O Fim do Banco Garantia e a Transição de Foco",
+          "id": "c27"
+        },
+        {
+          "secao": 6,
+          "narracao": "Para estruturar essa nova fase e gerir as participações industriais longe da confusão bancária, o grupo fortaleceu a GP Investimentos. Além disso, os fundadores established regras rígidas de governança familiar, garantindo que os filhos não assumissem postos de comando por mero parentesco, preservando a meritocracia operacional como princípio inegociável da organização.",
+          "visual": "Over the shoulder view of Jorge Paulo Lemann p1 sitting across a polished table, presenting private equity charts to young executive analysts.",
+          "visuais": [
+            "Close-up of executive hands reviewing detailed financial reports and private equity balance sheets.",
+            "Wide shot of a clean modern corporate space with sleek glass doors and structured executive seating."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "O Fim do Banco Garantia e a Transição de Foco",
+          "id": "c28"
+        },
+        {
+          "secao": 6,
+          "narracao": "Fechar o ciclo bancário para focar em cerveja e varejo evitou que o grupo ficasse à mercê de solavancos cambiais e crises internacionais futuras. Essa virada provou que a verdadeira resiliência empresarial não consiste em nunca errar, mas em reconhecer as falhas de estratégia com rapidez fulminante e mover o capital para ativos tangíveis e protegidos.",
+          "visual": "Extreme wide shot of Jorge Paulo Lemann p1 walking down a long minimalist corporate corridor, silhouette highlighted by natural daylight.",
+          "visuais": [
+            "Close-up of stainless steel brewery valves and pipes humming with constant liquid flow.",
+            "Medium shot of p1, p2, and p3 standing side by side in a clean boardroom s4, looking forward with quiet determination."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "O Fim do Banco Garantia e a Transição de Foco",
+          "id": "c29"
+        },
+        {
+          "secao": 7,
+          "narracao": "No início dos anos 2000, os sócios olhavam para o mapa-múndi e sabiam que o mercado brasileiro de cerveja já estava pequeno para o tamanho da Ambev. No continente europeu, em Leuven, na Bélgica, a secular Interbrew ostentava marcas históricas e uma tradição de séculos, mas operava com margens de lucro que deixavam os executivos brasileiros incrédulos. Era o cenário perfeito para um movimento ousado.",
+          "visual": "Low angle medium shot of Jorge Paulo Lemann in a navy blue suit, standing next to Marcel Telles, looking intensely at a global map spread out on a polished wooden table in a dimly lit executive boardroom, soft window light.",
+          "visuais": [
+            "Close up of Marcel Telles' hands pointing at western Europe on a large vintage map, classic leather folder nearby, natural light.",
+            "Wide shot of a historic European brewery facade with brick walls and tall windows under a cloudy morning sky in Belgium."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p2"
+          ],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "A Conquista da Interbrew e a Escala Global",
+          "id": "c30"
+        },
+        {
+          "secao": 7,
+          "narracao": "Em 2004, o mundo dos negócios foi chacoalhado pela fusão entre Ambev e Interbrew, dando origem à InBev. Na teoria, foi tratada como uma combinação de iguais. Na prática, porém, a cultura implacável do Garantia assumiu o controle operacional. A eficiência brasileira não era apenas uma forma de gerir negócios, era a moeda de troca usada para dominar empresas muito maiores.",
+          "visual": "Extreme wide shot of a massive traditional European beer bottling plant, modern conveyor belts carrying glass bottles through historic brick arches, bright industrial lighting.",
+          "visuais": [
+            "Medium shot of Marcel Telles wearing a white button-down shirt with rolled-up sleeves, walking briskly through a brewery hall alongside corporate executives in formal suits.",
+            "Macro detail of thousands of brown beer bottles moving fast on a high-speed assembly line, steam hovering in the background."
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p2"
+          ],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "A Conquista da Interbrew e a Escala Global",
+          "id": "c31"
+        },
+        {
+          "secao": 7,
+          "narracao": "A tropa de elite de executivos formados no modelo meritocrático brasileiro desembarcou na Europa com uma missão clara: exportar o choque de gestão. Eles não aceitavam regalias corporativas, frotas de carros de luxo ou escritórios suntuosos isolados da fábrica. Os jovens talentos treinados sob a disciplina do Orçamento Base Zero começaram a desmontar privilégios históricos que acumulavam poeira nas multinacionais tradicionais.",
+          "visual": "Medium close up of a young PSD analyst sitting at a clean desk inside a European brewery office, reviewing thick financial spreadsheets, intense focus on his face, daylight through office windows.",
+          "visuais": [
+            "Over the shoulder shot of the young analyst marking red lines on a paper budget report, detailed cost items written in German and French.",
+            "Wide shot of a spacious corporate office in Brussels, traditional dark wood furniture contrasting with modern transparent glass partitions."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p4"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "A Conquista da Interbrew e a Escala Global",
+          "id": "c32"
+        },
+        {
+          "secao": 7,
+          "narracao": "Um exemplo marcante dessa transição ocorreu quando executivos brasileiros assumiram o comando de fábricas centenárias na Europa. De imediato, limparam os quadros de diretoria inflados, renegociaram contratos globais de insumos e eliminaram os jantares corporativos milionários. Em poucos meses, o custo por hectolitro de cerveja despencou, liberando bilhões em caixa e provando que a disciplina operacional podia ser aplicada em qualquer cultura.",
+          "visual": "Wide angle shot of a large industrial European brewery garage, where several vintage corporate luxury cars are parked while managers inspect logistics trucks in the foreground.",
+          "visuais": [
+            "Close up shot of Marcel Telles pointing at a stainless steel brewing kettle, talking firmly to a team of local European plant managers.",
+            "Low angle shot of stainless steel fermentation tanks towering over a spotless industrial concrete floor, cold atmosphere."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p2"
+          ],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "A Conquista da Interbrew e a Escala Global",
+          "id": "c33"
+        },
+        {
+          "secao": 7,
+          "narracao": "Esse movimento provou uma tese fundamental do capitalismo moderno: a eficiência operacional superior é a maior arma de expansão global. Uma empresa que consegue operar com custos infinitamente menores que os concorrentes pode comprar gigantes mundiais, pagar as dívidas com as sinergias geradas pelo próprio corte de desperdícios e transformar a disciplina de custos na alavanca para o domínio global.",
+          "visual": "Extreme wide shot of a modern glass skyscraper in Europe at dusk, interior lights glowing, representing the expanded headquarters of InBev.",
+          "visuais": [
+            "Medium shot of Jorge Paulo Lemann sitting at a conference table, looking calmly forward with a confident expression, soft warm evening lighting.",
+            "Macro detail of a fountain pen signing a massive merger document on a dark mahogany table, dark suit sleeves visible."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "A Conquista da Interbrew e a Escala Global",
+          "id": "c34"
+        },
+        {
+          "secao": 8,
+          "narracao": "Em meados de 2008, o mercado financeiro global tremia diante da maior crise de crédito em décadas. Enquanto gigantes bancários americanos lutavam para sobreviver, o grupo de investidores brasileiros decidiu executar o plano mais ousado de sua história. O alvo era nada menos que a lendária Anheuser-Busch, proprietária da icônica marca Budweiser, um verdadeiro símbolo do orgulho corporativo dos Estados Unidos.",
+          "visual": "Wide angle shot of a dimly lit high-level board meeting room with low lighting, male executives sitting in quiet tension around a sleek table, large glass window overlooking a rainy city skyline",
+          "visuais": [
+            "Close-up of a hand tightly gripping a fountain pen above an un-signed acquisition document, knuckles pale from tension",
+            "Low angle shot looking up at towering classic skyscraper facades in cold grey overcast lighting"
+          ],
+          "ambiente": "chuva",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "A Tomada da Anheuser-Busch: A Cerveja da América",
+          "id": "c35"
+        },
+        {
+          "secao": 8,
+          "narracao": "A investida não foi um convite amigável, mas uma oferta hostil direta aos acionistas da cervejaria americana. Com os mercados travados, securing um financiamento de dezenas de bilhões de dólares parecia uma loucura matemática. No entanto, a reputação de entrega impecável e a disciplina de caixa acumulada ao longo de décadas convenceram os maiores bancos internacionais a assinar os cheques necessários para a cartada final.",
+          "visual": "Over the shoulder shot of an executive standing alone in front of a floor-to-ceiling office window at night, looking out over flickering city lights, silhouette against light rain",
+          "visuais": [
+            "Macro detail shot of stack of crisp international banking loan documents under a desk lamp's warm light",
+            "Medium shot of a dark executive desk with multiple ringing vintage desk phones sitting silently in a dimly lit office"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "A Tomada da Anheuser-Busch: A Cerveja da América",
+          "id": "c36"
+        },
+        {
+          "secao": 8,
+          "narracao": "Com a aprovação da compra por cinquenta e dois bilhões de dólares, nascia a AB InBev, a incontestável líder mundial do setor de cervejas. A escala era monumental, mas o verdadeiro choque veio na integração. O modelo de gestão brasileiro foi implantado imediatamente no coração das operações americanas, sem concessões à tradição local ou ao antigo orgulho corporativo da empresa adquirida.",
+          "visual": "Extreme wide shot of a massive industrial bottling plant with endless rows of green and brown glass bottles moving rapidly on conveyor belts under sharp white fluorescent light",
+          "visuais": [
+            "Medium shot of a vast warehouse filled to the ceiling with wooden pallets loaded with beer crates, industrial ambient light",
+            "Close-up of polished steel brewery vats reflecting crisp ceiling lights, highlighting scale and machinery"
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p2"
+          ],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "A Tomada da Anheuser-Busch: A Cerveja da América",
+          "id": "c37"
+        },
+        {
+          "secao": 8,
+          "narracao": "A nova direção cortou radicalmente regalias históricas mantidas pelos antigos herdeiros e executivos da fábrica norte-americana. A frota de jatos corporativos foi colocada à venda, camarotes luxuosos em eventos esportivos foram extintos e escritórios privativos deram lugar a mesas compartilhadas. Cada dólar economizado era direcionado para pagar as dívidas da aquisição e aumentar a margem operacional.",
+          "visual": "Wide shot of a completely empty luxury corporate executive suite with bare wooden walls where paintings used to hang, sunlight streaming through dust motes",
+          "visuais": [
+            "Close-up of set of brass keys with a corporate tag lying abandoned on a polished dark desk surface",
+            "Medium shot of workers carrying away a framed corporate crest from a hallway wall, revealing plain white paint underneath"
+          ],
+          "ambiente": "poeira",
+          "personagens": [],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "A Tomada da Anheuser-Busch: A Cerveja da América",
+          "id": "c38"
+        },
+        {
+          "secao": 8,
+          "narracao": "Essa conquista provou ao mundo corporativo global que a combinação de audácia estratégica e execução implacável não tinha limites de fronteira. A capacidade de adquirir marcas seculares e aplicar um choque de eficiência operacional transformou o grupo em um rolo compressor financeiro, redefinindo as regras do jogo do capitalismo global contemporâneo.",
+          "visual": "Low angle wide shot of Jorge Paulo Lemann standing with hands in pockets in a modern high-rise office, looking out at a panoramic view of Manhattan buildings at dusk",
+          "visuais": [
+            "Close-up of Jorge Paulo Lemann's calm, focused face lit by soft evening light from a window",
+            "Over the shoulder shot looking from behind Lemann as sun sets over the distant skyline"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "A Tomada da Anheuser-Busch: A Cerveja da América",
+          "id": "c39"
+        },
+        {
+          "secao": 9,
+          "narracao": "Em uma sala sóbria em Nova York, o trio de investidores assina os papéis da criação do 3G Capital. Eles não queriam ser apenas mais um fundo de private equity. O objetivo era erguer uma máquina global capaz de comprar gigantes de consumo e aplicar a gestão implacável que aperfeiçoaram durante quatro décadas.",
+          "visual": "Low angle medium shot of p1 signing legal documents inside s4, sunlight filtering through tall windows, focused sharp expression, high contrast interior lighting.",
+          "visuais": [
+            "Close-up of a fountain pen signing crisp white paper on a walnut table s4, silver wristwatch visible on the wrist.",
+            "Over the shoulder shot looking at p1 and p2 standing near glass window overlooking Manhattan skyline in s4, sharp corporate attire."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p1",
+            "p2"
+          ],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "A Criação da 3G Capital e a Parceria com Warren Buffett",
+          "id": "c40"
+        },
+        {
+          "secao": 9,
+          "narracao": "A reputação de disciplina financeira chamou a atenção de Warren Buffett. O maior investidor do planeta enxergou no grupo brasileiro o parceiro operacional perfeito. A aliança combinava o capital paciente de longo prazo da Berkshire Hathaway com a capacidade cirúrgica do 3G de cortar excessos e multiplicar margens de lucro.",
+          "visual": "Eye level wide shot of p5 sitting across from p1 at a polished conference table in s4, friendly calm smiles, sunlight filling the room.",
+          "visuais": [
+            "Close-up of p5 wearing round tortoiseshell spectacles, warm perceptive gaze, softly lit corporate environment.",
+            "Extreme wide shot of p1 and p5 shaking hands in s4, tall glass windows behind displaying city skyscrapers."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p5"
+          ],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "A Criação da 3G Capital e a Parceria com Warren Buffett",
+          "id": "c41"
+        },
+        {
+          "secao": 9,
+          "narracao": "O primeiro grande teste dessa parceria veio em dois mil e dez, com a compra da rede Burger King por quatro bilhões de dólares. A famosa marca de fast-food americana operava com custos inflados e franquias desorganizadas, precisando de um choque de realidade urgente.",
+          "visual": "Exterior shot of a classic 2010s fast-food drive-thru building at night, glowing red and yellow neon signs, quiet suburban street.",
+          "visuais": [
+            "Close-up of hands placing a paper bag of burgers on a stainless steel counter, harsh overhead lighting.",
+            "Low angle shot of a vintage metal fast-food sign silhouette against a deep twilight sky."
+          ],
+          "ambiente": "",
+          "personagens": [],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "A Criação da 3G Capital e a Parceria com Warren Buffett",
+          "id": "c42"
+        },
+        {
+          "secao": 9,
+          "narracao": "Assim que assumiram o controle, os brasileiros importaram os pilares originais do Banco Garantia. Cortaram regalias da diretoria, renegociaram contratos de fornecedores e implantaram metas individuais atreladas ao bônus. Em pouco tempo, a rentabilidade da franquia disparou, provando que a fórmula funcionava em qualquer setor.",
+          "visual": "Medium shot of p3 standing in a modern corporate office, looking at detailed financial charts on a large screen, firm posture.",
+          "visuais": [
+            "Macro detail of hands holding a red pen marking numbers on a printed budget spreadsheet.",
+            "Wide shot of an open-space office filled with young executives working intensely at clean wooden desks."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "A Criação da 3G Capital e a Parceria com Warren Buffett",
+          "id": "c43"
+        },
+        {
+          "secao": 9,
+          "narracao": "Essa união de forças funcionava de forma simples e devastadora. Enquanto Buffett fornecia bilhões sem a pressa de resgate dos fundos tradicionais, o trio garantia a execução operacional impecável no chão de fábrica e nos escritórios. Quem domina a eficiência sempre encontra o capital necessário para realizar compras gigantescas.",
+          "visual": "Wide shot of p1 and p5 sitting together in leather chairs near window in s4, engaged in quiet conversation, warm ambient daylight.",
+          "visuais": [
+            "Detail shot of coffee cups and leather-bound notebooks resting on a dark wood table in s4.",
+            "Silhouette of p1 looking out over the illuminated New York skyline at dusk from a high floor."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p1",
+            "p5"
+          ],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "A Criação da 3G Capital e a Parceria com Warren Buffett",
+          "id": "c44"
+        },
+        {
+          "secao": 10,
+          "narracao": "Em 2013, o mercado global testemunhou um movimento monumental. A 3G Capital uniu forças novamente com a Berkshire Hathaway de Warren Buffett para comprar a secular H.J. Heinz Company por quase vinte e oito bilhões de dólares. Na mesa de negociação, executivos tradicionais observavam a chegada da equipe brasileira com uma mistura de fascínio e apreensão diante da transformação iminente.",
+          "visual": "Wide shot of a minimalist Manhattan executive boardroom at dusk, Jorge Paulo Lemann in a navy blue suit sitting next to Warren Buffett in dark charcoal suit with round glasses, reviewing thick acquisition documents on a polished walnut table.",
+          "visuais": [
+            "Close-up of Jorge Paulo Lemann's hands holding a fountain pen, hovering over a contract document on the wooden boardroom table.",
+            "Over-the-shoulder shot looking from behind Warren Buffett towards Jorge Paulo Lemann, giant glass windows revealing the illuminated New York skyline outside."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p5"
+          ],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "O Mega-Deal da Heinz e Kraft Foods",
+          "id": "c45"
+        },
+        {
+          "secao": 10,
+          "narracao": "Dois anos depois, a estratégia se expandiu ainda mais com a fusão entre a Heinz e a Kraft Foods, criando a quinta maior empresa de alimentos e bebidas do planeta. A ideia era clara: replicar o modelo de eficiência extrema e meritocracia que já havia funcionado nas cervejarias e redes de fast-food em um império de marcas consagradas presentes em milhões de lares americanos.",
+          "visual": "Low angle shot of Jorge Paulo Lemann walking down a wide bright corridor of a corporate headquarter alongside top executives, moving with purpose and determination.",
+          "visuais": [
+            "Medium shot of Jorge Paulo Lemann standing thoughtfully in a modern glass conference room, high-rise cityscape reflected on the windows.",
+            "Macro detail of leather bound corporate reports resting on a pristine glass tabletop in a brightly lit executive floor."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "O Mega-Deal da Heinz e Kraft Foods",
+          "id": "c46"
+        },
+        {
+          "secao": 10,
+          "narracao": "A ferramenta central dessa revolução foi o Orçamento Base Zero levado a uma escala inédita. Em vez de ajustar os gastos com base no ano anterior, cada gestor precisava justificar cada dólar a ser gasto como se a empresa estivesse começando do zero. Privilégios corporativos foram eliminados da noite para o dia, e metas agressivas passaram a determinar os bônus da equipe.",
+          "visual": "Medium shot of young analyst in a beige shirt working intense late hours at a desk in a open plan office, reviewing complex financial charts on illuminated screens.",
+          "visuais": [
+            "Close-up of an analyst's focused eyes reflected in the soft light of a computer monitor displaying dark spreadsheet grids.",
+            "Extreme wide shot of an open-plan corporate room at night, quiet atmosphere with glowing screens and focused financial professionals."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p4"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "O Mega-Deal da Heinz e Kraft Foods",
+          "id": "c47"
+        },
+        {
+          "secao": 10,
+          "narracao": "Nas fábricas de condimentos, a reestruturação reduziu drasticamente o desperdício de matéria-prima e enxugou gargalos nas linhas de envase. Em curto prazo, as margens operacionais dispararam. No entanto, o livro revela que a obsessão pelo corte de custos enfrentou um limite perigoso quando a busca por eficiência começou a sufocar a inovação necessária para responder às novas preferências do consumidor por produtos mais naturais.",
+          "visual": "Wide shot inside a clean modern automated food packaging facility, fast conveyor belts moving neat rows of red condiment bottles under industrial lighting.",
+          "visuais": [
+            "Close-up detail of smooth glass condiment bottles moving seamlessly along metal conveyor rails under bright halogen lamps.",
+            "Side profile shot of a factory supervisor in protective gear observing high-speed machinery operating with strict precision."
+          ],
+          "ambiente": "",
+          "personagens": [],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "O Mega-Deal da Heinz e Kraft Foods",
+          "id": "c48"
+        },
+        {
+          "secao": 10,
+          "narracao": "A lição do megadeal da Kraft Heinz ecoa profundamente no mundo dos negócios contemporâneo. Cortar gordura e maximizar a eficiência financeira gera resultados extraordinários imediatos, mas a disciplina de custos precisa caminhar lado a lado com a capacidade de criar novos produtos. Sem adaptação contínua aos desejos do cliente, a mera redução de despesas não garante a perpetuidade de um império.",
+          "visual": "Eye-level shot looking down a neatly organized supermarket aisle filled with colorful packaged food items under bright commercial lights.",
+          "visuais": [
+            "Close-up shot of a customer's hand reaching out to select a glass jar from a fully stocked retail store shelf.",
+            "Silhouette of a shopper pushing a cart through a bright contemporary grocery store aisle."
+          ],
+          "ambiente": "",
+          "personagens": [],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "O Mega-Deal da Heinz e Kraft Foods",
+          "id": "c49"
+        },
+        {
+          "secao": 11,
+          "narracao": "Numa sala iluminada por lâmpadas fluorescentes, uma tela projeta uma tabela gigante com nomes de centenas de funcionários. As linhas são pintadas em três cores distintas: verde na parte superior, amarelo no meio e vermelho no fundo. Nenhum cargo executivo está imune. A atmosfera é de tensão absoluta enquanto gerentes analisam cada número.",
+          "visual": "Low angle medium shot of executive boardroom, bright fluorescent light casting harsh reflections on a high polished dark conference table, illuminated projection screen in background displaying colorful spreadsheet data with highlighted rows, tense corporate mood, photorealistic 8k",
+          "visuais": [
+            "Close-up of corporate chart on a large glass projection screen showing performance metrics categorized into top, middle, and bottom tiers, blurred silhouette of executive in background, cinematic office lighting",
+            "Over the shoulder shot of an executive staring at a spreadsheet on a monitor, crisp office clothes, cold atmosphere, detailed textures"
+          ],
+          "ambiente": "fumaca",
+          "personagens": [],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "O Sistema de Metas e a Regra do 20-70-10",
+          "id": "c50"
+        },
+        {
+          "secao": 11,
+          "narracao": "O motor desse império apoiava-se em um sistema implacável de desdobramento de metas. Os objetivos globais definidos pela alta liderança eram divididos repetidamente até se tornarem tarefas diárias para o operador no chão de fábrica e o vendedor na rua. Todos sabiam exatamente qual indicador precisavam mover para bater seus números.",
+          "visual": "Wide angle shot of modern high-tech warehouse and operation floor, clear visibility of structured workflow, bright overhead industrial lights, clean lines, professional atmosphere",
+          "visuais": [
+            "Macro detail of a hand writing precise numerical targets into a black leather planner on a wooden desk, fountain pen tip, sharp focus",
+            "Medium shot of a worker standing near modern industrial machinery holding a digital clipboard, focused expression, industrial ambient lighting"
+          ],
+          "ambiente": "",
+          "personagens": [],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "O Sistema de Metas e a Regra do 20-70-10",
+          "id": "c51"
+        },
+        {
+          "secao": 11,
+          "narracao": "Para gerenciar o talento, o grupo adotou a curva forçada de desempenho, dividindo a equipe na regra vinte, setenta, dez. Os vinte por cento no topo eram os destaques extraordinários. Os setenta por cento intermediários cumpriam o esperado. Já os dez por cento no fundo da lista falhavam em atingir os resultados mínimos cobrados.",
+          "visual": "Extreme wide shot of a open-plan modern corporate office floor, dozens of workstations lined up perfectly under bright modern lighting, high contrast color palette",
+          "visuais": [
+            "Close-up of three distinct performance evaluation binders on a desk, labeled with color tags, minimalist composition, shallow depth of field",
+            "Low angle shot of glass office walls reflecting busy corporate workers moving in background, sleek corporate design"
+          ],
+          "ambiente": "",
+          "personagens": [],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "O Sistema de Metas e a Regra do 20-70-10",
+          "id": "c52"
+        },
+        {
+          "secao": 11,
+          "narracao": "A meritocracia não prometia apenas elogios, mas recompensas financeiras capazes de mudar vidas. Quem terminava o ano no grupo dos vinte por cento superiores recebia bônus milionários, multiplicando seus salários por muitas vezes e conquistando o direito de comprar ações para se tornar sócio do negócio.",
+          "visual": "Close-up of a silver luxury wristwatch resting beside a signed partnership document on a dark walnut desk, rich warm daylight from side window",
+          "visuais": [
+            "Medium shot of a confident young professional in a sharp navy suit standing in front of panoramic city window, side lighting, ambitious expression",
+            "Macro detail of pen signing an executive equity agreement paper, sharp focus on ink bleeding into paper texture"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p4"
+          ],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "O Sistema de Metas e a Regra do 20-70-10",
+          "id": "c53"
+        },
+        {
+          "secao": 11,
+          "narracao": "A contrapartida da regra era igualmente drástica. Os dez por cento ranqueados na base da curva eram desligados da empresa ao fim do ciclo anual. Não havia margem para acomodação ou justificativas externas. O sistema expulsava a estagnação para manter o ambiente em constante tração de alta performance.",
+          "visual": "Medium close-up silhouette of a worker packing personal items into a small cardboard box inside a quiet office glass room, low key moody lighting",
+          "visuais": [
+            "Close-up of a keycard resting on a cold polished wooden desk, abandoned office chair in soft background blur, dramatic shadows",
+            "Wide shot of an empty desk at twilight inside a high-rise office building, lone standing desk light, cool blue tones"
+          ],
+          "ambiente": "",
+          "personagens": [],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "O Sistema de Metas e a Regra do 20-70-10",
+          "id": "c54"
+        },
+        {
+          "secao": 11,
+          "narracao": "Na prática diária, a avaliação anual tornava-se o momento mais decisivo da cultura corporativa. Analistas e diretores competiam abertamente por entregas mensuráveis. Enquanto os campeões comemoravam bônus que compravam imóveis e sociedades, os lanternas sabiam que seu tempo na organização havia chegado ao fim.",
+          "visual": "Medium shot of executive walking down a sleek illuminated hallway, dramatic shadows, geometric architecture, powerful corporate feel",
+          "visuais": [
+            "Close-up of printed performance scorecards on a conference table, high contrast black and white paper print, sharp cinematic detail",
+            "Over the shoulder shot looking at a large glass wall displaying sales metrics in a high-floor conference room, bright daylight"
+          ],
+          "ambiente": "",
+          "personagens": [],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "O Sistema de Metas e a Regra do 20-70-10",
+          "id": "c55"
+        },
+        {
+          "secao": 11,
+          "narracao": "Essa clareza brutal eliminava ambiguidades e protegia a empresa contra o favoritismo político. Todos conheciam os critérios do jogo com antecedência. A transparência total impedia que profissionais medianos se escondessem, garantindo que o comando estivesse sempre ocupado por quem gerava valor real e contínuo.",
+          "visual": "Low angle shot looking up at giant glass skyscrapers reflecting blue sky and clouds, crisp modern architecture, powerful daylight",
+          "visuais": [
+            "Close-up of hands placing a heavy glass paperweight onto organized financial reports, clean desk aesthetic",
+            "Wide shot of a clean minimalist boardroom with sunlight streaming through large windows, empty chairs around a polished table"
+          ],
+          "ambiente": "",
+          "personagens": [],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "O Sistema de Metas e a Regra do 20-70-10",
+          "id": "c56"
+        },
+        {
+          "secao": 12,
+          "narracao": "Salas de reunião silenciosas e escritórios de vidro expõem o desgaste de uma engrenagem que rodou no limite por décadas. O ritmo implacável, onde metas dobram a cada ano e a pressão por eficiência é contínua, começa a cobrar seu preço na saúde física e mental dos executivos. A corrida contínua pela sobrevivência entre os melhores gera um ambiente de tensão ininterrupta.",
+          "visual": "A young executive sitting at a polished boardroom table with head in hands, open leather binder nearby, dim evening sunlight pouring through high office windows, high-angle wide shot.",
+          "visuais": [
+            "Close-up of a tired young executive's face, sweat beads on forehead, loosened tie, reflecting extreme exhaustion under soft light.",
+            "Detail shot of a trembling hand holding a pen over a blank performance review document on a dark wood desk."
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p4"
+          ],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "Os Limites e Desafios da Cultura do Sonho Grande",
+          "id": "c57"
+        },
+        {
+          "secao": 12,
+          "narracao": "A curva forçada de avaliação, que desliga anualmente os dez por cento de menor rendimento, gera um clima constante de incerteza. Profissionais altamente capacitados muitas vezes deixam a organização não por falta de resultados absolutos, mas pela exaustão extrema de viver sob avaliação permanente. A alta rotatividade de talentos passa a ser uma ferida aberta no modelo.",
+          "visual": "A young professional carrying a cardboard box of personal belongings while walking down a minimalist glass hallway, back view, low angle wide shot.",
+          "visuais": [
+            "Over the shoulder shot of an executive watching a colleague pack a desk in the background through a clear glass partition.",
+            "Macro detail of a security ID badge lying abandoned on an empty modern desk."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p4"
+          ],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "Os Limites e Desafios da Cultura do Sonho Grande",
+          "id": "c58"
+        },
+        {
+          "secao": 12,
+          "narracao": "Além do esgotamento humano, a obsessão pelo corte radical de custos esbarra na necessidade de inovação. Em setores em rápida transformação, cortar despesas não basta para criar novos produtos ou encantar o consumidor. Quando o foco fica restrito a enxugar orçamentos, a capacidade de arriscar e criar algo novo entra em paralisia.",
+          "visual": "Industrial meeting room with line charts showing declining growth rates on a digital screen, executives seated silently, eye-level medium shot.",
+          "visuais": [
+            "Close-up of Jorge Paulo Lemann looking thoughtfully at financial reports on a dark wood table with a serious expression.",
+            "Detail of a fountain pen resting on top of flatlining corporate revenue charts."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "Os Limites e Desafios da Cultura do Sonho Grande",
+          "id": "c59"
+        },
+        {
+          "secao": 12,
+          "narracao": "O mercado global de consumo muda rapidamente. Cervejas artesanais e marcas locais ganham espaço enquanto os grandes conglomerados tentam manter o apelo de suas marcas tradicionais. O modelo de produção fabril extremamente rígido e voltado apenas para volume descobre que a eficiência de custos não compra, sozinha, a preferência de um público mais exigente.",
+          "visual": "Conveyor belt carrying green glass beer bottles inside a massive brewery factory, stainless steel tanks in background, side-angle medium shot.",
+          "visuais": [
+            "Marcel Telles in a white shirt rolled at sleeves inspecting a conveyor belt of beer bottles, serious focused expression.",
+            "Macro shot of glass beer bottles moving in a row along a polished steel guide rail."
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p2"
+          ],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "Os Limites e Desafios da Cultura do Sonho Grande",
+          "id": "c60"
+        },
+        {
+          "secao": 12,
+          "narracao": "Apesar desses grandes desafios, o legado do trio no empresariado brasileiro é definitivo. Eles provaram que uma cultura baseada em meritocracia, metas claras e foco obsessivo em resultados pode sair do Brasil e dominar o capitalismo global. A história de Jorge Paulo Lemann, Marcel Telles e Beto Sicupira reescreveu os limites do empreendedorismo nacional.",
+          "visual": "Silhouette of three business leaders standing together looking out a floor-to-ceiling office window at a grand city skyline at dusk, extreme wide shot.",
+          "visuais": [
+            "Beto Sicupira standing in a denim shirt, looking forward with a firm and pragmatic posture, side-angle portrait shot.",
+            "Close-up of a bronze commemorative plaque engraved with classic corporate symbols on a dark wood wall."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "Os Limites e Desafios da Cultura do Sonho Grande",
+          "id": "c61"
+        },
+        {
+          "secao": 12,
+          "narracao": "Sonhar grande exige construir estruturas capazes de resistir ao tempo. A meritocracia e a disciplina financeira constroem impérios, mas a capacidade de se adaptar às mudanças do mundo é o que garante a permanência desses impérios. O maior aprendizado desse modelo é que a eficiência abre as portas do mundo, mas a evolução contínua é o único caminho para continuar nele.",
+          "visual": "Panoramic view of a modern glass skyscraper reflecting the orange light of a sunrise over a bustling metropolis, low angle extreme wide shot.",
+          "visuais": [
+            "Jorge Paulo Lemann in a navy blue suit standing near a window, staring at the cityscape with a calm reflective posture.",
+            "Macro detail of a classic leather-bound notebook lying open on a clean wooden desk under warm golden morning light."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "Os Limites e Desafios da Cultura do Sonho Grande",
+          "id": "c62"
+        }
+      ]
+    },
+    {
+      "tipo": "historia",
+      "nome": "AB InBev",
+      "cenas": [
+        {
+          "capitulo": "O império das sombras",
+          "narracao": "Imagine um tabuleiro global onde se movem 630 marcas de cerveja em 150 países. Não se trata apenas de bebidas. É um sistema, uma engrenagem gigantesca que movimenta bilhões de dólares, unindo tradições centenárias de Bélgica, Brasil e Estados Unidos sob um único teto. Esta não é a história de uma simples fábrica, mas a narrativa de como um grupo de investidores construiu o maior império cervejeiro que o planeta já viu.",
+          "foto": "",
+          "fotos_extra": [
+            "File:Can of Stella Artois.jpg",
+            "File:Budweiser, Beck’s 2012.jpg"
+          ],
+          "visual": "A wide, cinematic shot of a massive, modern, high-tech beer distribution center at dusk, with hundreds of trucks lined up in rows, industrial lighting reflecting on the wet pavement.",
+          "ambiente": "fumaca",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c63"
+        },
+        {
+          "capitulo": "",
+          "narracao": "A história começa muito antes dos grandes números. Começa com a fusão de cervejarias locais que viram no crescimento externo a única forma de sobrevivência e dominação. De 1366, com a Artois, até a formação da Ambev em 1999, o roteiro era claro: unir os maiores players do mercado. Não se tratava de paixão pelo lúpulo, mas de uma obsessão calculada por eficiência e escala, moldando o cenário para algo maior.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "Black and white, gritty archival footage style of old 19th-century brick brewery buildings in Belgium, smoke rising from chimneys, workers carrying heavy wooden barrels on their shoulders.",
+          "ambiente": "poeira",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c64"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Quando Interbrew e Ambev se fundiram em 2004, o mundo viu a criação da InBev. O negócio, avaliado em mais de 11 bilhões de dólares, não foi apenas uma união de balanços. Foi o encontro da cultura brasileira de gestão, focada em metas agressivas e meritocracia, com a solidez europeia. O resultado foi uma empresa que empregava quase 90 mil pessoas e operava em trinta países, mudando o jogo da indústria para sempre.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "Close-up of two corporate executives in sharp suits shaking hands in a minimalist, glass-walled conference room, reflections of city lights on the windows, serious expressions.",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c65"
+        },
+        {
+          "capitulo": "A grande aposta americana",
+          "narracao": "Em 2008, o mercado financeiro parou. A InBev, com sua mentalidade implacável, colocou na mesa cinquenta e dois bilhões de dólares. O alvo? A Anheuser-Busch, o gigante americano de St. Louis, a casa da icônica Budweiser. Não era apenas uma compra; era a colisão de dois mundos. De um lado, a tradição centenária americana. Do outro, a eficiência cirúrgica de um grupo que não aceitava desperdício ou gordura na operação.",
+          "foto": "File:Budweiser, Beck’s 2012.jpg",
+          "fotos_extra": [],
+          "visual": "A massive, historic red-brick brewery complex in St. Louis seen from a low angle during a stormy afternoon, dark clouds looming over the iconic water tower with the A&E logo.",
+          "ambiente": "chuva",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c66"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Após a aquisição, a mudança foi drástica. O escritório em St. Louis, antes cheio de mordomias e hierarquias, passou por uma limpeza profunda. Para os novos donos, cada custo era como uma unha: se não fosse aparado constantemente, cresceria sem controle. Escritórios luxuosos foram eliminados. A liderança passou a trabalhar lado a lado com os funcionários, focada obsessivamente em métricas diárias. O foco era a execução, nada mais.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "Interior of a corporate office being remodeled, desks being moved into an open floor plan, workers in casual clothes replacing heavy mahogany furniture with simple, modern white tables.",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c67"
+        },
+        {
+          "capitulo": "",
+          "narracao": "A estratégia de expansão não parou ali. Em 2013, o grupo comprou o Grupo Modelo, a joia mexicana e dona da Corona, por mais de 20 bilhões de dólares. Para conseguir a aprovação dos órgãos reguladores americanos, a empresa não hesitou: vendeu ativos, abriu mão de marcas e reestruturou toda a operação nos Estados Unidos. Eles sabiam que, para crescer, era preciso tomar decisões difíceis e abrir mão de partes do negócio.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "A vibrant, sun-drenched Mexican brewery courtyard, workers stacking crates of Corona beer, hazy sunlight filtering through, high contrast, warm colors.",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c68"
+        },
+        {
+          "capitulo": "O movimento final",
+          "narracao": "Em 2015, a ambição atingiu o ápice. A proposta de compra da SABMiller, a maior rival, chegou a cem bilhões de dólares. Foi uma maratona de negociações, recusas e exigências antitruste globais. Para obter a aprovação, a empresa teve que vender marcas como Peroni e Grolsch, e desmembrar operações inteiras na Europa. O objetivo era claro: deter um terço do mercado global de cerveja e metade do lucro do setor.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "A boardroom table in London, filled with legal documents, phones, and serious-looking lawyers and executives in shadows, the tension palpable, dim lighting.",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c69"
+        },
+        {
+          "capitulo": "",
+          "narracao": "O fechamento do negócio em 2016 consolidou a AB InBev como a líder incontestável. Com 630 marcas no portfólio, a empresa estava em todos os cantos. Mas o tamanho trazia novos riscos. A dívida acumulada, na casa dos noventa bilhões de dólares, exigia cortes rigorosos e uma disciplina financeira extrema. O dividendo foi cortado, e a prioridade mudou para o desalavancamento: pagar o que foi tomado emprestado para crescer.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "Extreme close-up of a digital stock market board showing volatile numbers, green and red arrows flashing rapidly, blur of city lights in the background.",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c70"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Nem tudo foi calmaria. Em 2023, uma controvérsia envolvendo o marketing da Bud Light nos Estados Unidos gerou um boicote massivo. O impacto nas vendas foi imediato, levando a cortes de pessoal e à saída de executivos. Foi um lembrete cruel de que, mesmo para o maior gigante do setor, a reputação e a conexão com o consumidor local são frágeis. A cultura de métricas enfrenta, agora, o desafio da opinião pública.",
+          "foto": "File:Budweiser, Beck’s 2012.jpg",
+          "fotos_extra": [],
+          "visual": "A dimly lit convenience store aisle, shelves of beer slightly disordered, a customer walking away, focus on the blurred Bud Light cans on the shelf.",
+          "ambiente": "poeira",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c71"
+        },
+        {
+          "capitulo": "A cultura do dono",
+          "narracao": "Como tudo isso se conecta com o 'Sonho Grande'? A resposta está na cultura de donos. Eles não contratam apenas funcionários; buscam sócios. Ao alinhar incentivos, garantindo que os melhores talentos tenham participação societária e sejam medidos por resultados reais, a empresa cria uma meritocracia implacável. Quem entrega, cresce. Quem não entrega, não sobrevive. É a aplicação prática de atrair os melhores para gerir o negócio como se fosse deles.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "A young, ambitious employee looking at a computer screen displaying complex performance graphs, late at night, single desk lamp illuminating the workspace.",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c72"
+        },
+        {
+          "capitulo": "",
+          "narracao": "O corte de custos, a tal unha que precisa ser aparada, não é apenas uma economia de dinheiro. É uma disciplina mental. Nas sedes da empresa, você não encontrará escritórios luxuosos ou mordomias. O foco é total na operação. Se não serve para vender ou produzir cerveja, não tem lugar. Essa simplicidade física reforça a hierarquia horizontal: todos estão ali para o mesmo propósito, sem distrações que afastem o líder da linha de frente.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "A stark, minimalist office space with long rows of shared desks, no private offices, natural light streaming in, employees focused on screens.",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c73"
+        },
+        {
+          "capitulo": "",
+          "narracao": "O 'Sonho Grande' não é apenas uma frase de efeito. É a convicção de que pensar pequeno dá o mesmo trabalho que pensar grande. Eles não começaram querendo ser os maiores da cidade ou do país; miraram o topo do mundo desde o primeiro dia. Isso atrai talentos que buscam desafios, não estabilidade. Quando você coloca metas altas, as pessoas se esforçam mais e os recursos aparecem para viabilizar a execução.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "A whiteboard covered in complex strategic diagrams and flowcharts, an executive pointing at a goal set for 'Global Market Share', focused, determined.",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c74"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Por fim, o foco obsessivo em métricas. Não existe planejamento estratégico que sobreviva sem o desdobramento diário. Cada funcionário, em qualquer lugar do mundo, sabe exatamente qual é a sua meta e como ela impacta o lucro final. O acompanhamento é diário, quase minuto a minuto. É essa vigilância estrita, essa ausência de complacência, que permite que uma empresa desse tamanho continue operando com a agilidade de uma startup.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "Close-up of a hand writing on a notepad, checking off a list of daily operational targets, a watch on the wrist showing early morning time.",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c75"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Esta trajetória prova que a filosofia de gestão não é apenas teoria de livro. Ela sobreviveu a crises financeiras, integrações complexas de culturas diferentes e mudanças drásticas no comportamento do consumidor. A AB InBev não é apenas um gigante das bebidas; é uma aula viva sobre como escalar uma cultura de meritocracia, onde o sonho, por mais absurdo que pareça no início, torna-se realidade através da execução metódica e incansável.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "A wide angle shot of a massive, modern bottling plant, thousands of bottles moving on a high-speed conveyor belt, symmetrical, rhythmic motion, industrial precision.",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c76"
+        },
+        {
+          "capitulo": "O desafio final",
+          "narracao": "O império continua. Com novas aquisições, como a BeatBox Beverages, e parcerias em setores inovadores como o de cannabis, a empresa tenta se reinventar. Mas o teste definitivo permanece: será que o modelo de corte de custos e eficiência extrema consegue inovar e se conectar emocionalmente com as novas gerações de consumidores? Ou será que a busca pela perfeição operacional pode, em algum momento, sufocar a criatividade necessária para o futuro?",
+          "foto": "File:Can of Stella Artois.jpg",
+          "fotos_extra": [],
+          "visual": "A modern, sleek bar counter with a variety of colorful, new-age drink cans, blurred background of a trendy urban social scene.",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c77"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Você viu como o 'Sonho Grande' deixou de ser um conceito para se tornar uma realidade de cem bilhões de dólares. A pergunta que fica para você, que acompanha essa trajetória, é a seguinte: na sua própria vida ou nos negócios, você está cortando as 'unhas' do desperdício ou está permitindo que o conforto e a rotina diminuam o seu impacto e o seu crescimento? Deixe sua resposta aqui embaixo.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "A person sitting alone at a desk, looking out of a large window at a sprawling city skyline, contemplative, soft evening light hitting their face.",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c78"
+        }
+      ],
+      "fontes": [
+        "https://en.wikipedia.org/wiki/AB_InBev"
+      ],
+      "titulo_cartao": "O Império da Cerveja: A Ascensão da AB InBev"
+    }
+  ],
+  "fontes_livro": [
+    "https://en.wikipedia.org/wiki/Anitta_(singer)",
+    "https://pt.wikipedia.org/wiki/Assassinato_de_Daniel_Corr%C3%AAa",
+    "https://en.wikipedia.org/wiki/Abilio_Diniz"
+  ],
+  "abertura": {
+    "gancho": [
+      {
+        "id": "g1",
+        "narracao": "Três homens decidiram que o mercado brasileiro era pequeno demais. Eles criaram uma máquina de moer custos, compraram gigantes globais e mudaram para sempre a história do capitalismo.",
+        "imagem_de": "c05",
+        "ambiente": "escritorio"
+      },
+      {
+        "id": "g2",
+        "narracao": "Sem heranças, sem favores políticos e sem medo de demitir. Apenas uma regra: quem não dá lucro, sai na rua. E o mundo inteiro curvou-se a essa obsessão.",
+        "imagem_de": "c18",
+        "ambiente": "fabrica"
+      }
+    ],
+    "apresentacao": [
+      {
+        "narracao": "Você está diante de 'Sonho Grande', a obra definitiva escrita pela renomada jornalista brasileira Cristiane Correa. Um mergulho profundo na mente dos empresários mais implacáveis do país.",
+        "visual": "Extreme close-up of a hardcover book spine on a dark mahogany desk, dramatic side lighting, dust particles floating in the air",
+        "foto_autor": true,
+        "ambiente": "escritorio",
+        "id": "a1",
+        "capa": true
+      },
+      {
+        "narracao": "Durante anos de investigação rigorosa, Cristiane Correa decifrou os bastidores da criação de um império global. Ela acompanhou de perto cada passo da trajetória que chacoalhou Wall Street.",
+        "visual": "Medium shot of a female journalist typing rapidly on a vintage typewriter in a dimly lit newsroom, cigarette smoke curling near a green desk lamp",
+        "foto_autor": false,
+        "ambiente": "escritorio",
+        "id": "a2"
+      },
+      {
+        "narracao": "Lançado no Brasil em 2013 pela Editora Sextante, o livro tornou-se um fenômeno absoluto de vendas. Traduzido para vários idiomas, é lido mundialmente como o principal estudo de caso da cultura 3G Capital.",
+        "visual": "Macro detail of printing presses rolling out fresh pages in a bustling publishing house, ink glistening under fluorescent warehouse lights",
+        "foto_autor": false,
+        "ambiente": "fabrica",
+        "id": "a3"
+      },
+      {
+        "narracao": "O impacto dessa gestão cruzou oceanos e conquistou o maior investidor do planeta, Warren Buffett. Ele próprio adotou e elogiou publicamente o modelo implacável criado pelo trio brasileiro.",
+        "visual": "Over the shoulder shot of an elderly investor in a crisp white shirt examining financial charts in a luxurious Manhattan boardroom",
+        "foto_autor": false,
+        "ambiente": "escritorio",
+        "id": "a4"
+      },
+      {
+        "narracao": "Tudo começou em uma corretora no Rio de Janeiro, com uma frase lapidar de Jorge Paulo Lemann: ter um sonho grande ou um sonho pequeno dá exatamente o mesmo trabalho.",
+        "visual": "Low angle shot of the exterior facade of a classic 1970s Rio de Janeiro financial building, harsh afternoon sun reflecting off tinted glass",
+        "foto_autor": false,
+        "ambiente": "rua",
+        "id": "a5"
+      },
+      {
+        "narracao": "Até o final deste filme, você vai entender como a meritocracia radical e o corte obsessivo de custos construíram um império de cem bilhões de dólares. Uma história real que vai desafiar tudo o que você sabe sobre poder e ambição.",
+        "visual": "Wide cinematic view of a massive modern brewery floor at dawn, stainless steel vats gleaming under cold industrial lights, no people",
+        "foto_autor": false,
+        "ambiente": "fabrica",
+        "id": "a6"
+      }
+    ]
+  },
+  "titulo": "Sonho Grande: Como o Trio de Bilionários Conquistou o Mundo",
+  "descricao": "Como um pequeno grupo de brasileiros saiu de um escritório no Rio de Janeiro para comprar gigantes como Budweiser e Lojas Americanas? 'Sonho Grande' revela a filosofia de Jorge Paulo Lemann, Marcel Telles e Beto Sicupira, os arquitetos de uma das maiores máquinas de eficiência da história.\n\nEste vídeo disseca a meritocracia radical, o conceito PSD e a implacável cultura de custos que transformou a Ambev e o 3G Capital em potências globais. Entenda como o Orçamento Base Zero e a mentalidade de dono criaram um império que mudou o capitalismo moderno.\n\nDo choque de gestão nas fábricas à ousadia de fusões hostis, acompanhe a trajetória de um trio que provou que, com o alinhamento correto de talentos e ambição, não existem mercados grandes demais para serem conquistados.",
+  "tags": [
+    "Sonho Grande",
+    "Jorge Paulo Lemann",
+    "3G Capital",
+    "Meritocracia",
+    "Empreendedorismo",
+    "Ambev",
+    "Gestão",
+    "Beto Sicupira",
+    "Marcel Telles",
+    "História do Brasil",
+    "Negócios",
+    "Cultura Corporativa",
+    "Orçamento Base Zero",
+    "Finanças",
+    "Sucesso"
+  ],
+  "miniaturas": [
+    {
+      "texto": "A MÁQUINA DE DINHEIRO",
+      "destaque": "DINHEIRO",
+      "visual": "A mountain of crisp, old-fashioned paper currency stacks on a dark wooden office table, dramatic low-key lighting, shallow depth of field, sharp focus on the texture of the bills, cinematic atmosphere"
+    },
+    {
+      "texto": "MERITOCRACIA RADICAL EXPLICADA",
+      "destaque": "RADICAL",
+      "visual": "A lone, intense businessman standing in the center of a vast, empty, dark industrial warehouse, harsh single spotlight hitting from above, silhouette, high contrast, symbol of extreme discipline and focus"
+    },
+    {
+      "texto": "OS DONOS DO MUNDO",
+      "destaque": "MUNDO",
+      "visual": "A vintage globe sitting on a mahogany desk, dimly lit, moody atmosphere, a heavy gold fountain pen resting next to it, cinematic shadows, shallow depth of field, rich textures"
+    }
+  ],
+  "shorts": [
+    {
+      "gancho": "O segredo do império brasileiro",
+      "narracao": "Você já se perguntou como três brasileiros saíram do Rio de Janeiro para controlar marcas como Budweiser e Burger King? Tudo começou no Banco Garantia, nos anos setenta. Jorge Paulo Lemann, Marcel Telles e Beto Sicupira não buscavam apenas funcionários; eles caçavam mentes famintas. Eles criaram o conceito PSD: Poor, Smart, Deep Desire to Get Rich. Jovens de origem humilde, geniais e com uma fome incontrolável de vencer. Eles destruíram as hierarquias. Não importava seu sobrenome ou seu diploma, o que contava era o resultado. Se você entregasse acima da média, virava dono. Se falhasse, estava fora. Era uma meritocracia brutal, onde cada funcionário pensava como sócio, cortando custos e buscando eficiência com uma obsessão que o mercado nunca tinha visto. Esse choque de gestão, que começou em um escritório barulhento no Rio, acabou sendo exportado para o mundo inteiro, provando que a disciplina operacional é a arma mais poderosa do capitalismo. Quer entender como eles aplicaram esse modelo em empresas gigantes e mudaram o jogo das fusões globais? O filme completo, com o livro inteiro e a história real, está no canal. Toque no link aqui embaixo.",
+      "imagens_de": [
+        "c01",
+        "c02",
+        "c03",
+        "c04",
+        "c05",
+        "c06",
+        "c07",
+        "c08",
+        "c09"
+      ]
+    },
+    {
+      "gancho": "A regra que quebrou a concorrência",
+      "narracao": "Imagine uma empresa onde o gerente precisa justificar cada centavo do ano seguinte do zero. Nada de copiar o orçamento passado. Se você precisa de um lápis, tem que provar que ele é essencial. Esse é o Orçamento Base Zero, a arma secreta que o trio do Garantia usou para transformar empresas ineficientes em máquinas de lucro. Quando compraram a cervejaria Brahma e, depois, as Lojas Americanas, eles encontraram um cenário de desperdício. Salários de executivos inflados, carros de luxo, salas com carpetes caros e almoços bancados pela firma. Eles varreram tudo. A ordem era simples: ou o gasto gera lucro, ou ele deixa de existir. Marcel Telles, um dos fundadores, instalou sua mesa no meio do galpão da fábrica, sem divisórias, para sentir o ritmo da operação. Eles não estavam lá para brincar de executivos, estavam lá para construir valor real. Essa obsessão por cortar gordura e focar apenas no que traz caixa foi o combustível que permitiu que eles comprassem concorrentes muito maiores. Eles não apenas geriam negócios; eles redesenhavam a própria lógica do lucro. Quer saber como essa estratégia de choque de custos funcionou na prática? O filme completo, com o livro inteiro e a história real, está no canal. Toque no link aqui embaixo.",
+      "imagens_de": [
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c17"
+      ]
+    },
+    {
+      "gancho": "Por que eles compravam gigantes?",
+      "narracao": "Em 2008, enquanto o mundo financeiro tremia com a crise de crédito, o grupo de Lemann deu o bote mais ousado da história: a compra da gigante americana Anheuser-Busch. Como eles conseguiram financiar bilhões em um momento de pânico global? A resposta está na confiança que eles construíram através da eficiência. O mercado sabia que, nas mãos desses brasileiros, qualquer empresa se tornava mais rentável em poucos meses. O modelo de negócios deles não era baseado em especulação, mas em fundamentos sólidos: comprar marcas icônicas, cortar desperdícios, unificar frotas logísticas e, principalmente, transformar funcionários em donos através de opções de ações. Quando o funcionário vira sócio, ele para de cuidar apenas do salário e passa a vigiar cada centavo como se fosse o seu próprio dinheiro. Foi essa mentalidade que permitiu que o trio saísse do mercado financeiro e dominasse o varejo e a indústria de consumo mundial. Eles provaram que o tamanho da empresa não importa; o que importa é a qualidade da gestão. Eles não tinham medo de gigantes, porque sabiam que gigantes, sem eficiência, são apenas presas fáceis. O filme completo, com o livro inteiro e a história real, está no canal. Toque no link aqui embaixo.",
+      "imagens_de": [
+        "c18",
+        "c19",
+        "c20",
+        "c21",
+        "c22",
+        "c23",
+        "c24"
+      ]
+    }
+  ],
+  "autoria": {
+    "reserva_pct": 0
+  }
+}
