@@ -1,0 +1,75 @@
+{
+  "personagens": [
+    {
+      "id": "p1",
+      "nome": "Jorge Paulo Lemann",
+      "papel": "Empresário e fundador",
+      "ficha": "1980s Brazilian male financier, mid-40s, sharp jawline, short silver-gray combed-back hair, athletic build, wearing a tailored navy blue vintage suit, white crisp shirt, dark red silk tie, silver wristwatch.",
+      "seed": 890444048
+    },
+    {
+      "id": "p2",
+      "nome": "Marcel Telles",
+      "papel": "Sócio e especialista em operações fabris",
+      "ficha": "1990s Brazilian male executive, late 40s, short black hair with light gray temples, intense brown eyes, wearing a white button-down shirt rolled up at the sleeves, dark grey trousers, leather belt, hold-all leather folder.",
+      "seed": 1409552750
+    },
+    {
+      "id": "p3",
+      "nome": "Beto Sicupira",
+      "papel": "Sócio e especialista em varejo",
+      "ficha": "1980s Brazilian male retail executive, late 30s, thick dark beard and mustache, wavy black hair, wearing an open-collar light blue denim shirt, dark trousers, sturdy leather shoes, hands-on pragmatic posture.",
+      "seed": 232595894
+    },
+    {
+      "id": "p4",
+      "nome": "Jovem Analista PSD",
+      "papel": "Representante dos jovens talentos contratados",
+      "ficha": "1970s Brazilian male analyst, early 20s, ambitious wide eyes, messy dark brown hair, wearing a slightly rumpled beige dress shirt with thin blue stripes, loosened tie, dark wool trousers.",
+      "seed": 940824120
+    },
+    {
+      "id": "p5",
+      "nome": "Warren Buffett",
+      "papel": "Megainvestidor parceiro",
+      "ficha": "2010s elderly American investor, 80s, thinning white hair, round tortoiseshell spectacles, wearing a classic oversized dark charcoal suit, patterned yellow tie, calm smile.",
+      "seed": 994646499
+    }
+  ],
+  "cenarios": [
+    {
+      "id": "s1",
+      "nome": "Corretora Garantia (Open Space)",
+      "ficha": "1970s financial trading floor in Rio de Janeiro, bustling open space with no partitions, wooden desks packed with analogue telephones, paper files, calculators, large CRT monitors, bright fluorescent overhead lighting."
+    },
+    {
+      "id": "s2",
+      "nome": "Loja de Varejo Lojas Americanas",
+      "ficha": "1980s Brazilian department store floor, crowded aisles with high wooden shelves loaded with plastic products, household items, fluorescent lights, concrete floors, busy shopping atmosphere."
+    },
+    {
+      "id": "s3",
+      "nome": "Fábrica de Cerveja Brahma",
+      "ficha": "1990s industrial beer brewery inside, massive stainless steel tanks, conveyor belts carrying green glass bottles, steam valves, high metal rafters, industrial concrete floor."
+    },
+    {
+      "id": "s4",
+      "nome": "Escritório Corporativo 3G Capital",
+      "ficha": "2010s modern minimalist Manhattan executive boardroom, floor-to-ceiling glass windows showing New York skyline, polished walnut conference table, ergonomic black leather chairs, understated luxury."
+    }
+  ],
+  "ja_contado": [
+    "A criação da Corretora Garantia estabeleceu um modelo revolucionário de meritocracia no Brasil focado em atração de talentos famintos. O conceito PSD substituiu o apadrinhamento por resultados mensuráveis e bônus agressivos. Essa cultura de alinhamento total de interesses tornou-se a base inegociável de todo o império construído nos anos seguintes.",
+    "A criação de uma estrutura de sociedade baseada estritamente em resultados permitiu transformar funcionários talentosos em donos motivados. A eliminação da política interna e a rotatividade contínua garantiram que apenas os profissionais de alta performance permanecessem no topo. Essa cultura de dono alinhou os interesses individuais ao crescimento sustentável do negócio a longo prazo.",
+    "A aquisição das Lojas Americanas marcou a expansão do modelo de gestão da praia do mercado financeiro para a economia real. Beto Sicupira viveu a operação na pele para eliminar desperdícios e cortar custos na raiz. A experiência consolidou o método operacional que mais tarde seria aplicado em impérios globais.",
+    "A aquisição da Brahma em 1989 marcou a aplicação do modelo de eficiência na indústria pesada sob o comando de Marcel Telles. A eliminação total de privilégios executivos e a implementação do Orçamento Base Zero redefiniram a gestão financeira da empresa. Essa disciplina obsessiva com custos fixos transformou a operação em uma máquina de gerar caixa extremamente rentável.",
+    "A fusão entre Brahma e Antarctica enfrentou severas barreiras regulatórias para dar origem à Ambev. A cultura de gestão do Garantia unificou as operações fabris e eliminou redundâncias históricas. Essa escala logística e operacional gerou o caixa necessário para preparar o grupo para grandes aquisições internacionais.",
+    "A crise de 1997 forçou a venda do Banco Garantia e expôs a fragilidade do mercado financeiro puro. Os sócios migraram estrategicamente todo o capital para ativos da economia real com fluxo de caixa previsível. A criação da GP Investimentos e a governança rígida consolidaram a transição definitiva para o setor produtivo.",
+    "A fusão estratégica entre Ambev e Interbrew deu origem à InBev, marcando o início da expansão global do grupo. A cultura de custos e meritocracia desenvolvida no Brasil foi exportada para a Europa por meio de executivos treinados no modelo original. A capacidade de gerar sinergias brutais provou que a eficiência operacional era o combustível para adquirir concorrentes globais de grande porte.",
+    "A aquisição da Anheuser-Busch em 2008 marcou a criação da maior cervejaria do mundo no auge da crise financeira global. A cultura de corte radical de custos foi aplicada sem hesitação sobre os luxos e privilégios da antiga diretoria americana. O movimento provou que a eficiência operacional brasileira podia dominar e transformar símbolos do capitalismo mundial.",
+    "A criação da 3G Capital formalizou a estrutura para grandes aquisições de marcas globais de consumo. A parceria estratégica com Warren Buffett uniu o capital de longo prazo da Berkshire Hathaway à capacidade de execução do grupo brasileiro. A compra e rápida reestruturação do Burger King provaram a eficácia do modelo meritocrático em redes globais de varejo alimentício.",
+    "A 3G Capital e a Berkshire Hathaway uniram forças para criar a gigante Kraft Heinz. O Orçamento Base Zero e o foco em margens operacionais geraram ganhos imediatos de eficiência nas fábricas. A experiência demonstrou que o corte brutal de custos deve ser equilibrado com inovação constante para manter a relevância das marcas.",
+    "O sistema de metas desdobradas garantiu que cada funcionário soubesse exatamente seu impacto direto nos resultados do grupo. A aplicação rígida da curva 20-70-10 premiou os melhores com sociedades milionárias e eliminou a complacência ao desligar a base de menor desempenho. Essa transparência radical evitou o favoritismo interno e manteve a operação em estado de alta performance contínua.",
+    "A trajetória de Jorge Paulo Lemann, Marcel Telles e Beto Sicupira provou que a meritocracia e a gestão implacável podem transformar empreendimentos brasileiros em gigantes mundiais. Contudo, os limites do modelo mostram que a busca por eficiência precisa conviver com a inovação e o bem-estar humano para sustentar resultados de longo prazo. Sonhar grande é o primeiro passo; adaptar a cultura de gestão à evolução das pessoas e dos mercados é o segredo para manter o sonho vivo."
+  ]
+}
