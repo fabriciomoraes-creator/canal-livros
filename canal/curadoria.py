@@ -13,7 +13,7 @@ from PIL import Image
 from . import imagens, llm
 from .util import config, gravar_json, log, segredo
 
-LOTE = 6
+LOTE = 10
 
 
 def _miniatura_b64(p: Path) -> str:
@@ -40,7 +40,8 @@ def _avaliar(lote: list[dict]) -> list[dict]:
         partes.append({"inline_data": {"mime_type": "image/jpeg", "data": _miniatura_b64(item["caminho"])}})
     corpo = {"contents": [{"role": "user", "parts": partes}],
              "generationConfig": {"temperature": 0.3, "responseMimeType": "application/json"}}
-    for modelo in llm.modelos_gemini("texto"):
+    # o diretor de arte usa a versão leve do Gemini, para não gastar a cota que o roteiro precisa
+    for modelo in (llm.modelos_gemini("lite") or llm.modelos_gemini("texto")[:1]):
         try:
             r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent",
                               params={"key": chave}, json=corpo, timeout=(20, 150))

@@ -43,6 +43,8 @@ def modelo_gemini(tipo: str = "texto") -> str:
         nomes = []
     if tipo == "tts":
         cand = [n for n in nomes if "tts" in n]
+    elif tipo == "lite":       # versão leve do Gemini: cota diária bem maior (revisão de imagens, reserva)
+        cand = [n for n in nomes if "flash" in n and "lite" in n and not re.search(r"tts|image|audio|live|embed", n)]
     else:
         cand = [n for n in nomes if "flash" in n and not re.search(r"tts|image|audio|live|embed|thinking|lite", n)]
         cand = cand or [n for n in nomes if "gemini" in n and not re.search(r"tts|image|audio|live|embed", n)]
@@ -51,9 +53,13 @@ def modelo_gemini(tipo: str = "texto") -> str:
     outros = sorted([n for n in cand if n not in estaveis], key=_versao, reverse=True)
     ordem = ([preferido] if preferido in cand else []) + estaveis + outros
     ordem = list(dict.fromkeys(ordem)) or [preferido or "gemini-flash-latest"]
-    _MODELOS[chave + "-lista"] = ordem[:4]      # reservas, se o primeiro estiver sobrecarregado
+    lista = ordem[:4]
+    if tipo == "texto":
+        # por último, a versão leve do próprio Gemini (cota maior) antes de desistir
+        lista += [m for m in modelos_gemini("lite") if m not in lista][:2]
+    _MODELOS[chave + "-lista"] = lista          # reservas, se o primeiro estiver sobrecarregado
     _MODELOS[chave] = ordem[0]
-    log(f"Modelos Gemini ({tipo}): {ordem[:4]}")
+    log(f"Modelos Gemini ({tipo}): {lista}")
     return ordem[0]
 
 
