@@ -144,11 +144,32 @@
     ],
     "escolhido": 2,
     "limite": "2026-11-28T20:00:00-03:00",
-    "status": "produzindo",
+    "status": "aguardando_aprovacao",
     "slug": "sonho-grande",
-    "inicio": "2026-12-01T10:37:05.510568-03:00",
+    "inicio": "2026-12-01T10:37:46.410416-03:00",
     "release": "https://github.com/fabriciomoraes-creator/canal-livros/releases/tag/video-2026-11-30",
-    "falhou": false
+    "falhou": false,
+    "publicacao": {
+      "titulo": "Sonho Grande: Como o Trio de Bilionários Conquistou o Mundo",
+      "descricao": "Como um pequeno grupo de brasileiros saiu de um escritório no Rio de Janeiro para comprar gigantes como Budweiser e Lojas Americanas? 'Sonho Grande' revela a filosofia de Jorge Paulo Lemann, Marcel Telles e Beto Sicupira, os arquitetos de uma das maiores máquinas de eficiência da história.\n\nEste vídeo disseca a meritocracia radical, o conceito PSD e a implacável cultura de custos que transformou a Ambev e o 3G Capital em potências globais. Entenda como o Orçamento Base Zero e a mentalidade de dono criaram um império que mudou o capitalismo moderno.\n\nDo choque de gestão nas fábricas à ousadia de fusões hostis, acompanhe a trajetória de um trio que provou que, com o alinhamento correto de talentos e ambição, não existem mercados grandes demais para serem conquistados.\n\n⏱️ Capítulos\n00:00 Abertura\n00:24 O livro e o autor\n01:48 A Gênese do Garantia e o Modelo PSD\n04:12 Meritocracia Radical e Sociedade\n06:16 A Entrada no Setor Produtivo: As Lojas Americanas\n08:06 A Compra da Brahma e a Obsessão por Custos\n09:43 A Fusão com a Antarctica e o Nascimento da Ambev\n12:02 O Fim do Banco Garantia e a Transição de Foco\n14:03 A Conquista da Interbrew e a Escala Global\n16:13 A Tomada da Anheuser-Busch: A Cerveja da América\n18:18 A Criação da 3G Capital e a Parceria com Warren Buffett\n20:00 O Mega-Deal da Heinz e Kraft Foods\n22:06 O Sistema de Metas e a Regra do 20-70-10\n24:34 Os Limites e Desafios da Cultura do Sonho Grande\n27:22 O império das sombras\n28:50 A grande aposta americana\n30:24 O movimento final\n31:54 A cultura do dono\n34:23 O desafio final\n\n📖 Livro: Sonho Grande — Cristiane Correa\nEste vídeo é um resumo com palavras próprias, feito para estimular a leitura da obra original.\n\n📚 Fontes da história real:\n• https://en.wikipedia.org/wiki/AB_InBev\n\n🎨 Cenas marcadas como \"Recriação ilustrativa\" foram geradas por inteligência artificial.\n\n🎵 Trilha sonora original composta para o canal.\n\n#SonhoGrande #JorgePauloLemann #3GCapital #Meritocracia #Empreendedorismo",
+      "tags": [
+        "Sonho Grande",
+        "Jorge Paulo Lemann",
+        "3G Capital",
+        "Meritocracia",
+        "Empreendedorismo",
+        "Ambev",
+        "Gestão",
+        "Beto Sicupira",
+        "Marcel Telles",
+        "História do Brasil",
+        "Negócios",
+        "Cultura Corporativa",
+        "Orçamento Base Zero",
+        "Finanças",
+        "Sucesso"
+      ]
+    }
   },
   {
     "id": "2026-12-02",
