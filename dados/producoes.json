@@ -146,9 +146,9 @@
     "limite": "2026-11-28T20:00:00-03:00",
     "status": "produzindo",
     "slug": "sonho-grande",
-    "inicio": "2026-12-01T10:07:43.297186-03:00",
+    "inicio": "2026-12-01T10:08:19.594869-03:00",
     "release": "https://github.com/fabriciomoraes-creator/canal-livros/releases/tag/video-2026-11-30",
-    "falhou": false
+    "falhou": true
   },
   {
     "id": "2026-12-02",
