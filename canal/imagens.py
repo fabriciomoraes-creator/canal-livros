@@ -34,7 +34,7 @@ def cloudflare(prompt: str, seed: int) -> bytes | None:
     """Cloudflare Workers AI (cota grátis diária; sem cartão nunca há cobrança).
     1º FLUX.2 klein (aceita seed e 16:9) ; se a cota/erro, FLUX.1 schnell (quadrado, sem seed)."""
     conta, token = segredo("CLOUDFLARE_ACCOUNT_ID"), segredo("CLOUDFLARE_API_TOKEN")
-    if not (conta and token):
+    if not (conta and token) or _GASTO["esgotou"]:
         return None
     base = f"https://api.cloudflare.com/client/v4/accounts/{conta}/ai/run/@cf/black-forest-labs/"
     h = {"Authorization": f"Bearer {token}"}
@@ -79,7 +79,8 @@ def pollinations(prompt: str, seed: int) -> bytes | None:
     q = urllib.parse.quote(prompt[:1500])
     if chave:
         url = f"https://gen.pollinations.ai/image/{q}"
-        params = {"model": "flux", "width": 1344, "height": 768, "seed": seed, "nologo": "true"}
+        params = {"model": config()["visual"].get("modelo_pollinations", "flux"), "width": 1344, "height": 768,
+                  "seed": seed, "nologo": "true"}
         h = {"Authorization": f"Bearer {chave}"}
     else:   # sem chave o Pollinations só dá um modelo fraco, com marca d'água e 1 imagem/45 s: não vale
         return None
@@ -87,7 +88,11 @@ def pollinations(prompt: str, seed: int) -> bytes | None:
         r = requests.get(url, params=params, headers=h, timeout=180)
         if r.status_code == 200 and r.headers.get("content-type", "").startswith("image"):
             return r.content
-        if r.status_code in (402, 429):
+        if r.status_code == 402:          # saldo grátis do dia acabou
+            _GASTO["pol_esgotou"] = True
+            log("Pollinations: saldo grátis acabou")
+            return None
+        if r.status_code == 429:
             time.sleep(46)
             continue
         log(f"Pollinations {r.status_code}: {r.text[:150]}")
@@ -322,34 +327,42 @@ def _abertura_imagens(roteiro, biblia, pasta, manifesto, fotos_autor, cfg):
     return manifesto
 
 
-_GASTO = {"n": 0, "esgotou": False}
+_GASTO = {"n": 0, "esgotou": False, "pol": 0, "pol_esgotou": False}
 _TRAVA = __import__("threading").Lock()
 
 
 def orcamento_restante() -> int:
-    """Quantas imagens de IA ainda cabem hoje (a cota grátis do Cloudflare dá ~180 por dia)."""
-    if _GASTO["esgotou"]:
-        return 0
-    return max(0, int(config()["visual"].get("max_imagens_ia", 170)) - _GASTO["n"])
+    """Quantas imagens de IA ainda cabem: a cota do Cloudflare (~180 por 24 h) + a reserva do Pollinations."""
+    v = config()["visual"]
+    cf = 0 if _GASTO["esgotou"] else max(0, int(v.get("max_imagens_ia", 170)) - _GASTO["n"])
+    pol = 0
+    if segredo("POLLINATIONS_KEY") and "pollinations" in v.get("provedores_ia", []) and not _GASTO["pol_esgotou"]:
+        pol = max(0, int(v.get("max_imagens_reserva", 150)) - _GASTO["pol"])
+    return cf + pol
 
 
 def _gerar_ia(prompt: str, seed: int, destino: Path) -> bool:
     if orcamento_restante() <= 0:
         return False
-    ok = _gerar_ia_bruto(prompt, seed, destino)
+    fonte = _gerar_ia_bruto(prompt, seed, destino)
     with _TRAVA:
-        if ok:
+        if fonte == "cloudflare":
             _GASTO["n"] += 1
-    return ok
+        elif fonte:
+            _GASTO["pol"] += 1
+    return bool(fonte)
 
 
-def _gerar_ia_bruto(prompt: str, seed: int, destino: Path) -> bool:
+def _gerar_ia_bruto(prompt: str, seed: int, destino: Path) -> str:
+    """Tenta cada gerador na ordem (Cloudflare primeiro); devolve o nome do que funcionou ("" se nenhum)."""
     for nomep in config()["visual"]["provedores_ia"]:
+        if nomep == "cloudflare" and _GASTO["esgotou"]:
+            continue
         try:
             dados = PROVEDORES[nomep](prompt, seed)
         except requests.RequestException as e:
             log(f"{nomep}: {e}")
             dados = None
         if dados and _salvar(dados, destino):
-            return True
-    return False
+            return nomep
+    return ""

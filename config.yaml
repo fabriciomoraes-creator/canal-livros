@@ -50,7 +50,9 @@ visual:
   movimento: "estatico"
   curadoria: true
   max_imagens_ia: 170             # cota grátis do Cloudflare: ~180 imagens por dia (renova 21h de Brasília)                 # o Gemini dá nota às imagens e as fracas são refeitas
-  provedores_ia: ["cloudflare", "pollinations"]
+  provedores_ia: ["cloudflare", "pollinations"]   # Cloudflare primeiro; Pollinations é a reserva
+  max_imagens_reserva: 150        # até quantas imagens a reserva (Pollinations) faz por vídeo
+  modelo_pollinations: "flux"     # "flux" ou "zimage" (veja as amostras no Telegram)
   prompt_mestre: >-
     cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting,
     muted teal and amber color grade, volumetric light, shallow depth of field, film grain,
