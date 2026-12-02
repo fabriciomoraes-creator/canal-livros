@@ -150,8 +150,11 @@ def _opcoes_ja() -> None:
 
 def tick() -> None:
     forcar = tratar_comandos()
-    agenda.propor_se_preciso()
-    agenda.escolher_vencidos()
+    for etapa in (agenda.propor_se_preciso, agenda.escolher_vencidos):
+        try:   # um erro aqui (ex.: IA fora) não pode travar o resto do robô
+            etapa()
+        except Exception as e:
+            log(f"{etapa.__name__} falhou: {e}")
     # 05h-09h: a cota do Gemini (08h UTC) e a das imagens (00h UTC) já renovaram e dá tempo antes das 12h
     madrugada = 5 <= agora().hour < 9 or os.environ.get("FORCAR_PRODUCAO") == "1"
     # fora da janela da manhã, só produz o que foi segurado de propósito até um horário (produzir_apos)

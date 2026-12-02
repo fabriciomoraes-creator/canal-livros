@@ -73,7 +73,9 @@ Regras:
 - NÃO sugira nenhum destes (já feitos): {evitar}
 Responda em JSON: {{"livros": [{{"titulo": "...", "autor": "...", "por_que": "uma frase", "historia_real": "qual história real combina"}}]}}"""
         try:
-            sug = llm.perguntar(prompt, json_saida=True).get("livros", [])
+            resp = llm.perguntar(prompt, json_saida=True)
+            sug = resp if isinstance(resp, list) else (resp or {}).get("livros", [])
+            sug = [x for x in sug if isinstance(x, dict) and x.get("titulo")]
         except llm.SemIA as e:
             log(f"Sem IA para sugerir livros: {e}")
             sug = _reserva_offline(tema)
