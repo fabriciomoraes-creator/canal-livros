@@ -254,9 +254,43 @@
     ],
     "escolhido": 0,
     "limite": "2026-11-30T20:00:00-03:00",
-    "status": "escolhido",
+    "status": "produzindo",
     "slug": "o-poder-do-habito",
     "produzir_apos": "2026-12-02T11:50:00-03:00",
-    "roteiro_tentativa": "2026-12-01T21:51:50.856965-03:00"
+    "roteiro_tentativa": "2026-12-01T21:51:50.856965-03:00",
+    "inicio": "2026-12-02T11:55:27.141686-03:00",
+    "falhou": false
+  },
+  {
+    "id": "2026-12-04",
+    "data_video": "2026-12-04",
+    "tema": "História, estratégia e grandes ideias",
+    "publico": "curiosos por história e estratégia",
+    "opcoes": [
+      {
+        "titulo": "Sapiens: Uma Breve História da Humanidade",
+        "autor": "Yuval Noah Harari",
+        "por_que": "Uma visão macroespectacular de como a capacidade de criar ficções coletivas permitiu ao Homo sapiens dominar o planeta.",
+        "historia_real": "A Revolução Cognitiva e a rápida extinção da megafauna terrestre pela expansão humana.",
+        "da_fila": false
+      },
+      {
+        "titulo": "Rápido e Devagar: Duas Formas de Pensar",
+        "autor": "Daniel Kahneman",
+        "por_que": "Explica como os viéses cognitivos e a intuição afetam drasticamente as grandes tomadas de decisão estratégicas.",
+        "historia_real": "O desastre do desastre nuclear de Chernobyl, causado por erros de julgamento e viés de confirmação da equipe de controle.",
+        "da_fila": false
+      },
+      {
+        "titulo": "Armas, Germes e Aço",
+        "autor": "Jared Diamond",
+        "por_que": "Demonstra como a geografia e o meio ambiente moldaram o destino das civilizações mais do que a genética ou cultura.",
+        "historia_real": "O encontro em Cajamarca e a captura do imperador inca Atahualpa pelo conquistador Francisco Pizarro.",
+        "da_fila": false
+      }
+    ],
+    "escolhido": null,
+    "limite": "2026-12-02T20:00:00-03:00",
+    "status": "opcoes_enviadas"
   }
 ]
