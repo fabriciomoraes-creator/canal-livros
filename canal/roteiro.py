@@ -427,7 +427,13 @@ JSON: {{"titulo":"","descricao":"","tags":[],"comentario":"",
 "miniaturas":[{{"texto":"","destaque":"","visual":"english prompt"}}],
 "shorts":[{{"gancho":"","narracao":"","imagens_de":["c03","c04","c05","c06","c07","c08","c09"],
 "titulo":"","descricao":"","tags":[]}}]}}"""
-    meta = _pedir(prompt, "titulo")
+    def _shorts_ok(r):
+        curtos = [len(str(x.get("narracao", "")).split()) for x in r.get("shorts") or [] if isinstance(x, dict)]
+        if len(curtos) < 3 or min(curtos) < 180:
+            return (f"os Shorts precisam de 210 a 250 palavras de narração cada (vieram {curtos}); "
+                    "conte com mais detalhes")
+        return ""
+    meta = _pedir(prompt, "titulo", valida=_shorts_ok)
     return revisar_textos(meta)
 
 

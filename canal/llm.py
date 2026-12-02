@@ -236,6 +236,10 @@ def extrair_json(txt: str):
     try:
         return json.loads(txt)
     except json.JSONDecodeError:
+        pass
+    try:   # vírgula sobrando antes de } ou ] (erro comum das IAs)
+        return json.loads(re.sub(r",\s*([}\]])", r"\1", txt))
+    except json.JSONDecodeError:
         ini = min([i for i in (txt.find("{"), txt.find("[")) if i >= 0], default=0)
         fim = max(txt.rfind("}"), txt.rfind("]")) + 1
         return json.loads(txt[ini:fim])
