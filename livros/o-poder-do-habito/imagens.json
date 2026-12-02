@@ -1,0 +1,748 @@
+{
+  "c62": {
+    "tipo": "foto",
+    "arquivo": "File:Rosa Parks Bus.jpg",
+    "autor": "Rmhermen",
+    "licenca": "CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Rosa_Parks_Bus.jpg",
+    "extras": []
+  },
+  "c63": {
+    "tipo": "foto",
+    "arquivo": "File:Rosaparks busdiagram.jpg",
+    "autor": "Unknown",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Rosaparks_busdiagram.jpg",
+    "extras": []
+  },
+  "c64": {
+    "tipo": "foto",
+    "arquivo": "File:Rosa Parks being fingerprinted by Deputy Sheriff D.H. Lackey after being arrested for refusing to give up her seat for a white passenger on a segregated municipal bus in Montgomery, Alabama.jpg",
+    "autor": "Gene Herrick for the Associated Press; restored by Adam Cuerden",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22,_1956,_during_the_Montgomery_bus_boycott.jpg",
+    "extras": []
+  },
+  "c65": {
+    "tipo": "foto",
+    "arquivo": "File:Montgomery Improvement Association, flyer on bus desegregation, c. 1956 (NYPL).jpg",
+    "autor": "Montgomery Improvement Association",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Montgomery_Improvement_Association,_flyer_on_bus_desegregation,_c._1956_(NYPL).jpg",
+    "extras": []
+  },
+  "c66": {
+    "tipo": "foto",
+    "arquivo": "File:381 days 01.jpg",
+    "autor": "Joe Mabel",
+    "licenca": "CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:381_days_01.jpg",
+    "extras": []
+  },
+  "c67": {
+    "tipo": "foto",
+    "arquivo": "File:Rosa Parks Bus.jpg",
+    "autor": "Rmhermen",
+    "licenca": "CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Rosa_Parks_Bus.jpg",
+    "extras": []
+  },
+  "c68": {
+    "tipo": "foto",
+    "arquivo": "File:Rosa Parks 1956.jpg",
+    "autor": "UPI",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Rosa_Parks_1956.jpg",
+    "extras": []
+  },
+  "c69": {
+    "tipo": "foto",
+    "arquivo": "File:Rosa Parks being fingerprinted by Deputy Sheriff D.H. Lackey after being arrested on February 22, 1956, during the Montgomery bus boycott.jpg",
+    "autor": "Gene Herrick for the Associated Press; restored by Adam Cuerden",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22,_1956,_during_the_Montgomery_bus_boycott.jpg",
+    "extras": []
+  },
+  "c71": {
+    "tipo": "foto",
+    "arquivo": "File:Rosa Parks being fingerprinted by Deputy Sheriff D.H. Lackey after being arrested for refusing to give up her seat for a white passenger on a segregated municipal bus in Montgomery, Alabama.jpg",
+    "autor": "Gene Herrick for the Associated Press; restored by Adam Cuerden",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22,_1956,_during_the_Montgomery_bus_boycott.jpg",
+    "extras": []
+  },
+  "c75": {
+    "tipo": "foto",
+    "arquivo": "File:Rosa Parks being fingerprinted by Deputy Sheriff D.H. Lackey after being arrested on February 22, 1956, during the Montgomery bus boycott.jpg",
+    "autor": "Gene Herrick for the Associated Press; restored by Adam Cuerden",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22,_1956,_during_the_Montgomery_bus_boycott.jpg",
+    "extras": []
+  },
+  "c76": {
+    "tipo": "foto",
+    "arquivo": "File:Rosa Parks 1956.jpg",
+    "autor": "UPI",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Rosa_Parks_1956.jpg",
+    "extras": []
+  },
+  "c01": {
+    "tipo": "ia",
+    "seed": 32938537,
+    "prompt": "A small laboratory rat inside a dark acrylic maze in scene s1, looking hesitantly towards a path while small sensors track its movements under dim blue light. Cientista de Laboratório: A 35-year-old Hispanic female scientist with long black hair tied back in a ponytail, wearing a white laboratory coat over a navy blue blouse, and small silver stud earrings. setting: A modern neuroscience research facility with white countertops, glass mazes, computer monitors displaying brain scans, and soft blue overhead lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c01_2.jpg",
+      "c01_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c02": {
+    "tipo": "ia",
+    "seed": 32938537,
+    "prompt": "Macro detail of a high-resolution computer screen in scene s1 displaying bright orange and yellow neural activity heatmaps of a brain spiking frantically. Cientista de Laboratório: A 35-year-old Hispanic female scientist with long black hair tied back in a ponytail, wearing a white laboratory coat over a navy blue blouse, and small silver stud earrings. setting: A modern neuroscience research facility with white countertops, glass mazes, computer monitors displaying brain scans, and soft blue overhead lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c02_2.jpg",
+      "c02_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c03": {
+    "tipo": "ia",
+    "seed": 32938537,
+    "prompt": "Overhead wide shot of the rat moving rapidly and smoothly through the T-shaped glass maze in scene s1 towards a small piece of chocolate. Cientista de Laboratório: A 35-year-old Hispanic female scientist with long black hair tied back in a ponytail, wearing a white laboratory coat over a navy blue blouse, and small silver stud earrings. setting: A modern neuroscience research facility with white countertops, glass mazes, computer monitors displaying brain scans, and soft blue overhead lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c03_2.jpg",
+      "c03_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c04": {
+    "tipo": "ia",
+    "seed": 32938537,
+    "prompt": "Close-up of a glowing 3D anatomical brain model on a digital screen in scene s1, highlighting the deep central basal ganglia in a warm golden color. Cientista de Laboratório: A 35-year-old Hispanic female scientist with long black hair tied back in a ponytail, wearing a white laboratory coat over a navy blue blouse, and small silver stud earrings. setting: A modern neuroscience research facility with white countertops, glass mazes, computer monitors displaying brain scans, and soft blue overhead lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c04_2.jpg",
+      "c04_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c05": {
+    "tipo": "ia",
+    "seed": 966453471,
+    "prompt": "Close-up of a vintage brass alarm clock ringing on a wooden nightstand, its hammers vibrating intensely in warm morning twilight. setting: A modern neuroscience research facility with white countertops, glass mazes, computer monitors displaying brain scans, and soft blue overhead lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c05_2.jpg",
+      "c05_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c06": {
+    "tipo": "ia",
+    "seed": 69007201,
+    "prompt": "Macro detail of hands tying shoelaces on a leather running shoe on a concrete pavement during early dawn. setting: A modern neuroscience research facility with white countertops, glass mazes, computer monitors displaying brain scans, and soft blue overhead lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c06_2.jpg",
+      "c06_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c07": {
+    "tipo": "ia",
+    "seed": 32938537,
+    "prompt": "Extreme wide shot of character p4 walking down a clean, quiet hallway of the research facility in scene s1 under geometric ceiling lights. Cientista de Laboratório: A 35-year-old Hispanic female scientist with long black hair tied back in a ponytail, wearing a white laboratory coat over a navy blue blouse, and small silver stud earrings. setting: A modern neuroscience research facility with white countertops, glass mazes, computer monitors displaying brain scans, and soft blue overhead lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c07_2.jpg",
+      "c07_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c08": {
+    "tipo": "ia",
+    "seed": 32938537,
+    "prompt": "A close-up of a laboratory computer monitor displaying flickering brainwave graphs in soft blue light. Cientista de Laboratório: A 35-year-old Hispanic female scientist with long black hair tied back in a ponytail, wearing a white laboratory coat over a navy blue blouse, and small silver stud earrings. setting: A modern neuroscience research facility with white countertops, glass mazes, computer monitors displaying brain scans, and soft blue overhead lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c08_2.jpg",
+      "c08_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c09": {
+    "tipo": "ia",
+    "seed": 32938537,
+    "prompt": "An extreme close-up of dark liquid drops falling in slow motion against a dark laboratory background. Cientista de Laboratório: A 35-year-old Hispanic female scientist with long black hair tied back in a ponytail, wearing a white laboratory coat over a navy blue blouse, and small silver stud earrings. setting: A modern neuroscience research facility with white countertops, glass mazes, computer monitors displaying brain scans, and soft blue overhead lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c09_2.jpg",
+      "c09_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c10": {
+    "tipo": "ia",
+    "seed": 223354082,
+    "prompt": "A medium close-up of hands holding a smartphone in a dimly lit room, illuminated by cold screen light. setting: A brightly lit modern retail aisle lined with organized shelves of personal care products, lotions, and supplements, with polished concrete floors. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c10_2.jpg",
+      "c10_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c11": {
+    "tipo": "ia",
+    "seed": 440026928,
+    "prompt": "A medium shot of a modern retail aisle lined with neatly organized spray bottles on clean shelves. setting: A brightly lit modern retail aisle lined with organized shelves of personal care products, lotions, and supplements, with polished concrete floors. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c11_2.jpg",
+      "c11_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c12": {
+    "tipo": "ia",
+    "seed": 252606793,
+    "prompt": "A close-up of a person's hand setting a cleaning bottle down on a dusty shelf in frustration. setting: A brightly lit modern retail aisle lined with organized shelves of personal care products, lotions, and supplements, with polished concrete floors. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c12_2.jpg",
+      "c12_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c13": {
+    "tipo": "ia",
+    "seed": 285940320,
+    "prompt": "A close-up of a hand spraying a fine mist of liquid into the air near a freshly made bed. setting: A brightly lit modern retail aisle lined with organized shelves of personal care products, lotions, and supplements, with polished concrete floors. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c13_2.jpg",
+      "c13_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c14": {
+    "tipo": "ia",
+    "seed": 1916791571,
+    "prompt": "A wide shot of a busy retail store checkout counter with rows of products under warm track lighting. setting: A brightly lit modern retail aisle lined with organized shelves of personal care products, lotions, and supplements, with polished concrete floors. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c14_2.jpg",
+      "c14_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c15": {
+    "tipo": "ia",
+    "seed": 907628231,
+    "prompt": "Medium shot of a desperate man speaking in a dimly lit basement circle, wooden chairs, warm hanging lamp overhead, expressive sorrow on face. Bill Wilson: A 40-year-old Caucasian male from the 1930s with slicked-back dark brown hair, wearing a brown three-piece tweed suit, white collared shirt, and a dark brown tie. setting: A dimly lit community hall basement in the 1940s, with wooden folding chairs arranged in a circle, exposed brick walls, and a warm hanging lamp. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c15_2.jpg",
+      "c15_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c16": {
+    "tipo": "ia",
+    "seed": 32938537,
+    "prompt": "Macro detail of glowing neural pathways firing across a digital brain scan on a dark laboratory monitor. Cientista de Laboratório: A 35-year-old Hispanic female scientist with long black hair tied back in a ponytail, wearing a white laboratory coat over a navy blue blouse, and small silver stud earrings. setting: A modern neuroscience research facility with white countertops, glass mazes, computer monitors displaying brain scans, and soft blue overhead lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c16_2.jpg",
+      "c16_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c17": {
+    "tipo": "ia",
+    "seed": 907628231,
+    "prompt": "Over-the-shoulder shot of a person sketching a circular neurological habit loop on a chalkboard. Bill Wilson: A 40-year-old Caucasian male from the 1930s with slicked-back dark brown hair, wearing a brown three-piece tweed suit, white collared shirt, and a dark brown tie. setting: A dimly lit community hall basement in the 1940s, with wooden folding chairs arranged in a circle, exposed brick walls, and a warm hanging lamp. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c17_2.jpg",
+      "c17_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c18": {
+    "tipo": "ia",
+    "seed": 907628231,
+    "prompt": "Medium shot of a man from the 1930s listening intently to a speaker in a community hall meeting. Bill Wilson: A 40-year-old Caucasian male from the 1930s with slicked-back dark brown hair, wearing a brown three-piece tweed suit, white collared shirt, and a dark brown tie. setting: A dimly lit community hall basement in the 1940s, with wooden folding chairs arranged in a circle, exposed brick walls, and a warm hanging lamp. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c18_2.jpg",
+      "c18_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c19": {
+    "tipo": "ia",
+    "seed": 605456204,
+    "prompt": "Close-up of a person writing in a journal at a wooden desk by a window with soft morning light. setting: A dimly lit community hall basement in the 1940s, with wooden folding chairs arranged in a circle, exposed brick walls, and a warm hanging lamp. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c19_2.jpg",
+      "c19_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c20": {
+    "tipo": "ia",
+    "seed": 907628231,
+    "prompt": "A 40-year-old Caucasian male from the 1930s with slicked-back dark brown hair, wearing a brown three-piece tweed suit, walking alone on a wet city sidewalk under a dark rainy night. Bill Wilson: A 40-year-old Caucasian male from the 1930s with slicked-back dark brown hair, wearing a brown three-piece tweed suit, white collared shirt, and a dark brown tie. setting: A dimly lit community hall basement in the 1940s, with wooden folding chairs arranged in a circle, exposed brick walls, and a warm hanging lamp. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c20_2.jpg",
+      "c20_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c21": {
+    "tipo": "ia",
+    "seed": 32938537,
+    "prompt": "A 35-year-old Hispanic female scientist with long black hair tied back in a ponytail, analyzing glowing brain scan displays in a dimly lit laboratory. Cientista de Laboratório: A 35-year-old Hispanic female scientist with long black hair tied back in a ponytail, wearing a white laboratory coat over a navy blue blouse, and small silver stud earrings. setting: A modern neuroscience research facility with white countertops, glass mazes, computer monitors displaying brain scans, and soft blue overhead lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c21_2.jpg",
+      "c21_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c22": {
+    "tipo": "ia",
+    "seed": 1442970036,
+    "prompt": "A dimly lit community hall basement in the 1940s, with wooden folding chairs arranged in a circle, exposed brick walls, and a warm hanging lamp casting soft light. setting: A dimly lit community hall basement in the 1940s, with wooden folding chairs arranged in a circle, exposed brick walls, and a warm hanging lamp. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c22_2.jpg",
+      "c22_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c23": {
+    "tipo": "ia",
+    "seed": 907628231,
+    "prompt": "A 40-year-old Caucasian male from the 1930s with slicked-back dark brown hair, sitting in a circle of wooden chairs, speaking earnestly to unseen peers. Bill Wilson: A 40-year-old Caucasian male from the 1930s with slicked-back dark brown hair, wearing a brown three-piece tweed suit, white collared shirt, and a dark brown tie. setting: A dimly lit community hall basement in the 1940s, with wooden folding chairs arranged in a circle, exposed brick walls, and a warm hanging lamp. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c23_2.jpg",
+      "c23_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c24": {
+    "tipo": "ia",
+    "seed": 907628231,
+    "prompt": "A group of people sitting in a circle inside a vintage basement hall, seen from a wide angle under warm hanging lamp light. Bill Wilson: A 40-year-old Caucasian male from the 1930s with slicked-back dark brown hair, wearing a brown three-piece tweed suit, white collared shirt, and a dark brown tie. setting: A dimly lit community hall basement in the 1940s, with wooden folding chairs arranged in a circle, exposed brick walls, and a warm hanging lamp. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c24_2.jpg",
+      "c24_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c25": {
+    "tipo": "ia",
+    "seed": 191856094,
+    "prompt": "A brightly lit modern retail aisle lined with organized shelves, seen through a blurred foreground of a supportive community gathering. setting: A brightly lit modern retail aisle lined with organized shelves of personal care products, lotions, and supplements, with polished concrete floors. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c25_2.jpg",
+      "c25_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c26": {
+    "tipo": "ia",
+    "seed": 979783444,
+    "prompt": "Medium shot of Paul O'Neill wearing a charcoal grey suit and safety goggles inside a massive industrial aluminum foundry, looking intently at heavy machinery. Paul O'Neill: A 55-year-old Caucasian male with short silver hair parted to the side, wearing rimless eyeglasses, a charcoal grey wool suit, light blue dress shirt, and a dark red tie. setting: An industrial aluminum foundry interior from the 1980s, featuring heavy steel structures, glowing molten metal, safety railings, and high industrial ceilings. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c26_2.jpg",
+      "c26_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c27": {
+    "tipo": "ia",
+    "seed": 979783444,
+    "prompt": "Low angle shot of steel walkways above a sprawling factory floor, with workers in hard hats moving in the background. Paul O'Neill: A 55-year-old Caucasian male with short silver hair parted to the side, wearing rimless eyeglasses, a charcoal grey wool suit, light blue dress shirt, and a dark red tie. setting: An industrial aluminum foundry interior from the 1980s, featuring heavy steel structures, glowing molten metal, safety railings, and high industrial ceilings. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c27_2.jpg",
+      "c27_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c28": {
+    "tipo": "ia",
+    "seed": 979783444,
+    "prompt": "Medium close-up of a worker's gloved hands meticulously inspecting a freshly molded piece of aluminum. Paul O'Neill: A 55-year-old Caucasian male with short silver hair parted to the side, wearing rimless eyeglasses, a charcoal grey wool suit, light blue dress shirt, and a dark red tie. setting: An industrial aluminum foundry interior from the 1980s, featuring heavy steel structures, glowing molten metal, safety railings, and high industrial ceilings. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c28_2.jpg",
+      "c28_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c29": {
+    "tipo": "ia",
+    "seed": 979783444,
+    "prompt": "Medium shot of factory workers gathering in a circle during a safety briefing, nodding attentively. Paul O'Neill: A 55-year-old Caucasian male with short silver hair parted to the side, wearing rimless eyeglasses, a charcoal grey wool suit, light blue dress shirt, and a dark red tie. setting: An industrial aluminum foundry interior from the 1980s, featuring heavy steel structures, glowing molten metal, safety railings, and high industrial ceilings. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c29_2.jpg",
+      "c29_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c30": {
+    "tipo": "ia",
+    "seed": 979783444,
+    "prompt": "Medium shot of Paul O'Neill speaking calmly to a group of senior managers in a boardroom. Paul O'Neill: A 55-year-old Caucasian male with short silver hair parted to the side, wearing rimless eyeglasses, a charcoal grey wool suit, light blue dress shirt, and a dark red tie. setting: An industrial aluminum foundry interior from the 1980s, featuring heavy steel structures, glowing molten metal, safety railings, and high industrial ceilings. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c30_2.jpg",
+      "c30_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c31": {
+    "tipo": "ia",
+    "seed": 979783444,
+    "prompt": "Medium shot of molten aluminum pouring from a massive ladle into a casting mold with bright sparks flying. Paul O'Neill: A 55-year-old Caucasian male with short silver hair parted to the side, wearing rimless eyeglasses, a charcoal grey wool suit, light blue dress shirt, and a dark red tie. setting: An industrial aluminum foundry interior from the 1980s, featuring heavy steel structures, glowing molten metal, safety railings, and high industrial ceilings. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c31_2.jpg",
+      "c31_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c32": {
+    "tipo": "ia",
+    "seed": 979783444,
+    "prompt": "Medium shot of Paul O'Neill looking thoughtfully out of a large factory office window into the distance. Paul O'Neill: A 55-year-old Caucasian male with short silver hair parted to the side, wearing rimless eyeglasses, a charcoal grey wool suit, light blue dress shirt, and a dark red tie. setting: An industrial aluminum foundry interior from the 1980s, featuring heavy steel structures, glowing molten metal, safety railings, and high industrial ceilings. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c32_2.jpg",
+      "c32_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c33": {
+    "tipo": "ia",
+    "seed": 85513303,
+    "prompt": "Extreme close-up on a young barista's tired eyes, sweat beading on his forehead, illuminated by the harsh, flickering fluorescent lights of a coffee shop counter. setting: A brightly lit modern retail aisle lined with organized shelves of personal care products, lotions, and supplements, with polished concrete floors. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c33_2.jpg",
+      "c33_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c34": {
+    "tipo": "ia",
+    "seed": 10844082,
+    "prompt": "Low angle shot of a person sitting at a cluttered desk at night, staring at a computer screen, rubbing their temples in exhaustion. setting: A modern neuroscience research facility with white countertops, glass mazes, computer monitors displaying brain scans, and soft blue overhead lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c34_2.jpg",
+      "c34_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c35": {
+    "tipo": "ia",
+    "seed": 399449127,
+    "prompt": "Macro detail of a clock ticking on a wall, showing late night hours, out of focus in the background. setting: A modern neuroscience research facility with white countertops, glass mazes, computer monitors displaying brain scans, and soft blue overhead lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c35_2.jpg",
+      "c35_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c36": {
+    "tipo": "ia",
+    "seed": 585761003,
+    "prompt": "Medium shot of a group of trainees in a bright room, listening intently, taking notes on manuals, looking focused and calm. setting: A brightly lit modern retail aisle lined with organized shelves of personal care products, lotions, and supplements, with polished concrete floors. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c36_2.jpg",
+      "c36_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c37": {
+    "tipo": "ia",
+    "seed": 1929222327,
+    "prompt": "Close-up of a trainer's hand pointing at a manual page with a flowchart, illustrating a 'if-then' scenario. setting: A brightly lit modern retail aisle lined with organized shelves of personal care products, lotions, and supplements, with polished concrete floors. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c37_2.jpg",
+      "c37_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c38": {
+    "tipo": "ia",
+    "seed": 714482734,
+    "prompt": "Close-up of a trainee nodding confidently, visualizing a difficult interaction while sitting in a calm training environment. setting: A brightly lit modern retail aisle lined with organized shelves of personal care products, lotions, and supplements, with polished concrete floors. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c38_2.jpg",
+      "c38_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c39": {
+    "tipo": "ia",
+    "seed": 552624978,
+    "prompt": "Wide shot of a person jogging alone in a park at dawn, determined expression, focused on the path ahead, with the city skyline in the distance. setting: A modern neuroscience research facility with white countertops, glass mazes, computer monitors displaying brain scans, and soft blue overhead lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c39_2.jpg",
+      "c39_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c40": {
+    "tipo": "ia",
+    "seed": 1345555010,
+    "prompt": "Close-up of the person's feet hitting the pavement in a rhythmic, steady pattern, signaling discipline. setting: A modern neuroscience research facility with white countertops, glass mazes, computer monitors displaying brain scans, and soft blue overhead lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c40_2.jpg",
+      "c40_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c41": {
+    "tipo": "ia",
+    "seed": 815675611,
+    "prompt": "Extreme wide shot of a person standing at a busy intersection, looking composed while traffic flows around them, symbolizing control amidst chaos. setting: A brightly lit modern retail aisle lined with organized shelves of personal care products, lotions, and supplements, with polished concrete floors. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c41_2.jpg",
+      "c41_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c42": {
+    "tipo": "ia",
+    "seed": 49848851,
+    "prompt": "A tense surgical operating room with a bright overhead lamp casting shadows on a patient covered in blue drapes. setting: An industrial aluminum foundry interior from the 1980s, featuring heavy steel structures, glowing molten metal, safety railings, and high industrial ceilings. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c42_2.jpg",
+      "c42_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c43": {
+    "tipo": "ia",
+    "seed": 1306963712,
+    "prompt": "A wide, cold shot of a sterile grey office corridor with rows of identical doors under harsh fluorescent lights. setting: An industrial aluminum foundry interior from the 1980s, featuring heavy steel structures, glowing molten metal, safety railings, and high industrial ceilings. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c43_2.jpg",
+      "c43_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c44": {
+    "tipo": "ia",
+    "seed": 476318195,
+    "prompt": "A silhouette of office workers sitting around a table in a dimly lit meeting room, with one person looking away. setting: An industrial aluminum foundry interior from the 1980s, featuring heavy steel structures, glowing molten metal, safety railings, and high industrial ceilings. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c44_2.jpg",
+      "c44_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c45": {
+    "tipo": "ia",
+    "seed": 285913739,
+    "prompt": "Close-up of an EKG monitor beeping with a steady red line in a dark hospital room. setting: An industrial aluminum foundry interior from the 1980s, featuring heavy steel structures, glowing molten metal, safety railings, and high industrial ceilings. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c45_2.jpg",
+      "c45_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c46": {
+    "tipo": "ia",
+    "seed": 1491561836,
+    "prompt": "Medium shot of a hospital board meeting where a director is pointing at a whiteboard with new safety charts. setting: An industrial aluminum foundry interior from the 1980s, featuring heavy steel structures, glowing molten metal, safety railings, and high industrial ceilings. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c46_2.jpg",
+      "c46_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c47": {
+    "tipo": "ia",
+    "seed": 310297275,
+    "prompt": "Profile shot of a leader looking at a diverse team standing in a modern, collaborative office space. setting: An industrial aluminum foundry interior from the 1980s, featuring heavy steel structures, glowing molten metal, safety railings, and high industrial ceilings. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c47_2.jpg",
+      "c47_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c48": {
+    "tipo": "ia",
+    "seed": 548605854,
+    "prompt": "Extreme wide shot of modern retail aisles under bright fluorescent lights, rows of organized shelves stocked with personal care products, polished concrete floor reflecting overhead illumination. Consumidora Grávida: A 28-year-old Caucasian woman with shoulder-length wavy blonde hair, wearing a soft pastel yellow cardigan over a white maternity top, and a subtle gold necklace. setting: A brightly lit modern retail aisle lined with organized shelves of personal care products, lotions, and supplements, with polished concrete floors. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c48_2.jpg",
+      "c48_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c49": {
+    "tipo": "ia",
+    "seed": 548605854,
+    "prompt": "Medium shot of a pregnant woman standing in a bright corridor, holding a soft pastel yellow cardigan against her shoulder, looking thoughtful. Consumidora Grávida: A 28-year-old Caucasian woman with shoulder-length wavy blonde hair, wearing a soft pastel yellow cardigan over a white maternity top, and a subtle gold necklace. setting: A brightly lit modern retail aisle lined with organized shelves of personal care products, lotions, and supplements, with polished concrete floors. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c49_2.jpg",
+      "c49_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c50": {
+    "tipo": "ia",
+    "seed": 548605854,
+    "prompt": "Close-up of retail shelves displaying new boxes arranged neatly between traditional household brands, soft focus background. Consumidora Grávida: A 28-year-old Caucasian woman with shoulder-length wavy blonde hair, wearing a soft pastel yellow cardigan over a white maternity top, and a subtle gold necklace. setting: A brightly lit modern retail aisle lined with organized shelves of personal care products, lotions, and supplements, with polished concrete floors. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c50_2.jpg",
+      "c50_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c51": {
+    "tipo": "ia",
+    "seed": 32938537,
+    "prompt": "Medium shot of a laboratory computer monitor displaying complex data graphs and consumer trend lines under cool blue lighting. Cientista de Laboratório: A 35-year-old Hispanic female scientist with long black hair tied back in a ponytail, wearing a white laboratory coat over a navy blue blouse, and small silver stud earrings. setting: A modern neuroscience research facility with white countertops, glass mazes, computer monitors displaying brain scans, and soft blue overhead lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c51_2.jpg",
+      "c51_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c52": {
+    "tipo": "ia",
+    "seed": 548605854,
+    "prompt": "Wide shot of a modern retail corridor with polished reflective floors, empty of people, emphasizing the scale of automated consumer spaces. Consumidora Grávida: A 28-year-old Caucasian woman with shoulder-length wavy blonde hair, wearing a soft pastel yellow cardigan over a white maternity top, and a subtle gold necklace. setting: A brightly lit modern retail aisle lined with organized shelves of personal care products, lotions, and supplements, with polished concrete floors. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c52_2.jpg",
+      "c52_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c53": {
+    "tipo": "ia",
+    "seed": 883347456,
+    "prompt": "Medium close up of a vintage 1950s public bus interior, atmospheric lighting streaming through rain-streaked windows, showing a concerned African American woman sitting near the middle row. Rosa Parks: A 42-year-old African American woman from 1955 with dark hair styled in a neat updo, wearing round frame spectacles, a tailored dark green vintage coat, and a patterned headscarf. setting: The interior of a vintage 1950s public bus, with green leatherette seats, chrome handrails, and rain streaked windows under dim overcast light. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c53_2.jpg",
+      "c53_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c54": {
+    "tipo": "ia",
+    "seed": 883347456,
+    "prompt": "Wide angle shot of a dimly lit community hall with wooden folding chairs arranged in a circle, filled with diverse community members talking quietly. Rosa Parks: A 42-year-old African American woman from 1955 with dark hair styled in a neat updo, wearing round frame spectacles, a tailored dark green vintage coat, and a patterned headscarf. setting: A dimly lit community hall basement in the 1940s, with wooden folding chairs arranged in a circle, exposed brick walls, and a warm hanging lamp. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c54_2.jpg",
+      "c54_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c55": {
+    "tipo": "ia",
+    "seed": 883347456,
+    "prompt": "Medium shot of vintage automobiles lined up in a dusty parking lot during dawn, people organizing carpool logistics. Rosa Parks: A 42-year-old African American woman from 1955 with dark hair styled in a neat updo, wearing round frame spectacles, a tailored dark green vintage coat, and a patterned headscarf. setting: The interior of a vintage 1950s public bus, with green leatherette seats, chrome handrails, and rain streaked windows under dim overcast light. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c55_2.jpg",
+      "c55_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c56": {
+    "tipo": "ia",
+    "seed": 883347456,
+    "prompt": "Wide tracking shot of people walking together down a historic city street under the warm glow of early morning sunlight. Rosa Parks: A 42-year-old African American woman from 1955 with dark hair styled in a neat updo, wearing round frame spectacles, a tailored dark green vintage coat, and a patterned headscarf. setting: The interior of a vintage 1950s public bus, with green leatherette seats, chrome handrails, and rain streaked windows under dim overcast light. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c56_2.jpg",
+      "c56_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c57": {
+    "tipo": "ia",
+    "seed": 1947619930,
+    "prompt": "Extreme close-up of a wooden gavel resting on a judge bench in a dimly lit courtroom, shallow depth of field. setting: A modern neuroscience research facility with white countertops, glass mazes, computer monitors displaying brain scans, and soft blue overhead lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c57_2.jpg",
+      "c57_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c58": {
+    "tipo": "ia",
+    "seed": 32938537,
+    "prompt": "Medium shot of a scientist looking at glowing brain scan monitors in a dark research facility. Cientista de Laboratório: A 35-year-old Hispanic female scientist with long black hair tied back in a ponytail, wearing a white laboratory coat over a navy blue blouse, and small silver stud earrings. setting: A modern neuroscience research facility with white countertops, glass mazes, computer monitors displaying brain scans, and soft blue overhead lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c58_2.jpg",
+      "c58_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c59": {
+    "tipo": "ia",
+    "seed": 1904940751,
+    "prompt": "Over the shoulder shot of a person writing in a leather-bound journal by the light of a single desk lamp. setting: A dimly lit community hall basement in the 1940s, with wooden folding chairs arranged in a circle, exposed brick walls, and a warm hanging lamp. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c59_2.jpg",
+      "c59_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c60": {
+    "tipo": "ia",
+    "seed": 409359063,
+    "prompt": "Medium shot of a vintage wooden table with scattered case files and a desk lamp in a dark office. setting: A dimly lit community hall basement in the 1940s, with wooden folding chairs arranged in a circle, exposed brick walls, and a warm hanging lamp. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c60_2.jpg",
+      "c60_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c61": {
+    "tipo": "ia",
+    "seed": 1799856710,
+    "prompt": "Medium shot of a person walking purposefully down a brightly lit corridor toward an open door. setting: A modern neuroscience research facility with white countertops, glass mazes, computer monitors displaying brain scans, and soft blue overhead lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c61_2.jpg",
+      "c61_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c70": {
+    "tipo": "ia",
+    "seed": 735577002,
+    "prompt": "The charred porch of a small southern house at night, smoke rising faintly, harsh flashlight beams cutting through the dark, silhouette of an angry crowd. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c72": {
+    "tipo": "ia",
+    "seed": 1494538503,
+    "prompt": "Close-up of a hand writing notes on a vintage notepad with a fountain pen, wooden desk, soft desk lamp light, macro detail. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c73": {
+    "tipo": "ia",
+    "seed": 166830649,
+    "prompt": "Two people sharing keys and organizing carpool schedules on a porch steps, sunny afternoon, warm realistic tones, medium shot. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c74": {
+    "tipo": "ia",
+    "seed": 969326007,
+    "prompt": "A small group of community leaders shaking hands in agreement inside a modest living room, natural window light, documentary style. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c77": {
+    "tipo": "ia",
+    "seed": 489745825,
+    "prompt": "An open vintage book resting on a wooden table with a single warm light shining from above, intimate and reflective atmosphere, macro detail shot. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "a1": {
+    "tipo": "ia"
+  },
+  "a2": {
+    "tipo": "ia"
+  },
+  "a3": {
+    "tipo": "ia"
+  },
+  "a4": {
+    "tipo": "ia"
+  },
+  "a5": {
+    "tipo": "ia"
+  },
+  "a6": {
+    "tipo": "ia"
+  }
+}

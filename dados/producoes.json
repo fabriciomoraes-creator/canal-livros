@@ -254,12 +254,88 @@
     ],
     "escolhido": 0,
     "limite": "2026-11-30T20:00:00-03:00",
-    "status": "produzindo",
+    "status": "aguardando_aprovacao",
     "slug": "o-poder-do-habito",
     "produzir_apos": "2026-12-02T11:50:00-03:00",
     "roteiro_tentativa": "2026-12-01T21:51:50.856965-03:00",
-    "inicio": "2026-12-02T11:55:27.141686-03:00",
-    "falhou": false
+    "inicio": "2026-12-02T12:01:35.855725-03:00",
+    "falhou": false,
+    "release": "https://github.com/fabriciomoraes-creator/canal-livros/releases/tag/video-2026-12-02",
+    "publicacao": {
+      "titulo": "O Poder do Hábito: A Ciência por Trás da Mudança",
+      "descricao": "Descubra os mecanismos neurológicos que governam nossas ações cotidianas no livro O Poder do Hábito. Vamos explorar como os gânglios basais controlam nossa rotina através do circuito de três etapas: deixa, rotina e recompensa. Conheça também a história real de Bill Wilson na fundação dos Alcoólicos Anônimos e a estratégia por trás dos hábitos angulares nas empresas.\n\nAprenda a identificar os gatilhos invisíveis que moldam seu comportamento e descubra como a força de vontade pode ser treinada como um músculo para transformar sua vida de forma permanente.\n\nAssista ao documentário completo e entenda a psicologia e a neurociência dos hábitos contadas como cinema no canal Livros em Cena.\n\n⏱️ Capítulos\n00:00 Abertura\n00:28 O livro e o autor\n01:36 A Anatomia do Piloto Automático\n04:17 O Motor Invisível: O Desejo\n06:57 A Regra de Ouro da Transformação\n08:59 O Poder da Crença e o Grupo\n11:23 Hábitos Mestres: A Reação em Cadeia\n14:01 A Força de Vontade como Músculo\n16:56 Padrões Ocultos nas Organizações\n19:58 Manipulação e Previsão de Consumo\n22:26 Movimentos Sociais e a Força dos Laços\n24:12 A Neurologia da Responsabilidade Livre\n27:00 O Gatilho\n28:10 A Mobilização\n29:17 A Engrenagem\n30:47 A Conexão\n32:10 O Desfecho\n\n📖 Livro: O Poder do Hábito — Charles Duhigg\nEste vídeo é um resumo com palavras próprias, feito para estimular a leitura da obra original.\n\n📚 Fontes da história real:\n• https://en.wikipedia.org/wiki/Montgomery_bus_boycott\n\n📷 Créditos das imagens reais (Wikimedia Commons, licenças livres):\n• Rosa Parks Bus.jpg — Rmhermen — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Rosa_Parks_Bus.jpg\n• Rosaparks busdiagram.jpg — Unknown — Public domain — https://commons.wikimedia.org/wiki/File:Rosaparks_busdiagram.jpg\n• Rosa Parks being fingerprinted by Deputy Sheriff D.H. Lackey after being arrested for refusing to give up her seat for a white passenger on a segregated municipal bus in Montgomery, Alabama.jpg — Gene Herrick for the Associated Press; restored by Adam Cuerden — Public domain — https://commons.wikimedia.org/wiki/File:Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22,_1956,_during_the_Montgomery_bus_boycott.jpg\n• Montgomery Improvement Association, flyer on bus desegregation, c. 1956 (NYPL).jpg — Montgomery Improvement Association — Public domain — https://commons.wikimedia.org/wiki/File:Montgomery_Improvement_Association,_flyer_on_bus_desegregation,_c._1956_(NYPL).jpg\n• 381 days 01.jpg — Joe Mabel — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:381_days_01.jpg\n• Rosa Parks 1956.jpg — UPI — Public domain — https://commons.wikimedia.org/wiki/File:Rosa_Parks_1956.jpg\n• Rosa Parks being fingerprinted by Deputy Sheriff D.H. Lackey after being arrested on February 22, 1956, during the Montgomery bus boycott.jpg — Gene Herrick for the Associated Press; restored by Adam Cuerden — Public domain — https://commons.wikimedia.org/wiki/File:Rosa_Parks_being_fingerprinted_by_Deputy_Sheriff_D.H._Lackey_after_being_arrested_on_February_22,_1956,_during_the_Montgomery_bus_boycott.jpg\n\n🎨 Cenas marcadas como \"Recriação ilustrativa\" foram geradas por inteligência artificial.\n\n🎵 Trilha sonora original composta para o canal.\n\n#opoderdohabito #charlesduhigg #habitos #neurociencia #psicologia",
+      "tags": [
+        "o poder do habito",
+        "charles duhigg",
+        "habitos",
+        "neurociencia",
+        "psicologia",
+        "desenvolvimento pessoal",
+        "produtividade",
+        "rotina",
+        "forca de vontade",
+        "habitos angulares",
+        "documentario",
+        "livros em cena",
+        "resumo de livros",
+        "comportamento humano",
+        "mindset"
+      ],
+      "shorts": [
+        {
+          "arquivo": "corte1.mp4",
+          "titulo": "O Segredo do Piloto Automático do Cérebro #shorts",
+          "descricao": "Entenda como os gânglios basais controlam suas ações diárias através do circuito do hábito. 🎬 O filme completo, com o livro inteiro e a história real, está no canal Livros em Cena. #shorts #opoderdohabito #neurociencia #desenvolvimento #psicologia",
+          "tags": [
+            "shorts",
+            "o poder do habito",
+            "neurociencia",
+            "habitos",
+            "psicologia",
+            "cerebro",
+            "rotina",
+            "comportamento",
+            "livros em cena",
+            "documentario"
+          ]
+        },
+        {
+          "arquivo": "corte2.mp4",
+          "titulo": "Por que a Força de Vontade Sozinha Falha #shorts",
+          "descricao": "Descubra por que apagar um hábito ruim exige interceptar o circuito e não eliminá-lo. 🎬 O filme completo, com o livro inteiro e a história real, está no canal Livros em Cena. #shorts #opoderdohabito #billwilson #alcoolicosanonimos #mudanca",
+          "tags": [
+            "shorts",
+            "o poder do habito",
+            "forca de vontade",
+            "bill wilson",
+            "mudanca",
+            "habitos",
+            "psicologia",
+            "desenvolvimento",
+            "livros em cena",
+            "documentario"
+          ]
+        },
+        {
+          "arquivo": "corte3.mp4",
+          "titulo": "O Segredo dos Hábitos que Mudam Tudo #shorts",
+          "descricao": "Conheça os hábitos angulares e como pequenas vitórias transformam empresas e vidas. 🎬 O filme completo, com o livro inteiro e a história real, está no canal Livros em Cena. #shorts #opoderdohabito #lideranca #produtividade #sucesso",
+          "tags": [
+            "shorts",
+            "o poder do habito",
+            "habitos angulares",
+            "produtividade",
+            "lideranca",
+            "sucesso",
+            "gestao",
+            "desenvolvimento",
+            "livros em cena",
+            "documentario"
+          ]
+        }
+      ],
+      "comentario": "Qual foi o hábito mais difícil que você conseguiu transformar na sua vida? O segredo estava no gatilho ou na recompensa?"
+    }
   },
   {
     "id": "2026-12-04",
