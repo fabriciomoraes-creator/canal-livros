@@ -1,0 +1,1367 @@
+{
+  "livro": {
+    "titulo": "O Poder do Hábito",
+    "autor": "Charles Duhigg",
+    "ano": "2012"
+  },
+  "partes": [
+    {
+      "tipo": "livro",
+      "nome": "O livro",
+      "cenas": [
+        {
+          "secao": 1,
+          "narracao": "Um roedor faminto é posicionado na entrada de um labirinto escuro. Atrás de uma divisória de acrílico, o cheiro de um pedaço de chocolate preenche o ar. Quando um sinal sonoro ecoa pela sala, a barreira se ergue. O animal hesita, caminha devagar, cheira as paredes e explora cada canto às cegas, gastando uma energia mental imensa para decidir qual caminho seguir até o prêmio.",
+          "visual": "A small laboratory rat inside a dark acrylic maze in scene s1, looking hesitantly towards a path while small sensors track its movements under dim blue light.",
+          "visuais": [
+            "Extreme close-up of a rat's twitching nose and whiskers as it sniffs the cool air inside a dark laboratory maze.",
+            "Over the shoulder view of character p4 observing the rat through a clear partition in scene s1, with brain wave graphs flickering on background monitors."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p4"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "A Anatomia do Piloto Automático",
+          "id": "c01"
+        },
+        {
+          "secao": 1,
+          "narracao": "Nos primeiros testes, os monitores do laboratório mostram o cérebro do pequeno rato queimando em atividade máxima. Cada centímetro percorrido exige processamento consciente, análise de risco e foco absoluto. O cérebro humano funciona da mesma forma quando tentamos aprender uma tarefa totalmente nova, exigindo um gasto massivo de glicose e esforço mental contínuo.",
+          "visual": "Macro detail of a high-resolution computer screen in scene s1 displaying bright orange and yellow neural activity heatmaps of a brain spiking frantically.",
+          "visuais": [
+            "Medium shot of character p4 leaning over a control desk in scene s1, illuminated by the glow of complex neuroimaging monitors.",
+            "Low angle shot of the sterile laboratory environment in scene s1, with scientific equipment glowing under soft blue lighting."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p4"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "A Anatomia do Piloto Automático",
+          "id": "c02"
+        },
+        {
+          "secao": 1,
+          "narracao": "Mas conforme a experiência é repetida dezenas de vezes, algo extraordinário acontece na estrutura neurológica. O percurso deixa de exigir reflexão. O animal aprende a correr em linha reta e virar à esquerda assim que ouve o clique metálico. Nos gráficos de monitoramento, a atividade no córtex pré-frontal despenca drasticamente, entrando em um estado de quase repouso.",
+          "visual": "Overhead wide shot of the rat moving rapidly and smoothly through the T-shaped glass maze in scene s1 towards a small piece of chocolate.",
+          "visuais": [
+            "Close-up of a computer monitor in scene s1 showing neural activity graph lines dropping down to a flat, steady baseline level.",
+            "Side profile view of character p4 writing observations on a clipboard, illuminated by the soft light of glass mazes in scene s1."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p4"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "A Anatomia do Piloto Automático",
+          "id": "c03"
+        },
+        {
+          "secao": 1,
+          "narracao": "A responsabilidade por esse controle é transferida para os gânglios basais, uma região primitiva localizada no centro do cérebro. Esse pequeno núcleo atua como o piloto automático do corpo, armazenando sequências de ações complexas para que a mente consciente possa se desligar e guardar forças para ameaças inesperadas ou decisões complexas do dia a dia.",
+          "visual": "Close-up of a glowing 3D anatomical brain model on a digital screen in scene s1, highlighting the deep central basal ganglia in a warm golden color.",
+          "visuais": [
+            "Extreme macro detail of glowing blue neural network pathways transitioning into a steady, calm light beam.",
+            "Character p4 adjusting a optical microscope in scene s1, reflected in the dark glass surface of the laboratory desk."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p4"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "A Anatomia do Piloto Automático",
+          "id": "c04"
+        },
+        {
+          "secao": 1,
+          "narracao": "Esse mecanismo funciona através de um circuito neurológico de três etapas bem definidas. Tudo começa com a deixa, um gatilho ambiente que avisa ao cérebro qual piloto automático deve ser ativado. Pode ser o som do alarme, um horário específico ou uma sensação de estresse acumulado durante um dia exaustivo.",
+          "visual": "Close-up of a vintage brass alarm clock ringing on a wooden nightstand, its hammers vibrating intensely in warm morning twilight.",
+          "visuais": [
+            "Detail shot of a hand reaching out to slam down on an alarm clock snooze button under dark bedroom shadows.",
+            "Silhouette of a person sitting on the edge of a bed in a dimly lit bedroom, head resting in hands."
+          ],
+          "ambiente": "poeira",
+          "personagens": [],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "A Anatomia do Piloto Automático",
+          "id": "c05"
+        },
+        {
+          "secao": 1,
+          "narracao": "Em seguida vem a rotina, que é a ação física, mental ou emocional executada em resposta ao gatilho. É o ato de amarrar os sapatos, dirigir até o trabalho sem lembrar o caminho percorrido, ou abrir o armário em busca de um doce. Por fim, surge a recompensa, o prêmio neuroquímico que ajuda o cérebro a calibrar se vale a pena memorizar esse ciclo para o futuro.",
+          "visual": "Macro detail of hands tying shoelaces on a leather running shoe on a concrete pavement during early dawn.",
+          "visuais": [
+            "Over the shoulder shot of a driver's hands resting casually on a steering wheel while looking down a blurry, familiar highway.",
+            "Close-up of a hand reaching into a glass jar and pulling out a chocolate cookie in a home kitchen."
+          ],
+          "ambiente": "",
+          "personagens": [],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "A Anatomia do Piloto Automático",
+          "id": "c06"
+        },
+        {
+          "secao": 1,
+          "narracao": "Entender esse circuito revela que comportamentos repetitivos e vícios não são falhas morais ou fraqueza de caráter. Eles são o resultado direto de um mecanismo biológico eficiente focado em poupar energia. Ao descobrir o gatilho e a recompensa exata por trás de um hábito, a rotina perde seu poder invisível e torna-se finalmente passível de transformação.",
+          "visual": "Extreme wide shot of character p4 walking down a clean, quiet hallway of the research facility in scene s1 under geometric ceiling lights.",
+          "visuais": [
+            "Low angle shot of character p4 looking at a complex diagram of the habit loop drawn on a clear glass whiteboard in scene s1.",
+            "Detail of a pen drawing a circular arrow connecting three points labeled on a clear glass panel."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p4"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "A Anatomia do Piloto Automático",
+          "id": "c07"
+        },
+        {
+          "secao": 2,
+          "narracao": "Imagine uma sala silenciosa onde um macaco observa uma tela cinzenta. Ele puxa uma alavanca e um tubo libera gotas de suco adocicado. No início, o cérebro do animal reage apenas quando o suco toca a língua. Mas algo fascinante acontece com o tempo. A atividade cerebral muda de lugar. O cérebro aprende a antecipar o prazer antes mesmo do gosto chegar.",
+          "visual": "A close-up of a laboratory computer monitor displaying flickering brainwave graphs in soft blue light.",
+          "visuais": [
+            "A macro detail of a primate's hand pulling a small metal lever on a dark testing device.",
+            "A low angle shot of a scientist watching a glowing glass tube drip liquid into a small metal cup."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p4"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "O Motor Invisível: O Desejo",
+          "id": "c08"
+        },
+        {
+          "secao": 2,
+          "narracao": "É assim que nasce o anseio neurológico. A expectativa da recompensa libera uma descarga de dopamina que toma conta do sistema nervoso. Não é mais sobre o suco ou sobre o ato em si; é sobre a promessa invisível do que vem a seguir. Essa ânsia age como um motor oculto, empurrando o corpo para a rotina sem pedir permissão.",
+          "visual": "An extreme close-up of dark liquid drops falling in slow motion against a dark laboratory background.",
+          "visuais": [
+            "A medium shot of a researcher adjusting the focus of a microscope under dim overhead illumination.",
+            "A silhouette of a person sitting in front of a glowing monitor reflecting abstract patterns."
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p4"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "O Motor Invisível: O Desejo",
+          "id": "c09"
+        },
+        {
+          "secao": 2,
+          "narracao": "Esse mecanismo explica por que tantos hábitos falham quando tentamos mudá-los pela raiz. Dizer a si mesmo para parar de comer doces ou de checar o telefone não funciona se você ignorar o desejo profundo que sustenta o comportamento. A rotina só se sustenta porque atende a uma necessidade emocional ou física específica, mesmo que disfarçada.",
+          "visual": "A medium close-up of hands holding a smartphone in a dimly lit room, illuminated by cold screen light.",
+          "visuais": [
+            "A close-up of ceramic plates and half-eaten pastries on a dark wooden tabletop.",
+            "An over-the-shoulder shot of a person staring blankly through a rain-streaked window at night."
+          ],
+          "ambiente": "chuva",
+          "personagens": [],
+          "cenario": "s5",
+          "_ia": "gemini",
+          "capitulo": "O Motor Invisível: O Desejo",
+          "id": "c10"
+        },
+        {
+          "secao": 2,
+          "narracao": "Pense no que aconteceu nos anos noventa com um famoso spray aromatizador criado para eliminar odores ruins em carpetes e tecidos. Os criadores investiram milhões em pesquisas científicas para criar um produto que destruísse moléculas de mau cheiro na raiz. Colocaram o líquido em garrafas elegantes e esperaram as vendas explodirem.",
+          "visual": "A medium shot of a modern retail aisle lined with neatly organized spray bottles on clean shelves.",
+          "visuais": [
+            "A close-up of a transparent spray bottle resting on a polished wooden surface with soft window light.",
+            "A wide shot of a brightly lit empty supermarket corridor with polished concrete floors."
+          ],
+          "ambiente": "",
+          "personagens": [],
+          "cenario": "s5",
+          "_ia": "gemini",
+          "capitulo": "O Motor Invisível: O Desejo",
+          "id": "c11"
+        },
+        {
+          "secao": 2,
+          "narracao": "O resultado foi um desastre comercial retumbante. As pessoas testavam o produto em casa, eliminavam o cheiro de mofo ou de cigarro, mas simplesmente esqueciam de comprar de novo. Por quê? Porque o cérebro humano precisa de um sinal claro e de uma recompensa sensorial evidente. A ausência de mau cheiro era invisível, portanto, não gerava nenhuma satisfação cerebral.",
+          "visual": "A close-up of a person's hand setting a cleaning bottle down on a dusty shelf in frustration.",
+          "visuais": [
+            "A medium shot of a living room sofa under dim afternoon light with an unmade blanket.",
+            "A low angle view of empty retail shelves under flickering fluorescent lights."
+          ],
+          "ambiente": "poeira",
+          "personagens": [],
+          "cenario": "s5",
+          "_ia": "gemini",
+          "capitulo": "O Motor Invisível: O Desejo",
+          "id": "c12"
+        },
+        {
+          "secao": 2,
+          "narracao": "A virada só veio quando a estratégia publicitária mudou radicalmente. Em vez de vender apenas a neutralização técnica, os marqueteiros adicionaram um perfume floral intenso e reposicionaram o produto como o toque final de limpeza. A dona de casa passou a borrifar o spray logo após arrumar a cama, transformando o perfume agradável na recompensa imediata.",
+          "visual": "A close-up of a hand spraying a fine mist of liquid into the air near a freshly made bed.",
+          "visuais": [
+            "A medium shot of sunlight streaming through clean sheer curtains onto a neat bedroom interior.",
+            "A macro detail of colorful perfume droplets glistening on a piece of soft blue fabric."
+          ],
+          "ambiente": "",
+          "personagens": [],
+          "cenario": "s5",
+          "_ia": "gemini",
+          "capitulo": "O Motor Invisível: O Desejo",
+          "id": "c13"
+        },
+        {
+          "secao": 2,
+          "narracao": "As vendas dispararam da noite para o dia. O produto virou um fenômeno global não porque resolvia um problema oculto, mas porque criava um ritual com recompensa sensorial palpável. Para criar ou alterar qualquer comportamento duradouro na sua rotina, você precisa despertar esse mesmo anseio prévio e garantir que a recompensa seja clara e imediata.",
+          "visual": "A wide shot of a busy retail store checkout counter with rows of products under warm track lighting.",
+          "visuais": [
+            "A close-up of hands neatly folding crisp white bedsheets in a sunlit room.",
+            "A medium shot of a clean modern living room reflecting warm morning light."
+          ],
+          "ambiente": "",
+          "personagens": [],
+          "cenario": "s5",
+          "_ia": "gemini",
+          "capitulo": "O Motor Invisível: O Desejo",
+          "id": "c14"
+        },
+        {
+          "secao": 3,
+          "narracao": "A uma luz fraca de uma lâmpada pendurada, homens sentam-se em círculo num porão de teto baixo, dividindo o peso de uma urgência invisível que insiste em retornar. Eles carregam cicatrizes antigas e o eco persistente de uma compulsão que quase destruiu suas vidas. Ali, na penumbra, o silêncio é cortado por confissões honestas sobre o medo de ceder novamente.",
+          "visual": "Medium shot of a desperate man speaking in a dimly lit basement circle, wooden chairs, warm hanging lamp overhead, expressive sorrow on face.",
+          "visuais": [
+            "Close-up on a man's hands tightly gripping the wood of a folding chair in a support group meeting.",
+            "Wide shot of a support group circle in a vintage basement with exposed brick walls and shadows."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p2"
+          ],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "A Regra de Ouro da Transformação",
+          "id": "c15"
+        },
+        {
+          "secao": 3,
+          "narracao": "Durante décadas, acreditou-se que apagar um hábito ruim exigia força de vontade absoluta, como se fosse possível arrancar a raiz de um comportamento indesejado pela força pura. A neurociência moderna revela o engano dessa premissa. Os circuitos gravados nos gânglios basais não desaparecem. Eles permanecem latentes na estrutura cerebral, prontos para reativar ao menor sinal de estresse.",
+          "visual": "Macro detail of glowing neural pathways firing across a digital brain scan on a dark laboratory monitor.",
+          "visuais": [
+            "Medium shot of a scientist pointing at complex neural pathways on a computer screen in a bright lab.",
+            "Close-up of a human brain model showing deep basal ganglia structures highlighted in blue light."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p4"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "A Regra de Ouro da Transformação",
+          "id": "c16"
+        },
+        {
+          "secao": 3,
+          "narracao": "A chave para a mudança não é apagar o circuito, mas interceptá-lo. Para transformar uma conduta nociva, o método exige preservar a deixa original que inicia o ciclo e garantir a entrega da mesma recompensa que o cérebro tanto deseja. A única variável que se altera nessa equação é o caminho intermediário, a rotina executada entre o gatilho e o prêmio.",
+          "visual": "Over-the-shoulder shot of a person sketching a circular neurological habit loop on a chalkboard.",
+          "visuais": [
+            "Close-up of chalk writing the words cue routine reward on a dark slate board.",
+            "Medium shot of hands holding a notebook outlining a behavioral flowchart under desk lamp light."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p2"
+          ],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "A Regra de Ouro da Transformação",
+          "id": "c17"
+        },
+        {
+          "secao": 3,
+          "narracao": "O cofundador dos Alcoólicos Anônimos compreendeu essa engrenagem ao observar que tentar parar de beber apenas por proibição moral costumava falhar. Ele percebeu que a bebida em si não era o único objetivo, mas sim a busca por alívio emocional, fuga da ansiedade e conexão humana. O grupo passou a oferecer exatamente essa recompensa social, substituindo o copo de álcool pela conversa franca.",
+          "visual": "Medium shot of a man from the 1930s listening intently to a speaker in a community hall meeting.",
+          "visuais": [
+            "Close-up of a vintage pocket watch ticking on a wooden chair armrest during a meeting.",
+            "Low angle shot of two men shaking hands warmly in a dimly lit basement room."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p2"
+          ],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "A Regra de Ouro da Transformação",
+          "id": "c18"
+        },
+        {
+          "secao": 3,
+          "narracao": "Na vida prática, essa estratégia transforma a forma como lidamos com qualquer impulso destrutivo, seja o vício em doces na hora do tédio ou a procrastinação crônica no trabalho. Ao identificar conscientemente o gatilho exato e o ganho emocional real por trás da ação, qualquer pessoa consegue desenhar um novo comportamento substituto, vencendo compulsões arraigadas sem depender de sofrimento desnecessário.",
+          "visual": "Close-up of a person writing in a journal at a wooden desk by a window with soft morning light.",
+          "visuais": [
+            "Medium shot of a person smiling while organizing a schedule planner on a clean table.",
+            "Extreme close-up of a fountain pen writing notes on crisp white paper."
+          ],
+          "ambiente": "chuva",
+          "personagens": [],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "A Regra de Ouro da Transformação",
+          "id": "c19"
+        },
+        {
+          "secao": 4,
+          "narracao": "Uma noite chuvosa de 1934. Bill Wilson caminha pela calçada escura, lutando contra o impulso avassalador de entrar em mais um bar. Anos de tentativa e erro ruíram diante da primeira grande crise de sua vida profissional. A força de vontade sozinha não resistiu à pressão. As rotinas que ele jurou modificar desmoronaram quando a dor e o estresse atingiram seu limite absoluto.",
+          "visual": "A 40-year-old Caucasian male from the 1930s with slicked-back dark brown hair, wearing a brown three-piece tweed suit, walking alone on a wet city sidewalk under a dark rainy night.",
+          "visuais": [
+            "Close-up of a man's wet leather shoes stepping heavily onto a rain-slicked pavement.",
+            "Over the shoulder shot of a man looking through the glowing window of a warm tavern into the dark night."
+          ],
+          "ambiente": "chuva",
+          "personagens": [
+            "p2"
+          ],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "O Poder da Crença e o Grupo",
+          "id": "c20"
+        },
+        {
+          "secao": 4,
+          "narracao": "A ciência demonstra que o cérebro humano busca refúgio em velhos padrões durante momentos de estresse extremo. Quando a rotina alterada é testada por uma crise, o circuito original dos gânglios basais tenta retomar o controle. É nesse momento crítico que a maioria das tentativas de mudança fracassa, provando que a nova conduta ainda é frágil diante do peso da adversidade.",
+          "visual": "A 35-year-old Hispanic female scientist with long black hair tied back in a ponytail, analyzing glowing brain scan displays in a dimly lit laboratory.",
+          "visuais": [
+            "Macro detail of a computer screen showing neural activity spiking under stress.",
+            "Low angle shot of glass mazes reflecting blue light on a clean laboratory counter."
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p4"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "O Poder da Crença e o Grupo",
+          "id": "c21"
+        },
+        {
+          "secao": 4,
+          "narracao": "Para que a transformação seja permanente, a substituição da rotina exige mais do que um plano individual. O livro aponta que a sustentabilidade do novo comportamento depende fundamentalmente da crença genuína. Não basta acreditar que a mudança é possível por esforço próprio; é preciso depositar essa confiança em algo maior, frequentemente encontrado na força coletiva de um grupo.",
+          "visual": "A dimly lit community hall basement in the 1940s, with wooden folding chairs arranged in a circle, exposed brick walls, and a warm hanging lamp casting soft light.",
+          "visuais": [
+            "Close-up of wooden folding chairs sitting empty in a quiet, shadowy room.",
+            "Medium shot of a warm hanging lamp swinging gently in an old basement hall."
+          ],
+          "ambiente": "",
+          "personagens": [],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "O Poder da Crença e o Grupo",
+          "id": "c22"
+        },
+        {
+          "secao": 4,
+          "narracao": "Bill Wilson descobriu essa verdade ao perceber que alcoólicos isolados quase sempre recaíam, enquanto aqueles que se uniam conseguições duradouras. Nascia ali a estrutura dos Alcoólicos Anônimos. A comunidade oferece um espaço onde a crença individual é validada e reforçada pelos pares, criando uma rede de segurança emocional que impede o retorno ao vício durante as tempestades da vida.",
+          "visual": "A 40-year-old Caucasian male from the 1930s with slicked-back dark brown hair, sitting in a circle of wooden chairs, speaking earnestly to unseen peers.",
+          "visuais": [
+            "Close-up of hands clasped together tightly in mutual support during a gathering.",
+            "Silhouette of people sitting in a circle inside a warm, dimly lit basement."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p2"
+          ],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "O Poder da Crença e o Grupo",
+          "id": "c23"
+        },
+        {
+          "secao": 4,
+          "narracao": "Essa dinâmica revela que a identidade pessoal está profundamente ligada aos grupos dos quais fazemos parte. Quando alguém adota um novo hábito rodeado por pessoas que compartilham da mesma fé na transformação, a nova crença deixa de ser uma escolha isolada e passa a ser uma verdade coletiva. O grupo sustenta a esperança quando a força de vontade individual se esgota.",
+          "visual": "A group of people sitting in a circle inside a vintage basement hall, seen from a wide angle under warm hanging lamp light.",
+          "visuais": [
+            "Over the shoulder shot focusing on a person listening intently in a supportive community circle.",
+            "Close-up of a person nodding with genuine understanding and renewed hope."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p2"
+          ],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "O Poder da Crença e o Grupo",
+          "id": "c24"
+        },
+        {
+          "secao": 4,
+          "narracao": "No mundo atual, essa lição se aplica a qualquer grande desafio de mudança pessoal ou coletiva. Dietas rigorosas, reestruturações de carreira ou superação de traumas raramente sobrevivem ao isolamento. A mudança duradoura floresce onde há comunidades estruturadas, comprovando que a crença compartilhada é a engrenagem invisível que torna o impossível realizável sob pressão.",
+          "visual": "A brightly lit modern retail aisle lined with organized shelves, seen through a blurred foreground of a supportive community gathering.",
+          "visuais": [
+            "Close-up of a person's hands holding a warm ceramic mug in a safe, quiet room.",
+            "Wide shot of an empty modern corridor with soft lighting, evoking a fresh start."
+          ],
+          "ambiente": "",
+          "personagens": [],
+          "cenario": "s5",
+          "_ia": "gemini",
+          "capitulo": "O Poder da Crença e o Grupo",
+          "id": "c25"
+        },
+        {
+          "secao": 5,
+          "narracao": "Em uma gigantesca fábrica de metal na década de oitenta, o chão de concreto treme sob o peso de caldeiras ferventes. O novo executivo-chefe caminha pelo setor sem falar de lucros ou corte de custos. Ele segura um relatório e para diante de uma placa de metal incandescente. Sua obsessão não é a produção, mas a integridade física de cada operário.",
+          "visual": "Medium shot of Paul O'Neill wearing a charcoal grey suit and safety goggles inside a massive industrial aluminum foundry, looking intently at heavy machinery.",
+          "visuais": [
+            "Close-up of Paul O'Neill's face reflecting the orange glow of molten metal in a factory.",
+            "Wide angle shot of towering steel structures and glowing industrial furnaces in a 1980s factory."
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "Hábitos Mestres: A Reação em Cadeia",
+          "id": "c26"
+        },
+        {
+          "secao": 5,
+          "narracao": "A liderança daquela multinacional entrou em pânico quando o dirigente colocou a segurança acima de qualquer meta financeira. Wall Street considerou a diretriz um suicídio comercial. No entanto, o executivo compreendia uma engrenagem oculta na psicologia das massas laborais: a existência de pontos de alavancagem conhecidos como hábitos angulares.",
+          "visual": "Low angle shot of steel walkways above a sprawling factory floor, with workers in hard hats moving in the background.",
+          "visuais": [
+            "Medium shot of industrial safety rails and warning signs gleaming under harsh factory lights.",
+            "Over the shoulder shot of Paul O'Neill reviewing blueprints and safety compliance charts."
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "Hábitos Mestres: A Reação em Cadeia",
+          "id": "c27"
+        },
+        {
+          "secao": 5,
+          "narracao": "Hábitos angulares são práticas específicas que atuam como catalisadores em sistemas complexos. Eles não mudam tudo de uma vez, mas geram pequenas vitórias pontuais. Ao iniciar uma reação em cadeia, essas vitórias desmantelam barreiras mentais arraigadas e provocam uma transformação automática em cascata por toda a organização ou vida individual.",
+          "visual": "Medium close-up of a worker's gloved hands meticulously inspecting a freshly molded piece of aluminum.",
+          "visuais": [
+            "Close-up of safety gear resting on a metal workbench inside the industrial plant.",
+            "Wide shot of empty factory workstations bathed in cool morning light through high windows."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "Hábitos Mestres: A Reação em Cadeia",
+          "id": "c28"
+        },
+        {
+          "secao": 5,
+          "narracao": "O efeito cumulativo das pequenas vitórias funciona como um redemoinho de autoconfiança. Quando um grupo ou uma pessoa consegue dominar uma única rotina desafiadora, a estrutura cerebral reprograma a percepção de capacidade. O sucesso em uma área menor transborda para hábitos financeiros, relacionamentos e produtividade sem esforço consciente adicional.",
+          "visual": "Medium shot of factory workers gathering in a circle during a safety briefing, nodding attentively.",
+          "visuais": [
+            "Close-up of a worker holding a clipboard and checking off a safety protocol list.",
+            "Low angle shot of workers walking with renewed confidence along an industrial corridor."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "Hábitos Mestres: A Reação em Cadeia",
+          "id": "c29"
+        },
+        {
+          "secao": 5,
+          "narracao": "Focar em um único ponto crítico reorganiza estruturas complexas sem a necessidade de imposição direta ou microgerenciamento. O dirigente da metalúrgica exigiu apenas que qualquer acidente fosse relatado imediatamente à diretoria, acompanhado de um plano para evitar a recorrência. Essa regra simples forçou os gerentes a conversarem com os operários.",
+          "visual": "Medium shot of Paul O'Neill speaking calmly to a group of senior managers in a boardroom.",
+          "visuais": [
+            "Close-up of a manager's hand pointing at a safety logbook on a wooden table.",
+            "Wide shot of a conference room with industrial blueprints spread across the center table."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "Hábitos Mestres: A Reação em Cadeia",
+          "id": "c30"
+        },
+        {
+          "secao": 5,
+          "narracao": "A exigência de segurança destravou a comunicação fabril que antes era bloqueada por hierarquias rígidas. Para evitar acidentes, os operários precisavam apontar falhas nos equipamentos. Ao corrigir as máquinas para evitar ferimentos, a empresa eliminou gargalos de produção, reduziu o desperdício de material e multiplicou o valor de mercado de forma espetacular.",
+          "visual": "Medium shot of molten aluminum pouring from a massive ladle into a casting mold with bright sparks flying.",
+          "visuais": [
+            "Close-up of glowing metal streams cooling into solid rectangular blocks.",
+            "Wide angle shot of the bustling factory floor operating at maximum efficiency."
+          ],
+          "ambiente": "brasas",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "Hábitos Mestres: A Reação em Cadeia",
+          "id": "c31"
+        },
+        {
+          "secao": 5,
+          "narracao": "A lição prática deste mecanismo é clara e desafiadora. Em vez de tentar reformar dezenas de comportamentos ao mesmo tempo na vida profissional ou pessoal, a estratégia inteligente consiste em identificar e priorizar a mudança de uma única alavanca decisiva. Encontrar o hábito angular correto é o atalho mais seguro para reescrever toda a trajetória de sucesso.",
+          "visual": "Medium shot of Paul O'Neill looking thoughtfully out of a large factory office window into the distance.",
+          "visuais": [
+            "Close-up of a silver wristwatch on Paul O'Neill's wrist as he rests his arm on the windowsill.",
+            "Extreme wide shot of the massive industrial complex under a clear daytime sky."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "Hábitos Mestres: A Reação em Cadeia",
+          "id": "c32"
+        },
+        {
+          "secao": 6,
+          "narracao": "Imagine um atendente de uma cafeteria movimentada. O turno começou há seis horas. O fluxo de clientes é constante, pedidos se acumulam e o barulho da máquina de café é ensurdecedor. Um cliente começa a gritar, insatisfeito com uma bebida que ele mesmo pediu errado. O atendente sente a irritação subir, o desejo de explodir é quase físico. Mas ele não explode. Ele mantém a calma, respira fundo e segue um roteiro ensaiado. Onde ele encontrou essa paciência extra no final de um dia exaustivo?",
+          "visual": "Extreme close-up on a young barista's tired eyes, sweat beading on his forehead, illuminated by the harsh, flickering fluorescent lights of a coffee shop counter.",
+          "visuais": [
+            "Medium shot of a chaotic coffee shop counter with steam rising from machines, a customer gesturing aggressively, and the barista standing still.",
+            "Close-up of the barista's hands gripping the edge of the counter tightly, knuckles white, before slowly relaxing."
+          ],
+          "ambiente": "poeira",
+          "personagens": [],
+          "cenario": "s5",
+          "_ia": "gemini",
+          "capitulo": "A Força de Vontade como Músculo",
+          "id": "c33"
+        },
+        {
+          "secao": 6,
+          "narracao": "A ciência descobriu que a força de vontade não é uma qualidade inata, algo com que você nasce ou não. Ela funciona exatamente como um músculo. Se você exige demais dele durante o dia — tomando decisões difíceis, resistindo a tentações ou controlando suas emoções — ele se cansa.",
+          "visual": "Low angle shot of a person sitting at a cluttered desk at night, staring at a computer screen, rubbing their temples in exhaustion.",
+          "visuais": [
+            "Macro detail of a clock ticking on a wall, showing late night hours, out of focus in the background.",
+            "Over the shoulder view of an empty notepad and a cold cup of coffee, symbolizing mental fatigue."
+          ],
+          "ambiente": "poeira",
+          "personagens": [],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "A Força de Vontade como Músculo",
+          "id": "c34"
+        },
+        {
+          "secao": 6,
+          "narracao": "Esse fenômeno é o esgotamento do ego. Ao chegar no final do dia, seu estoque de energia mental está vazio. É exatamente nesse momento que você desiste da dieta, perde a paciência com alguém ou procrastina tarefas cruciais.",
+          "visual": "Macro detail of a clock ticking on a wall, showing late night hours, out of focus in the background.",
+          "visuais": [
+            "Low angle shot of a person sitting at a cluttered desk at night, staring at a computer screen, rubbing their temples in exhaustion.",
+            "Over the shoulder view of an empty notepad and a cold cup of coffee, symbolizing mental fatigue."
+          ],
+          "ambiente": "poeira",
+          "personagens": [],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "A Força de Vontade como Músculo",
+          "id": "c35"
+        },
+        {
+          "secao": 6,
+          "narracao": "A boa notícia é que, como um músculo, a força de vontade pode ser fortalecida. O segredo não é ter uma reserva infinita, mas aprender a economizar. Grandes empresas perceberam isso ao treinar seus funcionários para antecipar pontos de inflexão.",
+          "visual": "Medium shot of a group of trainees in a bright room, listening intently, taking notes on manuals, looking focused and calm.",
+          "visuais": [
+            "Close-up of a trainer's hand pointing at a manual page with a flowchart, illustrating a 'if-then' scenario.",
+            "Close-up of a trainee nodding confidently, visualizing a difficult interaction while sitting in a calm training environment."
+          ],
+          "ambiente": "",
+          "personagens": [],
+          "cenario": "s5",
+          "_ia": "gemini",
+          "capitulo": "A Força de Vontade como Músculo",
+          "id": "c36"
+        },
+        {
+          "secao": 6,
+          "narracao": "Elas ensinam seus trabalhadores a criar planos de ação precisos: 'Se o cliente gritar, eu vou respirar fundo e repetir o pedido'. Ao decidir o que fazer antes de o problema acontecer, você retira a carga de decisão do momento de estresse.",
+          "visual": "Close-up of a trainer's hand pointing at a manual page with a flowchart, illustrating a 'if-then' scenario.",
+          "visuais": [
+            "Medium shot of a group of trainees in a bright room, listening intently, taking notes on manuals, looking focused and calm.",
+            "Close-up of a trainee nodding confidently, visualizing a difficult interaction while sitting in a calm training environment."
+          ],
+          "ambiente": "",
+          "personagens": [],
+          "cenario": "s5",
+          "_ia": "gemini",
+          "capitulo": "A Força de Vontade como Músculo",
+          "id": "c37"
+        },
+        {
+          "secao": 6,
+          "narracao": "Você não precisa usar sua força de vontade para decidir como reagir, porque a decisão já foi tomada.",
+          "visual": "Close-up of a trainee nodding confidently, visualizing a difficult interaction while sitting in a calm training environment.",
+          "visuais": [
+            "Medium shot of a group of trainees in a bright room, listening intently, taking notes on manuals, looking focused and calm.",
+            "Close-up of a trainer's hand pointing at a manual page with a flowchart, illustrating a 'if-then' scenario."
+          ],
+          "ambiente": "",
+          "personagens": [],
+          "cenario": "s5",
+          "_ia": "gemini",
+          "capitulo": "A Força de Vontade como Músculo",
+          "id": "c38"
+        },
+        {
+          "secao": 6,
+          "narracao": "Essa disciplina, quando exercitada em um setor da vida, cria um efeito cascata. Quando alguém decide treinar a força de vontade em uma área específica — como seguir uma rotina rigorosa de exercícios ou organizar as finanças — essa capacidade de foco acaba irradiando para outras partes do cotidiano.",
+          "visual": "Wide shot of a person jogging alone in a park at dawn, determined expression, focused on the path ahead, with the city skyline in the distance.",
+          "visuais": [
+            "Close-up of the person's feet hitting the pavement in a rhythmic, steady pattern, signaling discipline.",
+            "Medium shot of the person looking at a budget planner on a table, writing down numbers with a focused, calm expression."
+          ],
+          "ambiente": "neve",
+          "personagens": [],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "A Força de Vontade como Músculo",
+          "id": "c39"
+        },
+        {
+          "secao": 6,
+          "narracao": "O cérebro aprende a conservar energia e a tomar decisões melhores sob pressão. A pessoa para de reagir aos impulsos e passa a agir conforme um planejamento, preservando sua energia mental para os desafios que realmente importam.",
+          "visual": "Close-up of the person's feet hitting the pavement in a rhythmic, steady pattern, signaling discipline.",
+          "visuais": [
+            "Wide shot of a person jogging alone in a park at dawn, determined expression, focused on the path ahead, with the city skyline in the distance.",
+            "Medium shot of the person looking at a budget planner on a table, writing down numbers with a focused, calm expression."
+          ],
+          "ambiente": "neve",
+          "personagens": [],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "A Força de Vontade como Músculo",
+          "id": "c40"
+        },
+        {
+          "secao": 6,
+          "narracao": "Isso é vital hoje porque vivemos em um ambiente de sobrecarga de escolhas. Se você deixa para decidir seu comportamento na hora do aperto, você já perdeu. A frustração de perder o autocontrole não é um defeito de caráter; é apenas uma falha biológica de gerenciamento de energia. Ao identificar seus momentos de maior vulnerabilidade e traçar rotinas de resposta prévias, você para de desperdiçar sua força de vontade em brigas que não precisa travar, garantindo que sua energia dure até o final do dia.",
+          "visual": "Extreme wide shot of a person standing at a busy intersection, looking composed while traffic flows around them, symbolizing control amidst chaos.",
+          "visuais": [
+            "Close-up of a person's face taking a deep, controlled breath before entering a crowded office meeting.",
+            "Side profile of the same person opening a planner, reviewing a list of pre-decided tasks, looking calm and prepared."
+          ],
+          "ambiente": "poeira",
+          "personagens": [],
+          "cenario": "s5",
+          "_ia": "gemini",
+          "capitulo": "A Força de Vontade como Músculo",
+          "id": "c41"
+        },
+        {
+          "secao": 7,
+          "narracao": "A sala de cirurgia é um campo de silêncio tenso. O cirurgião chefe comanda o procedimento, mas a enfermeira percebe um erro grave na contagem das gazes. Ela hesita. O medo de desafiar a autoridade é um hábito enraizado. Ninguém fala nada. O paciente corre perigo real. Essa tensão invisível não está no manual da empresa, mas é o que define quem manda e quem se cala.",
+          "visual": "A tense surgical operating room with a bright overhead lamp casting shadows on a patient covered in blue drapes.",
+          "visuais": [
+            "Extreme close-up of a surgeon's focused eyes behind a mask",
+            "Over the shoulder shot of a nurse looking anxiously at the surgeon during a procedure"
+          ],
+          "ambiente": "poeira",
+          "personagens": [],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "Padrões Ocultos nas Organizações",
+          "id": "c42"
+        },
+        {
+          "secao": 7,
+          "narracao": "Organizações não são máquinas comandadas por organogramas perfeitos. Elas são ecossistemas complexos, movidos por hábitos coletivos. Quando você entra em uma empresa, você não segue apenas as regras oficiais. Você aprende as tréguas tácitas. São acordos silenciosos entre departamentos para evitar atritos. Eu não interfiro no seu setor, você não questiona o meu. Isso cria uma estabilidade aparente, mas extremamente perigosa para a inovação.",
+          "visual": "A wide, cold shot of a sterile grey office corridor with rows of identical doors under harsh fluorescent lights.",
+          "visuais": [
+            "Medium shot of two employees walking past each other in a hallway without making eye contact",
+            "Close-up of a hand stamping a document with a heavy iron stamp"
+          ],
+          "ambiente": "",
+          "personagens": [],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "Padrões Ocultos nas Organizações",
+          "id": "c43"
+        },
+        {
+          "secao": 7,
+          "narracao": "Esses pactos implícitos de convivência são hábitos organizacionais. Eles surgem para poupar energia mental da equipe. É mais fácil evitar o conflito do que resolvê-lo. Com o tempo, esses hábitos se sedimentam. O problema é que, muitas vezes, eles protegem ineficiências. O hábito se torna: sempre fizemos assim para não ter briga. A cultura da empresa congela e qualquer mudança real se torna quase impossível.",
+          "visual": "A silhouette of office workers sitting around a table in a dimly lit meeting room, with one person looking away.",
+          "visuais": [
+            "Close-up of a wall clock ticking in a silent, empty office",
+            "High angle shot looking down at rows of empty cubicles at night"
+          ],
+          "ambiente": "poeira",
+          "personagens": [],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "Padrões Ocultos nas Organizações",
+          "id": "c44"
+        },
+        {
+          "secao": 7,
+          "narracao": "O exemplo clássico ocorreu em um grande hospital. Médicos e enfermeiros viviam em uma guerra fria silenciosa. O cirurgião era o rei absoluto; a enfermagem, apenas executora. Se um enfermeiro notasse um erro, preferia calar-se a enfrentar a fúria da hierarquia. A trégua era clara: a hierarquia manda, a equipe obedece. Até que um erro cirúrgico grave aconteceu, resultando em uma tragédia evitável que abalou a estrutura do hospital.",
+          "visual": "Close-up of an EKG monitor beeping with a steady red line in a dark hospital room.",
+          "visuais": [
+            "Handheld camera shot of a chaotic, brightly lit surgical room with medical staff moving quickly",
+            "Low angle shot of a senior surgeon shouting, with nurses looking down"
+          ],
+          "ambiente": "poeira",
+          "personagens": [],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "Padrões Ocultos nas Organizações",
+          "id": "c45"
+        },
+        {
+          "secao": 7,
+          "narracao": "A crise foi o estopim necessário. A direção do hospital percebeu que a trégua estava matando pacientes. Eles usaram aquele desastre para quebrar os hábitos antigos. Reescreveram os protocolos, forçando a comunicação horizontal obrigatória. Agora, a hierarquia perdia para a segurança do paciente. O hábito de obedecer sem questionar foi substituído pelo hábito de comunicar qualquer dúvida imediatamente. A crise renovou os processos e salvou vidas futuras.",
+          "visual": "Medium shot of a hospital board meeting where a director is pointing at a whiteboard with new safety charts.",
+          "visuais": [
+            "Close-up of a new safety protocol document being signed by a doctor",
+            "Wide shot of a surgical team performing a pre-operation briefing in a circle"
+          ],
+          "ambiente": "",
+          "personagens": [],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "Padrões Ocultos nas Organizações",
+          "id": "c46"
+        },
+        {
+          "secao": 7,
+          "narracao": "Isso importa porque a produtividade real não vem de um memorando enviado pela chefia. Ela nasce das rotinas coletivas. Líderes eficazes não perdem tempo brigando contra a hierarquia. Eles buscam essas tréguas invisíveis. Quando você entende que a equipe opera por hábitos sedimentados, você para de dar ordens vãs. Você foca em renegociar os acordos que travam o progresso e cria novas rotinas que permitam a honestidade.",
+          "visual": "Profile shot of a leader looking at a diverse team standing in a modern, collaborative office space.",
+          "visuais": [
+            "Close-up of two colleagues shaking hands firmly, signifying a new agreement",
+            "Wide shot of a bright, open-plan office space where people are talking freely"
+          ],
+          "ambiente": "",
+          "personagens": [],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "Padrões Ocultos nas Organizações",
+          "id": "c47"
+        },
+        {
+          "secao": 8,
+          "narracao": "As prateleiras dos grandes centros comerciais escondem um mapa silencioso sobre a sua vida pessoal. Cada item colocado no carrinho revela transições profundas antes mesmo que você perceba a mudança. O mercado observa atentamente as repetições de consumo para desenhar perfis detalhados. Nenhuma compra é isolada ou casual; tudo faz parte de um fluxo previsível de comportamento ditado por necessidades inconscientes e novos ciclos cotidianos.",
+          "visual": "Extreme wide shot of modern retail aisles under bright fluorescent lights, rows of organized shelves stocked with personal care products, polished concrete floor reflecting overhead illumination.",
+          "visuais": [
+            "Close-up of shopping cart wire frame sliding forward along a polished retail floor, low angle shot.",
+            "Over the shoulder shot of a consumer looking at rows of cosmetic bottles on a well lit supermarket shelf."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p5"
+          ],
+          "cenario": "s5",
+          "_ia": "gemini",
+          "capitulo": "Manipulação e Previsão de Consumo",
+          "id": "c48"
+        },
+        {
+          "secao": 8,
+          "narracao": "As rotinas humanas mais estabelecidas tornam-se extremamente frágeis durante momentos críticos de transição. Quando alguém muda de casa, casa-se ou aguarda a chegada de um filho, os antigos hábitos de consumo sofrem rupturas profundas. Nessas janelas específicas de vulnerabilidade, o cérebro busca novas referências automáticas para economizar energia mental. As barreiras usuais caem por terra, abrindo espaço para marcas conquistarem fidelidade duradoura.",
+          "visual": "Medium shot of a pregnant woman standing in a bright corridor, holding a soft pastel yellow cardigan against her shoulder, looking thoughtful.",
+          "visuais": [
+            "Macro detail of hands sorting through stacked cardboard moving boxes in a softly lit room.",
+            "Silhouette shot of a person walking past a large window at dusk, soft warm glow illuminating the interior."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p5"
+          ],
+          "cenario": "s5",
+          "_ia": "gemini",
+          "capitulo": "Manipulação e Previsão de Consumo",
+          "id": "c49"
+        },
+        {
+          "secao": 8,
+          "narracao": "Para evitar a rejeição imediata, grandes corporações aplicam uma técnica sutil de camuflagem comercial. O produto inovador é inserido estrategicamente no meio de referências visuais antigas e familiares. O consumidor não percebe a novidade como uma ruptura estranha, mas como uma extensão natural de sua rotina anterior. A embalagem, a disposição nas prateleiras e as cores dialogam diretamente com a memória afetiva, contornando a resistência racional do comprador.",
+          "visual": "Close-up of retail shelves displaying new boxes arranged neatly between traditional household brands, soft focus background.",
+          "visuais": [
+            "Low angle shot of a grocery store aisle ceiling with glowing signs pointing toward personal care sections.",
+            "Over the shoulder shot focusing on hands picking up a new product box surrounded by familiar items."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p5"
+          ],
+          "cenario": "s5",
+          "_ia": "gemini",
+          "capitulo": "Manipulação e Previsão de Consumo",
+          "id": "c50"
+        },
+        {
+          "secao": 8,
+          "narracao": "Analistas de redes de varejo desenvolveram algoritmos capazes de identificar consumidoras grávidas através de mudanças discretas na compra de loções sem cheiro e suplementos vitamínicos. O sistema cruza dados de dezenas de produtos aparentemente desconexos para calcular a probabilidade exata da gravidez. Com essas informações valiosas em mãos, a empresa passa a enviar cupons de desconto direcionados para fraldas e roupas de bebê antes mesmo que a própria família divulgue a novidade.",
+          "visual": "Medium shot of a laboratory computer monitor displaying complex data graphs and consumer trend lines under cool blue lighting.",
+          "visuais": [
+            "Close-up of a data analyst's hands typing rapidly on a sleek mechanical keyboard.",
+            "Over the shoulder shot of glowing digital numbers shifting on a modern computer display."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p4"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "Manipulação e Previsão de Consumo",
+          "id": "c51"
+        },
+        {
+          "secao": 8,
+          "narracao": "Compreender essa dinâmica revela como o mercado estuda minuciosamente os gatilhos mentais para induzir escolhas automatizadas. Quando a rotina sofre abalos, as defesas psicológicas enfraquecem e o comportamento torna-se altamente previsível. Reconhecer essas táticas de manipulação devolve ao indivíduo o controle sobre suas próprias decisões, permitindo escapar das armadilhas invisíveis que transformam momentos vulneráveis de transição em lucros corporativos.",
+          "visual": "Wide shot of a modern retail corridor with polished reflective floors, empty of people, emphasizing the scale of automated consumer spaces.",
+          "visuais": [
+            "Close-up of a person holding a smartphone displaying retail discount coupons in a brightly lit store.",
+            "Low angle shot looking up at towering retail shelves filled with identical consumer goods."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p5"
+          ],
+          "cenario": "s5",
+          "_ia": "gemini",
+          "capitulo": "Manipulação e Previsão de Consumo",
+          "id": "c52"
+        },
+        {
+          "secao": 9,
+          "narracao": "Em mil novecentos e cinquenta e cinco, o ônibus de Montgomery avança sob a luz cinzenta da tarde. Nos bancos da frente, passageiros brancos observam em silêncio a tensão que cresce no ar. No banco designado para pessoas negras, uma mulher decide que não vai mais se levantar. A recusa de Rosa Parks não é um ato isolado de bravura pessoal, mas o estopim de uma engrenagem social invisível que estava pronta para entrar em movimento.",
+          "visual": "Medium close up of a vintage 1950s public bus interior, atmospheric lighting streaming through rain-streaked windows, showing a concerned African American woman sitting near the middle row",
+          "visuais": [
+            "Low angle shot of chrome handrails inside a 1950s city bus under dim overcast light",
+            "Over the shoulder shot focusing on green leatherette seats inside a vintage public transport vehicle"
+          ],
+          "ambiente": "chuva",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "Movimentos Sociais e a Força dos Laços",
+          "id": "c53"
+        },
+        {
+          "secao": 9,
+          "narracao": "Grandes revoluções não começam com planos abstratos. Elas nascem nos laços fortes de amizade e confiança mútua entre pequenos grupos. Quando o protesto é deflagrado, a indignação precisa contagiar a comunidade ao redor. É aqui que entram os laços fracos, os conhecidos distantes, colegas de trabalho e vizinhos que amplificam a mensagem e criam uma pressão social irresistível para que a multidão participe.",
+          "visual": "Wide angle shot of a dimly lit community hall with wooden folding chairs arranged in a circle, filled with diverse community members talking quietly",
+          "visuais": [
+            "Macro detail of hands holding weathered flyers and notes inside a crowded meeting room",
+            "Medium shot of community leaders discussing strategy under a warm hanging lamp"
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "Movimentos Sociais e a Força dos Laços",
+          "id": "c54"
+        },
+        {
+          "secao": 9,
+          "narracao": "Para que uma revolta momentânea não desapareça com o cansaço, a energia da multidão precisa se transformar em novos hábitos institucionais. O boicote aos ônibus em Montgomery exigiu a criação de um sistema complexo e diário de caronas solidárias. Igrejas locais organizaram rotinas alternativas de transporte que funcionaram rigorosamente por mais de um ano, sustentando a luta até que a lei segregacionista caísse.",
+          "visual": "Medium shot of vintage automobiles lined up in a dusty parking lot during dawn, people organizing carpool logistics",
+          "visuais": [
+            "Close up of hands writing schedules on a paper clipboard with a wooden pencil",
+            "Low angle shot of community members stepping into a parked car for a coordinated ride"
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "Movimentos Sociais e a Força dos Laços",
+          "id": "c55"
+        },
+        {
+          "secao": 9,
+          "narracao": "Isso importa porque explica como ideias marginais saem da indignação isolada e se tornam revoluções práticas. A transformação social duradoura não depende apenas de carisma ou de leis impostas de cima para baixo. Ela exige a arquitetura cuidadosa de novos comportamentos coletivos, onde cada pessoa passa a cumprir uma rotina compartilhada que torna a mudança inevitável e permanente na vida de toda a sociedade.",
+          "visual": "Wide tracking shot of people walking together down a historic city street under the warm glow of early morning sunlight",
+          "visuais": [
+            "Close up of diverse hands clasping together in unity during a community gathering",
+            "Extreme wide shot of a city skyline at dawn with soft light spreading over classic architecture"
+          ],
+          "ambiente": "neve",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "Movimentos Sociais e a Força dos Laços",
+          "id": "c56"
+        },
+        {
+          "secao": 10,
+          "narracao": "Em um tribunal silencioso, um homem é julgado por um crime cometido durante o sono profundo. Ele alega que não teve escolha, que seu corpo agiu sozinho, tomado por um distúrbio raro. A defesa aponta para os labirintos do cérebro automatizado, onde a consciência parece ausente. Mas a linha entre o impulso biológico e a responsabilidade pessoal permanece tênue, exigindo respostas claras sobre quem realmente comanda nossas ações cotidianas.",
+          "visual": "Extreme close-up of a wooden gavel resting on a judge bench in a dimly lit courtroom, shallow depth of field",
+          "visuais": [
+            "Medium shot of a courtroom audience sitting quietly under soft shadows, vintage wood architecture",
+            "Low angle shot of a solitary wooden chair in an empty courtroom, dramatic side lighting"
+          ],
+          "ambiente": "poeira",
+          "personagens": [],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "A Neurologia da Responsabilidade Livre",
+          "id": "c57"
+        },
+        {
+          "secao": 10,
+          "narracao": "Quando um comportamento se torna automático, o cérebro desliga os centros de deliberação consciente para economizar energia. No entanto, existe uma diferença fundamental entre impulsos inconscientes, como o sonambulismo, e os vícios que o marketing manipula diariamente. Embora ambos pareçam fora de controle, os hábitos automatizados deixam rastros claros de deixa e recompensa, tornando-se acessíveis à intervenção deliberada do indivíduo.",
+          "visual": "Medium shot of a scientist looking at glowing brain scan monitors in a dark research facility",
+          "visuais": [
+            "Close-up of human hands typing rapidly on a vintage keyboard, harsh desk lamp light",
+            "Macro detail of neural connection graphics glowing softly on a computer screen"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p4"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "A Neurologia da Responsabilidade Livre",
+          "id": "c58"
+        },
+        {
+          "secao": 10,
+          "narracao": "A consciência do mecanismo de deixa, rotina e recompensa transforma-se em um divisor de águas ético e prático. A partir do momento em que você entende a engrenagem que governa seus impulsos, a ignorância deixa de ser uma desculpa válida. O livre-arbítrio não reside em evitar que os hábitos se formem, mas na obrigação intransferível de confrontá-los assim que seus padrões se tornam evidentes para a mente.",
+          "visual": "Over the shoulder shot of a person writing in a leather-bound journal by the light of a single desk lamp",
+          "visuais": [
+            "Close-up of a fountain pen writing precise notes on aged paper, warm light",
+            "Silhouette of a person standing by a tall window at dusk, looking out at a city skyline"
+          ],
+          "ambiente": "poeira",
+          "personagens": [],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "A Neurologia da Responsabilidade Livre",
+          "id": "c59"
+        },
+        {
+          "secao": 10,
+          "narracao": "Para ilustrar essa divisão, a análise forense contrasta dois mundos distintos. De um lado, pacientes com distúrbios graves de sono que cometem atos violentos sem qualquer registro consciente em sua memória. Do outro, jogadores compulsivos e consumidores que respondem automaticamente a gatilhos comerciais perfeitamente reconhecíveis. Enquanto o primeiro grupo é refém da biologia, o segundo possui todos os elementos necessários para mapear e alterar suas rotinas destrutivas.",
+          "visual": "Medium shot of a vintage wooden table with scattered case files and a desk lamp in a dark office",
+          "visuais": [
+            "Close-up of a hand turning the pages of an old dossier under warm incandescent light",
+            "Wide shot of an empty hallway in a research institute, long shadows cast on the floor"
+          ],
+          "ambiente": "",
+          "personagens": [],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "A Neurologia da Responsabilidade Livre",
+          "id": "c60"
+        },
+        {
+          "secao": 10,
+          "narracao": "Isso importa porque elimina desculpas fáceis e devolve o protagonismo a quem decide mudar. O autoconhecimento neurológico não é apenas uma curiosidade científica, mas a ferramenta definitiva para transferir o comando da própria vida. Ao assumir o dever de diagnosticar e reconstruir os próprios gatilhos, cada pessoa descobre que o destino não é traçado por correntes invisíveis, mas pelas escolhas conscientes que faz todos os dias.",
+          "visual": "Medium shot of a person walking purposefully down a brightly lit corridor toward an open door",
+          "visuais": [
+            "Close-up of feet stepping firmly onto a polished wooden floor, cinematic lighting",
+            "Wide shot of a person standing tall against a bright morning window, ready for a new day"
+          ],
+          "ambiente": "",
+          "personagens": [],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "A Neurologia da Responsabilidade Livre",
+          "id": "c61"
+        }
+      ]
+    },
+    {
+      "tipo": "historia",
+      "nome": "Montgomery bus boycott",
+      "cenas": [
+        {
+          "capitulo": "A Faísca na Cidade Dividida",
+          "narracao": "Montgomery, Alabama, 1955. As leis de seguração racial ditam cada passo na cidade. Nos ônibus públicos, os lugares da frente pertencem aos brancos. Os negros, que formam a vasta maioria dos passageiros, são empurrados para o fundo e obrigados a ceder seus lugares se os assentos dianteiros lotarem. A tensão nas ruas está prestes a transbordar.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "Wide angle shot of a segregated city street in Montgomery in 1955, vintage buses passing by, harsh afternoon sun, cinematic lighting, historical drama style.",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c62"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Nesse dia de dezembro, Rosa Parks decide que não vai mais aceitar a humilhação. Sentada na primeira fileira da seção mista, ela recusa a ordem do motorista para levantar-se e entregar seu lugar a um homem branco. A sua prisão é o estopim de uma revolução silenciosa que vai abalar os alicerces do país inteiro.",
+          "foto": "File:Rosaparks busdiagram.jpg",
+          "fotos_extra": [],
+          "visual": "Close-up of a vintage bus interior diagram showing passenger seating arrangements, dramatic moody lighting, focus on details.",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c63"
+        },
+        {
+          "capitulo": "",
+          "narracao": "A resposta da comunidade negra é imediata e organizada nas sombras. Líderes locais como E.D. Nixon e a ativista Jo Ann Robinson entram em ação. Panfleto por panfleto, eles convocam um boicote total aos ônibus para a próxima segunda-feira. Ninguém imaginava a força que aquela decisão coletiva ganharia.",
+          "foto": "File:Montgomery Improvement Association, flyer on bus desegregation, c. 1956 (NYPL).jpg",
+          "fotos_extra": [],
+          "visual": "Macro detail of historical printed flyers on a wooden table, sepia tone, dramatic side lighting, documentary aesthetic.",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c64"
+        },
+        {
+          "capitulo": "A Máquina de Solidariedade",
+          "narracao": "Na segunda-feira de manhã, os ônibus circulam vazios. O que parecia impossível acontece: milhares de trabalhadores, estudantes e donas de casa decidem caminhar quilômetros sob a chuva ou pegar caronas em um sistema de transporte alternativo criado do zero. A cidade tenta sufocar o movimento, mas a união resiste.",
+          "foto": "File:Rosa Parks Bus.jpg",
+          "fotos_extra": [],
+          "visual": "Exterior shot of an empty vintage Montgomery City Lines bus parked on a gray street, overcast daylight, cinematic realism.",
+          "ambiente": "chuva",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c65"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Para manter o boicote vivo, a recém-criada Associação de Melhoramento de Montgomery elege um jovem pastor recém-chegado à cidade: Martin Luther King Jr. Sem tempo para ser intimidado pelas autoridades locais, ele assume a liderança e transforma o descontentamento popular em um movimento inabalável de resistência pacífica.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "Low angle shot of a young black minister speaking with intense passion inside a dimly lit historical church, warm candlelight, dramatic shadows.",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c66"
+        },
+        {
+          "capitulo": "",
+          "narracao": "A pressão econômica sobre a empresa de transportes é brutal. Para contornar a proibição de caronas solidárias, taxistas negros cobram apenas dez centavos por corrida, o mesmo preço da passagem de ônibus. A prefeitura tenta multar os motoristas e cortar os seguros dos carros, mas a comunidade encontra novas rotas e soluções.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "Over-the-shoulder shot of people sharing rides in a vintage car during early morning rush hour, city sidewalks crowded with pedestrians walking.",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c67"
+        },
+        {
+          "capitulo": "O Preço da Coragem",
+          "narracao": "A reação violenta dos grupos supremacistas não tarda. Casas de líderes e igrejas são alvo de atentados a bomba. Martin Luther King tem sua residência atacada, mas diante de uma multidão furiosa armada com paus e pedras, ele ergue a voz e implora paz. A resposta ao ódio deve ser estritamente o amor e a não-violência.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "Silhouette of a man standing on a porch addressing an angry crowd at night, warm glow from streetlamps, deep shadows, cinematic tension.",
+          "ambiente": "brasas",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c68"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Líderes do movimento são presos e indiciados sob leis arcaicas. Em vez de se esconderem, eles marcham até a delegacia para se entregar voluntariamente, transformando a prisão em um símbolo de desafio. A imagem de Rosa Parks tendo suas impressões digitais registradas viaja o mundo e atrai os olhos de toda a nação para Montgomery.",
+          "foto": "File:Rosa Parks being fingerprinted by Deputy Sheriff D.H. Lackey after being arrested for refusing to give up her seat for a white passenger on a segregated municipal bus in Montgomery, Alabama.jpg",
+          "fotos_extra": [
+            "File:Rosa Parks being fingerprinted by Deputy Sheriff D.H. Lackey after being arrested on February 22, 1956, during the Montgomery bus boycott.jpg"
+          ],
+          "visual": "Close-up of hands during a historical fingerprinting process in a police station, harsh fluorescent lighting, gritty documentary style.",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c69"
+        },
+        {
+          "capitulo": "A Queda dos Muros",
+          "narracao": "A batalha judicial chega à Suprema Corte dos Estados Unidos. Meses depois, a decisão final é implacável: as leis de segregação nos ônibus do Alabama são oficialmente declaradas inconstitucionais. Após trezentos e oitenta e dois dias de sacrifício, o boicote chega ao fim com uma vitória histórica.",
+          "foto": "File:381 days 01.jpg",
+          "fotos_extra": [],
+          "visual": "Wide angle shot of a museum exhibition space displaying historical civil rights documents in glass cases, dramatic spotlight, cinematic depth.",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c70"
+        },
+        {
+          "capitulo": "",
+          "narracao": "No dia seguinte ao fim da proibição, Rosa Parks e outros líderes embarcam nos ônibus e sentam-se onde quiserem. A vitória em Montgomery coroa a luta coletiva e projeta Martin Luther King para a liderança do movimento pelos direitos civis no país, provando que a mudança profunda é possível quando o povo se mantém unido.",
+          "foto": "File:Rosa Parks 1956.jpg",
+          "fotos_extra": [],
+          "visual": "Medium shot of Rosa Parks sitting near the front of a desegregated bus smiling calmly, natural morning light through windows, historical realism.",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c71"
+        },
+        {
+          "capitulo": "A Conexão com O Poder do Hábito",
+          "narracao": "O que a história de Montgomery revela sobre a ciência da mudança? O livro 'O Poder do Hábito' explica que para transformar uma rotina ruim é preciso identificar seu ciclo completo: a deixa que dispara o comportamento e a recompensa buscada pelo cérebro. No boicote, a deixa era a ordem injusta do motorista; a recompensa coletiva era a dignidade.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "Macro detail of vintage clock gears turning slowly, dramatic side lighting, symbolizing cycles of behavior and systemic routines.",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c72"
+        },
+        {
+          "capitulo": "",
+          "narracao": "O movimento também aplicou a regra de ouro da mudança: os líderes não tentaram eliminar o hábito de se locomover pela cidade, mas alteraram deliberadamente a ação intermediária. Em vez de entrarem pelos fundos e pagarem a passagem de cabeça baixa, os cidadãos passaram a caminhar, pegar caronas ou usar táxis solidários.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "Low angle shot of leather shoes walking purposefully along a concrete sidewalk, gritty texture, morning mist, cinematic composition.",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c73"
+        },
+        {
+          "capitulo": "",
+          "narracao": "A força de vontade da população foi tratada como energia finita, protegida e multiplicada através do apoio comunitário. Mudanças profundas só se sustentam quando compartilhadas com um grupo que reforça a nova identidade desejada. As igrejas e os comitês locais criaram essa rede de suporte inquebrável.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "Close-up of hands clasped together in solidarity inside a community meeting room, warm interior lighting, emotional depth.",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c74"
+        },
+        {
+          "capitulo": "",
+          "narracao": "No fim, o boicote aos ônibus de Montgomery mostra que hábitos sociais gigantescos emergem de círculos de amizade próxima e se espalham pela pressão de redes comunitárias. Qual é o hábito coletivo que você acredita ter o poder de transformar a realidade ao seu redor hoje? Deixe sua resposta nos comentários.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "Wide cinematic shot of a modern city street at twilight, warm streetlights glowing, deep blue hour sky, reflective mood.",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c75"
+        }
+      ],
+      "fontes": [
+        "https://en.wikipedia.org/wiki/Montgomery_bus_boycott"
+      ],
+      "titulo_cartao": "O Boicote aos Ônibus de Montgomery"
+    }
+  ],
+  "fontes_livro": [
+    "https://pt.wikipedia.org/wiki/O_Poder_do_H%C3%A1bito",
+    "https://en.wikipedia.org/wiki/The_Power_of_Habit",
+    "https://pt.wikipedia.org/wiki/Charles_Duhigg",
+    "https://en.wikipedia.org/wiki/Charles_Duhigg"
+  ],
+  "abertura": {
+    "gancho": [
+      {
+        "id": "g1",
+        "narracao": "Metade das suas escolhas diárias não são decisões conscientes. Elas são comandos automáticos gravados nas profundezas do seu cérebro.",
+        "imagem_de": "c05",
+        "ambiente": "Dark neuroscience laboratory, macro shot of glowing neural pathways"
+      },
+      {
+        "id": "g2",
+        "narracao": "Você tenta mudar, força a barra, promete que agora vai ser diferente... mas volta exatamente para o mesmo lugar. Por que isso acontece?",
+        "imagem_de": "c10",
+        "ambiente": "Extreme close-up of a person's anxious eyes in a dimly lit room"
+      }
+    ],
+    "apresentacao": [
+      {
+        "narracao": "Bem-vindo ao Livros em Cena. Esta é a investigação definitiva sobre o mecanismo invisível que comanda a sua vida: 'O Poder do Hábito'.",
+        "visual": "A massive ancient printing press rolling heavy ink over crisp white paper in a high-contrast industrial workshop",
+        "foto_autor": false,
+        "ambiente": "Dark cinematic print shop",
+        "id": "a1",
+        "capa": true
+      },
+      {
+        "narracao": "Escrito por Charles Duhigg, jornalista investigativo formado por Yale e Harvard, e vencedor do prestigiado Prêmio Pulitzer pelo The New York Times.",
+        "visual": "A serious investigative journalist sitting at a cluttered wooden desk under a green banker's lamp, surrounded by archival stacks of newspapers",
+        "foto_autor": true,
+        "ambiente": "Classic newsroom at midnight",
+        "id": "a2"
+      },
+      {
+        "narracao": "Publicado em fevereiro de 2012 nos Estados Unidos, a obra transformou a maneira como entendemos o comportamento humano e a psicologia moderna.",
+        "visual": "A sleek modern bookstore shelf under dramatic spotlight, highlighting a single prominent hardcover book with bold typography",
+        "foto_autor": false,
+        "ambiente": "Silent high-end library",
+        "id": "a3"
+      },
+      {
+        "narracao": "O sucesso foi estrondoso. O livro alcançou o topo das listas mais exigentes do mundo e permaneceu por mais de três anos entre os mais vendidos do New York Times.",
+        "visual": "Wide aerial shot of a bustling metropolitan city at dusk, with glowing digital billboards flashing financial ticker tapes",
+        "foto_autor": false,
+        "ambiente": "Vibrant city center at twilight",
+        "id": "a4"
+      },
+      {
+        "narracao": "Até hoje, suas descobertas são recomendadas pelo Financial Times e adotadas por grandes corporações para revolucionar a segurança e a produtividade.",
+        "visual": "A team of focused corporate executives examining complex data charts on a massive glass whiteboard in a modern glass-walled boardroom",
+        "foto_autor": false,
+        "ambiente": "Sleek corporate boardroom",
+        "id": "a5"
+      },
+      {
+        "narracao": "Prepare-se para entender a engrenagem oculta dos seus atos. Até o final deste filme, você vai ver como uma única mudança estratégica pode reescrever o seu destino.",
+        "visual": "A cinematic macro shot of a complex mechanical clock mechanism turning its shiny brass gears with absolute precision",
+        "foto_autor": false,
+        "ambiente": "Macro clockwork workshop",
+        "id": "a6"
+      }
+    ]
+  },
+  "titulo": "O Poder do Hábito: A Ciência por Trás de Suas Ações",
+  "descricao": "Descubra os segredos por trás de nossas rotinas diárias e como a neurociência explica o funcionamento dos hábitos. Neste documentário, revelamos a história real por trás de um dos maiores sucessos editoriais sobre comportamento humano.\n\nAprenda como o cérebro economiza energia criando o circuito da deixa, da rotina e da recompensa. Entenda por que a força de vontade falha sob pressão e como pequenos hábitos angulares podem transformar completamente uma vida ou uma empresa.\n\nUma análise profunda e cinematográfica sobre o poder invisível que molda cada segundo dos nossos dias, baseada na obra de Charles Duhigg.",
+  "tags": [
+    "o poder do habito",
+    "charles duhigg",
+    "neurociencia",
+    "habitos",
+    "produtividade",
+    "psicologia",
+    "desenvolvimento pessoal",
+    "comportamento humano",
+    "automacao cerebral",
+    "forca de vontade",
+    "habitos angulares",
+    "documentario",
+    "livros em cena",
+    "resumo de livros",
+    "autoajuda"
+  ],
+  "comentario": "Qual foi o hábito mais difícil que você conseguiu mudar na sua vida? Acha que foi pura força de vontade ou a descoberta de uma nova recompensa?",
+  "miniaturas": [
+    {
+      "texto": "PILOTO AUTOMÁTICO",
+      "destaque": "AUTOMÁTICO",
+      "visual": "Close-up of a glowing human brain silhouette in a dark room, glowing blue pathways, cinematic lighting, photorealistic, empty space on the left side"
+    },
+    {
+      "texto": "O SEGREDO DA MENTE",
+      "destaque": "SEGREDO",
+      "visual": "Low angle shot of a person standing at a crossroads in a foggy dark street, dramatic rim light, moody atmosphere, empty space on the left side"
+    },
+    {
+      "texto": "FORÇA DE VONTADE",
+      "destaque": "VONTADE",
+      "visual": "Macro detail of a hand holding a glowing mechanical gear inside a dark brain structure, intense focus, dramatic lighting, empty space on the left side"
+    }
+  ],
+  "shorts": [
+    {
+      "gancho": "Seu cérebro odeia gastar energia!",
+      "narracao": "Você já reparou que consegue dirigir até o trabalho quase sem lembrar do caminho? Isso acontece porque o seu cérebro cria uma espécie de piloto automático para poupar energia mental. No centro do sistema nervoso, uma estrutura primitiva chamada gânglios basais armazena sequências inteiras de ações repetitivas. Quando você aciona uma rotina familiar, o córtex pré-frontal simplesmente desliga, permitindo que você execute tarefas complexas sem pensar. Esse mecanismo funciona através de um ciclo perfeito de três etapas: a deixa que avisa o cérebro, a rotina que é a ação em si, e a recompensa que valida o processo. O filme completo, com o livro inteiro e a história real, está no canal. Toque no link aqui embaixo.",
+      "imagens_de": [
+        "c01",
+        "c02",
+        "c03",
+        "c04",
+        "c05",
+        "c06",
+        "c07",
+        "c08"
+      ],
+      "titulo": "Como seu cérebro cria hábitos sem você perceber #shorts",
+      "descricao": "Descubra como os gânglios basais controlam suas ações diárias através do piloto automático cerebral. 🎬 O filme completo, com o livro inteiro e a história real, está no canal Livros em Cena. #shorts #habitos #neurociencia #psicologia #produtividade",
+      "tags": [
+        "shorts",
+        "o poder do habito",
+        "neurociencia",
+        "habitos",
+        "cerebro",
+        "psicologia",
+        "desenvolvimento pessoal",
+        "comportamento",
+        "resumo",
+        "livros"
+      ]
+    },
+    {
+      "gancho": "Força de vontade não é infinita!",
+      "narracao": "Acha que não tem disciplina suficiente para mudar de vida? A ciência prova que a força de vontade funciona exatamente como um músculo. Se você exige demais dela ao longo do dia, resistindo a tentações e tomando decisões difíceis, essa energia mental simplesmente se esgota. É por isso que você acaba cedendo aos doces ou procrastinando tarefas importantes justamente no final do dia, quando o estoque está zerado. A boa notícia é que, assim como qualquer músculo, essa capacidade pode ser treinada e poupada com planejamento prévio. O filme completo, com o livro inteiro e a história real, está no canal. Toque no link aqui embaixo.",
+      "imagens_de": [
+        "c09",
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c15",
+        "c16"
+      ],
+      "titulo": "Por que a força de vontade acaba no fim do dia? #shorts",
+      "descricao": "Entenda por que resistir às tentações fica mais difícil com o passar das horas e como treinar sua disciplina. 🎬 O filme completo, com o livro inteiro e a história real, está no canal Livros em Cena. #shorts #forçadevontade #disciplina #habitos #psicologia",
+      "tags": [
+        "shorts",
+        "forca de vontade",
+        "disciplina",
+        "o poder do habito",
+        "psicologia",
+        "produtividade",
+        "rotina",
+        "foco",
+        "desenvolvimento",
+        "livros"
+      ]
+    },
+    {
+      "gancho": "O segredo dos hábitos angulares!",
+      "narracao": "Algumas mudanças têm o poder de transformar toda a sua vida em efeito cascata. Na psicologia comportamental, elas são chamadas de hábitos angulares, que são práticas específicas capazes de gerar pequenas vitórias pontuais. Quando uma pessoa adota uma rotina desafiadora, como fazer exercícios físicos regularmente ou arrumar a cama todas as manhãs, a estrutura cerebral reprograma a percepção de capacidade. O sucesso nessa única área menor transborda automaticamente para a alimentação, para as finanças e para a produtividade geral. Encontrar o gatilho certo é o atalho mais seguro para reescrever toda a sua trajetória sem esforço excessivo. O filme completo, com o livro inteiro e a história real, está no canal. Toque no link aqui embaixo.",
+      "imagens_de": [
+        "c17",
+        "c18",
+        "c19",
+        "c20",
+        "c21",
+        "c22",
+        "c23",
+        "c24"
+      ],
+      "titulo": "O hábito secreto que muda toda a sua vida #shorts",
+      "descricao": "Descubra como um único hábito angular pode desencadear uma transformação em cascata em todas as áreas da sua vida. 🎬 O filme completo, com o livro inteiro e a história real, está no canal Livros em Cena. #shorts #habitosangulares #mudança #produtividade #sucesso",
+      "tags": [
+        "shorts",
+        "habitos angulares",
+        "mudanca de vida",
+        "o poder do habito",
+        "sucesso",
+        "produtividade",
+        "rotina",
+        "desenvolvimento",
+        "crescimento",
+        "livros"
+      ]
+    }
+  ],
+  "autoria": {
+    "reserva_pct": 0
+  }
+}

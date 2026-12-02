@@ -1,0 +1,161 @@
+{
+  "autor": "Charles Duhigg",
+  "ano": "2012",
+  "ficcao": false,
+  "dominio_publico": false,
+  "tese": "Hábitos não são destino: eles operam em um circuito neurológico composto por deixa, rotina e recompensa, movido pelo desejo inconsciente. Ao identificar a deixa e a recompensa originais, é possível reprogramar a rotina e transformar comportamentos individuais, culturas corporativas e movimentos sociais.",
+  "ficha": {
+    "autor_bio": "Charles Duhigg é jornalista investigativo e escritor norte-americano, formado pela Universidade Yale e com MBA pela Harvard Business School. Atuou como repórter investigativo do The New York Times, integrando a equipe vencedora do Prêmio Pulitzer de Reportagem Explicativa em 2013.",
+    "lancamento": "Publicado em 28 de fevereiro de 2012 nos Estados Unidos pela Random House.",
+    "no_brasil": "",
+    "impacto": "Alcançou o topo das listas de mais vendidos do The New York Times, Amazon.com e USA Today, permanecendo mais de três anos nas listas do New York Times e figurando na lista do prêmio Financial Times and McKinsey Business Book of the Year em 2012.",
+    "quem_recomenda": [
+      "Financial Times and McKinsey Business Book of the Year (longlist 2012)",
+      "VitalSmarts (parceria oficial de treinamento corporativo sobre hábitos)"
+    ],
+    "curiosidades": [
+      "Um trecho prévio do livro publicado no The New York Times com o título 'How Companies Learn Your Secrets' revelou como gigantes do varejo previam a gravidez de clientes a partir de padrões de compra.",
+      "A pesquisa sobre o loop do hábito inspirou a criação de programas de treinamento corporativo globais voltados à segurança do trabalho e produtividade.",
+      "O livro consolidou a explicação de casos clássicos de marketing, como o reposicionamento do spray aromatizador Febreze pela Procter & Gamble ao associá-lo a um gatilho de recompensa na limpeza doméstica."
+    ]
+  },
+  "mapa": [
+    {
+      "titulo": "A Anatomia do Piloto Automático",
+      "essencia": "O cérebro busca constantemente formas de poupar energia, transformando sequências rotineiras de ações em rotinas automáticas governadas pelos gânglios basais.",
+      "pontos": [
+        "A economia de esforço cognitivo do cérebro primitivo",
+        "A estrutura trifásica: Deixa, Rotina e Recompensa",
+        "A passagem gradual do controle consciente para o automatismo neurológico"
+      ],
+      "exemplo": "Experimentos laboratoriais com roedores em labirintos mostram que a atividade mental explode no início do teste, mas despenca quando o percurso até o chocolate vira memória mecânica.",
+      "por_que_importa": "Revela que comportamentos automáticos diários não decorrem de falta de caráter, mas de um mecanismo biológico de preservação de energia."
+    },
+    {
+      "titulo": "O Motor Invisível: O Desejo",
+      "essencia": "A Deixa e a Recompensa tornam-se profundamente entrelaçadas até gerarem um anseio neurológico antecipado que força a execução da rotina.",
+      "pontos": [
+        "Como a expectativa da recompensa libera dopamina antes mesmo do ato",
+        "O papel do anseio inconsciente na sustentação de vícios e costumes",
+        "Por que rotinas falham quando não satisfazem o desejo subjacente"
+      ],
+      "exemplo": "A campanha da Procter & Gamble para o aromatizador Febreze quase fracassou ao tentar vender a neutralização de odores ruins; o produto virou fenômeno quando foi associado ao cheiro agradável como recompensa final ao arrumar a cama.",
+      "por_que_importa": "Mostra que para criar qualquer comportamento duradouro é indispensável criar uma sensação real de desejo prévio e recompensa clara."
+    },
+    {
+      "titulo": "A Regra de Ouro da Transformação",
+      "essencia": "Não se pode extinguir um hábito ruim por pura coerção; a transformação exige manter a deixa original, entregar a mesma recompensa e mudar apenas a rotina intermediária.",
+      "pontos": [
+        "A impossibilidade de apagar circuitos gravados nos gânglios basais",
+        "Identificação do gatilho e da recompensa real por trás da ação nociva",
+        "Substituição sistemática do comportamento preservando o ganho emocional"
+      ],
+      "exemplo": "Alcoólatras em tratamento que conseguem identificar que o gatilho é a ansiedade e a recompensa é o alívio social conseguem trocar o copo de bebida pela conversa e suporte mútuo.",
+      "por_que_importa": "Oferece um método científico e prático para vencer compulsões e manias sem depender unicamente de força de vontade bruta."
+    },
+    {
+      "titulo": "O Poder da Crença e o Grupo",
+      "essencia": "A técnica de substituição da rotina resiste até momentos de estresse extremo; para que a mudança seja permanente, é essencial acreditar genuinamente que a transformação é possível, algo amplificado em comunidade.",
+      "pontos": [
+        "A vulnerabilidade das rotinas modificadas durante crises agudas",
+        "O papel da fé e da confiança na sustentabilidade do novo comportamento",
+        "A força dos grupos de apoio e responsabilidade mútua na consolidação da identidade"
+      ],
+      "exemplo": "A trajetória de Bill Wilson na fundação dos Alcoólicos Anônimos, utilizando comunidades estruturadas e crença compartilhada para sustentar a sobriedade onde métodos isolados falhavam.",
+      "por_que_importa": "Comprova que mudanças difíceis exigem um ambiente social que reforce a nova mentalidade, especialmente sob pressão."
+    },
+    {
+      "titulo": "Hábitos Mestres: A Reação em Cadeia",
+      "essencia": "Determinadas práticas geram pequenas vitórias que desmantelam barreiras mentais e provocam uma transformação automática em cascata por toda a vida ou organização.",
+      "pontos": [
+        "A definição de 'keystone habits' (hábitos angulares)",
+        "O efeito cumulativo das pequenas vitórias na autoconfiança",
+        "Como focar em um único ponto crítico reorganiza estruturas complexas sem imposição direta"
+      ],
+      "exemplo": "Paul O'Neill assumiu o comando da gigante do alumínio Alcoa e concentrou esforços obsessivamente na segurança do trabalho; ao zerar acidentes operacionais, destravou a comunicação fabril e multiplicou o valor da empresa.",
+      "por_que_importa": "Ensina a priorizar a mudança de uma única alavanca decisiva em vez de tentar reformar dezenas de comportamentos ao mesmo tempo."
+    },
+    {
+      "titulo": "A Força de Vontade como Músculo",
+      "essencia": "A força de vontade é a competência individual mais decisiva para o sucesso, funcionando como um músculo que se cansa pelo uso contínuo, mas que pode ser treinado e fortalecido.",
+      "pontos": [
+        "O esgotamento do ego e a fadiga da capacidade de decisão",
+        "O planejamento prévio para pontos de inflexão e momentos de tentação",
+        "Como a disciplina em uma área irradia foco para a vida financeira e pessoal"
+      ],
+      "exemplo": "Programas de capacitação de redes de cafeterias que ensinam atendentes a planejar rotinas de resposta prévias e exatas para clientes irritados, garantindo calma mesmo sob esgotamento mental.",
+      "por_que_importa": "Evita a frustração ao mostrar que a perda de autocontrole no fim do dia decorre de cansaço biológico tratável com planejamento antecipado."
+    },
+    {
+      "titulo": "Padrões Ocultos nas Organizações",
+      "essencia": "Empresas não funcionam estritamente por organogramas formais, mas por hábitos coletivos e tréguas tácitas firmadas entre setores para evitar conflitos destrutivos.",
+      "pontos": [
+        "Rotinas corporativas como pactos implícitos de convivência",
+        "O risco de hábitos organizacionais disfuncionais sedimentados",
+        "O uso estratégico de crises para quebrar tréguas prejudiciais e renovar processos"
+      ],
+      "exemplo": "Hospitais onde tensões veladas entre enfermeiros e médicos geravam erros cirúrgicos graves até que um incidente extremo permitiu reescrever totalmente os protocolos de comunicação.",
+      "por_que_importa": "Ajuda líderes a enxergar que a produtividade de uma equipe depende de rotinas coletivas consolidadas, e não apenas de ordens hierárquicas."
+    },
+    {
+      "titulo": "Manipulação e Previsão de Consumo",
+      "essencia": "Corporações utilizam dados em massa para identificar momentos de transição na vida do consumidor, períodos em que os hábitos se tornam vulneráveis à reformulação por novos produtos.",
+      "pontos": [
+        "O rastreamento de compras repetidas para desenhar perfis de consumo",
+        "A fragilidade das rotinas durante mudanças de fase de vida (casamento, mudança, filhos)",
+        "A técnica de camuflar o produto novo em meio a referências antigas e familiares"
+      ],
+      "exemplo": "Algoritmos de redes de supermercado identificando clientes grávidas através de mudanças discretas na compra de loções e suplementos, enviando ofertas direcionadas antes mesmo do parto.",
+      "por_que_importa": "Alerta o indivíduo sobre como o mercado estuda seus gatilhos mentais para induzir escolhas de consumo automatizadas."
+    },
+    {
+      "titulo": "Movimentos Sociais e a Força dos Laços",
+      "essencia": "Grandes transformações sociais começam pelos laços estreitos de amizade, expandem-se pela pressão de laços fracos na comunidade e sustentam-se pela criação de novos hábitos compartilhados.",
+      "pontos": [
+        "O papel dos laços fortes no estopim da ação coletiva",
+        "A pressão dos laços fracos na mobilização de multidões que não se conhecem",
+        "A consolidação de novos hábitos institucionais para perenizar conquistas"
+      ],
+      "exemplo": "O boicote aos ônibus em Montgomery iniciado com Rosa Parks, que mobilizou igrejas locais, redes comunitárias e gerou rotinas diárias alternativas de transporte que duraram meses.",
+      "por_que_importa": "Explica como ideias saem da indignação isolada e se transformam em revoluções práticas e duradouras na sociedade."
+    },
+    {
+      "titulo": "A Neurologia da Responsabilidade Livre",
+      "essencia": "Embora os hábitos automatizem o comportamento e retirem a consciência imediata do ato, o indivíduo torna-se plenamente responsável quando passa a compreender a mecânica que governa suas ações.",
+      "pontos": [
+        "Diferença neurológica entre impulsos inconscientes e vícios manipuláveis",
+        "A consciência do mecanismo como divisor de águas ético e prático",
+        "O dever deliberado de diagnosticar e reconstruir os próprios gatilhos"
+      ],
+      "exemplo": "A análise forense e psicológica contrastando sonâmbulos que agem sob terror noturno sem consciência com jogadores compulsivos que reagem a gatilhos comerciais reconhecíveis.",
+      "por_que_importa": "Elimina desculpas fáceis, estabelecendo que o autoconhecimento neurológico transfere o comando da própria vida diretamente para as mãos de quem decide mudar."
+    }
+  ],
+  "licoes": [
+    "Identifique o ciclo completo: não tente eliminar uma rotina ruim sem antes mapear com clareza a deixa que a dispara e a recompensa que seu cérebro está buscando.",
+    "Aplique a regra de ouro da mudança: preserve o gatilho original e a recompensa final, alterando deliberadamente apenas a ação ou rotina intermediária.",
+    "Procure seu hábito mestre: descubra qual comportamento diário simples (como exercícios matinais ou planejamento financeiro) tem o poder de desencadear vitórias em cascata em outras áreas.",
+    "Gerencie a força de vontade como energia finita: automatize decisões banais e planeje de antemão respostas para momentos previsíveis de estresse ou fraqueza.",
+    "Busque o respaldo de um grupo: mudanças profundas e de longo prazo se sustentam quando você compartilha o compromisso com pessoas que reforçam a nova identidade desejada."
+  ],
+  "historias": [
+    {
+      "artigo_wikipedia_en": "Paul H. O'Neill",
+      "conexao": "O executivo aplicou a teoria dos hábitos mestres na liderança da Alcoa, priorizando a segurança física dos trabalhadores acima de metas financeiras imediatas e transformando radicalmente os processos internos da companhia."
+    },
+    {
+      "artigo_wikipedia_en": "Montgomery bus boycott",
+      "conexao": "O protesto histórico ilustra como hábitos sociais emergem de círculos de amizade próxima, espalham-se pela pressão de redes comunitárias amplas e solidificam uma mudança cultural profunda."
+    },
+    {
+      "artigo_wikipedia_en": "Alcoholics Anonymous",
+      "conexao": "A fundação da entidade comprova a regra de ouro da alteração de hábitos e a necessidade de crença e comunidade para manter a substituição de rotinas destrutivas ao longo de décadas."
+    }
+  ],
+  "fontes_livro": [
+    "https://pt.wikipedia.org/wiki/O_Poder_do_H%C3%A1bito",
+    "https://en.wikipedia.org/wiki/The_Power_of_Habit",
+    "https://pt.wikipedia.org/wiki/Charles_Duhigg",
+    "https://en.wikipedia.org/wiki/Charles_Duhigg"
+  ]
+}

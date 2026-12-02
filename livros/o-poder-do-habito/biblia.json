@@ -1,0 +1,78 @@
+{
+  "personagens": [
+    {
+      "id": "p1",
+      "nome": "Paul O'Neill",
+      "papel": "CEO da Alcoa e executivo focado em segurança do trabalho",
+      "ficha": "A 55-year-old Caucasian male with short silver hair parted to the side, wearing rimless eyeglasses, a charcoal grey wool suit, light blue dress shirt, and a dark red tie.",
+      "seed": 979783444
+    },
+    {
+      "id": "p2",
+      "nome": "Bill Wilson",
+      "papel": "Cofundador dos Alcoólicos Anônimos",
+      "ficha": "A 40-year-old Caucasian male from the 1930s with slicked-back dark brown hair, wearing a brown three-piece tweed suit, white collared shirt, and a dark brown tie.",
+      "seed": 907628231
+    },
+    {
+      "id": "p3",
+      "nome": "Rosa Parks",
+      "papel": "Ativista dos direitos civis norte-americana",
+      "ficha": "A 42-year-old African American woman from 1955 with dark hair styled in a neat updo, wearing round frame spectacles, a tailored dark green vintage coat, and a patterned headscarf.",
+      "seed": 883347456
+    },
+    {
+      "id": "p4",
+      "nome": "Cientista de Laboratório",
+      "papel": "Pesquisador ilustrativo de neurociência",
+      "ficha": "A 35-year-old Hispanic female scientist with long black hair tied back in a ponytail, wearing a white laboratory coat over a navy blue blouse, and small silver stud earrings.",
+      "seed": 32938537
+    },
+    {
+      "id": "p5",
+      "nome": "Consumidora Grávida",
+      "papel": "Consumidora rastreada por algoritmos de supermercado",
+      "ficha": "A 28-year-old Caucasian woman with shoulder-length wavy blonde hair, wearing a soft pastel yellow cardigan over a white maternity top, and a subtle gold necklace.",
+      "seed": 548605854
+    }
+  ],
+  "cenarios": [
+    {
+      "id": "s1",
+      "nome": "Laboratório de Neurociência",
+      "ficha": "A modern neuroscience research facility with white countertops, glass mazes, computer monitors displaying brain scans, and soft blue overhead lighting."
+    },
+    {
+      "id": "s2",
+      "nome": "Fábrica de Alumínio Alcoa",
+      "ficha": "An industrial aluminum foundry interior from the 1980s, featuring heavy steel structures, glowing molten metal, safety railings, and high industrial ceilings."
+    },
+    {
+      "id": "s3",
+      "nome": "Sala de Reunião dos Alcoólicos Anônimos",
+      "ficha": "A dimly lit community hall basement in the 1940s, with wooden folding chairs arranged in a circle, exposed brick walls, and a warm hanging lamp."
+    },
+    {
+      "id": "s4",
+      "nome": "Ônibus Urbano de Montgomery",
+      "ficha": "The interior of a vintage 1950s public bus, with green leatherette seats, chrome handrails, and rain streaked windows under dim overcast light."
+    },
+    {
+      "id": "s5",
+      "nome": "Corredores de Supermercado Moderno",
+      "ficha": "A brightly lit modern retail aisle lined with organized shelves of personal care products, lotions, and supplements, with polished concrete floors."
+    }
+  ],
+  "ja_contado": [
+    "A primeira seção estabelece como o cérebro economiza energia delegando ações repetitivas aos gânglios basais. O circuito trifásico composto por deixa, rotina e recompensa forma a estrutura oculta por trás de todas as nossas ações automáticas. Compreender essa mecânica biológica é o primeiro passo para assumir o controle sobre comportamentos indesejados.",
+    "A segunda seção detalha como o anseio neurológico e a liberação antecipada de dopamina sustentam os hábitos. Através do caso do aromatizador Febreze, o texto demonstra que produtos e rotinas só funcionam quando entregam uma recompensa sensorial imediata que satisfaz um desejo profundo.",
+    "A terceira seção revela que hábitos arraigados não podem ser apagados à força dos gânglios basais. A verdadeira transformação ocorre ao manter a deixa e a recompensa originais, alterando apenas a rotina intermediária. Essa regra de ouro permite vencer compulsões complexas através da substituição consciente do comportamento.",
+    "A quarta seção demonstra que rotinas modificadas desmoronam sob estresse extremo se sustentadas apenas pelo esforço individual. A transformação permanente exige crença genuína na mudança, amplificada através da força de comunidades e grupos de apoio mútuo. Essa conexão social consolida a nova identidade e protege o indivíduo durante as maiores crises.",
+    "Hábitos angulares funcionam como catalisadores que geram pequenas vitórias e transformam sistemas complexos em cascata. O caso da Alcoa demonstra que focar obsesivamente na segurança reestruturou a comunicação e multiplicou o valor da empresa. Identificar uma única alavanca decisiva evita o esgotamento de tentar mudar tudo ao mesmo tempo.",
+    "A força de vontade opera como um recurso limitado que sofre fadiga ao longo do dia, resultando no esgotamento do ego. Ao planejar respostas específicas para momentos de estresse, é possível economizar energia mental e evitar decisões impulsivas. Treinar o autocontrole em uma área específica fortalece o músculo da disciplina, permitindo maior foco e resiliência em todos os aspectos da vida.",
+    "As organizações não são guiadas apenas por organogramas, mas por hábitos coletivos e tréguas tácitas entre setores. Essas rotinas invisíveis, muitas vezes disfuncionais, podem ser quebradas durante crises para renovar processos. Líderes eficazes transformam culturas renegociando esses acordos implícitos de convivência.",
+    "Corporações utilizam análise de dados em massa para identificar momentos de transição na vida dos consumidores, período em que os hábitos se tornam vulneráveis. A camuflagem de novos produtos entre referências familiares facilita a aceitação comercial. Essa previsibilidade algorítmica alerta os indivíduos sobre como o mercado explora gatilhos mentais para automatizar escolhas de consumo.",
+    "Grandes transformações sociais começam pelos laços estreitos de amizade e expandem-se pela pressão de laços fracos na comunidade. A mobilização em Montgomery demonstra que a indignação isolada precisa se estruturar em rotinas diárias alternativas. Esse processo consolida novos hábitos institucionais que tornam as conquistas permanentes e profundas.",
+    "Hábitos não são destinos definitivos, mas circuitos neurológicos moldados por deixas e recompensas. Ao compreender essa engrenagem invisível, o indivíduo recupera o poder de escolha e a responsabilidade sobre suas ações. Mudar a própria vida exige apenas a coragem de examinar as rotinas e redesenhar o futuro."
+  ]
+}
