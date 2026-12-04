@@ -367,10 +367,86 @@
     ],
     "escolhido": 0,
     "limite": "2026-12-02T20:00:00-03:00",
-    "status": "produzindo",
+    "status": "aguardando_aprovacao",
     "slug": "sapiens-uma-breve-historia-da-humanidade",
     "roteiro_tentativa": "2026-12-03T21:11:41.254250-03:00",
-    "inicio": "2026-12-04T05:46:40.025860-03:00",
-    "falhou": false
+    "inicio": "2026-12-04T05:47:20.790723-03:00",
+    "falhou": false,
+    "release": "https://github.com/fabriciomoraes-creator/canal-livros/releases/tag/video-2026-12-04",
+    "publicacao": {
+      "titulo": "Sapiens: Por que nós dominamos o planeta?",
+      "descricao": "Há cem mil anos, éramos apenas mais um animal comum vagando pela savana africana. Sem garras poderosas, dentes afiados ou uma força física descomunal, o Homo sapiens estava longe de ser o rei da criação. Como foi que essa espécie frágil e insignificante saltou para o topo da cadeia alimentar e passou a controlar o destino de todo o planeta?\n\nNeste vídeo, recontamos a história da humanidade como um épico cinematográfico. Vamos explorar como o domínio do fogo, o surgimento da linguagem complexa e a nossa capacidade única de criar mitos e ficções permitiram a organização de sociedades gigantescas. Da revolução agrícola que nos prendeu à terra até o desenvolvimento do dinheiro e dos impérios, você entenderá as engrenagens invisíveis que ainda moldam nossas vidas hoje.\n\nEsqueça tudo o que aprendeu sobre a evolução como uma linha reta de progresso. A trajetória humana é uma série de acasos, adaptações brutais e ficções coletivas que convencemos uns aos outros de que são verdades absolutas. Descubra como um azarão da história se tornou o senhor da Terra e o preço que pagamos por esse poder sem precedentes.\n\n⏱️ Capítulos\n00:00 Abertura\n00:24 O livro e o autor\n01:44 O Animal Desimportante\n04:15 A Revolução Cognitiva\n05:51 Caçadores no topo\n07:46 A Armadilha do Luxo\n09:28 A Prisão da Agricultura\n11:39 Construindo Pirâmides de Ouro\n13:58 A Unificação pelo Dinheiro\n15:38 O Império e a Cultura\n17:21 A Força das Religiões\n19:07 O Despertar da Ignorância\n21:41 O Casamento da Ciência e do Império\n24:11 A Roda do Capitalismo\n26:12 A Armadilha Industrial\n28:02 A Paz Atômica e o Fim do Sofrimento\n31:07 O Enigma da Felicidade\n34:28 O Fim do Homo Sapiens\n37:18 O Mito do Lucro Infinito\n39:57 O Preço da Conquista\n43:02 O Declínio\n43:51 A Conexão com Sapiens\n\n📖 Livro: Sapiens: Uma Breve História da Humanidade — Yuval Noah Harari\nEste vídeo é um resumo com palavras próprias, feito para estimular a leitura da obra original.\n\n📚 Fontes da história real:\n• https://en.wikipedia.org/wiki/Dutch_East_India_Company\n\n📷 Créditos das imagens reais (Wikimedia Commons, licenças livres):\n• De terugkomst in Amsterdam van de tweede expeditie naar Oost-Indië, Hendrik Cornelisz Vroom, 1599, Rijksmuseum SK-A-2858.jpg — Hendrick Cornelisz Vroom — Public domain — https://commons.wikimedia.org/wiki/File:De_terugkomst_in_Amsterdam_van_de_tweede_expeditie_naar_Oost-Indi%C3%AB,_Hendrik_Cornelisz_Vroom,_1599,_Rijksmuseum_SK-A-2858.jpg\n• SA 3025-De binnenplaats van de Beurs van Hendrick de Keyser.jpg — Job Adriaenszoon Berckheyde — Public domain — https://commons.wikimedia.org/wiki/File:SA_3025-De_binnenplaats_van_de_Beurs_van_Hendrick_de_Keyser.jpg\n• The East Indiaman General Goddard capturing Dutch East Indiamen, June 1795, by Thomas Luny.jpg — Thomas Luny — Public domain — https://commons.wikimedia.org/wiki/File:The_East_Indiaman_General_Goddard_capturing_Dutch_East_Indiamen,_June_1795,_by_Thomas_Luny.jpg\n• Waere affbeeldinge Wegens het Casteel ende Stadt BATAVIA gelegen opt groot Eylant JAVA Anno 1681.jpg — Jan Janssonius / Clement de Jonghe — Public domain — https://commons.wikimedia.org/wiki/File:Waere_affbeeldinge_Wegens_het_Casteel_ende_Stadt_BATAVIA_gelegen_opt_groot_Eylant_JAVA_Anno_1681.jpg\n• AMH-5460-NA Uniform for VOC soldiers (cropped).jpg — H. Rolland (draughtsman) — Public domain — https://commons.wikimedia.org/wiki/File:AMH-5460-NA_Uniform_for_VOC_soldiers_(cropped).jpg\n• Fort Rotterdam, Makassar, Indonesia - 20100227-02.jpg — Sanko. — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Fort_Rotterdam,_Makassar,_Indonesia_-_20100227-02.jpg\n• De Lannoy Surrender.JPG — Infocaster at English Wikipedia — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:De_Lannoy_Surrender.JPG\n• De handelsloge van de VOC in Hougly in Bengalen Rijksmuseum SK-A-4282.jpeg — Hendrik van Schuylenburgh — Public domain — https://commons.wikimedia.org/wiki/File:De_handelsloge_van_de_VOC_in_Hougly_in_Bengalen_Rijksmuseum_SK-A-4282.jpeg\n• Melaka-St-Paul-Dutch-graves-2182.jpg — User:Vmenkov — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Melaka-St-Paul-Dutch-graves-2182.jpg\n• 17th century plaque to Dutch East India Company (VOC), Hoorn.jpg — Stephencdickson — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:17th_century_plaque_to_Dutch_East_India_Company_(VOC),_Hoorn.jpg\n• Natives of Arrakan sell slaves to the Dutch East India Company (1663).jpg — Wouter Schouten — Public domain — https://commons.wikimedia.org/wiki/File:Natives_of_Arrakan_sell_slaves_to_the_Dutch_East_India_Company_(1663).jpg\n• MKr364751 Yuval Noah Harari (Frankfurter Buchmesse 2024).jpg — Martin Kraft — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:MKr364751_Yuval_Noah_Harari_(Frankfurter_Buchmesse_2024).jpg\n• Michiel Jansz van Mierevelt - Johan van Oldenbarnevelt.jpg — Workshop of Michiel Jansz. van Mierevelt — Public domain — https://commons.wikimedia.org/wiki/File:Michiel_Jansz_van_Mierevelt_(atelier)_-_Johan_van_Oldenbarnevelt.jpg\n• Simon Fokke, Afb 010097014121.jpg — Fokke, Simon (1712-1784) — Public domain — https://commons.wikimedia.org/wiki/File:Simon_Fokke,_Afb_010097014121.jpg\n• 1640 Map of Formosa-Taiwan by Dutch 荷蘭人所繪福爾摩沙-臺灣.jpg — Johannes Vingboons — Public domain — https://commons.wikimedia.org/wiki/File:1640_Map_of_Formosa-Taiwan_by_Dutch_%E8%8D%B7%E8%98%AD%E4%BA%BA%E6%89%80%E7%B9%AA%E7%A6%8F%E7%88%BE%E6%91%A9%E6%B2%99-%E8%87%BA%E7%81%A3.jpg\n• Dutch settlement at Chunchura on the Hugli river, West Benga Wellcome V0050427 (cropped).jpg — William Hodges — Public domain — https://commons.wikimedia.org/wiki/File:Dutch_settlement_at_Chunchura_on_the_Hugli_river,_West_Benga_Wellcome_V0050427_(cropped).jpg\n• Het Buyten De Uytvlught te Colombo, Ceylon, RP-T-00-3250.jpg — Rijksmuseum — CC0 — https://commons.wikimedia.org/wiki/File:Het_Buyten_De_Uytvlught_te_Colombo,_Ceylon,_RP-T-00-3250.jpg\n\n🎨 Cenas marcadas como \"Recriação ilustrativa\" foram geradas por inteligência artificial.\n\n🎵 Trilha sonora original composta para o canal.\n\n#sapiens #yuvalnoahharari #historiadahumanidade #evolucaohumana #documentario",
+      "tags": [
+        "sapiens",
+        "yuval noah harari",
+        "historia da humanidade",
+        "evolucao humana",
+        "documentario",
+        "resumo de livros",
+        "livros em cena",
+        "origem do homem",
+        "revolucao agricola",
+        "sociedade",
+        "antropologia",
+        "ciencia",
+        "filosofia",
+        "historia",
+        "documentario completo"
+      ],
+      "shorts": [
+        {
+          "arquivo": "corte1.mp4",
+          "titulo": "Por que o Sapiens venceu? #shorts",
+          "descricao": "Como uma espécie frágil dominou o mundo? A resposta vai te surpreender. 🎬 O filme completo, com o livro inteiro e a história real, está no canal Livros em Cena. #sapiens #historia #evolucao #curiosidades #livro",
+          "tags": [
+            "shorts",
+            "sapiens",
+            "evolucao",
+            "historia",
+            "humanidade",
+            "ciencia",
+            "documentario",
+            "curiosidades",
+            "livro",
+            "filosofia"
+          ]
+        },
+        {
+          "arquivo": "corte2.mp4",
+          "titulo": "A armadilha da agricultura #shorts",
+          "descricao": "Por que a agricultura foi um erro? Descubra o preço que pagamos. 🎬 O filme completo, com o livro inteiro e a história real, está no canal Livros em Cena. #sapiens #agricultura #historia #sociedade #livro",
+          "tags": [
+            "shorts",
+            "sapiens",
+            "agricultura",
+            "historia",
+            "sociedade",
+            "evolucao",
+            "documentario",
+            "economia",
+            "livro",
+            "curiosidades"
+          ]
+        },
+        {
+          "arquivo": "corte3.mp4",
+          "titulo": "O segredo do dinheiro #shorts",
+          "descricao": "O dinheiro não existe. Entenda a ficção que rege o mundo. 🎬 O filme completo, com o livro inteiro e a história real, está no canal Livros em Cena. #sapiens #dinheiro #economia #historia #livro",
+          "tags": [
+            "shorts",
+            "sapiens",
+            "dinheiro",
+            "economia",
+            "historia",
+            "ficcao",
+            "documentario",
+            "sociedade",
+            "livro",
+            "curiosidades"
+          ]
+        }
+      ],
+      "comentario": "Se você pudesse voltar no tempo para ver o primeiro ser humano que teve a ideia de criar um deus ou uma regra social, o que você acha que ele estava sentindo: medo ou uma necessidade de controle? A ficção que criamos para organizar o mundo é o que nos diferencia de qualquer outro animal, mas será que ainda somos escravos das nossas próprias invenções?"
+    }
   }
 ]
