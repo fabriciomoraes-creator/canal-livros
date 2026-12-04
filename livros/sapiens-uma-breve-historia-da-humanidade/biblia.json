@@ -1,0 +1,96 @@
+{
+  "personagens": [
+    {
+      "id": "p1",
+      "nome": "Caçador Primitivo",
+      "papel": "Representante dos primeiros Homo sapiens nômades",
+      "ficha": "Paleolithic hunter-gatherer male in his late 20s, East African features, athletic lean build, weathered skin, short coarse dark hair with small dreadlocks, clean-shaven, wearing dark brown stitched deerskin tunic, a necklace of polished animal teeth and bone beads around his neck.",
+      "seed": 1706461302
+    },
+    {
+      "id": "p2",
+      "nome": "Agricultor Sumério",
+      "papel": "Representante do surgimento do sedentarismo e das primeiras cidades",
+      "ficha": "Mesopotamian farmer in his 40s, Middle Eastern features, sunbaked deeply lined bronze skin, thick black shoulder-length beard streaked with grey, wrapped in a coarse natural-cream woven woolen kilt held by a braided rope belt, carrying a worn curved wooden sickle with flint teeth.",
+      "seed": 1946392548
+    },
+    {
+      "id": "p3",
+      "nome": "Escriba Babilônico",
+      "papel": "Representante do surgimento da burocracia, leis e registro contábil",
+      "ficha": "Babylonian royal scribe in his 50s, Mesopotamian descent, heavy-set frame, clean-shaven head and clean-shaven face, dressed in an off-white draped linen toga-like tunic with fringed blue hem, holding a triangular reed stylus in his right hand.",
+      "seed": 1309035925
+    },
+    {
+      "id": "p4",
+      "nome": "Mercador Romano",
+      "papel": "Representante da unificação monetária e expansão imperial",
+      "ficha": "Greco-Roman merchant in his late 30s, olive complexion, short cropped wavy dark hair, close-trimmed stubble, wearing a rust-colored wool tunic layered under a dark olive travelling cloak fastened with a heavy circular bronze brooch, holding a small drawstring calfskin coin pouch.",
+      "seed": 1024860013
+    },
+    {
+      "id": "p5",
+      "nome": "Navegador Cientista",
+      "papel": "Representante da Era dos Descobrimentos e Revolução Científica",
+      "ficha": "Western European explorer in his 40s, fair tanned complexion, receding sandy brown hair, pointed Van Dyke beard, wearing an unbuttoned midnight-blue naval officer coat with brass buttons over an ivory linen ruffle shirt, holding a polished brass navigational octant.",
+      "seed": 579579675
+    },
+    {
+      "id": "p6",
+      "nome": "Cientista Contemporâneo",
+      "papel": "Representante do pós-humanismo, biotecnologia e inteligência artificial",
+      "ficha": "Modern geneticist woman in her mid-30s, mixed East Asian descent, sharp focused eyes behind thin rectangular titanium-frame glasses, dark hair tied back in a sleek ponytail, wearing a crisp tailored charcoal blazer over a crew-neck sterile white tee.",
+      "seed": 1997191581
+    }
+  ],
+  "cenarios": [
+    {
+      "id": "s1",
+      "nome": "Savana Pré-Histórica da África Oriental",
+      "ficha": "East African Paleolithic savanna landscape, sweeping dry golden grassland, scattered thorny acacia trees, distant purple volcanic ridges under a dusty amber late afternoon sun, scorched earth patches and distant herds of grazing mammals."
+    },
+    {
+      "id": "s2",
+      "nome": "Vila Neolítica do Crescente Fértil",
+      "ficha": "Early Neolithic mud-brick farming settlement along the Euphrates River, sun-dried rectangular earthen houses with flat timber roofs, drying bundles of emmer wheat, small clay ovens with rising smoke under harsh noon desert sunlight."
+    },
+    {
+      "id": "s3",
+      "nome": "Templo e Arquivo da Mesopotâmia",
+      "ficha": "Ancient Mesopotamian administrative hall inside a ziggurat precinct, thick sun-dried brick walls decorated with geometric fired clay cones, shelves stacked with unfired clay cuneiform tablets, warm oil lamp lighting casting deep golden shadows."
+    },
+    {
+      "id": "s4",
+      "nome": "Praça Comercial Imperial Romana",
+      "ficha": "Roman provincial forum paved with massive flagstones, fluted stone colonnades and classical marble porticos, wooden market stalls shaded by sun-bleached linen canopies, Mediterranean cypress trees against a sharp blue sky."
+    },
+    {
+      "id": "s5",
+      "nome": "Gabinete Náutico da Revolução Científica",
+      "ficha": "Seventeenth-century ship captain's cabin or scholarly workshop, heavy dark oak wood panelling, tables cluttered with parchment coastal charts, brass astrolabes, taxidermy biological specimens in glass jars, illuminated by tall beeswax candles and an arched transom window facing the open ocean."
+    },
+    {
+      "id": "s6",
+      "nome": "Laboratório de Biotecnologia de Alta Tecnologia",
+      "ficha": "Ultramodern molecular genetics facility, floor-to-ceiling glass partitions, stainless steel workstations, soft cold cyan LED rim lighting, sterile cleanroom ambiance with glowing robotic specimen incubators and dark monitor screens."
+    }
+  ],
+  "ja_contado": [
+    "O Homo sapiens começou como um animal comum, sem destaque na savana africana. Sobrevivemos através da adaptação, do domínio do fogo e da cooperação em pequenos grupos. Nossa dominação atual não é um direito biológico, mas o resultado inesperado de uma evolução lenta e brutal.",
+    "A revolução cognitiva permitiu que o Homo sapiens desenvolvesse linguagem complexa e fofoca social. A grande virada foi a capacidade de criar mitos e ficções coletivas. Isso permitiu a cooperação em massa além dos limites estritos do parentesco biológico.",
+    "A expansão global do Homo sapiens provocou a extinção em massa da megafauna na Austrália e nas Américas. Além dos grandes animais, as demais espécies humanas do gênero Homo foram eliminadas pelo avanço implacável dos nossos ancestrais caçadores. Esse padrão histórico revela o profundo impacto ecológico da humanidade desde a pré-história.",
+    "A Revolução Agrícola prometeu uma vida fácil através do cultivo de alimentos, mas escravizou a humanidade ao trabalho pesado e à dependência climática. O sedentarismo gerou vulnerabilidade, dietas pobres e explosão demográfica. Esse salto histórico desmontou a ilusão linear de que o avanço tecnológico sempre traz bem-estar individual.",
+    "A produção de excedentes agrícolas gerou a necessidade de proteção e controle, dando origem a guardas, reis e sacerdotes. Para administrar estoques e tributos além da capacidade da memória humana, foi criada a escrita como instrumento contábil. Esse processo estabeleceu a hierarquia, a burocracia e a desigualdade institucionalizada que persistem até os dias de hoje.",
+    "A cooperação em grande escala exigiu a criação de ordens sociais imaginadas que não existem na biologia. O Código de Hamurabi exemplifica como mitos sobre justiça divina justificaram hierarquias rígidas e sustentaram impérios. Da Mesopotâmia aos Estados modernos, a humanidade permanece organizada por crenças coletivas que tomamos como verdades absolutas.",
+    "O escambo se tornou inviável quando as sociedades cresceram, exigindo um mecanismo universal para medir o valor das coisas. O dinheiro surgiu como uma ficção psicológica capaz de unir povos com deuses e leis completamente divergentes sob uma mesma fé prática. Hoje, transformado em dados digitais, ele permanece como o sistema de cooperação e confiança mais poderoso já criado pelo ser humano.",
+    "A expansão imperial utilizou a força militar para derrubar fronteiras e unificar dezenas de etnias distintas sob um único poder. Com o passar do tempo, a infraestrutura das estradas e a imposição de leis comuns apagaram rancores e fundiram tradições divergentes. O legado cultural desses impérios sobreviveu à sua própria ruína e continua estruturando as instituições do mundo atual.",
+    "As grandes religiões substituíram cultos locais por crenças universais, oferecendo uma justificativa moral inquestionável para a cooperação em larga escala. Esse mecanismo uniu povos diversos sob ordens sociais complexas e moldou profundamente a estrutura da moralidade coletiva que sustenta o mundo até os dias de hoje.",
+    "A Revolução Científica transformou a humanidade ao substituir dogmas antigos pela admissão da própria ignorância. Esse despertar permitiu uma aliança poderosa entre ciência, capital e império, visando o controle do mundo através de dados. Hoje, essa busca incessante por poder tecnológico continua moldando o nosso futuro e nossa capacidade de manipular a realidade.",
+    "A ciência uniu-se aos impérios europeus, utilizando cartografia, medicina tropical e coleta de dados para dominar o globo sob a justificativa do progresso. Essa aliança transformou a exploração em poder militar e econômico, moldando a estrutura de controle que ainda sustenta o mundo moderno.",
+    "O capitalismo emergiu ao substituir a ideia de riqueza estática pela confiança no crescimento futuro através do crédito. Instituições como as companhias de ações democratizaram o investimento, transformando a economia em um ciclo de consumo constante. Essa crença no progresso contínuo tornou-se o alicerce da nossa civilização moderna.",
+    "A Revolução Industrial superou a escassez material ao substituir os ciclos naturais por máquinas, mas instaurou a pecuária intensiva e destruiu as redes de apoio comunitário tradicionais. Esse modelo transformou profundamente a relação da humanidade com os animais e com o próprio tecido social, criando uma sociedade baseada no consumo em massa e na eficiência impessoal.",
+    "O mundo moderno erradicou as grandes guerras através da dissuasão nuclear e reduziu drasticamente o sofrimento biológico. Essa estabilidade sem precedentes gerou uma explosão demográfica e maior expectativa de vida. Contudo, essa abundância material coloca o ser humano diante de um novo desafio: encontrar propósito em uma existência livre da luta pela sobrevivência.",
+    "O progresso material não garante felicidade porque expectativas humanas crescem junto com as conquistas. Nossa bioquímica é projetada para a sobrevivência, não para o contentamento constante. A busca por sentido é o único antídoto real contra o vazio escondido na abundância moderna.",
+    "A humanidade começou como um animal insignificante na savana africana, uniu-se através de ficções compartilhadas e conquistou o planeta. Agora, com a biotecnologia e a inteligência artificial, o Homo sapiens prepara-se para encerrar sua própria história e dar início a uma era pós-biológica."
+  ]
+}

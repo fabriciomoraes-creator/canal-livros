@@ -1,0 +1,228 @@
+{
+  "autor": "Yuval Noah Harari",
+  "ano": "2011",
+  "ficcao": false,
+  "dominio_publico": false,
+  "tese": "O Homo sapiens domina o mundo porque é o único animal capaz de cooperar flexivelmente em grande escala por meio de ficções compartilhadas, como religiões, nações e dinheiro.",
+  "ficha": {
+    "autor_bio": "Yuval Noah Harari é historiador israelense e professor na Universidade Hebraica de Jerusalém. Especializou-se em história militar e macro-história, tornando-se mundialmente conhecido por analisar a trajetória da humanidade com uma perspectiva ampla.",
+    "lancamento": "Publicado originalmente em hebraico em Israel em 2011 e lançado em inglês em 2014.",
+    "no_brasil": "Publicado no Brasil pela L&PM Editores.",
+    "impacto": "Traduzido para mais de 50 idiomas, permaneceu na lista de mais vendidos do The New York Times por mais de 180 semanas.",
+    "quem_recomenda": [
+      "Mark Zuckerberg",
+      "Bill Gates",
+      "Barack Obama"
+    ],
+    "curiosidades": [
+      "O livro teve origem em um curso universitário de história mundial ministrado por Harari em Jerusalém.",
+      "Quatro editoras rejeitaram o manuscrito original em Israel antes de ser aceito.",
+      "Harari apresentou uma palestra no TED em 2018 usando um avatar digital."
+    ]
+  },
+  "mapa": [
+    {
+      "titulo": "O Animal Desimportante",
+      "essencia": "O Homo sapiens era apenas um animal insignificante na África, sem destaque ecológico particular.",
+      "pontos": [
+        "A coexistência antiga com outras espécies humanas como os neandertais.",
+        "O uso inicial do fogo como ferramenta de sobrevivência e caça.",
+        "A transição gradual para o topo da cadeia alimentar."
+      ],
+      "exemplo": "Humanos primitivos caçando em bandos pequenos, dependendo de recursos locais e enfrentando predadores maiores.",
+      "por_que_importa": "Mostra que nossa supremacia atual não era garantida pela biologia original."
+    },
+    {
+      "titulo": "A Revolução Cognitiva",
+      "essencia": "Mutação genética permitiu a linguagem complexa e a habilidade de falar sobre o que não existe.",
+      "pontos": [
+        "O surgimento da fofoca e da transmissão de informações sociais.",
+        "A capacidade de criar mitos e ficsões coletivas.",
+        "A união de tribos além dos limites biológicos de parentesco."
+      ],
+      "exemplo": "Tribos imaginando espíritos ancestrais ou totens que legitimam a liderança do grupo.",
+      "por_que_importa": "A imaginação coletiva é a base de toda a organização social humana."
+    },
+    {
+      "titulo": "Caçadores no topo",
+      "essencia": "A expansão dos Sapiens causou a extinção de megafaunas e de outras espécies humanas por onde passaram.",
+      "pontos": [
+        "A extinção de marsupiais gigantes na Austrália.",
+        "O desaparecimento dos grandes mamíferos nas Américas.",
+        "O isolamento e extinção das demais espécies do gênero Homo."
+      ],
+      "exemplo": "O desaparecimento rápido de animais de grande porte logo após a chegada de grupos humanos caçadores a novos territórios.",
+      "por_que_importa": "Revela o impacto ecológico devastador da humanidade desde a pré-história."
+    },
+    {
+      "titulo": "A Armadilha do Luxo",
+      "essencia": "A Revolução Agrícola aumentou a produção de alimentos, mas piorou a vida individual dos agricultores.",
+      "pontos": [
+        "A domesticação do trigo e o sedentarismo.",
+        "O aumento da carga de trabalho e da vulnerabilidade climática.",
+        "O crescimento populacional descontrolado."
+      ],
+      "exemplo": "Agricultores trabalhando de sol a sol com uma dieta menos variada que a dos caçadores-coletores.",
+      "por_que_importa": "Questiona a noção linear de progresso tecnológico e conforto."
+    },
+    {
+      "titulo": "A Prisão da Agricultura",
+      "essencia": "O excedente agrícola gerou elites, impostos e desigualdade estrutural permanente.",
+      "pontos": [
+        "A necessidade de armazenar e proteger grãos.",
+        "O surgimento de reis, sacerdotes e burocracias.",
+        "A criação da escrita para contabilidade e controle."
+      ],
+      "exemplo": "Registros em tabuletas de argila contabilizando impostos em grãos e cerveja na Mesopotâmia.",
+      "por_que_importa": "Explica a origem das estruturas hierárquicas das sociedades modernas."
+    },
+    {
+      "titulo": "Construindo Pirâmides de Ouro",
+      "essencia": "Para cooperar em massa, a humanidade inventou ordens imaginadas baseadas em mitos comuns.",
+      "pontos": [
+        "A fragilidade das leis naturais diante de ordens culturais.",
+        "O papel das leis escritas e códigos de honra.",
+        "A persistência de mitos de dominação e hierarquia."
+      ],
+      "exemplo": "O Código de Hamurabi mantendo a ordem social por meio de uma crença compartilhada em sua justiça divina.",
+      "por_que_importa": "Mostra que grandes cidades e nações dependem de crenças abstratas para funcionar."
+    },
+    {
+      "titulo": "A Unificação pelo Dinheiro",
+      "essencia": "O dinheiro uniu civilizações distantes ao criar um sistema universal de confiança mútua.",
+      "pontos": [
+        "A superação das limitações do escambo.",
+        "A conversão de qualquer valor em números abstratos.",
+        "A confiança universal na moeda."
+      ],
+      "exemplo": "Comerciantes trocando grãos por pedaços de prata cunhados com o selo de um soberano distante.",
+      "por_que_importa": "O dinheiro é o sistema de confiança mais bem-sucedido já criado."
+    },
+    {
+      "titulo": "O Império e a Cultura",
+      "essencia": "Os impérios unificaram o mundo através da conquista, misturando culturas e criando legados duradouros.",
+      "pontos": [
+        "A expansão violenta seguida pela assimilação cultural.",
+        "A criação de leis universais e infraestrutura.",
+        "O impacto permanente das culturas imperiais mesmo após sua queda."
+      ],
+      "exemplo": "Estradas romanas facilitando o comércio e a difusão de leis por territórios vastos.",
+      "por_que_importa": "Define a arquitetura política e cultural do mundo globalizado."
+    },
+    {
+      "titulo": "A Força das Religiões",
+      "essencia": "As grandes religiões deram estabilidade moral e legitimidade a ordens sociais em larga escala.",
+      "pontos": [
+        "A transição de cultos locais para religiões universais.",
+        "O papel unificador das crenças sobre-humanas.",
+        "A tensão entre fé, ética e poder político."
+      ],
+      "exemplo": "Missionários espalhando dogmas religiosos por continentes inteiros, unindo povos diversos sob uma mesma fé.",
+      "por_que_importa": "Ilumina como a moralidade coletiva foi moldada por sistemas de crença."
+    },
+    {
+      "titulo": "O Despertar da Ignorância",
+      "essencia": "A Revolução Científica começou quando a Europa admitiu sua própria ignorância e buscou poder pelo conhecimento.",
+      "pontos": [
+        "A aliança entre ciência, império e capitalismo.",
+        "A busca por inovação tecnológica em vez de sabedoria dogmática.",
+        "A expansão marítima financiada pelo crédito e pela ciência."
+      ],
+      "exemplo": "Navegadores financiados por coroas europeias levando cientistas a bordo para catalogar novas terras e recursos.",
+      "por_que_importa": "Abre o caminho para o domínio tecnológico contemporâneo da humanidade."
+    },
+    {
+      "titulo": "O Casamento da Ciência e do Império",
+      "essencia": "A ciência forneceu ferramentas práticas para que os impérios europeus dominassem o globo.",
+      "pontos": [
+        "A cartografia e a medicina tropical como armas imperiais.",
+        "A coleta de dados botânicos e geológicos.",
+        "A justificativa ideológica do progresso."
+      ],
+      "exemplo": "Expedições científicas mapeando rotas comerciais e recursos naturais em colônias distantes.",
+      "por_que_importa": "Revela os incentivos econômicos e políticos por trás da pesquisa científica moderna."
+    },
+    {
+      "titulo": "A Roda do Capitalismo",
+      "essencia": "O crédito e a crença no crescimento futuro transformaram a economia global através do capitalismo.",
+      "pontos": [
+        "A invenção do crédito e a confiança no futuro.",
+        "A separação entre capital e investimento produtivo.",
+        "A ética do consumo como motor industrial."
+      ],
+      "exemplo": "Companhias das Índias Orientais financiadas por ações abertas ao público para financiar grandes frotas.",
+      "por_que_importa": "Explica o funcionamento do sistema financeiro que sustenta o mundo moderno."
+    },
+    {
+      "titulo": "A Armadilha Industrial",
+      "essencia": "A revolução industrial resolveu a escassez material, mas criou a agricultura industrial e a sociedade de consumo.",
+      "pontos": [
+        "A substituição de ciclos naturais por máquinas.",
+        "O sofrimento sistêmico dos animais na pecuária intensiva.",
+        "A dissolução das comunidades tradicionais."
+      ],
+      "exemplo": "Galinhas criadas em baterias industriais para maximizar a produção de ovos e carne.",
+      "por_que_importa": "Alerta sobre o custo ético e ambiental do modelo industrial atual."
+    },
+    {
+      "titulo": "A Paz Atômica e o Fim do Sofrimento",
+      "essencia": "O mundo moderno alcançou níveis sem precedentes de paz global e redução da mortalidade.",
+      "pontos": [
+        "A redução das guerras de conquista após a invenção nuclear.",
+        "Os avanços dramáticos da medicina moderna.",
+        "A explosão demográfica e o aumento da expectativa de vida."
+      ],
+      "exemplo": "Tratados internacionais e a dissuasão nuclear evitando confrontos diretos entre grandes potências.",
+      "por_que_importa": "Contrasta o bem-estar material com os dilemas existenciais do presente."
+    },
+    {
+      "titulo": "O Enigma da Felicidade",
+      "essencia": "O aumento do poder humano e da riqueza não se traduziu necessariamente em maior felicidade individual.",
+      "pontos": [
+        "A felicidade ligada a expectativas subjetivas e à bioquímica.",
+        "A ilusão de que o conforto material garante a plenitude.",
+        "A busca por sentido em comunidades modernas."
+      ],
+      "exemplo": "Pessoas vivendo com alto padrão material, mas dependendo de regulação bioquímica para o bem-estar.",
+      "por_que_importa": "Desafia a métrica de que o PIB de uma nação mede a felicidade de seu povo."
+    },
+    {
+      "titulo": "O Fim do Homo Sapiens",
+      "essencia": "A bioengenharia e a inteligência artificial podem substituir a seleção natural por design inteligente.",
+      "pontos": [
+        "A criação de formas de vida não orgânicas.",
+        "A manipulação genética da própria espécie humana.",
+        "O surgimento de dilemas éticos sem precedentes."
+      ],
+      "exemplo": "Pesquisas em engenharia genética alterando o DNA de embriões humanos.",
+      "por_que_importa": "Aponta para o limite da nossa espécie e o início de uma era pós-biológica."
+    }
+  ],
+  "licoes": [
+    "A cooperação em larga escala depende de mitos compartilhados e ficções coletivas, não de laços biológicos diretos.",
+    "O dinheiro é o sistema de confiança mútua mais poderoso já inventado para unir estranhos.",
+    "A Revolução Agrícola aumentou a população total, mas piorou a qualidade de vida da maioria dos indivíduos.",
+    "O capitalismo e a ciência moderna avançaram ao admitir a própria ignorância e apostar no crescimento futuro.",
+    "O avanço tecnológico e material não garante necessariamente um aumento na felicidade subjetiva humana."
+  ],
+  "historias": [
+    {
+      "artigo_wikipedia_en": "Dutch East India Company",
+      "conexao": "Ilustra o poder do crédito e das corporações modernas discutidas no livro, mostrando como a confiança em ficções jurídicas e financeiras permitiu financiar impérios comerciais globais."
+    },
+    {
+      "artigo_wikipedia_en": "Code of Hammurabi",
+      "conexao": "Exemplifica a tese de Harari sobre as ordens imaginadas, demonstrando como leis escritas criadas na Antiguidade mantinham milhões de pessoas obedientes a uma estrutura hierárquica artificial."
+    },
+    {
+      "artigo_wikipedia_en": "Guns, Germs, and Steel",
+      "conexao": "Representa a grande inspiração teórica citada por Harari para explicar como fatores geográficos e ecológicos moldaram o destino desigual das sociedades humanas na história."
+    }
+  ],
+  "fontes_livro": [
+    "https://pt.wikipedia.org/wiki/Sapiens:_Uma_Breve_Hist%C3%B3ria_da_Humanidade",
+    "https://en.wikipedia.org/wiki/Sapiens:_A_Brief_History_of_Humankind",
+    "https://pt.wikipedia.org/wiki/Yuval_Harari",
+    "https://en.wikipedia.org/wiki/Yuval_Noah_Harari"
+  ]
+}
