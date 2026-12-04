@@ -367,7 +367,7 @@
     ],
     "escolhido": 0,
     "limite": "2026-12-02T20:00:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "slug": "sapiens-uma-breve-historia-da-humanidade",
     "roteiro_tentativa": "2026-12-03T21:11:41.254250-03:00",
     "inicio": "2026-12-04T05:47:20.790723-03:00",
@@ -447,6 +447,18 @@
         }
       ],
       "comentario": "Se você pudesse voltar no tempo para ver o primeiro ser humano que teve a ideia de criar um deus ou uma regra social, o que você acha que ele estava sentindo: medo ou uma necessidade de controle? A ficção que criamos para organizar o mundo é o que nos diferencia de qualquer outro animal, mas será que ainda somos escravos das nossas próprias invenções?"
-    }
+    },
+    "youtube": "jMm4pvToaL8",
+    "shorts_ids": [
+      "6yoHMptraeA",
+      "PryU4djHuTE",
+      "kAT9RdW2MHw"
+    ],
+    "shorts": [
+      "6yoHMptraeA",
+      "PryU4djHuTE",
+      "kAT9RdW2MHw"
+    ],
+    "publica_em": "2026-12-04T12:00:00-03:00"
   }
 ]
