@@ -73,9 +73,10 @@ roteiro:
   modelo_groq: ""
 
 youtube:
-  # Mude para true quando o Google aprovar a auditoria da API. Até lá, ao aprovar no Telegram,
-  # o robô te manda o link do vídeo + título/descrição prontos para publicar pelo app.
-  auditoria_aprovada: false
+  # true: ao tocar em Aprovar no Telegram, o robô envia o vídeo e os Shorts ao YouTube como privados
+  # com data marcada (o YouTube publica sozinho). false: manda tudo pronto para você publicar pelo app.
+  # (O YouTube avisou que envios pela API não precisam mais de auditoria: 100 por dia grátis.)
+  auditoria_aprovada: true
   categoria: "27"                 # 27 = Educação
   privacidade_ate_publicar: "private"
   conteudo_sintetico: true        # marca "conteúdo alterado ou sintético" (exigência do YouTube)

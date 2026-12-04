@@ -284,20 +284,31 @@ def publicar(pid: str) -> None:
         youtube._token()
     except RuntimeError:
         return   # o aviso já foi para o Telegram; o vídeo continua aprovado e sai na próxima rodada
-    vid = youtube.enviar_video(arqs["video.mp4"], pub["titulo"], pub["descricao"], pub["tags"], utc(quando),
-                               arqs.get("miniatura.jpg"), arqs.get("legenda.srt"))
-    shorts = []
+    vid = p.get("youtube")          # se uma tentativa anterior já enviou o vídeo, não envia de novo
+    if not vid:
+        vid = youtube.enviar_video(arqs["video.mp4"], pub["titulo"], pub["descricao"], pub["tags"], utc(quando),
+                                   arqs.get("miniatura.jpg"), arqs.get("legenda.srt"))
+        agenda.marcar(pid, youtube=vid)
+    shorts = list(p.get("shorts_ids") or [])
+    textos = {sh.get("arquivo"): sh for sh in pub.get("shorts") or []}
     for i, c in enumerate(pub.get("cortes", [])):
-        if c["arquivo"] not in arqs:
+        if c["arquivo"] not in arqs or i < len(shorts):
             continue
-        q = quando + dt.timedelta(hours=6 + 18 * i)
-        titulo = f"{c['gancho'] or pub['titulo']} #shorts"[:100]
-        desc = f"Vídeo completo no canal: {pub['titulo']}\n\n#shorts #livros"
-        shorts.append(youtube.enviar_video(arqs[c["arquivo"]], titulo, desc, pub["tags"], utc(q)))
+        q = quando + dt.timedelta(hours=6 + 24 * i)      # 1º Short no fim do dia, os outros nos dias seguintes
+        sh = textos.get(c["arquivo"]) or {}
+        titulo = (sh.get("titulo") or f"{c['gancho'] or pub['titulo']} #shorts")[:100]
+        desc = (sh.get("descricao") or f"Vídeo completo no canal: {pub['titulo']}\n\n#shorts #livros")
+        desc += f"\n\n▶ Vídeo completo: https://youtu.be/{vid}"
+        shorts.append(youtube.enviar_video(arqs[c["arquivo"]], titulo, desc, sh.get("tags") or pub["tags"],
+                                           utc(q), short=True))
+        agenda.marcar(pid, shorts_ids=shorts)
     agenda.marcar(pid, status="publicado", youtube=vid, shorts=shorts, publica_em=quando.isoformat())
     agenda.registrar_historico(p)
     telegram.enviar(f"📺 Agendado! Fica público em {quando.strftime('%d/%m às %H:%M')}.\n"
-                    f"https://youtu.be/{vid}\nCortes: {len(shorts)} agendados.")
+                    f"https://youtu.be/{vid}\nShorts: {len(shorts)} agendados (fim do dia de hoje e dias seguintes, 18h).")
+    if pub.get("comentario"):
+        telegram.enviar("💬 <b>COMENTÁRIO PARA FIXAR</b> (quando o vídeo ficar público, comente e toque em ⋮ → Fixar):"
+                        f"\n\n<code>{pub['comentario']}</code>")
 
 
 def publicar_manual(p: dict) -> None:
