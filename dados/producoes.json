@@ -367,8 +367,10 @@
     ],
     "escolhido": 0,
     "limite": "2026-12-02T20:00:00-03:00",
-    "status": "escolhido",
+    "status": "produzindo",
     "slug": "sapiens-uma-breve-historia-da-humanidade",
-    "roteiro_tentativa": "2026-12-03T21:11:41.254250-03:00"
+    "roteiro_tentativa": "2026-12-03T21:11:41.254250-03:00",
+    "inicio": "2026-12-04T05:46:40.025860-03:00",
+    "falhou": false
   }
 ]
