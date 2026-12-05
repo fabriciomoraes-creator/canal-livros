@@ -487,8 +487,9 @@
         "da_fila": false
       }
     ],
-    "escolhido": null,
+    "escolhido": 2,
     "limite": "2026-12-05T20:00:00-03:00",
-    "status": "opcoes_enviadas"
+    "status": "escolhido",
+    "slug": "lideranca-em-tempos-de-crise"
   }
 ]
