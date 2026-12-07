@@ -489,7 +489,7 @@
     ],
     "escolhido": 2,
     "limite": "2026-12-05T20:00:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "slug": "lideranca-em-tempos-de-crise",
     "roteiro_tentativa": "2026-12-07T01:11:42.503870-03:00",
     "inicio": "2026-12-07T05:50:46.190665-03:00",
@@ -569,7 +569,19 @@
         }
       ],
       "comentario": "Se você estivesse no lugar de Shackleton ao ver o navio afundar, qual seria seu maior desafio pessoal? Aceitar que o plano inicial acabou ou manter a equipe motivada no meio do caos? Comente abaixo, quero saber sua opinião!"
-    }
+    },
+    "youtube": "FTFNFVmqqXk",
+    "shorts_ids": [
+      "GHakc2P2Y_g",
+      "HNlES6VRzCE",
+      "U15Jku772uY"
+    ],
+    "shorts": [
+      "GHakc2P2Y_g",
+      "HNlES6VRzCE",
+      "U15Jku772uY"
+    ],
+    "publica_em": "2026-12-07T12:00:00-03:00"
   },
   {
     "id": "2026-12-09",
