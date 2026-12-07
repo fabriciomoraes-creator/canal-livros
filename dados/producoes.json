@@ -521,8 +521,9 @@
         "da_fila": false
       }
     ],
-    "escolhido": null,
+    "escolhido": 1,
     "limite": "2026-12-07T20:00:00-03:00",
-    "status": "opcoes_enviadas"
+    "status": "escolhido",
+    "slug": "quem-mexeu-no-meu-queijo"
   }
 ]
