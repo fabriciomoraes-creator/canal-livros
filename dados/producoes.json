@@ -489,11 +489,87 @@
     ],
     "escolhido": 2,
     "limite": "2026-12-05T20:00:00-03:00",
-    "status": "produzindo",
+    "status": "aguardando_aprovacao",
     "slug": "lideranca-em-tempos-de-crise",
     "roteiro_tentativa": "2026-12-07T01:11:42.503870-03:00",
-    "inicio": "2026-12-07T05:50:00.376642-03:00",
-    "falhou": false
+    "inicio": "2026-12-07T05:50:46.190665-03:00",
+    "falhou": false,
+    "release": "https://github.com/fabriciomoraes-creator/canal-livros/releases/tag/video-2026-12-07",
+    "publicacao": {
+      "titulo": "Liderança em Tempos de Crise: A Sabedoria de Shackleton e Lincoln",
+      "descricao": "Neste documentário cinematográfico, exploramos as lições fundamentais de 'Liderança em Tempos de Crise', analisando as trajetórias de líderes que enfrentaram cenários de colapso absoluto. Descubra como Sir Ernest Shackleton, Abraham Lincoln, Frederick Douglass e Dietrich Bonhoeffer lidaram com o caos e a incerteza máxima.\n\nAprenda como a tomada de decisão rápida, a adaptação brutal à realidade e a preservação do propósito moral são essenciais para guiar equipes e organizações através das tempestades mais severas. Uma análise profunda sobre gestão, resiliência e coragem em momentos de ruptura.\n\nEntenda as estratégias práticas que se aplicam tanto ao cenário corporativo contemporâneo quanto aos desafios da vida pessoal, extraídas das histórias reais de quem transformou o desastre iminente em um triunfo histórico.\n\n⏱️ Capítulos\n00:00 Abertura\n00:21 O livro e o autor\n01:21 O Ponto de Ruptura\n02:53 Shackleton e o Fim do Sonho\n05:12 O Giro do Objetivo\n07:12 A Rotina Contra o Desespero\n09:23 Lincoln e o Abismo da União\n11:10 A Forja do Propósito Maior\n13:00 Frederick Douglass e a Força da Palavra\n14:49 Dietrich Bonhoeffer e o Custo do Silêncio\n16:53 Rachel Carson e a Batalha Solitária\n18:55 O Salvamento Improvável\n20:49 A Gestão das Próprias Emoções\n22:30 O Legado da Forja\n24:33 O Teste Supremo de Liderança\n25:34 A Ambição Transantártica\n26:35 Presos na Armadilha de Gelo\n27:35 A Rotina na Noite Polar\n28:34 A Morte do Endurance\n29:29 A Marcha sobre o Oceano Gelado\n30:25 A Fuga nos Barcos a Remo\n31:18 A Odisséia do James Caird\n32:12 Travessia e Resgate Impossível\n33:26 Lição 1: Pivote sem Hesitar\n33:47 Lição 2: A Rotina é o Antídoto da Histeria\n34:05 Lição 3: Verdade Crua com Fé Inabalável\n34:24 Lições 4 e 5: Controle Emocional e Liderança por Serviço\n34:43 Conclusão e Pergunta final\n\n📖 Livro: Liderança em Tempos de Crise — Nancy Koehn\nEste vídeo é um resumo com palavras próprias, feito para estimular a leitura da obra original.\n\n📚 Fontes da história real:\n• https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition\n\n📷 Créditos das imagens reais (Wikimedia Commons, licenças livres):\n• Ernest Shackleton before 1909.jpg — George Charles Beresford / Adam Cuerden — Public domain — https://commons.wikimedia.org/wiki/File:Ernest_Shackleton_before_1909.jpg\n• Endurance Final Sinking.jpg — Frank Hurley — Public domain — https://commons.wikimedia.org/wiki/File:Endurance_Final_Sinking.jpg\n• Hurley and Shackleton, Antarctic Ice Flow, 1914-1915 State Library NSW a423023h.jpg — Unknown author — Public domain — https://commons.wikimedia.org/wiki/File:Hurley_and_Shackleton,_Antarctic_Ice_Flow,_1914-1915_State_Library_NSW_a423023h.jpg\n• Aurora 1914 Sydney Harbour.jpg — William Hall collection - Australian National Maritime Museum’s — CC0 — https://commons.wikimedia.org/wiki/File:Aurora_1914_Sydney_Harbour.jpg\n• Elephant island party (cropped).jpg — Frank Hurley — Public domain — https://commons.wikimedia.org/wiki/File:Elephant_island_party_(cropped).jpg\n• PanoramaOfSouthGeorgia.jpg — Frank Hurley — Public domain — https://commons.wikimedia.org/wiki/File:PanoramaOfSouthGeorgia.jpg\n• TryingToCutAWayForTheShip.jpg — Frank Hurley — Public domain — https://commons.wikimedia.org/wiki/File:TryingToCutAWayForTheShip.jpg\n• Endurance under full sail Frank Hurley State Library NSW a090012h.jpg — Frank Hurley — Public domain — https://commons.wikimedia.org/wiki/File:Endurance_under_full_sail_Frank_Hurley_State_Library_NSW_a090012h.jpg\n• AllSafeAllWell.jpg — Frank Hurley — Public domain — https://commons.wikimedia.org/wiki/File:AllSafeAllWell.jpg\n• Quine Historical Marker.jpg — Smerdis — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Quine_Historical_Marker.jpg\n\n🎨 Cenas marcadas como \"Recriação ilustrativa\" foram geradas por inteligência artificial.\n\n🎵 Trilha sonora original composta para o canal.\n\n#liderançaemtemposdecrise #ernestshackleton #abrahamlincoln #frederickdouglass #dietrichbonhoeffer",
+      "tags": [
+        "liderança em tempos de crise",
+        "ernest shackleton",
+        "abraham lincoln",
+        "frederick douglass",
+        "dietrich bonhoeffer",
+        "gestão de crises",
+        "resiliência",
+        "tomada de decisão",
+        "livro de liderança",
+        "desenvolvimento pessoal",
+        "história e liderança",
+        "estratégia corporativa",
+        "superação",
+        "livros em cena",
+        "documentário"
+      ],
+      "shorts": [
+        {
+          "arquivo": "corte1.mp4",
+          "titulo": "A Maior Lição de Liderança no Caos Absoluto #shorts",
+          "descricao": "Descubra como Ernest Shackleton salvou sua tripulação após o navio Endurance ser destruído no gelo Antártico. Uma lição magistral de tomada de decisão em momentos de crise.\n\n🎬 O filme completo, com o livro inteiro e a história real, está no canal Livros em Cena.\n\n#liderança #shackleton #gestãodecrise #historia #shorts",
+          "tags": [
+            "liderança",
+            "shackleton",
+            "gestão de crise",
+            "resiliência",
+            "história",
+            "endurance",
+            "tomada de decisão",
+            "livros",
+            "superação",
+            "shorts"
+          ]
+        },
+        {
+          "arquivo": "corte2.mp4",
+          "titulo": "Como Liderar Sob Pressão Extrema #shorts",
+          "descricao": "Aprenda com Abraham Lincoln como manter o equilíbrio interno e guiou uma nação dividida através do momento mais sombrio da sua história.\n\n🎬 O filme completo, com o livro inteiro e a história real, está no canal Livros em Cena.\n\n#lincoln #liderança #foco #propósito #shorts",
+          "tags": [
+            "lincoln",
+            "liderança",
+            "guerra civil",
+            "resiliência",
+            "estratégia",
+            "gestão sob pressão",
+            "propósito",
+            "história real",
+            "livros",
+            "shorts"
+          ]
+        },
+        {
+          "arquivo": "corte3.mp4",
+          "titulo": "A Coragem Moral de Agir no Caos #shorts",
+          "descricao": "A história de Dietrich Bonhoeffer ensina que a omissão diante da crise é a pior escolha. Descubra o verdadeiro significado da coragem de liderar.\n\n🎬 O filme completo, com o livro inteiro e a história real, está no canal Livros em Cena.\n\n#ética #coragem #bonhoeffer #liderança #shorts",
+          "tags": [
+            "bonhoeffer",
+            "coragem",
+            "ética",
+            "liderança moral",
+            "história",
+            "resiliência",
+            "tomada de decisão",
+            "livros",
+            "documentário",
+            "shorts"
+          ]
+        }
+      ],
+      "comentario": "Se você estivesse no lugar de Shackleton ao ver o navio afundar, qual seria seu maior desafio pessoal? Aceitar que o plano inicial acabou ou manter a equipe motivada no meio do caos? Comente abaixo, quero saber sua opinião!"
+    }
   },
   {
     "id": "2026-12-09",
