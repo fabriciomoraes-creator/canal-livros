@@ -489,9 +489,11 @@
     ],
     "escolhido": 2,
     "limite": "2026-12-05T20:00:00-03:00",
-    "status": "escolhido",
+    "status": "produzindo",
     "slug": "lideranca-em-tempos-de-crise",
-    "roteiro_tentativa": "2026-12-07T01:11:42.503870-03:00"
+    "roteiro_tentativa": "2026-12-07T01:11:42.503870-03:00",
+    "inicio": "2026-12-07T05:50:00.376642-03:00",
+    "falhou": false
   },
   {
     "id": "2026-12-09",
