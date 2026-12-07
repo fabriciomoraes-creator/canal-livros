@@ -490,6 +490,37 @@
     "escolhido": 2,
     "limite": "2026-12-05T20:00:00-03:00",
     "status": "escolhido",
-    "slug": "lideranca-em-tempos-de-crise"
+    "slug": "lideranca-em-tempos-de-crise",
+    "roteiro_tentativa": "2026-12-07T01:11:42.503870-03:00"
+  },
+  {
+    "id": "2026-12-09",
+    "data_video": "2026-12-09",
+    "tema": "Mente, hábitos e produtividade",
+    "publico": "adultos que querem melhorar a vida",
+    "opcoes": [
+      {
+        "titulo": "Pai Rico, Pai Pobre",
+        "autor": "",
+        "por_que": "Pedido seu com /livro",
+        "da_fila": true
+      },
+      {
+        "titulo": "Quem Mexeu no Meu Queijo",
+        "autor": "",
+        "por_que": "Pedido seu com /livro",
+        "da_fila": true
+      },
+      {
+        "titulo": "Rápido e Devagar: Duas Formas de Pensar",
+        "autor": "Daniel Kahneman",
+        "por_que": "Ensina como os viéses cognitivos e os dois sistemas da mente afetam nossas decisões diárias e produtividade.",
+        "historia_real": "O desastre do desastre nuclear de Chernobyl, onde viéses de confirmação e excesso de confiança da equipe levaram a erros humanos decisivos.",
+        "da_fila": false
+      }
+    ],
+    "escolhido": null,
+    "limite": "2026-12-07T20:00:00-03:00",
+    "status": "opcoes_enviadas"
   }
 ]
