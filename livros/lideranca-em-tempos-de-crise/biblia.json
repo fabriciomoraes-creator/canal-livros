@@ -1,0 +1,75 @@
+{
+  "personagens": [
+    {
+      "id": "p1",
+      "nome": "Ernest Shackleton",
+      "papel": "Explorador Antártico e Líder da Expedição",
+      "ficha": "40-year-old Anglo-Irish man with weather-beaten fair skin, intense dark blue eyes, thick brown hair swept back, heavy dark brown moustache, wearing a thick dark blue wool turtleneck sweater under a heavy dark brown leather jacket lined with sheepskin, polar mittens hanging from cords.",
+      "seed": 640843817
+    },
+    {
+      "id": "p2",
+      "nome": "Abraham Lincoln",
+      "papel": "Presidente dos Estados Unidos durante a Guerra Civil",
+      "ficha": "56-year-old Caucasian man, very tall and gaunt frame, deep-set weary eyes, cheekbones sharp, short black chinstrap beard with no moustache, wearing a tailored 1860s black wool frock coat, white dress shirt with a black bow tie, solemn and resolute expression.",
+      "seed": 1920629129
+    },
+    {
+      "id": "p3",
+      "nome": "Frederick Douglass",
+      "papel": "Abolicionista e Orador",
+      "ficha": "45-year-old African American man, dignified sharp features, piercing brown eyes, prominent salt-and-pepper bushy afro hair and full beard, wearing an immaculate 1860s dark navy wool three-piece suit, crisp white shirt, and maroon silk cravat.",
+      "seed": 366564861
+    },
+    {
+      "id": "p4",
+      "nome": "Dietrich Bonhoeffer",
+      "papel": "Teólogo e Resistente Anti-Nazista",
+      "ficha": "38-year-old German man, fair skin, thin round wire-rimmed spectacles, neatly parted light brown short hair, clean-shaven, wearing a tailored 1940s dark charcoal trench coat over a black clergyman suit with a white clerical collar.",
+      "seed": 1684021292
+    },
+    {
+      "id": "p5",
+      "nome": "Rachel Carson",
+      "papel": "Bióloga Marinha e Escritora",
+      "ficha": "55-year-old Caucasian woman, soft yet determined facial features, short wavy light brown styled hair, wearing early 1960s cat-eye reading glasses, a beige wool cardigan over a floral cotton blouse, a simple silver wristwatch on her left wrist.",
+      "seed": 441757309
+    }
+  ],
+  "cenarios": [
+    {
+      "id": "s1",
+      "nome": "Banquisa de Gelo Antártica",
+      "ficha": "Vast frozen Antarctic ice pack under a grey overcast sky, jagged white ice pressure ridges, blue-tinged snow drifts, freezing mist hanging in the atmosphere, infinite barren ice plain."
+    },
+    {
+      "id": "s2",
+      "nome": "Gabinete do Presidente (Casa Branca, 1860)",
+      "ficha": "1860s White House presidential office, heavy mahogany desk covered with war maps and telegraph cables, tall arched windows with dark green velvet drapes, warm gas lamp light casting long shadows on hardwood floors."
+    },
+    {
+      "id": "s3",
+      "nome": "Tribuna de Palestras Abolicionista",
+      "ficha": "1860s wooden lecture hall stage with a dark wood podium, lit by warm oil lamps, soft smoky atmosphere, brass microphone stand, crowd of rustic wooden pews in the background."
+    },
+    {
+      "id": "s4",
+      "nome": "Gabinete de Trabalho de Rachel Carson",
+      "ficha": "1960s cozy home study, wooden desk overflowing with stacked books, handwritten notes, scientific journals, mechanical typewriter, warm desktop lamp lighting, window looking out into a misty green garden."
+    }
+  ],
+  "ja_contado": [
+    "A liderança autêntica começa no momento exato em que as certezas desmoronam e os planos originais se tornam inviáveis. Ernest Shackleton exemplifica a transição rápida da negação para a aceitação plena da crise no gelo antártico. Reconhecer o ponto de ruptura é essencial para estancar perdas e recalibrar o objetivo principal.",
+    "Ernest Shackleton vê seu plano de cruzar a Antártida ruir quando o gelo aprisiona e destrói o navio da expedição. Em vez de insistir em uma ambição condenada, ele aceita a nova realidade com lucidez e abandona o objetivo original. O episódio demonstra que a principal virtude de um líder em crise é enterrar o ego para priorizar a sobrevivência da equipe.",
+    "Frente ao naufrágio iminente do Endurance, Shackleton pivotou instantaneamente a missão de cruzar o polo para trazer todos os homens vivos de volta. Ele eliminou pertences inúteis para leveza do grupo e comunicou a nova meta com serenidade inabalável. A lição prova que a pivotagem rápida de metas em tempos de crise salva recursos e foca a energia da equipe no que realmente importa.",
+    "A quarta seção examina como a rotina meticulosa preservou a coesão psicológica da equipe no gelo antártico. Shackleton neutralizou o desespero e o ócio impondo tarefas contínuas, gerenciando o humor e isolando comportamentos tóxicos. Essa disciplina comprova que a previsibilidade operacional sustenta a resiliência humana em qualquer cenário de incerteza profunda.",
+    "A quinta seção explora a liderança de Abraham Lincoln em meio ao caos absoluto da Guerra Civil Americana. Ela mostra como o presidente enfrentou o isolamento severo, a falha constante de seus generais e as críticas internas devastadoras. Por fim, evidencia como um centro de gravidade emocional sólido impede que a ansiedade do líder destrua a estabilidade do grupo.",
+    "A sexta seção detalha como Abraham Lincoln transformou a Guerra Civil Americana de uma disputa de fronteiras territoriais em uma causa moral pela libertação humana. Ao promulgar a Emancipação, ele uniu a sobrevivência da nação à justiça ética, dando sentido duradouro aos sacrifícios enfrentados pelos soldados. A lição comprova que qualquer grupo tolera adversidades implacáveis apenas quando compreende o propósito ético fundamental por trás de seu esforço.",
+    "Frederick Douglass provou que a erudição e a retórica refinada são ferramentas cruciais de poder e resistência. Ao transformar sua dolorosa história pessoal em denúncia pública, ele destruiu as teses racistas de inferioridade e recusou concessões paliativas. Sua liderança ensina que a verdade comunicada com firmeza moral é o elemento indispensável para romper a inércia social.",
+    "Dietrich Bonhoeffer recusou a segurança do exílio em Nova York para retornar à Alemanha e enfrentar o regime nazista por dentro. Ele demonstrou a diferença fundamental entre a inocência passiva e a ação responsável de alto risco diante do mal. Sua história ensina que a omissão diante da corrupção ou do colapso ético é uma escolha ativa de cumplicidade.",
+    "A nona seção expõe a coragem inabalável de Rachel Carson ao enfrentar a indústria química bilionária para alertar o mundo sobre o colapso ambiental. Mesmo debilitada por uma doença grave, ela traduziu dados complexos em um alerta claro que deu origem ao movimento ecológico moderno. Sua história prova que a integridade científica e o compromisso moral com a verdade são indispensáveis para resistir às pressões do lucro imediato.",
+    "A décima seção retrata a heroica travessia de Ernest Shackleton no bote James Caird para resgatar sua tripulação isolada na Antártica. A narrativa demonstra como o cálculo frio de riscos e o foco absoluto na execução superam o pânico diante do desastre. A lição prova que a lealdade incondicional do líder para com sua equipe é o selo definitivo de sua credibilidade.",
+    "A décima primeira seção aborda a gestão das emoções como o pilar invisível da liderança em momentos de estresse extremo. O exemplo de Abraham Lincoln guardando cartas inflamadas na gaveta ilustra a necessidade de ter válvulas de escape privadas para não contagiar a equipe com reatividade. Conclui-se que a compostura e a maturidade executiva são deveres fundamentais para manter a estabilidade operacional durante a crise.",
+    "A verdadeira liderança é moldada no calor das provações mais severas, onde a integridade supera a ambição pessoal. Shackleton, Lincoln, Douglass, Bonhoeffer e Carson provaram que salvar vidas, defender a verdade e manter a firmeza moral são os maiores triunfos em momentos de colapso. Quando a tempestade passa, o legado de um líder é medido pela força e maturidade daqueles que ele guiou através do caos."
+  ]
+}

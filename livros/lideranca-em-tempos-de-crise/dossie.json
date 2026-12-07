@@ -1,0 +1,181 @@
+{
+  "autor": "Nancy Koehn",
+  "ano": "2017",
+  "ficcao": false,
+  "dominio_publico": false,
+  "tese": "Líderes excepcionais não nascem prontos; eles são forjados no calor de crises extremas, transformando falhas pessoais, medo e caos em disciplina moral, resiliência emocional e capacidade de guiar os outros pela incerteza.",
+  "ficha": {
+    "autor_bio": "Nancy Koehn é historiadora e professora de administração de empresas na Harvard Business School, onde ocupa a cadeira James E. Robison. Graduada pelo Oberlin College, especializou-se em história dos negócios e liderança sob pressão.",
+    "lancamento": "Publicado originalmente em 2017 nos Estados Unidos pela editora Scribner, sob o título 'Forged in Crisis: The Power of Courageous Leadership in Turbulent Times'.",
+    "no_brasil": "Publicado no Brasil sob o título 'Liderança em Tempos de Crise'.",
+    "impacto": "Aclamado no ambiente corporativo e acadêmico como uma das obras fundamentais de liderança histórica aplicada aos desafios executivos contemporâneos.",
+    "quem_recomenda": [
+      "Harvard Business School",
+      "Executivos globais e gestores de crise"
+    ],
+    "curiosidades": [
+      "A autora levou mais de uma década pesquisando cartas, diários e documentos primários para reconstruir o estado mental íntimo de cada figura histórica.",
+      "Nancy Koehn graduou-se no Oberlin College, pioneira instituição americana conhecida por seu papel histórico no abolicionismo e na integração educacional.",
+      "O livro analisa a liderança não como um dom carismático pré-existente, mas como um músculo moral desenvolvido em momentos de quase destruição."
+    ]
+  },
+  "mapa": [
+    {
+      "titulo": "O Ponto de Ruptura",
+      "essencia": "A liderança não começa quando tudo vai bem, mas quando os planos ruem e o líder é forçado a abandonar certezas.",
+      "pontos": [
+        "A ilusão do controle em períodos de estabilidade",
+        "O impacto desestabilizador do choque inicial",
+        "A transição mental da negação para a aceitação da crise"
+      ],
+      "exemplo": "A constatação súbita de que as circunstâncias mudaram drasticamente e que insistir no plano original levará ao desastre completo.",
+      "por_que_importa": "Executivos precisam reconhecer rapidamente quando o cenário mudou e encerrar perdas antes que a inércia destrua a organização."
+    },
+    {
+      "titulo": "Shackleton e o Fim do Sonho",
+      "essencia": "Ernest Shackleton navega para a Antártida com o Endurance, mas a natureza fecha o caminho e impõe uma nova realidade.",
+      "pontos": [
+        "A ambição de atravessar o continente antártico a pé",
+        "O aprisionamento fatal da embarcação pelo gelo à deriva",
+        "A dolorosa percepção de que a missão original falhara irrevogavelmente"
+      ],
+      "exemplo": "O ruído do casco de madeira sendo triturado pela pressão das placas de gelo, forçando os marinheiros a descerem na banquisa.",
+      "por_que_importa": "O gestor precisa ter a humildade de admitir que a estratégia faliu para conseguir focar no que realmente interessa."
+    },
+    {
+      "titulo": "O Giro do Objetivo",
+      "essencia": "Quando o objetivo principal torna-se impossível, o líder deve pivotar a meta com clareza absoluta e sem hesitação.",
+      "pontos": [
+        "A troca imediata de ambição: da conquista para a sobrevivência",
+        "O descarte sem remorso de recursos e bagagens inúteis",
+        "O anúncio calmo e decidido de uma nova direção para a equipe"
+      ],
+      "exemplo": "Shackleton reúne a tripulação no gelo e declara que a nova meta do grupo não é cruzar o polo, mas levar cada homem vivo para casa.",
+      "por_que_importa": "Em viradas de mercado, apegar-se a metas obsoletas confunde o time e consome energia vital."
+    },
+    {
+      "titulo": "A Rotina Contra o Desespero",
+      "essencia": "A mente humana colapsa no ócio e na incerteza; a ordem diária mantém a coesão psicológica da equipe.",
+      "pontos": [
+        "O papel estabilizador das pequenas tarefas e horários rígidos",
+        "A gestão meticulosa do humor, da alimentação e do descanso",
+        "O isolamento de comportamentos tóxicos e pessimistas"
+      ],
+      "exemplo": "A insistência em manter turnos de guarda regulares, canções noturnas e conversas organizadas mesmo acampados sobre uma camada de gelo flutuante.",
+      "por_que_importa": "A previsibilidade dos processos operacionais sustenta a resiliência corporativa durante reestruturações severas."
+    },
+    {
+      "titulo": "Lincoln e o Abismo da União",
+      "essencia": "Abraham Lincoln assume uma nação dilacerada pela Guerra Civil, enfrentando rejeição interna, incompetência militar e depressão pessoal.",
+      "pontos": [
+        "A solidão e o isolamento político no comando da Casa Branca",
+        "A convivência com falhas catastróficas dos generais no fronte",
+        "A disciplina emocional necessária para suportar críticas brutais"
+      ],
+      "exemplo": "Lincoln passando noites em claro na sala do telégrafo do Exército, lendo relatórios de derrotas sucessivas enquanto o gabinete conspirava contra sua autoridade.",
+      "por_que_importa": "Líderes de topo precisam de um centro de gravidade interno para suportar pressões extremas sem repassar ansiedade à equipe."
+    },
+    {
+      "titulo": "A Forja do Propósito Maior",
+      "essencia": "Para vencer um conflito longo, o líder precisa transformar um problema burocrático ou técnico em uma causa moral clara.",
+      "pontos": [
+        "A evolução de uma guerra de manutenção territorial para uma cruzada ética",
+        "A Proclamação de Emancipação como alavanca estratégica e existencial",
+        "O alinhamento da dor presente a um futuro digno de ser construído"
+      ],
+      "exemplo": "A decisão calculada de Lincoln de atrelar a sobrevivência da União ao fim da escravidão, dando sentido ao sacrifício dos combatentes.",
+      "por_que_importa": "Equipes suportam privações severas quando compreendem o sentido profundo e a ética por trás do trabalho exigido."
+    },
+    {
+      "titulo": "Frederick Douglass e a Força da Palavra",
+      "essencia": "Nascido escravizado, Douglass ensina a si mesmo a ler, conquista a liberdade e usa a narrativa como ferramenta de confronto e mobilização.",
+      "pontos": [
+        "O domínio da linguagem e da retórica como instrumento de poder",
+        "A exposição corajosa da própria história para quebrar preconceitos",
+        "A recusa em aceitar concessões paliativas que adiam a justiça"
+      ],
+      "exemplo": "Douglass subindo a tribunas abolicionistas, exibindo a compostura de sua inteligência para desmantelar a tese da inferioridade humana.",
+      "por_que_importa": "A capacidade de comunicar uma verdade incômoda com rigor e elegância move pessoas além de seus próprios interesses imediatos."
+    },
+    {
+      "titulo": "Dietrich Bonhoeffer e o Custo do Silêncio",
+      "essencia": "O teólogo alemão escolhe confrontar o regime nazista por dentro, recusando o refúgio seguro no exterior.",
+      "pontos": [
+        "A identificação precoce do perigo totalitário e da cumplicidade institucional",
+        "O retorno voluntário à Alemanha às vésperas da guerra para partilhar o destino de seu povo",
+        "A distinção moral entre inocência passiva e ação responsável de alto risco"
+      ],
+      "exemplo": "Bonhoeffer recusando o convite confortável em Nova York para embarcar no último navio de volta a Berlim antes do conflito explodir.",
+      "por_que_importa": "Em momentos de corrupção ou colapso ético no setor corporativo, a omissão do líder é uma escolha ativa de cumplicidade."
+    },
+    {
+      "titulo": "Rachel Carson e a Batalha Solitária",
+      "essencia": "Lutando contra o câncer e contra uma indústria química bilionária, Carson pesquisa, escreve e alerta o planeta sobre o perigo ambiental.",
+      "pontos": [
+        "O compromisso inegociável com a integridade científica e os fatos",
+        "A capacidade de transformar dados técnicos em alerta público compreensível",
+        "A resiliência física e mental perante campanhas de difamação corporativa"
+      ],
+      "exemplo": "Carson trabalhando horas extras na máquina de escrever, dopada contra fortes dores, para finalizar o manuscrito de Primavera Silenciosa.",
+      "por_que_importa": "A sustentabilidade e a verdade baseada em evidências exigem firmeza implacável contra o lobby do lucro de curto prazo."
+    },
+    {
+      "titulo": "O Salvamento Improvável",
+      "essencia": "Shackleton navega centenas de milhas em mar revolto num bote minúsculo para resgatar sua equipe ilhada.",
+      "pontos": [
+        "A aceitação calculada de riscos onde a inércia seria morte certa",
+        "O foco implacável na execução detalhada de tarefas náuticas sob tormenta",
+        "A manutenção da promessa feita aos subordinados"
+      ],
+      "exemplo": "A travessia do James Caird pelas ondas monstruosas do Oceano Antártico até alcançar as falésias da Geórgia do Sul.",
+      "por_que_importa": "A credibilidade máxima de um executivo é construída quando ele se arrisca pessoalmente pelo bem-estar e pelo futuro de sua equipe."
+    },
+    {
+      "titulo": "A Gestão das Próprias Emoções",
+      "essencia": "A maior batalha de um líder sob cerco não é externa contra o mercado ou inimigos, mas interna contra o medo e a autopiedade.",
+      "pontos": [
+        "O monitoramento diário da fadiga, da raiva e do pessimismo",
+        "A criação de espaços seguros de desabafo longe dos olhos dos liderados",
+        "A serenidade deliberada como dever institucional para transmitir segurança"
+      ],
+      "exemplo": "A prática de Lincoln de redigir cartas inflamadas cheias de fúria e guardá-las na gaveta, nunca as enviando aos destinatários.",
+      "por_que_importa": "Líderes reativos contaminam a operação; maturidade executiva é ter autocontrole no olho do furacão."
+    },
+    {
+      "titulo": "O Legado da Forja",
+      "essencia": "Crises não servem apenas para testar sobrevivência, mas para redefinir o caráter do líder e a alma da organização.",
+      "pontos": [
+        "A liderança como um processo de aperfeiçoamento contínuo pela adversidade",
+        "O impacto duradouro do exemplo ético sobre as gerações seguintes",
+        "A coragem como hábito aprendido por meio de pequenas decisões diárias"
+      ],
+      "exemplo": "O retorno de todos os homens de Shackleton sãos e salvos, provando que a grandeza de uma expedição reside nas vidas preservadas.",
+      "por_que_importa": "O verdadeiro valor de um líder é medido pela força, dignidade e maturidade moral da equipe quando a tempestade termina."
+    }
+  ],
+  "licoes": [
+    "Pivote sem hesitar: quando as premissas originais desmoronarem, renove a meta para proteger o que é essencial.",
+    "A rotina é o antídoto da histeria: processos claros, horários e tarefas bem delimitadas blindam a saúde mental da equipe sob pressão.",
+    "Comunique a verdade crua combinada com fé inabalável no desfecho: o otimismo cego aliena, mas o pessimismo paralisa.",
+    "Guarde sua raiva na gaveta: a disciplina emocional impede que decisões impulsivas agravem o caos organizacional.",
+    "A liderança é forjada pelo serviço: o líder deve ser o primeiro a arriscar o próprio conforto em defesa das pessoas que comanda."
+  ],
+  "historias": [
+    {
+      "artigo_wikipedia_en": "Imperial Trans-Antarctic Expedition",
+      "conexao": "O clássico estudo de caso abordado no livro onde Ernest Shackleton perde o navio Endurance no gelo e reorienta todos os esforços para resgatar sua tripulação intacta."
+    },
+    {
+      "artigo_wikipedia_en": "Emancipation Proclamation",
+      "conexao": "O momento decisivo em que Abraham Lincoln transforma a Guerra Civil Americana, alinhando a sobrevivência do Estado a uma causa moral inequívoca."
+    },
+    {
+      "artigo_wikipedia_en": "Voyage of the James Caird",
+      "conexao": "A travessia épica em mar aberto liderada por Shackleton em um bote salva-vidas, exemplificando a assunção de risco pelo comandante em favor de seus subordinados."
+    }
+  ],
+  "fontes_livro": [
+    "https://pt.wikipedia.org/wiki/Oberlin_College",
+    "https://en.wikipedia.org/wiki/Oberlin_College"
+  ]
+}
