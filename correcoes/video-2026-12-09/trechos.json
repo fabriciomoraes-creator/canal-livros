@@ -1,0 +1,4 @@
+{"motivo": "Imagem com defeito (pessoa com 4 braços) no início e aos ~9:56",
+ "cortes": [3.6, 596.2, 609.25],
+ "trocar": {"0": "head.mp4", "2": "mid.mp4"},
+ "quadros_total": 62080}
