@@ -611,7 +611,7 @@
     ],
     "escolhido": 1,
     "limite": "2026-12-07T20:00:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "slug": "quem-mexeu-no-meu-queijo",
     "roteiro_tentativa": "2026-12-09T04:38:16.587851-03:00",
     "inicio": "2026-12-09T07:03:03.204996-03:00",
@@ -691,7 +691,19 @@
         }
       ],
       "comentario": "Olhando para a sua vida hoje, no trabalho ou nas relações, você sente que está mais perto da agilidade dos ratos ou da resistência do Hem? Conta aqui nos comentários qual foi o momento em que você precisou encarar o labirinto."
-    }
+    },
+    "youtube": "bQ1ehpmP7g4",
+    "shorts_ids": [
+      "5T0q9iD1Xnc",
+      "vxYlq5sJ9T0",
+      "KiYB8fI1XRM"
+    ],
+    "shorts": [
+      "5T0q9iD1Xnc",
+      "vxYlq5sJ9T0",
+      "KiYB8fI1XRM"
+    ],
+    "publica_em": "2026-12-09T12:00:00-03:00"
   },
   {
     "id": "2026-12-11",
