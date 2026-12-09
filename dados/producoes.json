@@ -612,6 +612,38 @@
     "escolhido": 1,
     "limite": "2026-12-07T20:00:00-03:00",
     "status": "escolhido",
-    "slug": "quem-mexeu-no-meu-queijo"
+    "slug": "quem-mexeu-no-meu-queijo",
+    "roteiro_tentativa": "2026-12-09T04:38:16.587851-03:00"
+  },
+  {
+    "id": "2026-12-11",
+    "data_video": "2026-12-11",
+    "tema": "História, estratégia e grandes ideias",
+    "publico": "curiosos por história e estratégia",
+    "opcoes": [
+      {
+        "titulo": "Pai Rico, Pai Pobre",
+        "autor": "",
+        "por_que": "Pedido seu com /livro",
+        "da_fila": true
+      },
+      {
+        "titulo": "O Príncipe",
+        "autor": "Nicolau Maquiavel",
+        "por_que": "O tratado clássico e brutal sobre a conquista e manutenção do poder político que moldou o pensamento ocidental.",
+        "historia_real": "A ascensão implacável e a queda de César Bórgia na Itália renascentista, que inspirou o próprio Maquiavel.",
+        "da_fila": false
+      },
+      {
+        "titulo": "Armas, Germes e Aço",
+        "autor": "Jared Diamond",
+        "por_que": "Explica de forma fascinante como a geografia e a tecnologia determinaram os rumos do poder global e das civilizações.",
+        "historia_real": "A captura do imperador Atahualpa por Francisco Pizarro e menos de 200 espanhóis na Batalha de Cajamarca em 1532.",
+        "da_fila": false
+      }
+    ],
+    "escolhido": null,
+    "limite": "2026-12-09T20:00:00-03:00",
+    "status": "opcoes_enviadas"
   }
 ]
