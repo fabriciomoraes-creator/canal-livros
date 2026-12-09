@@ -611,11 +611,87 @@
     ],
     "escolhido": 1,
     "limite": "2026-12-07T20:00:00-03:00",
-    "status": "produzindo",
+    "status": "aguardando_aprovacao",
     "slug": "quem-mexeu-no-meu-queijo",
     "roteiro_tentativa": "2026-12-09T04:38:16.587851-03:00",
-    "inicio": "2026-12-09T07:02:19.424693-03:00",
-    "falhou": false
+    "inicio": "2026-12-09T07:03:03.204996-03:00",
+    "falhou": false,
+    "release": "https://github.com/fabriciomoraes-creator/canal-livros/releases/tag/video-2026-12-09",
+    "publicacao": {
+      "titulo": "Quem Mexeu no Meu Queijo? O Segredo Mental Para Vencer Mudanças",
+      "descricao": "Neste documentário cinematográfico, exploramos os bastidores e os ensinamentos práticos de um dos maiores fenômenos editoriais de todos os tempos: Quem Mexeu no Meu Queijo?, de Spencer Johnson. Entenda como uma simples metáfora sobre um labirinto, dois ratos e dois humanos revela a mecânica exata da nossa resistência a mudanças inevitáveis na vida adulta.\n\nAcompanhe a trajetória de Hem e Haw enquanto enfrentam o esvaziamento do Posto C, confrontando a negação, a raiva e o paralisante medo do desconhecido. Ao longo do relato, mostramos como a mudança de atitude e a capacidade de rir do próprio ego são as chaves para destravar novas oportunidades nos negócios, na carreira e nos relacionamentos pessoais.\n\nDescubra por que ficar preso ao passado destrói sua saúde mental e aprenda a identificar os primeiros sinais de desgaste ao seu redor antes que seja tarde demais. Assista até o final e descubra em qual dos quatro personagens você está se transformando hoje.\n\n⏱️ Capítulos\n00:00 Abertura\n00:28 O livro e o autor\n01:30 O Encontro em Chicago\n04:04 Os Quatro Habitantes do Labirinto\n06:21 A Descoberta do Posto C\n08:42 O Dia em que o Chão Desabou\n11:11 A Prisão da Esperança Vã\n13:41 Rindo do Próprio Medo\n16:01 O Retorno aos Corredores Escuros\n18:00 A Descoberta do Posto N\n19:52 A Nova Disciplina Mental\n22:03 O Eco da Fábula no Mundo Real\n24:26 O Banquete no Posto C\n25:32 A Conquista do Labirinto\n27:59 O Gosto Amargo da Fartura\n30:35 A Ruína das Paredes Vazias\n32:45 O Labirinto Nunca Dorme\n33:58 Sua Vez no Labirinto\n\n📖 Livro: Quem Mexeu no Meu Queijo — Spencer Johnson\nEste vídeo é um resumo com palavras próprias, feito para estimular a leitura da obra original.\n\n📚 Fontes da história real:\n• https://en.wikipedia.org/wiki/Blockbuster_(retailer)\n\n📷 Créditos das imagens reais (Wikimedia Commons, licenças livres):\n• Interior of last Blockbuster Video.jpg — Coasterlover1994 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Interior_of_last_Blockbuster_Video.jpg\n• Blockbuster membership card.jpg — Blockbuster LLC — Public domain — https://commons.wikimedia.org/wiki/File:Blockbuster_membership_card.jpg\n• Blockbuster Blue Ash OH USA.JPG — Ed!(talk)(Hall of Fame) — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Blockbuster_Blue_Ash_OH_USA.JPG\n• Blockbuster Store Closing, Ypsilanti Township, Michigan.JPG — Dwight Burdette — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Blockbuster_Store_Closing,_Ypsilanti_Township,_Michigan.JPG\n• Blockbuster Hobart Australia b (cropped).jpg — File:Blockbuster Hobart Australia.jpg: Mr Stan Zemanek\nderivative work: Georgfotoart — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Blockbuster_Hobart_Australia_b_(cropped).jpg\n• BlockBuster-Video-Store-Closed.jpg — Evan-Amos — Public domain — https://commons.wikimedia.org/wiki/File:BlockBuster-Video-Store-Closed.jpg\n• Blockbuster, Moor Allerton District Centre.jpg — Mtaylor848 — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Blockbuster,_Moor_Allerton_District_Centre.jpg\n• 2008-09-24 Blockbuster in Durham.jpg — Ildar Sagdejev (Specious) — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2008-09-24_Blockbuster_in_Durham.jpg\n• BlockbusterMoncton b.jpg — File:BlockbusterMoncton.JPG: Stu pendousmat (talk)\nderivative work: Georgfotoart — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:BlockbusterMoncton_b.jpg\n\n🎨 Cenas marcadas como \"Recriação ilustrativa\" foram geradas por inteligência artificial.\n\n🎵 Trilha sonora original composta para o canal.\n\n#quemmexeunomeuqueijo #spencerjohnson #resumoquemmexeunomeuqueijo #desenvolvimentopessoal #inteligenciaemocional",
+      "tags": [
+        "quem mexeu no meu queijo",
+        "spencer johnson",
+        "resumo quem mexeu no meu queijo",
+        "desenvolvimento pessoal",
+        "inteligencia emocional",
+        "superacao de medos",
+        "mudanca de carreira",
+        "livros em cena",
+        "documentario de livro",
+        "mindset de crescimento",
+        "psicologia comportamental",
+        "gestao de mudanca",
+        "resumo de livros",
+        "livros de negocios",
+        "sucesso pessoal"
+      ],
+      "shorts": [
+        {
+          "arquivo": "corte1.mp4",
+          "titulo": "A armadilha mortal do conforto revelada #shorts",
+          "descricao": "Entenda por que a negação diante das mudanças da vida é a maior causa de sofrimento na vida adulta. 🎬 O filme completo, com o livro inteiro e a história real, está no canal Livros em Cena.",
+          "tags": [
+            "shorts",
+            "quemmexeunomeuqueijo",
+            "desenvolvimentopessoal",
+            "mindset",
+            "carreira",
+            "sucesso",
+            "psicologia",
+            "livrosemcena",
+            "livros",
+            "resumodelivros"
+          ]
+        },
+        {
+          "arquivo": "corte2.mp4",
+          "titulo": "Como vencer o medo da mudança hoje #shorts",
+          "descricao": "Descubra como a simplicidade de atitude pode te salvar de crises e viradas inesperadas da vida. 🎬 O filme completo, com o livro inteiro e a história real, está no canal Livros em Cena.",
+          "tags": [
+            "shorts",
+            "quemmexeunomeuqueijo",
+            "inteligenciaemocional",
+            "superacao",
+            "negocios",
+            "resumodelivros",
+            "livros",
+            "livrosestratégia",
+            "livrosestudantes",
+            "livrosemcena"
+          ]
+        },
+        {
+          "arquivo": "corte3.mp4",
+          "titulo": "O segredo mental para destravar sua coragem #shorts",
+          "descricao": "Aprenda a vencer os bloqueios mentais e o medo do desconhecido com a história de Haw no labirinto. 🎬 O filme completo, com o livro inteiro e a história real, está no canal Livros em Cena.",
+          "tags": [
+            "shorts",
+            "quemmexeunomeuqueijo",
+            "coragem",
+            "autoconhecimento",
+            "superacaodepressao",
+            "motivacao",
+            "livros",
+            "resumodelivros",
+            "livrosemcena",
+            "desenvolvimentopessoal"
+          ]
+        }
+      ],
+      "comentario": "Olhando para a sua vida hoje, no trabalho ou nas relações, você sente que está mais perto da agilidade dos ratos ou da resistência do Hem? Conta aqui nos comentários qual foi o momento em que você precisou encarar o labirinto."
+    }
   },
   {
     "id": "2026-12-11",
