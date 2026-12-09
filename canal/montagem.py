@@ -118,6 +118,11 @@ def eventos_legenda(itens: list[dict], rotulos: list[tuple[float, float]], verti
     for it in itens:
         for ini, fim, txt in _blocos(it["palavras"], 24 if vertical else 42, 5 if vertical else 8):
             ev.append((0, it["offset"] + ini, it["offset"] + fim + 0.12, "Leg", txt.replace("{", "(").replace("}", ")")))
+    # duas legendas ao mesmo tempo fazem a de baixo "subir" na tela: cada uma termina antes da próxima
+    ev.sort(key=lambda e: e[1])
+    for i in range(len(ev) - 1):
+        if ev[i][2] > ev[i + 1][1]:
+            ev[i] = (ev[i][0], ev[i][1], max(ev[i][1] + 0.05, ev[i + 1][1] - 0.01), ev[i][3], ev[i][4])
     rot = config()["video"].get("rotulo_ia")
     if rot:
         ev += [(0, a, b, "Rot", rot) for a, b in rotulos]
