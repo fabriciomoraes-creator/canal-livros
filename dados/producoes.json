@@ -611,9 +611,11 @@
     ],
     "escolhido": 1,
     "limite": "2026-12-07T20:00:00-03:00",
-    "status": "escolhido",
+    "status": "produzindo",
     "slug": "quem-mexeu-no-meu-queijo",
-    "roteiro_tentativa": "2026-12-09T04:38:16.587851-03:00"
+    "roteiro_tentativa": "2026-12-09T04:38:16.587851-03:00",
+    "inicio": "2026-12-09T07:02:19.424693-03:00",
+    "falhou": false
   },
   {
     "id": "2026-12-11",
@@ -642,8 +644,9 @@
         "da_fila": false
       }
     ],
-    "escolhido": null,
+    "escolhido": 1,
     "limite": "2026-12-09T20:00:00-03:00",
-    "status": "opcoes_enviadas"
+    "status": "escolhido",
+    "slug": "o-principe"
   }
 ]
