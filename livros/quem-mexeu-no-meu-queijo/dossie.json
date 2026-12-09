@@ -1,0 +1,166 @@
+{
+  "autor": "Spencer Johnson",
+  "ano": "1998",
+  "ficcao": true,
+  "dominio_publico": false,
+  "tese": "A mudança é inevitável em qualquer área da vida; quem antecipa o fim dos ciclos, supera o medo e age com rapidez encontra novos caminhos muito antes de quem se apega a certezas passadas.",
+  "ficha": {
+    "autor_bio": "Spencer Johnson foi um médico e escritor norte-americano, reconhecido mundialmente por criar fábulas corporativas e de autoajuda que simplificam dilemas humanos complexos. Tornou-se um dos autores mais lidos do meio empresarial ao abordar a psicologia da tomada de decisão e da adaptabilidade.",
+    "lancamento": "1998, nos Estados Unidos.",
+    "no_brasil": "",
+    "impacto": "Best-seller número um do The New York Times, permaneceu na lista por quase cinco anos e acumulou mais de 200 semanas na Publishers Weekly, vendendo quase 30 milhões de cópias em 37 idiomas.",
+    "quem_recomenda": [],
+    "curiosidades": [
+      "O sucesso entre corporações foi tão avassalador que gerou a criação de uma empresa exclusiva, a Who Moved My Cheese Inc., voltada apenas para treinamentos e pedidos de grandes companhias.",
+      "O livro foi alvo de debates e críticas sociais agudas, incluindo a da escritora Barbara Ehrenreich, que o classificou como um símbolo da literatura corporativa usada durante demissões em massa para incentivar funcionários a aceitarem cortes sem contestação.",
+      "Spencer Johnson escreveu junto com o filho uma versão adaptada de 60 páginas voltada especificamente para o público infantil aprender a lidar com frustrações e imprevistos."
+    ]
+  },
+  "mapa": [
+    {
+      "titulo": "O Encontro em Chicago",
+      "essencia": "Reunidos após anos distantes, antigos colegas de escola percebem que suas maiores dores adultas decorrem da incapacidade de lidar com mudanças imprevistas.",
+      "pontos": [
+        "A reunião de ex-colegas de classe após muitos anos sem contato.",
+        "O reconhecimento compartilhado de que a vida não seguiu o roteiro planejado.",
+        "O medo de perder empregos, status ou estabilidade pessoal.",
+        "A introdução da fábula como ferramenta psicológica para enxergar a própria rigidez mental."
+      ],
+      "exemplo": "Michael conta aos amigos como uma história simples sobre um labirinto o salvou do desespero profissional quando sua carreira parecia prestes a ruir.",
+      "por_que_importa": "Mostra que a resistência à mudança é universal e gera ansiedade coletiva se não for confrontada abertamente."
+    },
+    {
+      "titulo": "Os Quatro Habitantes do Labirinto",
+      "essencia": "O labirinto representa o ambiente imprevisível onde buscamos segurança, povoado por tipos psicológicos distintos que reagem ao mundo por instinto ou intelecto.",
+      "pontos": [
+        "Os dois ratos: Sniff (que fareja a mudança antes que aconteça) e Scurry (que corre e age imediatamente).",
+        "Os dois pequenos humanos: Hem (que nega a realidade por apego) e Haw (que hesita, mas consegue aprender e rir dos próprios medos).",
+        "A diferença fundamental entre a simplicidade prática dos animais e a mente hiperanalítica dos humanos.",
+        "O queijo como metáfora universal de sobrevivência, realização profissional, afeto ou poder."
+      ],
+      "exemplo": "Os ratos calçam seus tênis de corrida todos os dias prontos para o pior, enquanto os homenzinhos constroem rotinas confortáveis e assumem que o mundo lhes deve permanência.",
+      "por_que_importa": "Ajuda a diagnosticar o próprio perfil comportamental diante de imprevistos e rotinas quebradas."
+    },
+    {
+      "titulo": "A Descoberta do Posto C",
+      "essencia": "O encontro com uma fonte farta de recursos gera a ilusão de estabilidade definitiva e desperta a complacência perigosa.",
+      "pontos": [
+        "A euforia de encontrar um depósito gigantesco de provisões.",
+        "O relaxamento gradual das precauções e da vigilância.",
+        "A troca da busca ativa pelo sedentarismo confortável.",
+        "A crença ingênua de que a fartura encontrada nunca se esgotará."
+      ],
+      "exemplo": "Hem e Haw decoram as paredes ao redor da comida, penduram fotos e começam a acordar cada vez mais tarde, seguros de que o suprimento durará a vida toda.",
+      "por_que_importa": "O maior risco para o sucesso profissional ou pessoal é o comodismo gerado pela fase de bonança."
+    },
+    {
+      "titulo": "O Dia em que o Chão Desabou",
+      "essencia": "A reserva acaba subitamente para quem ignorou os sinais de desgaste, dividindo os indivíduos entre a ação rápida e a paralisia do choque.",
+      "pontos": [
+        "A extinção definitiva dos estoques no Posto C.",
+        "A resposta instintiva e sem drama dos ratos: aceitar o fato e voltar a correr pelos corredores vazios.",
+        "O choque paralisante dos humanos, tomado por indignação e sensação de injustiça.",
+        "A cegueira seletiva que não percebeu a comida diminuindo dia após dia."
+      ],
+      "exemplo": "Ao encontrar o depósito vazio, Sniff e Scurry amarram os tênis no pescoço e partem de imediato, enquanto Hem grita com raiva para as paredes exigindo que lhe devolvam o que é seu por direito.",
+      "por_que_importa": "Reclamar da realidade não altera os fatos; a perda de tempo na revolta apenas agrava a crise."
+    },
+    {
+      "titulo": "A Prisão da Esperança Vã",
+      "essencia": "Ficar preso no passado e retornar todos os dias ao mesmo lugar esperando resultados diferentes é uma forma destrutiva de negação.",
+      "pontos": [
+        "A rotina de voltar ao depósito deserto com a expectativa mágica de que tudo reapareça.",
+        "A fadiga física e emocional alimentada pela fome e pela frustração.",
+        "A recusa em aceitar que as regras do jogo mudaram permanentemente.",
+        "O conflito crescente entre quem quer tentar algo novo e quem se recusa a sair do lugar."
+      ],
+      "exemplo": "Hem e Haw passam semanas examinando o mesmo chão de concreto vazio, cavando buracos na esperança infantil de encontrar algo escondido atrás das paredes.",
+      "por_que_importa": "Esperar que velhos modelos voltem a funcionar custa tempo, saúde e oportunidades irrecuperáveis."
+    },
+    {
+      "titulo": "Rindo do Próprio Medo",
+      "essencia": "O ponto de virada surge quando a pessoa reconhece o ridículo de sua postura teimosa e decide rir de si mesma para destravar a ação.",
+      "pontos": [
+        "A conscientização de Haw sobre a inutilidade de sua conduta.",
+        "O humor como antídoto contra a paralisia e a autocomiseração.",
+        "O rompimento com o conformismo do parceiro que se recusa a andar.",
+        "A decisão voluntária de calçar os sapatos velhos e entrar novamente no escuro."
+      ],
+      "exemplo": "Haw cai na gargalhada ao perceber que está definhando de fome diante de uma parede vazia apenas por orgulho e medo de se perder no labirinto.",
+      "por_que_importa": "O senso de humor sobre as próprias fraquezas desinfla o ego e abre espaço para a coragem de recomeçar."
+    },
+    {
+      "titulo": "O Retorno aos Corredores Escuros",
+      "essencia": "Enfrentar o desconhecido gera apreensão inicial, mas a própria movimentação traz um senso imediato de liberdade e renovação.",
+      "pontos": [
+        "A travessia solitária por caminhos desconhecidos e sombrios.",
+        "A descoberta de que o medo imaginado na mente era muito maior que a realidade física.",
+        "Pequenas migalhas encontradas pelo caminho que devolvem a energia e a esperança.",
+        "A escrita nas paredes como forma de registrar reflexões e guiar futuros viajantes."
+      ],
+      "exemplo": "Haw sente o vento frio nos corredores e, em vez de pavor, experimenta uma onda de vitalidade por estar finalmente no controle de suas próprias pernas.",
+      "por_que_importa": "A antecipação da catástrofe quase sempre consome mais energia psicológica do que a travessia do problema em si."
+    },
+    {
+      "titulo": "A Descoberta do Posto N",
+      "essencia": "A recompensa da resiliência é um horizonte muito mais amplo e abundante do que aquele que parecia insubstituível.",
+      "pontos": [
+        "A chegada a uma câmara oculta, o Posto N, abarrotado de variedades nunca antes vistas.",
+        "O reencontro com Sniff e Scurry, que já estavam ali desfrutando da fartura há muito tempo.",
+        "A compreensão de que o apego ao antigo queijo cegava para opções superiores.",
+        "A satisfação de ter superado os próprios limites mentais."
+      ],
+      "exemplo": "Haw entra em uma sala monumental repleta de queijos raros e encontra os dois ratos de barriga cheia, cumprimentando-os com admiração e respeito.",
+      "por_que_importa": "O medo de perder o bom muitas vezes impede o alcance do extraordinário."
+    },
+    {
+      "titulo": "A Nova Disciplina Mental",
+      "essencia": "A verdadeira sabedoria não está em relaxar na nova conquista, mas em manter a vigilância constante para não repetir velhos erros.",
+      "pontos": [
+        "A vistoria diária do frescor e do volume das novas reservas.",
+        "A prática de continuar explorando pequenos trechos do labirinto regularmente.",
+        "A recusa em se deixar anestesiar pelo novo conforto.",
+        "A esperança de que outros viajantes leiam os avisos deixados nos corredores e se salvem."
+      ],
+      "exemplo": "Todas as manhãs, Haw checa o estado do Posto N, limpa seus sapatos de corrida e corre por caminhos laterais para se manter ágil e consciente.",
+      "por_que_importa": "A adaptabilidade não é um evento isolado, mas um hábito mental contínuo de sobrevivência e crescimento."
+    },
+    {
+      "titulo": "O Eco da Fábula no Mundo Real",
+      "essencia": "Ao final da história, o grupo de amigos decodifica suas próprias carreiras e casamentos, admitindo como atuaram como Hem ou Haw na vida real.",
+      "pontos": [
+        "O debate pós-história entre os colegas em Chicago.",
+        "A identificação de departamentos e líderes inteiros que agem como Hem, negando avanços do mercado.",
+        "O valor prático de usar uma fábula para desarmar defesas e facilitar transições corporativas.",
+        "O compromisso de vigiar a própria postura diante das transformações inevitáveis do futuro."
+      ],
+      "exemplo": "Uma das amigas admite que sua empresa faliu porque toda a diretoria preferiu fingir que os clientes não estavam migrando para novos modelos de negócio.",
+      "por_que_importa": "Compreender a psicologia da mudança permite tomar decisões conscientes antes que as circunstâncias imponham perdas irreparáveis."
+    }
+  ],
+  "licoes": [
+    "A mudança é o estado natural das coisas; antecipar que as situações vão terminar evita a paralisia do choque.",
+    "O apego a certezas passadas e a sensação de injustiça não reabastecem recursos esgotados.",
+    "Monitorar sinais sutis de desgaste no dia a dia impede que o fim de um ciclo pareça um acidente repentino.",
+    "A imaginação tende a pintar cenários muito mais aterrorizantes do que a realidade da travessia.",
+    "A verdadeira segurança nunca vem de um posto fixo de fartura, mas da capacidade de correr pelo labirinto quando necessário."
+  ],
+  "historias": [
+    {
+      "artigo_wikipedia_en": "Blockbuster (retailer)",
+      "conexao": "A Blockbuster dominou o mercado global de locação de fitas e DVDs exatamente como Hem e Haw no Posto C, apegando-se à receita de multas por atraso e ignorando a transição digital até ser esmagada pelo streaming da Netflix."
+    },
+    {
+      "artigo_wikipedia_en": "Kodak",
+      "conexao": "Pioneira absoluta da fotografia analógica, a Kodak desenvolveu uma das primeiras câmeras digitais, mas engavetou a tecnologia com medo de prejudicar a venda lucrativa de filmes, permanecendo paralisada até a falência."
+    },
+    {
+      "artigo_wikipedia_en": "Fujifilm",
+      "conexao": "Ao contrário de sua maior concorrente, a Fujifilm agiu como Sniff e Haw: farejou o colapso iminente do mercado fotográfico tradicional e usou sua química de filmes para migrar com rapidez para o setor farmacêutico, cosmético e de saúde."
+    }
+  ],
+  "fontes_livro": [
+    "https://pt.wikipedia.org/wiki/Quem_Mexeu_no_Meu_Queijo%3F",
+    "https://en.wikipedia.org/wiki/Who_Moved_My_Cheese%3F"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "personagens": [
+    {
+      "id": "p1",
+      "nome": "Michael",
+      "papel": "Empresário e narrador da reunião de ex-colegas",
+      "ficha": "Caucasian man in his late 40s, short neat grey-streaked brown hair, clean-shaven, tired but warm hazel eyes, wearing a charcoal grey wool blazer over a crisp open-collar white shirt, no tie, and a slim vintage leather-strap wristwatch.",
+      "seed": 2367953
+    },
+    {
+      "id": "p2",
+      "nome": "Angela",
+      "papel": "Colega de escola de Chicago que enfrentou a quebra do negócio",
+      "ficha": "African-American woman in her mid-40s, braided hair tied into a low elegant bun, oval face, expressive intelligent dark eyes, wearing an emerald green tailored coat, cream knitted turtleneck sweater, and delicate gold hoop earrings.",
+      "seed": 320810187
+    },
+    {
+      "id": "p3",
+      "nome": "Haw",
+      "papel": "Pequeno ser humano que supera o medo e explora o labirinto",
+      "ficha": "Miniature thumb-sized human man, roughly 35 years old in appearance, messy tousled sandy-blond hair, expressive wide blue eyes showing doubt and eventual resolve, wearing a faded orange cotton tunic, patched brown linen trousers tied with hemp cord, and worn red-and-white miniature retro running sneakers tied around his waist or feet.",
+      "seed": 972770996
+    },
+    {
+      "id": "p4",
+      "nome": "Hem",
+      "papel": "Pequeno ser humano apegado e paralisado pela negação",
+      "ficha": "Miniature thumb-sized human man, stocky build, around 40 years old in appearance, receding dark curly hair, furrowed thick eyebrows, stubborn posture, wearing an oversized maroon wool smock over dark grey felt pants, bulky heavy brown clogs, and folded arms across his chest.",
+      "seed": 1118437597
+    },
+    {
+      "id": "p5",
+      "nome": "Sniff & Scurry",
+      "papel": "Ratinhos do labirinto guiados por faro e ação rápida",
+      "ficha": "Pair of two realistic sleek field mice: one with silver-grey fur and twitching sensitive whiskers sniffing upwards (Sniff), and the other with glossy dark-brown fur poised in mid-stride with intense forward gaze (Scurry); each wears a tiny pair of miniature faded red jogging sneakers laced neatly around their neck like tiny pendants.",
+      "seed": 893087644
+    }
+  ],
+  "cenarios": [
+    {
+      "id": "s1",
+      "nome": "Salão do Hotel em Chicago",
+      "papel": "Encontro dos ex-colegas de classe",
+      "ficha": "Late 1990s upscale Chicago hotel lounge, wide floor-to-ceiling windows showing overcast grey skies and skyscrapers, warm walnut-paneled walls, plush burgundy leather club armchairs, mahogany coffee tables with half-drunk coffees and water glasses, soft warm amber interior lighting."
+    },
+    {
+      "id": "s2",
+      "nome": "Corredores do Labirinto",
+      "papel": "Caminhos misteriosos e desconhecidos do labirinto",
+      "ficha": "Towering damp limestone maze corridors from an intimate low-angle miniature perspective, towering monolithic grey stone walls with mossy mortar, blind turns leading into deep pitch-black shadows, dusty concrete stone floors strewn with small pebbles, cold dim blue ambient light filtering from unseen crevices above."
+    },
+    {
+      "id": "s3",
+      "nome": "Posto C Deserto",
+      "papel": "Câmara outrora farta, agora completamente vazia",
+      "ficha": "Spacious cavernous subterranean hall inside the maze, high vaulted stone ceiling, empty wooden barrels overturned, dusty stone ledges where food once sat, remnants of faded decorative pictures pinned to the wall, harsh barren shadows, abandoned chalk marks on the wall under desolate cold white light."
+    },
+    {
+      "id": "s4",
+      "nome": "Posto N da Abundância",
+      "papel": "Câmara lendária repleta de novas fontes e queijos gigantes",
+      "ficha": "Colossal luminous cavern inside the labyrinth glowing with vibrant golden light, towering pyramids and towering wheels of golden-yellow cheeses of endless varieties, honeycombed Swiss rounds, crystalline amber rinds, gentle warm dust motes floating in radiant sun-like beams pouring from ceiling cracks, clean polished flagstone floors."
+    }
+  ],
+  "ja_contado": [
+    "Antigos colegas de escola se reúnem em Chicago e descobrem que todos compartilham o mesmo pavor paralisante diante das mudanças da vida. Michael introduz uma fábula simples sobre um labirinto que o ajudou a encarar suas próprias negações. A revelação de que a resistência ao novo gera ansiedade profunda abre espaço para uma nova mentalidade.",
+    "A alegoria do labirinto apresenta quatro perfis distintos divididos entre o instinto veloz dos ratos e a complexidade emocional dos humanos. Enquanto Sniff e Scurry mantêm o desapego e agem sem delongas, Hem e Haw projetam suas expectativas e apegos na estabilidade do alimento. Essa distinção serve como espelho imediato para diagnosticar a maneira como lidamos com a fragilidade de nossas certezas.",
+    "Os personagens encontram o monumental Posto C e desfrutam de um banquete que parece inesgotável. Enquanto os ratos mantêm a vigilância matinal e os tênis prontos, os dois homenzinhos relaxam suas defesas, decoram o ambiente e se acomodam no conforto absoluto. Essa complacência cega Hem e Haw para as sutis transformações do estoque, semeando o desastre iminente.",
+    "O esgotamento definitivo das provisões no Posto C expõe a profunda diferença de atitude diante da perda inesperada. Enquanto os ratos aceitam imediatamente o fato e retomam a corrida pelos labirintos, os pequenos humanos entram em estado de choque e revolta contra a realidade. Essa paralisia revela o perigo da negação prolongada e o custo devastador de exigir garantias onde o ciclo já se encerrou.",
+    "A insistência em retornar ao mesmo local deserto evidencia a armadilha destrutiva da negação diante da perda. Hem e Haw esgotam suas forças em tarefas inúteis e discussões amargas em vez de aceitarem a nova realidade. A incapacidade de desapegar do passado custa energia preciosa e adia a única solução real.",
+    "A virada de Haw ocorre quando ele aceita o ridículo de sua postura teimosa e usa o humor para romper com a paralisia do medo. Ao constatar que o parceiro prefere a negação à mudança, ele decide agir sozinho e calça novamente os tênis de corrida. O ato de encarar a própria fraqueza desinfla o ego e abre o caminho de volta aos corredores do labirinto.",
+    "Ao ingressar sozinho nos corredores escuros, Haw descobre que o pavor imaginado superava em muito a realidade da jornada. As primeiras migalhas encontradas revigoram seu corpo e comprovam que a estagnação era a verdadeira armadilha. Ao registrar suas reflexões nas paredes de pedra, ele consolida sua própria libertação mental e abre caminho para novas descobertas.",
+    "Haw descobre o monumental Posto N e reencontra os ratos desfrutando de uma fartura muito superior à do passado. Ele compreende que seu apego à antiga despensa era a verdadeira causa de sua cegueira e sofrimento. A superação do medo revela que abrir mão de certezas esgotadas é o único caminho para acessar a verdadeira abundância.",
+    "Haw consolida uma rotina rigorosa de inspeção diária e exploração contínua dos corredores, recusando-se a cair na armadilha do comodismo. Ele mantém os sapatos no pescoço e vigia os estoques para nunca mais ser pego de surpresa pelo fim de um ciclo. A lição central ressalta que a capacidade de adaptação deve ser um hábito permanente, protegendo indivíduos e organizações contra a ilusão da estabilidade definitiva.",
+    "Os ex-colegas em Chicago debatem as lições da história e reconhecem como a negação e o medo de mudar destruíram negócios e carreiras reais. O grupo entende o valor da fábula como ferramenta prática para desarmar resistências e antecipar transições inevitáveis. A narrativa conclui reforçando que desapegar do passado e agir com rapidez é a única postura sustentável diante das constantes transformações da vida."
+  ]
+}

@@ -1,0 +1,1509 @@
+{
+  "livro": {
+    "titulo": "Quem Mexeu no Meu Queijo",
+    "autor": "Spencer Johnson",
+    "ano": "1998"
+  },
+  "partes": [
+    {
+      "tipo": "livro",
+      "nome": "O livro",
+      "cenas": [
+        {
+          "secao": 1,
+          "narracao": "Uma garoa fina caía sobre as torres frias de Chicago quando a porta de madeira escura do hotel se abriu. Lá dentro, o calor de uma lareira acesa tentava disfarçar a distância de quase vinte anos. Risos contidos, abraços hesitantes. Aqueles antigos colegas de escola se olhavam buscando o brilho da juventude, mas encontravam no espelho dos olhos alheios apenas marcas de cansaço, incerteza e o peso imperdoável dos anos acumulados.",
+          "visual": "Wide low-angle shot inside a late 1990s Chicago hotel lounge s1, wet rain-streaked floor-to-ceiling windows showing foggy grey skyscrapers outside, warm walnut-paneled walls and glowing fireplace, ex-classmates standing near burgundy club chairs.",
+          "visuais": [
+            "Close-up of p1, a mid-40s man in a charcoal wool blazer, gazing out the rain-streaked glass, slight frown and worn eyes reflecting amber interior lighting.",
+            "Macro detail of hands holding half-empty glasses of whiskey and coffee on a polished mahogany table, steam rising gently in the warm lounge atmosphere."
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p1",
+            "p2"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "O Encontro em Chicago",
+          "id": "c01"
+        },
+        {
+          "secao": 1,
+          "narracao": "Aos poucos, o verniz da conversa social começou a rachar. Conforme o café esfriava nas xícaras de porcelana, as velhas certezas deram lugar a desabafos sinceros. Ninguém ali estava vivendo a vida que havia desenhado aos vinte anos. Negócios consolidados ruíram com a virada do mercado, promoções esperadas foram canceladas sem aviso e casamentos duradouros desmoronaram no silêncio dos corredores domésticos.",
+          "visual": "Medium eye-level shot of p2 in an emerald green coat sitting in a deep burgundy leather armchair, expressive dark eyes filled with vulnerability as she speaks, soft golden light on her face.",
+          "visuais": [
+            "Over-the-shoulder shot from behind p1 looking at p2 across the mahogany table, water glasses reflecting ambient light.",
+            "Wide shot of the lounge circle, three adults seated around low mahogany tables, shadow casting across walnut walls."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p1",
+            "p2"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "O Encontro em Chicago",
+          "id": "c02"
+        },
+        {
+          "secao": 1,
+          "narracao": "O grande vilão invisível naquela sala não era a crise econômica, nem o passar do tempo, mas o pânico silencioso de encarar a mudança. A maioria admitia ficar presa a rotinas falidas simplesmente porque o desconhecido parecia aterrorizante demais. Mudar exigia admitir que o mapa antigo já não servia para nada, e abandonar o passado parecia, para muitos ali, um ato de extrema derrota.",
+          "visual": "Low-angle medium shot focusing on p1 leaning forward with open hands on his knees, charcoal blazer catching the warm light, backdrop of wet Chicago windows.",
+          "visuais": [
+            "Extreme close-up of a vintage leather-strap wristwatch on p1's wrist, tick mark resting over faded skin.",
+            "Silhouette shot of two figures against the grey glass window of s1, rain drops racing down the pane."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "O Encontro em Chicago",
+          "id": "c03"
+        },
+        {
+          "secao": 1,
+          "narracao": "Foi então que Michael ajustou o relógio no pulso e quebrou o aperto daquele silêncio. Ele contou que sua própria empresa esteve à beira da falência total quando o mercado mudou radicalmente. O medo de perder tudo o paralisou durante meses, até que ouviu uma fábula surpreendentemente simples sobre um labirinto, quatro criaturas e o suprimento de comida que sumiu da noite para o dia.",
+          "visual": "Medium close-up of p1 speaking with a calm, reassuring smile, hazelnuts eyes glowing warmly under ambient amber chandeliers.",
+          "visuais": [
+            "Extreme close-up of p1's mouth forming words, subtle warmth in the skin lighting.",
+            "Wide shot of the group leaned in attentively towards p1, dark leather armchairs surrounding the glowing table."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p1",
+            "p2"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "O Encontro em Chicago",
+          "id": "c04"
+        },
+        {
+          "secao": 1,
+          "narracao": "A história revelou a Michael o quanto ele estava se comportando com extrema rigidez mental, esperando desesperadamente que as velhas regras voltassem a funcionar. Essa ilusão quase o destruiu. Ao enxergar seu próprio comportamento retratado naquela parábola, ele conseguiu rir do próprio medo, desatar as amarras do orgulho e tomar as atitudes drásticas que salvaram seus negócios antes do colapso final.",
+          "visual": "Wide cinematic shot of the lounge s1, soft light casting long warm shadows across walnut wood, p1 gesturing gently with open hands.",
+          "visuais": [
+            "Close-up of p2 nodding slowly in deep thought, gold hoop earring catching a sliver of light.",
+            "Over-the-shoulder shot looking down at the glass table where rain reflections ripple from the window."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p2"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "O Encontro em Chicago",
+          "id": "c05"
+        },
+        {
+          "secao": 1,
+          "narracao": "Essa conversa revela uma verdade incômoda: a resistência ao inevitável é o maior gerador de ansiedade da vida adulta. Quando nos agarramos ao que já acabou, transformamos a transição natural em um sofrimento prolongado. Mas quando encaramos nossos bloqueios psicológicos por meio de uma nova perspectiva, o medo perde a força e a ação finalmente se torna possível.",
+          "visual": "Extreme wide shot of the Chicago hotel lounge s1, tall windows frame overcast city towers outside, warm golden light inside cocooning the group.",
+          "visuais": [
+            "Macro detail of steam rising softly from a warm coffee mug on mahogany surface.",
+            "Close-up profile of p1 looking thoughtfully toward the cold blue window horizon."
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "O Encontro em Chicago",
+          "id": "c06"
+        },
+        {
+          "secao": 2,
+          "narracao": "A história contada naquela tarde fria começa em um labirinto monumental. Paredes cinzentas sobem em ângulos cegos, repletas de corredores escuros e salas sem saída. Ali dentro, quatro seres singulares passam as manhãs procurando sustento. Dois ratos e dois humanos minúsculos, dividindo o mesmo teto, mas enxergando a realidade por lentes totalmente diferentes.",
+          "visual": "Low-angle wide shot of s2 with towering mossy limestone walls fading into misty blue shadows, tiny foreground silhouettes of two mice and two thumb-sized humans standing at an enormous stone crossroads.",
+          "visuais": [
+            "Extreme wide perspective looking down straight into s2, intricate endless maze channels illuminated by faint cold shafts of light through overhead crevices.",
+            "Macro close-up shot of damp cracked limestone masonry at ground level, showing pebbles and cold moisture drops clinging to the stone mortar."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p3",
+            "p4",
+            "p5"
+          ],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "Os Quatro Habitantes do Labirinto",
+          "id": "c07"
+        },
+        {
+          "secao": 2,
+          "narracao": "Os roedores se chamam Sniff e Scurry. Eles possuem apenas cérebros simples e instinto animal. Sniff ergue o focinho ao ar gelado, farejando pistas sutis da menor oscilação no vento. Ao menor sinal de movimento, Scurry dispara em disparada pelos corredores, testando esquinas e virando curvas sem hesitar um único segundo.",
+          "visual": "Eye-level medium shot of p5 in s2, the silver mouse sniffing upwards with twitching whiskers while the dark brown mouse leans forward, muscles coiled to sprint across dusty stones.",
+          "visuais": [
+            "Extreme macro detail of Sniff's wet black nose and fine silver whiskers quivering against the cold dim background of s2.",
+            "Low-angle dynamic tracking shot at floor level showing Scurry's dark paws kicking up dust in mid-gallop down a damp maze tunnel."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p5"
+          ],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "Os Quatro Habitantes do Labirinto",
+          "id": "c08"
+        },
+        {
+          "secao": 2,
+          "narracao": "Já os dois homenzinhos, Hem e Haw, contam com um intelecto refinado, cheio de memórias, planos e convicções. Mas essa mesma capacidade intelectual carrega bagagens pesadas. Haw teme entrar em esquinas erradas e hesita diante do desconhecido. Hem, orgulhoso e inflexível, prefere cruzar os braços e exigir que o mundo se curve às suas certezas.",
+          "visual": "Medium two-shot of p3 looking apprehensive with wide blue eyes while p4 stands rigidly beside him with folded arms and scowling brow in s2.",
+          "visuais": [
+            "Close-up of p4 in his maroon wool smock, thick dark eyebrows furrowed deeply in obstinate refusal under cold lighting.",
+            "Over-the-shoulder shot from behind p3, looking past his faded orange tunic down a pitch-black corridor of s2."
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p3",
+            "p4"
+          ],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "Os Quatro Habitantes do Labirinto",
+          "id": "c09"
+        },
+        {
+          "secao": 2,
+          "narracao": "A diferença prática fica visível nos rituais de cada manhã. Os ratos mantêm seus tênis amarrados ao redor do pescoço, prontos para calçar e correr a qualquer momento de perigo. Eles não formulam teorias sofisticadas nem questionam o destino: se um caminho termina em nada, simplesmente dão meia-volta e tentam o próximo corredor.",
+          "visual": "Macro close-up of tiny weathered red running sneakers tied with frayed laces around the neck of p5, resting against slick mouse fur.",
+          "visuais": [
+            "Wide shot of p5 effortlessly darting past an impassable stone dead-end inside s2, wheeling smoothly around to explore another path.",
+            "Low-angle view of two sleek mice side-by-side, paws resting alertly on a dusty stone step inside the damp corridor."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p5"
+          ],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "Os Quatro Habitantes do Labirinto",
+          "id": "c10"
+        },
+        {
+          "secao": 2,
+          "narracao": "Os humanos, por sua vez, criam rotinas sofisticadas e se apegam à ilusão do controle. O queijo que buscam não é mero alimento. Representa a sensação de vitória, status, estabilidade financeira e a promessa de nunca mais passar frio. Quanto mais complexa a mente, mais ela confunde conforto temporário com uma garantia eterna dada pelo universo.",
+          "visual": "Low-angle medium shot of p4 standing firmly in front of a carved stone wall in s2, resting a hand heavily on his hip with smug confidence.",
+          "visuais": [
+            "Close-up of p3 adjusting the worn hemp cord of his patched trousers, his blue eyes shifting nervously from side to side in uncertainty.",
+            "Overhead wide shot of p3 and p4 walking at a relaxed, complacent pace through the labyrinth, leaving faint footprints in the thick dust."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p3",
+            "p4"
+          ],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "Os Quatro Habitantes do Labirinto",
+          "id": "c11"
+        },
+        {
+          "secao": 2,
+          "narracao": "Reconhecer qual dessas quatro forças domina nossas decisões é o ponto de partida para qualquer sobrevivência. Quem ignora os indícios de desgaste em um trabalho ou casamento age como Hem. Mas quem aprende a farejar pequenas alterações no ar e calçar os tênis antes do desastre já começou a vencer o medo do escuro.",
+          "visual": "Warm medium shot of p1 in s1, leaning forward on his burgundy armchair with his hands clasped, speaking with calm conviction to the listeners.",
+          "visuais": [
+            "Over-the-shoulder shot past p2 in her emerald green coat, watching p1 attentively against the backdrop of the grey Chicago skyline.",
+            "Cinematic slow focus on a half-empty glass of water and an antique leather-strap wristwatch sitting on the mahogany coffee table in s1."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p2"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "Os Quatro Habitantes do Labirinto",
+          "id": "c12"
+        },
+        {
+          "secao": 3,
+          "narracao": "Após semanas tateando curvas cegas no escuro, os quatro desbravadores dobram uma última esquina úmida e estacam atônitos. Diante deles ergue-se uma câmara monumental: pilhas imensas de queijo reluzem em tons dourados, preenchendo cada saliência de pedra com um aroma adocicado que dissipa todo o cansaço acumulado. É o lendário Posto C.",
+          "visual": "Wide eye-level shot of the cavernous limestone Posto C chamber glowing under warm golden light, with monumental towering wheels of aged cheese stacked in pyramids, p3 and p4 staring up in miniature scale from the stone threshold.",
+          "visuais": [
+            "Macro low-angle close-up of worn miniature running shoes stepping onto the stone floor beside towering walls of rich golden cheddar with warm light reflections.",
+            "Over the shoulder shot behind p5 as their sensitive whiskers twitch, observing the vast subterranean vault brimming with giant food blocks."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p3",
+            "p4",
+            "p5"
+          ],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "A Descoberta do Posto C",
+          "id": "c13"
+        },
+        {
+          "secao": 3,
+          "narracao": "No início, todos mantêm a mesma disciplina dos dias difíceis. Sniff e Scurry acordam na penumbra, calçam seus pequenos sapatos pendurados ao pescoço e correm até o depósito. Ao chegar, farejam o ambiente, verificam se algo mudou e só então comem com moderação, guardando as sapatilhas sempre amarradas e ao alcance imediato das patas dianteiras.",
+          "visual": "Medium shot of p5 sitting on a stone ledge in morning light, meticulously checking the outer rind of a massive cheese wheel before taking a bite.",
+          "visuais": [
+            "Macro close-up shot of p5's tiny paws neatly lacing miniature red running sneakers hanging loosely around their furry necks.",
+            "Low-angle floor-level wide shot of the mice trotting swiftly through damp limestone maze corridors while the shadows are still long."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p5"
+          ],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "A Descoberta do Posto C",
+          "id": "c14"
+        },
+        {
+          "secao": 3,
+          "narracao": "Com Hem e Haw, contudo, a euforia logo se transforma em rotina despreocupada. Eles acordam cada vez mais tarde, caminham com passadas arrastadas e dispensam a corrida apressada. Afinal, por que correr se o tesouro já pertence a eles? As provisões parecem infinitas, e a urgência da sobrevivência é substituída por uma sensação doce e entorpecedora de alívio.",
+          "visual": "Medium shot of p3 and p4 strolling casually side by side inside the warm chamber, hands behind their backs, completely relaxed and unguarded.",
+          "visuais": [
+            "Close-up of p4's smug, satisfied face as he crosses his arms, looking dismissively at the cavern entrance without any care.",
+            "Extreme wide shot of the cavernous hall bathed in amber glow, showing p3 and p4 leisurely lounging next to half-carved blocks of cheese."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p3",
+            "p4"
+          ],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "A Descoberta do Posto C",
+          "id": "c15"
+        },
+        {
+          "secao": 3,
+          "narracao": "Em pouco tempo, o relaxamento se aprofunda e o posto vira uma residência permanente. Eles mudam suas roupas, guardam os tênis esportivos no fundo de um armário improvisado e passam a usar chinelos confortáveis. Já não vigiam as bordas do queijo nem medem o volume restante. Acreditam, de coração, que o sucesso de ontem garante o banquete de amanhã.",
+          "visual": "Eye-level medium shot of p4 kicking off his miniature running shoes into a dark dusty alcove corner, sliding into heavy clogs with an air of complete permanence.",
+          "visuais": [
+            "Close-up shot of p3 leaning comfortably against a carved block of cheese, wearing an unbuttoned casual tunic while nibbling a slice.",
+            "Low-angle shot of the damp stone wall where miniature wooden frames and small decorative drawings are hung with pins around the banquet."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p3",
+            "p4"
+          ],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "A Descoberta do Posto C",
+          "id": "c16"
+        },
+        {
+          "secao": 3,
+          "narracao": "Para coroar a nova vida, Hem desenha na parede uma frase comemorativa, anunciando que ter queijo equivale a ter felicidade plena. Sentados em poltronas feitas de cascas secas, eles convidam amigos imaginários e celebram a própria astúcia. A fartura cega o discernimento: quanto mais confortável o abrigo se torna, mais distante e ameaçador parece o labirinto lá fora.",
+          "visual": "Medium wide shot of p4 writing chalk marks onto the rough limestone wall while p3 watches from an improvised chair made of cheese crusts.",
+          "visuais": [
+            "Extreme macro detail shot of white chalk crumbling against cold dark stone, tracing letters in miniature scale.",
+            "Low-angle shot looking past the heavy figure of p4 gesturing proudly at the tall stacks of food, bathed in warm amber lamplight."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p3",
+            "p4"
+          ],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "A Descoberta do Posto C",
+          "id": "c17"
+        },
+        {
+          "secao": 3,
+          "narracao": "Essa ilusão de estabilidade perpétua é a armadilha mais sutil das trajetórias humanas. Quando um negócio prospera ou uma carreira atinge o topo, a tendência natural é baixar a guarda e confundir bonança com invulnerabilidade. Esquecemos que todo recurso diminui quando consumido e que a complacência é o primeiro sintoma visível de uma crise invisível que já começou.",
+          "visual": "Atmospheric wide shot of the cavern chamber slowly growing dimmer at the edges, cheese pyramids subtly smaller with dry, cracked rinds unnoticed by anyone.",
+          "visuais": [
+            "Macro close-up of tiny fine cracks and darkened edges spreading across the base of an aged cheese wheel resting on dusty limestone.",
+            "Over the shoulder shot behind p3 dozing off against a stone pillar, completely unaware of the dwindling stocks behind him."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "A Descoberta do Posto C",
+          "id": "c18"
+        },
+        {
+          "secao": 4,
+          "narracao": "A rotina parecia inabalável até aquela manhã cinzenta. Quando Sniff e Scurry alcançaram o centro do Posto C, as prateleiras colossais exibiam apenas poeira e silêncio. As montanhas douradas que sustentavam o abrigo haviam sumido por completo. Nenhum pedaço restara sobre o chão de pedra fria. O suprimento que parecia eterno simplesmente chegara ao fim.",
+          "visual": "Extreme wide low-angle shot of the cavernous hall s3, showing bare stone ledges and overturned wooden barrels with zero food left under harsh desolate cold light, with p5 standing tiny in the vast dusty foreground.",
+          "visuais": [
+            "Close-up on the tiny paws and twitching whiskers of p5 inspecting bare, dry limestone floor littered with chalk dust and crumbs.",
+            "Over-the-shoulder view behind p5 looking up at the monumental empty stone pedestals where giant food wheels once rested."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p5"
+          ],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "O Dia em que o Chão Desabou",
+          "id": "c19"
+        },
+        {
+          "secao": 4,
+          "narracao": "Para os dois animais, não houve drama, hesitação ou análise teórica. O faro apurado de Sniff já vinha acusando a queda gradual das reservas dia após dia. Sem qualquer apego ao passado, eles desamarraram os pequenos calçados esportivos pendurados ao pescoço, ajustaram os nós com precisão cirúrgica e dispararam pelos corredores escuros em busca de novas rotas.",
+          "visual": "Medium shot of p5 sitting on dusty stone floor of s3, deftly untying their miniature faded red running sneakers with tiny paws and lacing them onto their hind feet.",
+          "visuais": [
+            "Macro close-up shot of miniature red running sneakers being tightened around tiny rodent paws on rough limestone.",
+            "Dynamic tracking low-angle shot of p5 sprinting into the pitch-black opening of corridors s2, tails trailing, disappearing into cold blue shadows."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p5"
+          ],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "O Dia em que o Chão Desabou",
+          "id": "c20"
+        },
+        {
+          "secao": 4,
+          "narracao": "Mais tarde, quando Hem e Haw chegaram cantarolando com suas pantufas confortáveis, o choque foi devastador. A dupla humana estancou diante do vazio estarrecedor. Eles não haviam se preparado para aquele cenário. Haw empalideceu, paralisado pelo pavor de perder o sustento que julgava eterno, enquanto sua mente se recusava a aceitar o desmoronamento de toda a sua segurança construída.",
+          "visual": "Wide eye-level shot of p4 and p3 standing frozen at the entrance of s3, staring with dropped jaws at the barren empty chamber, framed by cold dreary shadows.",
+          "visuais": [
+            "Close-up of p3 with wide, horrified blue eyes, trembling lips and pale face staring into the empty void.",
+            "Over-the-shoulder shot past p4 showing his clenched fists at his sides, trembling with initial disbelief before the bare stone room."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p3",
+            "p4"
+          ],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "O Dia em que o Chão Desabou",
+          "id": "c21"
+        },
+        {
+          "secao": 4,
+          "narracao": "A negação logo se transformou em fúria desmedida. Hem cerrou os punhos, seu rosto avermelhado de raiva, e berrou com toda a força contra o teto abobadado, exigindo saber quem havia mexido em seu queijo. Acreditava ser vítima de uma fraude criminosa. Em sua cabeça, ele merecia aquela provisão diária por direito sagrado, e alguém precisava ser severamente punido por aquela terrível injustiça.",
+          "visual": "Low-angle dramatic medium shot of p4 yelling furiously with his mouth wide open, shaking both fists upwards toward the vaulted ceiling of s3, veins bulging on his forehead.",
+          "visuais": [
+            "Close-up of p4's face contorted in furious indignation, receding dark curls disheveled, teeth bared in anger.",
+            "Wide shot of the vast empty cavern s3 amplifying the lonely, futile scream of tiny p4, with silent stone walls echoing back."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p4"
+          ],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "O Dia em que o Chão Desabou",
+          "id": "c22"
+        },
+        {
+          "secao": 4,
+          "narracao": "Essa revolta desmascarou uma cegueira seletiva que durara semanas. A comida não desaparecera num passe de mágica durante a noite. O estoque vinha encolhendo gradativamente a cada refeição, ressecando e perdendo o sabor. Mas a dupla preferiu ignorar os indícios evidentes de desgaste para proteger sua ilusão de estabilidade, confundindo a comodidade do hábito com garantia de eternidade.",
+          "visual": "Macro shot of a dried, moldy tiny rind scrap forgotten in a dusty stone crack of s3, illuminated by a pale shaft of light, showing decay that went unnoticed.",
+          "visuais": [
+            "Over-the-shoulder shot behind p3 looking down at the dried crumb, troubled doubt flickering across his expressive blue eyes.",
+            "Medium shot of p4 crossing his arms stubbornly, turning his back on the empty room and scowling in absolute refusal to acknowledge reality."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p3",
+            "p4"
+          ],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "O Dia em que o Chão Desabou",
+          "id": "c23"
+        },
+        {
+          "secao": 4,
+          "narracao": "Gritar com a realidade não altera os fatos consumados. Desperdiçar energia exigindo que o mundo devolva privilégios extintos apenas aprofunda o buraco da crise. Quando o ciclo se encerra, quem perde tempo procurando culpados ou lamentando o óbvio fica sem forças para reagir. A única atitude sensata e produtiva é engolir o orgulho ferido e voltar a se mover com urgência.",
+          "visual": "High-angle medium shot of p3 and p4 looking infinitesimally tiny sitting slumped against the massive cold stone wall of empty s3, casting long helpless shadows.",
+          "visuais": [
+            "Close-up of p3 staring down at his worn red-and-white sneakers tied to his hemp belt, contemplation beginning to replace fear.",
+            "Wide silhouette shot of the empty arched doorway leading out into the dark labyrinths s2, representing the waiting unknown."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p3",
+            "p4"
+          ],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "O Dia em que o Chão Desabou",
+          "id": "c24"
+        },
+        {
+          "secao": 5,
+          "narracao": "A luz fria e pálida do amanhecer invade o posto deserto. Hem e Haw caminham devagar pelo mesmo chão de pedra cinzenta, exatamente como fizeram no dia anterior. Eles olham para o topo das prateleiras vazias com os olhos abertos de expectativa, segurando a respiração por alguns segundos. Por um instante absurdo, eles esperam que a abundância tenha simplesmente retornado durante a noite, como um milagre intocado.",
+          "visual": "Low-angle medium shot inside s3, thumb-sized miniature human p4 staring up at empty stone ledges with desperate hope, cold white light highlighting his furrowed brow, faded maroon smock looking dusty.",
+          "visuais": [
+            "Close-up of p3, wide blue eyes reflecting empty dark shelves, lip trembling with fading expectation in the dim grey atmospheric light.",
+            "Extreme wide shot of s3, tiny figures p3 and p4 standing isolated on the immense barren concrete floor under high vaulted ceiling shadows."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p3",
+            "p4"
+          ],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "A Prisão da Esperança Vã",
+          "id": "c25"
+        },
+        {
+          "secao": 5,
+          "narracao": "Quando o silêncio confirma a ausência total de alimento, o cansaço desaba sobre a dupla. A fome contínua corrói as poucas forças que restam, enquanto a frustração transforma cada palavra em um peso insuportável. Os passos arrastados ecoam pela caverna vazia, marcando horas gastos em uma vigília inútil. O estresse físico e mental transforma aquele ambiente conhecido em uma prisão invisível.",
+          "visual": "Eye-level side view inside s3, p4 sitting slumped against a cold stone wall with arms folded tightly, looking exhausted and grim, heavy clogs resting in concrete dust.",
+          "visuais": [
+            "Macro detail of p3's worn red-and-white sneakers resting uselessly on the stone floor, unlaced and covered in dry grey powder.",
+            "Over the shoulder shot of p4 watching p3 pace back and forth along the empty edge of the cavern, shadows stretching long and dark."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p3",
+            "p4"
+          ],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "A Prisão da Esperança Vã",
+          "id": "c26"
+        },
+        {
+          "secao": 5,
+          "narracao": "Ficar preso a um lugar que já não oferece nada é a forma mais sutil e perigosa de negação. Quando o cenário muda, insistir na mesma rotina traz uma ilusão temporária de segurança, mas cobra um preço devastador. O tempo passa, as fontes de energia se esgotam e a recusa em aceitar a nova realidade apenas adia o inevitável, transformando a esperança em um veneno lento.",
+          "visual": "Close-up of p4's face, stubborn jaw set, furrowed eyebrows tightly knit in defiance as he refuses to look toward the dark hallway exit of s3.",
+          "visuais": [
+            "Medium shot of p3 pointing a small trembling finger toward the dark entrance of s2, trying to persuade p4 who turns his back sharply.",
+            "High-angle view of the empty wooden barrels in s3, dry flakes of dust accumulating inside them under cold stagnant light."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p3",
+            "p4"
+          ],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "A Prisão da Esperança Vã",
+          "id": "c27"
+        },
+        {
+          "secao": 5,
+          "narracao": "Sem aceitar a perda, os dois recorrem a estratégias cada vez mais desesperadas e sem sentido. Eles pegam pequenas ferramentas e começam a escavar o concreto duro, abrindo buracos nas paredes de pedra do posto deserto. Eles trabalham até a exaustão, alimentando a fantasia infantil de que a comida está apenas escondida atrás da próxima parede, recusando-se a olhar para os corredores escuros do labirinto.",
+          "visual": "Medium action shot inside s3, p4 using a small metal spike to chisel feverishly into the monolithic grey stone wall, sparks flying, fine stone dust coating his smock.",
+          "visuais": [
+            "Close-up of p3's hands, dirty with soot and stone powder, dropping a small hammer in complete fatigue beside a shallow, useless hole in the wall.",
+            "Wide shot showing the cavern wall filled with small pointless gouges and holes, with p4 stubbornly inspecting a crack while p3 steps back in despair."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p3",
+            "p4"
+          ],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "A Prisão da Esperança Vã",
+          "id": "c28"
+        },
+        {
+          "secao": 5,
+          "narracao": "Enquanto Haw começa a perceber o absurdo de destruir as próprias mãos para nada, a tensão entre os dois explode. Haw aponta para a escuridão da saída e sugere buscar um novo caminho, mas Hem grita enfurecido, exigindo a volta do conforto que tinha antes. O conflito se torna inevitável: um quer arriscar a vida no desconhecido, enquanto o outro prefere definhar esperando que o passado retorne.",
+          "visual": "Medium close-up inside s3, p3 shouting with open palms toward p4, blue eyes wide with desperate urgency, illuminated by dim cold blue ambient light.",
+          "visuais": [
+            "Over the shoulder shot of p4 towering stubbornly in front of p3, arms tightly crossed, dark eyebrows low, blocking the path toward s2.",
+            "Extreme wide shot inside s3, the two tiny figures gesturing angrily at each other, their small voices lost in the cavernous, desolate stillness."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p3",
+            "p4"
+          ],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "A Prisão da Esperança Vã",
+          "id": "c29"
+        },
+        {
+          "secao": 5,
+          "narracao": "Insistir em métodos ultrapassados quando o mercado ou a vida mudaram consome recursos irrecuperáveis. Esperar que um modelo de negócios falido volte a funcionar ou que uma relação desgastada renasça sem mudanças é queimar energia vital em um terreno estéril. A negação prolongada não protege ninguém; ela apenas garante que a queda seja muito mais dolorosa.",
+          "visual": "Medium shot of p1 in s1, sitting in a burgundy leather armchair, hazel eyes earnest as he speaks to his former classmates, dim amber hotel lighting around him.",
+          "visuais": [
+            "Close-up of p2 listening intently in s1, emerald coat subtle in warm light, dark eyes reflected with quiet recognition of her own past mistakes.",
+            "Wide shot of s1, overcast grey Chicago sky outside the large windows, contrasting with the warm, contemplative atmosphere of the lounge."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p2"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "A Prisão da Esperança Vã",
+          "id": "c30"
+        },
+        {
+          "secao": 6,
+          "narracao": "Haw olhava para as próprias mãos trêmulas enquanto o eco da voz de Hem ressoava pelas paredes frias do Posto C deserto. Durante dias, o medo do escuro, do fracasso e dos perigos invisíveis fora daquela sala tinha sido um freio invisível, mas devastador. Contudo, ao encarar o chão vazio mais uma vez, algo dentro dele finalmente estalou. Não era a fome que dominava sua mente naquele momento, mas o absurdo grotesco daquela cena.",
+          "visual": "Low-angle close-up of p3, a miniature man with sandy-blond hair, staring down at his trembling, dirty hands in disbelief inside a cold limestone cavern, dust motes floating in dim blue light",
+          "visuais": [
+            "Medium shot of p3 standing in s3, looking up at the towering empty grey walls with a mix of exhaustion and sudden realization",
+            "Macro detail of p3's worn red-and-white miniature running sneakers tied loosely around his waist, hanging against patched brown linen trousers"
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "Rindo do Próprio Medo",
+          "id": "c31"
+        },
+        {
+          "secao": 6,
+          "narracao": "Haw percebeu a inutilidade absoluta de sua conduta. Ficar sentado ali, culpando o destino, esperando que pedaços de comida surgissem magicamente das pedras secas, era uma loucura completa. Ele olhou para seu companheiro Hem, imóvel, de braços cruzados, petrificado pelo orgulho e pela vitimização. Naquele instante, Haw não sentiu raiva, mas sim uma vontade incontrolável de rir de si mesmo e da ridícula armadilha mental que construíra.",
+          "visual": "Over-the-shoulder wide shot of p3 looking at p4, a stocky miniature man sitting stubbornly with folded arms against a barren stone wall in s3 under harsh cold light",
+          "visuais": [
+            "Extreme close-up of p3's eyes widening as his furrowed brow softens, a subtle smirk beginning to form on his dusty face",
+            "Wide shot of s3 showing p3 taking a step back from p4, highlighting the vast empty space between them on the concrete floor"
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p3",
+            "p4"
+          ],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "Rindo do Próprio Medo",
+          "id": "c32"
+        },
+        {
+          "secao": 6,
+          "narracao": "O riso de Haw começou como um sopro e logo tomou a sala deserta. Ele riu de sua própria teimosia, de seu ego ferido e da dramaticidade com que tratava uma mudança inevitável. O humor funcionou como o antídoto mais rápido contra o veneno do medo. A gargalhada rompeu a rigidez emocional que o prendia à autocomiseração, desinflando a gravidade artificial da crise e devolvendo-lhe a clareza para enxergar a realidade sem ilusões.",
+          "visual": "Medium eye-level shot of p3 throwing his head back in genuine laughter, hands resting on his knees, standing in the middle of s3",
+          "visuais": [
+            "Close-up of p3's face beaming with lighthearted relief, illuminated by soft amber tones amid the surrounding cold dim shadows",
+            "Low-angle shot from the floor looking up at p3, showcasing his posture changing from slouched defeat to energetic openness"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "Rindo do Próprio Medo",
+          "id": "c33"
+        },
+        {
+          "secao": 6,
+          "narracao": "Ele tentou convidar Hem para rir e sair dali, mas o parceiro recusou-se veementemente a se mover. Para Hem, a mudança era uma afronta pessoal, e o medo de errar lá fora parecia maior do que a certeza da fome aqui dentro. Haw compreendeu que não podia resgatar quem escolhe permanecer acorrentado ao passado. Romper com esse conformismo foi doloroso, mas fundamental para que ele retomasse a responsabilidade sobre o próprio destino.",
+          "visual": "Medium shot of p3 leaning down to talk to p4, reaching out a hand, while p4 turns his head away aggressively, staring into a dark corner of s3",
+          "visuais": [
+            "Close-up of p4's stubborn, furrowed face with dark curly hair, tightly clutching his maroon smock, refusing to look up",
+            "Wide shot of p3 walking away toward the dark corridor entrance, casting a long shadow back toward p4 sitting alone"
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p3",
+            "p4"
+          ],
+          "cenario": "s3",
+          "_ia": "gemini",
+          "capitulo": "Rindo do Próprio Medo",
+          "id": "c34"
+        },
+        {
+          "secao": 6,
+          "narracao": "Sem mais hesitar, Haw desatou os tênis de corrida que estavam pendurados em seu pescoço, ajustou os cadarços nos pés e deu os primeiros passos em direção à escuridão dos corredores desconhecidos. O medo não tinha desaparecido por completo, mas já não tinha força para paralisá-lo. Ao rir de sua teimosia, Haw transformou a incerteza em curiosidade, descobrindo que a coragem nasce quando o ridículo do apego supera o terror do desconhecido.",
+          "visual": "Macro detail shot of p3's hands tightly tying the laces of his miniature red-and-white running sneakers on the rough stone floor of s2",
+          "visuais": [
+            "Low-angle tracking shot behind p3 as he steps resolutely out of the light of s3 and enters the pitch-black shadows of s2",
+            "Wide silhouette shot of p3 walking alone between the towering mossy limestone walls of s2, carrying a small wooden stick"
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "Rindo do Próprio Medo",
+          "id": "c35"
+        },
+        {
+          "secao": 7,
+          "narracao": "A escuridão dos corredores parece quase sólida. Haw dá o primeiro passo além dos limites do Posto C, e um calafrio percorre sua espinha. O chão de pedra está gelado, o ar tem cheiro de mofo antigo e o silêncio é quebrado apenas pelo eco abafado de suas passadas trêmulas.",
+          "visual": "Extreme wide shot inside s2, tiny miniature figure p3 standing alone at the threshold of a cavernous pitch-black stone passage, cold blue ambient light highlighting his small silhouette against towering damp limestone walls.",
+          "visuais": [
+            "Eye-level medium shot of p3 looking forward into the darkness, messy tousled hair, wide blue eyes showing initial apprehension giving way to determination, worn running sneakers laced tight.",
+            "Macro close-up shot of p3's worn red-and-white sneaker taking a decisive step across a dusty stone crack, tiny pebbles skittering forward into the dim shadows."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "O Retorno aos Corredores Escuros",
+          "id": "c36"
+        },
+        {
+          "secao": 7,
+          "narracao": "Durante semanas, a imaginação havia pintado monstros terríveis nas sombras do labirinto. No entanto, conforme seus pés avançam, Haw percebe um fato desconcertante: nada o ataca. O labirinto continua duro e impessoal, mas o pânico paralisante que o prendia àquela sala vazia existia apenas dentro da sua própria cabeça.",
+          "visual": "Low-angle tracking shot following p3 from behind as he walks steadily along towering limestone corridor s2, faint shafts of pale light revealing empty turns ahead with no threats in sight.",
+          "visuais": [
+            "Close-up profile of p3 pausing mid-stride, turning his head cautiously to listen to the quiet labyrinth air, a subtle exhale parting his lips in sudden relief.",
+            "Wide shot from high above looking down at the immense labyrinth grid s2, miniature p3 moving purposefully through an intersecting corridor, tiny against the massive stonework."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "O Retorno aos Corredores Escuros",
+          "id": "c37"
+        },
+        {
+          "secao": 7,
+          "narracao": "Uma rajada de ar fresco atinge seu rosto em uma curva cega. De repente, uma onda inexplicável de energia percorre seus músculos. Ele não está mais sentado esperando definhar; está em movimento, decidindo o próprio destino. A liberdade de tentar supera instantaneamente o conforto enganoso de esperar pelo impossível.",
+          "visual": "Low-angle front-facing medium shot of p3 striding vigorously forward, a sudden breeze ruffling his sandy-blond hair and faded orange tunic, an unexpected spark of vitality on his face.",
+          "visuais": [
+            "Over the shoulder shot behind p3 looking toward a corner where cool misty air swirls gently through high vertical crevices in the mossy stone walls.",
+            "Macro detail of p3's hands clenched into small determined fists at his sides as his posture straightens from hunched doubt to active confidence."
+          ],
+          "ambiente": "fumaca",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "O Retorno aos Corredores Escuros",
+          "id": "c38"
+        },
+        {
+          "secao": 7,
+          "narracao": "Mais adiante, encostado em uma quina esquecida, um vislumbre chama sua atenção. Pequenas lascas secas de um queijo que ele nunca vira antes repousam no chão. O sabor é amargo e novo, mas cada mordida renova seu fôlego, provando que o mundo lá fora ainda guarda sustento para quem procura.",
+          "visual": "Low-angle close-up shot of p3 kneeling down on the dusty flagstones of s2, picking up three small pale-yellow crumb fragments near a mossy wall joint with dirt-stained fingers.",
+          "visuais": [
+            "Macro shot of tiny dry crumb fragments resting in p3's miniature open palm under a beam of dim blue ambient light filtering from above.",
+            "Close-up shot of p3 bringing the small crumb to his mouth, tasting it thoughtfully, eyes widening as nutrition and renewed energy hit his system."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "O Retorno aos Corredores Escuros",
+          "id": "c39"
+        },
+        {
+          "secao": 7,
+          "narracao": "Ele pega uma pedra pontiaguda do chão e risca a superfície áspera do corredor. Haw não quer apenas lembrar as lições que aprendeu na pele; ele quer deixar pistas para que Hem, se um dia reunir coragem para sair da inércia, encontre uma rota aberta e saiba que é possível continuar.",
+          "visual": "Eye-level medium shot of p3 standing before a massive damp limestone wall in s2, holding a sharp flint pebble, deliberately carving deep lines into the grey surface.",
+          "visuais": [
+            "Macro close-up shot of the sharp stone edge scratching white powdery furrows into the dark limestone wall, stone dust flaking away beneath the pressure.",
+            "Over the shoulder shot behind p3 looking at the newly etched rough carving marks glowing softly under the faint ambient labyrinth light, pointing outward toward unexplored territory."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "O Retorno aos Corredores Escuros",
+          "id": "c40"
+        },
+        {
+          "secao": 7,
+          "narracao": "Essa travessia mostra por que tantas pessoas permanecem presas a empregos falidos ou rotinas sufocantes. O sofrimento da incerteza quase sempre é superestimado, enquanto a dor da estagnação corrói em silêncio. Entrar em ação não elimina os perigos do caminho, mas devolve o controle que o medo havia roubado.",
+          "visual": "Wide cinematic shot of p3 jogging steadily through a grand vaulted archway deep inside s2, moving away into the blue haze of the winding passages with agile momentum.",
+          "visuais": [
+            "Low-angle shot tracking p3's running sneakers kicking up tiny puffs of ancient stone dust, moving smoothly across uneven flagstones without hesitation.",
+            "Long shot framing p3 as a small resilient spark of movement vanishing around a distant dark stone turn, the vast labyrinth swallows his path forward."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "O Retorno aos Corredores Escuros",
+          "id": "c41"
+        },
+        {
+          "secao": 8,
+          "narracao": "O ar úmido dos corredores escuros começa a mudar de repente. Haw sente uma corrente suave trazer um aroma adocicado, diferente de qualquer coisa que já tenha sentido. Ele acelera o passo pela última curva estreita de pedra e estanca. Diante dele se abre uma câmara monumental, banhada por raios dourados que descem do alto.",
+          "visual": "Eye-level wide shot inside s4, miniature man p3 stepping cautiously out of a dark corridor doorway into a massive glowing golden limestone hall filled with towering pyramids of cheese, dusty sunbeams cutting through the warm air.",
+          "visuais": [
+            "Close-up profile of p3, wide wonderstruck blue eyes reflecting bright amber light, lips slightly parted in utter astonishment against s4 backdrop.",
+            "Low-angle shot looking past worn miniature red sneakers of p3 resting on clean polished flagstone, gazing up at colossal wheels of honeycombed golden cheese towering overhead in s4."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "A Descoberta do Posto N",
+          "id": "c42"
+        },
+        {
+          "secao": 8,
+          "narracao": "Pilhas gigantescas de queijos variados tocam o teto. Peças envelhecidas de casca alaranjada, blocos maciços com veios suaves, formas inteiras intocadas que ele sequer sabia que existiam. O Posto C parecia imenso no passado, mas perto daquela abundância era apenas uma fração modesta. Ali estava o Posto N em toda a sua glória insuspeita.",
+          "visual": "Extreme wide establishing shot of s4, vast cavern lined with towering stacks of golden artisanal cheese rounds, glowing crystalline surfaces, warm atmospheric haze illuminating pristine stone architecture.",
+          "visuais": [
+            "Macro close-up shot panning across intricate textures of crystalline yellow cheese rinds and deep airy Swiss holes glistening under golden radiant light inside s4.",
+            "Over the shoulder shot behind p3, gazing at a breathtaking mountain range of diverse cheeses stacked high under cracked stone vaults spilling warm sunlight."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "A Descoberta do Posto N",
+          "id": "c43"
+        },
+        {
+          "secao": 8,
+          "narracao": "No centro da câmara, um movimento familiar chama sua atenção. Sniff e Scurry estão descansando sobre uma saliência de pedra, barrigas redondas e satisfeitas, com os velhos tênis de corrida ainda pendurados no peito. Eles trocam olhares calmos com Haw e acenam com a cabeça. Os ratos já estavam ali há muito tempo, vivendo daquela fartura com naturalidade.",
+          "visual": "Medium shot of p5 lounging peacefully on a smooth flat stone pedestal in s4, bellies plump and round, tiny faded red running sneakers hanging neatly around their necks like amulets.",
+          "visuais": [
+            "Close-up of p5 twitching their delicate whiskers and ears in friendly recognition, soft silver and brown fur backlit by radiant amber cavern light in s4.",
+            "Medium two-shot of p3 raising an open hand in warm respectful greeting toward p5, who look back with calm, undisturbed dignity amidst the cheese bounty."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p3",
+            "p5"
+          ],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "A Descoberta do Posto N",
+          "id": "c44"
+        },
+        {
+          "secao": 8,
+          "narracao": "Haw pega um pedaço fresco, prova o sabor incomparável e solta um riso leve. A lição atinge sua consciência com a força de um raio: o sofrimento que viveu não veio da perda do queijo velho, mas do medo cego de soltar o passado. A antiga despensa o aprisionava justamente porque ele acreditava que nada melhor existia no labirinto.",
+          "visual": "Close-up of p3 holding a fresh golden morsel of cheese to his mouth, taking an appreciative bite, eyes closed in deep relief and quiet joy under warm amber illumination in s4.",
+          "visuais": [
+            "Low-angle medium shot of p3 standing tall beside a massive wheel of cheese, hands on hips, laughing softly with genuine inner liberation in s4.",
+            "Over the shoulder shot looking at p3 looking down at the scattered crumbs in his hand, peaceful expression replacing weeks of tension and terror."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "A Descoberta do Posto N",
+          "id": "c45"
+        },
+        {
+          "secao": 8,
+          "narracao": "Quantas vezes a segurança medíocre de um ciclo desgastado impede a descoberta de horizontes muito mais ricos? O apego a garantias mortas fecha os olhos para a novidade. Superar o pavor do desconhecido não é apenas uma tática de sobrevivência; é o único portal capaz de levar quem tem coragem a uma realidade infinitamente mais generosa.",
+          "visual": "Wide cinematic shot of p3 resting peacefully against a clean stone pillar inside s4, surrounded by golden abundance, staring back toward the dark archway of s2 with profound wisdom.",
+          "visuais": [
+            "Detail macro shot of p3 untying his worn miniature retro sneakers, placing them gently beside a golden wheel of cheese, ready to grab them again at any sign of change.",
+            "Extreme wide silhouette shot of p3 standing in the glowing mouth of s4, looking out over the vast sea of golden resources, calm and sovereign over his own fears."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "A Descoberta do Posto N",
+          "id": "c46"
+        },
+        {
+          "secao": 9,
+          "narracao": "Haw acorda antes do amanhecer na câmara iluminada. Em vez de se acomodar entre os blocos maciços de alimento dourado, ele se ajoelha junto aos estoques. Passa os dedos pelas bordas das peças, cheira as cascas e confere cada canto. Ele sabe que a deterioração começa de forma invisível e silenciosa.",
+          "visual": "Low-angle medium shot inside s4, miniature man p3 in faded orange tunic kneeling beside a colossal golden cheese wheel, examining the surface with focused blue eyes under radiant amber beams.",
+          "visuais": [
+            "Macro close-up shot of p3's weathered hand gently running fingertips along the crystalline textured rind of a mammoth yellow cheese wheel.",
+            "Over-the-shoulder shot from behind p3 looking at towering pyramids of golden cheeses bathed in morning sun-like shafts of light."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "A Nova Disciplina Mental",
+          "id": "c47"
+        },
+        {
+          "secao": 9,
+          "narracao": "Ele se recusa a desamarrar os tênis de corrida de vez. Pelo contrário: limpa a poeira das solas e os pendura no pescoço, prontos para uso imediato. Haw compreendeu a lição mais amarga do labirinto. Fartura não é salvo-conduto para o comodismo, e a ilusão de permanência foi exatamente o que quase o matou.",
+          "visual": "Close-up shot of p3 carefully dusting off tiny worn red-and-white retro running sneakers with his thumb inside s4, warm light glinting off the laces.",
+          "visuais": [
+            "Medium shot of p3 standing tall and tying the laces of the worn miniature sneakers loosely around his neck like a pendant, determined expression on his face.",
+            "Wide cinematic shot of p3 standing small beneath monumental arches of golden cheese in s4, sneakers resting visible on his chest."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "A Nova Disciplina Mental",
+          "id": "c48"
+        },
+        {
+          "secao": 9,
+          "narracao": "Todos os dias, após a contagem matinal, ele calça o calçado e parte em direção aos corredores escuros. Não por necessidade imediata de comida, mas para manter os sentidos alertas. Percorrer novos ramais do labirinto evita a atrofia muscular e mental, garantindo que o medo do desconhecido nunca mais crie raízes no seu peito.",
+          "visual": "Tracking shot following p3 from behind as he jogs briskly away from the radiant glow of s4 into the cool, shadowed mouth of s2.",
+          "visuais": [
+            "Low-angle shot looking up at p3 jogging past damp limestone walls in s2, his worn red sneakers kicking up tiny specks of dust in the dim blue light.",
+            "Extreme wide shot of the miniature figure of p3 navigating an intricate corner of massive stone corridors inside s2, tiny against the towering monolithic walls."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "A Nova Disciplina Mental",
+          "id": "c49"
+        },
+        {
+          "secao": 9,
+          "narracao": "A vigilância diária não é neurose ou paranoia, mas uma disciplina consciente de adaptação. Ao observar pequenas variações nas bordas e no frescor da comida a cada ciclo, qualquer mudança futura deixará de ser um choque traumático. A antecipação desarma a surpresa e transforma a transição em um simples ajuste natural de rota.",
+          "visual": "Eye-level medium shot of p3 inspecting a notched wooden measuring stick against the base of a cheese stack inside s4, studying subtle markers with intense focus.",
+          "visuais": [
+            "Macro shot of p3's face in profile, blue eyes alert and calm, illuminated by the rich amber glow of the cavern s4.",
+            "High-angle wide shot of p3 walking methodical laps across the polished flagstone floor of s4, surveying the perimeter of his provisions."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "A Nova Disciplina Mental",
+          "id": "c50"
+        },
+        {
+          "secao": 9,
+          "narracao": "Haw ainda pensa no amigo que ficou para trás, congelado na caverna vazia pelo orgulho e pelo rancor. De vez em quando, ele volta à entrada dos túneis e apura os ouvidos na escuridão. Guarda a esperança de ouvir passos tímidos se aproximando, guiados pelas mensagens de coragem e libertação que gravou com pedra naquelas paredes.",
+          "visual": "Medium shot of p3 standing at the threshold where s4 meets s2, leaning against a stone doorframe, gazing intently down a shadowy tunnel with quiet hope.",
+          "visuais": [
+            "Over-the-shoulder shot looking down the desolate corridor of s2 from p3's perspective, dim blue crevices lighting ancient stone markings on the wall.",
+            "Close-up of p3's weathered face, a bittersweet smile appearing as he listens into the silence of the maze s2, hand resting on the sneaker cord at his neck."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s2",
+          "_ia": "gemini",
+          "capitulo": "A Nova Disciplina Mental",
+          "id": "c51"
+        },
+        {
+          "secao": 9,
+          "narracao": "No mundo real, o sucesso prolongado costuma ser o terreno mais fértil para a ruína. Empresas líderes quebram e profissionais experientes perdem relevância quando confundem uma vitória temporária com uma garantia eterna. A adaptabilidade não é um evento isolado que termina na conquista, mas uma atitude mental permanente de prontidão diante das inevitáveis viradas do destino.",
+          "visual": "Cinematic medium wide shot inside s1, p1 leaning forward over the polished mahogany coffee table, hazel eyes serious and hands open in thoughtful explanation.",
+          "visuais": [
+            "Medium close-up of p2 listening in s1, emerald coat catching soft warm amber lamp light, thoughtful expression reflecting deep realization.",
+            "Wide atmospheric shot of the Chicago hotel lounge s1, grey cloudy skyline visible through panoramic glass while shadows stretch across walnut-paneled walls."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p2"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "A Nova Disciplina Mental",
+          "id": "c52"
+        },
+        {
+          "secao": 10,
+          "narracao": "A história termina no salão de Chicago, mas o silêncio que se segue carrega um peso desconfortável. Os olhares cruzados revelam que ninguém ali enxergou apenas ratos e homenzinhos numa fábula infantil. O espelho foi erguido. Cada um começa a confrontar as próprias desculpas, percebendo que a vida real cobra um preço alto de quem prefere esperar o passado voltar.",
+          "visual": "Wide angle shot inside the upscale Chicago hotel lounge s1, group of former classmates seated in plush burgundy leather armchairs around low tables, thoughtful and somber expressions under warm amber lighting, grey skyscrapers visible through rain-streaked towering windows.",
+          "visuais": [
+            "Close-up of Michael p1 leaning back in a deep leather armchair, swirling black coffee gently in a porcelain cup, his tired hazel eyes observing his friends with quiet empathy.",
+            "Over-the-shoulder shot looking from Michael towards the gathered circle of friends, hands resting pensively on knees and untouched water glasses on polished mahogany tables."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p2"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "O Eco da Fábula no Mundo Real",
+          "id": "c53"
+        },
+        {
+          "secao": 10,
+          "narracao": "Angela quebra a quietude com um desabafo que expõe a ferida de sua trajetória recente. Ela confessa que sua rede de lojas faliu porque toda a diretoria agiu exatamente como Hem. Os sinais de que os consumidores migravam para canais digitais eram evidentes, mas os líderes insistiram em culpar a economia e aguardar o retorno da antiga rotina de vendas.",
+          "visual": "Medium close-up of Angela p2 speaking candidly in the hotel lounge s1, her dark expressive eyes glistening with raw vulnerability, fingers clasping the collar of her emerald green coat, warm amber light framing her profile.",
+          "visuais": [
+            "Macro detail of Angela's trembling fingers resting against a porcelain coffee saucer on the dark mahogany table surface.",
+            "Over-the-shoulder view behind Angela looking across at the attentive faces of her former classmates listening in complete silence."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p2"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "O Eco da Fábula no Mundo Real",
+          "id": "c54"
+        },
+        {
+          "secao": 10,
+          "narracao": "Outros colegas admitem que departamentos inteiros em suas empresas comportam-se como prisioneiros do medo, sabotando novidades para proteger zonas de conforto ilusórias. A fábula funciona como uma ferramenta cirúrgica: falar de queijo e labirinto desarma defesas imediatas, permitindo que chefes e equipes discutam suas teimosias sem humilhações pessoais ou acusações diretas.",
+          "visual": "Mid shot of a group discussion around the lounge table, two colleagues gesturing softly with open palms, subtle expressions of self-recognition and relief, soft warm lamplight casting golden reflections on the walnut walls.",
+          "visuais": [
+            "Close-up of an executive's hands taking a fountain pen and lightly tapping a blank notepad, realizing a personal insight in silence.",
+            "Low-angle shot looking across the mahogany table showing coffee cups, crumpled paper napkins, and the relaxed postures of friends dropping their defensive barriers."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "O Eco da Fábula no Mundo Real",
+          "id": "c55"
+        },
+        {
+          "secao": 10,
+          "narracao": "O grupo percebe que a mudança não é um evento isolado, mas a própria regra do jogo no trabalho e nos relacionamentos. Quem assume o compromisso de cheirar a despensa com frequência descobre as fissuras antes que a estrutura desmorone. Esperar a certeza absoluta para dar o primeiro passo é a maneira mais garantida de ficar sem opções.",
+          "visual": "Low-angle shot through the floor-to-ceiling windows of the hotel lounge s1, overcast Chicago skyline with cold grey light contrasting against the warm amber glow inside the room, figures seen in contemplation.",
+          "visuais": [
+            "Close-up of Michael p1 speaking softly, warm and steady gaze, small subtle nod as he drives home the core truth of adaptability.",
+            "Wide shot of the entire gathering standing up gradually, gathered around the large window, looking out toward the vast bustling city below."
+          ],
+          "ambiente": "",
+          "personagens": [
+            "p1",
+            "p2"
+          ],
+          "cenario": "s1",
+          "_ia": "gemini",
+          "capitulo": "O Eco da Fábula no Mundo Real",
+          "id": "c56"
+        },
+        {
+          "secao": 10,
+          "narracao": "Nenhum labirinto oferece garantias perpétuas. O queijo sempre se move, os ciclos inevitavelmente terminam e o medo só cresce enquanto a ação for adiada. Abandonar certezas ultrapassadas não é perda, mas a única chave para encontrar novos horizontes. No fim das contas, a vida recompensa quem mantém os sapatos no pescoço e a coragem sempre em movimento.",
+          "visual": "Cinematic wide shot blending the modern Chicago skyline with the mythic golden glow of the labyrinth Posto N s4 in a seamless conceptual montage, vast wheels of golden cheese gleaming under celestial sunbeams.",
+          "visuais": [
+            "Close-up of Haw p3 with his worn red running sneakers laced firmly on his feet, standing poised on the threshold of a new labyrinth corridor with a serene, fearless smile.",
+            "Macro detail of the miniature running sneakers tied together by their thin red laces resting lightly on dusty limestone flagstones, ready for the next run."
+          ],
+          "ambiente": "poeira",
+          "personagens": [
+            "p3"
+          ],
+          "cenario": "s4",
+          "_ia": "gemini",
+          "capitulo": "O Eco da Fábula no Mundo Real",
+          "id": "c57"
+        }
+      ]
+    },
+    {
+      "tipo": "historia",
+      "nome": "Blockbuster (retailer)",
+      "cenas": [
+        {
+          "capitulo": "O Banquete no Posto C",
+          "narracao": "Toda sexta-feira à noite, milhões de famílias em dezenas de países repetiam o mesmo ritual sagrado. Entrar sob as luzes fluorescentes de uma loja azul e amarela, caminhar por corredores repletos de caixas plásticas e escolher o entretenimento do fim de semana. Aquele parecia um império eterno, construído sobre um apetite insaciável por cinema em casa.",
+          "foto": "File:Interior of last Blockbuster Video.jpg",
+          "fotos_extra": [
+            "File:Blockbuster membership card.jpg"
+          ],
+          "visual": "Warm 1990s video rental store aisles crowded with browsing families, glowing overhead neon signs in blue and yellow, cinematic perspective down a central aisle",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c58"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Em Quem Mexeu no Meu Queijo, os personagens encontram um depósito transbordando de alimento e presumem que aquele suprimento jamais chegará ao fim. Eles constroem suas vidas ao redor daquela abundância fixa, decoram as paredes e esquecem como correr pelo labirinto. Ninguém no auge dos anos noventa imaginava que a maior potência de locação do planeta estava exatamente nessa mesma armadilha.",
+          "foto": "File:Blockbuster membership card.jpg",
+          "fotos_extra": [],
+          "visual": "Close-up macro of an original blue and yellow laminated Blockbuster membership card held by fingers, retro aesthetic, soft shallow depth of field",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c59"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Esta é a crônica documentada de uma organização que teve o mundo inteiro em suas mãos, alcançou mais de nove mil lojas globais e acreditou que sua fortaleza física era inabalável. Uma jornada sobre a cegueira da fartura, a perda gradual dos sinais vitais e o preço catastrófico de ignorar quando o queijo começa a apodrecer.",
+          "foto": "File:Blockbuster Blue Ash OH USA.JPG",
+          "fotos_extra": [
+            "File:Blockbuster Hobart Australia b (cropped).jpg"
+          ],
+          "visual": "Exterior dusk shot of a massive brightly lit Blockbuster Video store, classic illuminated yellow and blue awning reflecting on wet asphalt parking lot",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c60"
+        },
+        {
+          "capitulo": "A Conquista do Labirinto",
+          "narracao": "A semente desse império não brotou dos grandes estúdios de cinema, mas da falência de um negócio no setor de energia. Em Dallas, no ano de 1978, David Cook havia criado uma empresa para prestar serviços de software à indústria de petróleo e gás do Texas. O negócio fracassou terrivelmente, deixando Cook à procura de uma saída antes da ruína completa.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "Late 1970s Texas office, vintage computer terminals and desk cluttered with oil drilling survey blueprints, dim desk lamp casting long shadows",
+          "ambiente": "poeira",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c61"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Foi Sandy Cook, sua esposa, quem apontou uma nova trilha no horizonte ao sugerir o ramo de videocassetes. David usou os lucros da venda de uma subsidiária e tentou entrar em uma franquia chamada Video Works. Mas quando os proprietários o proibiram de pintar as paredes com sua marca registrada azul e amarela, Cook rompeu relações e decidiu trilhar seu próprio caminho solitário.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "Over the shoulder view of a man and woman in 1980s attire sketching a retail floorplan with blue and yellow colored pencils on a wooden desk",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c62"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Em 19 de outubro de 1985, a primeira Blockbuster Video abriu as portas em Dallas oferecendo um catálogo colossal de oito mil fitas VHS e duas mil fitas Beta. David Cook aplicou seu conhecimento avançado em banco de dados para analisar o perfil de cada bairro e abastecer as prateleiras com títulos sob medida, construindo logo depois um armazém de seis milhões de dólares em Garland.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "Wide interior shot of the first 1985 Blockbuster store in Dallas, pristine organized shelves packed with VHS plastic cases, vibrant yellow and blue interior styling",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c63"
+        },
+        {
+          "capitulo": "",
+          "narracao": "O crescimento acelerado chamou a atenção de Wayne Huizenga, cofundador da Waste Management, que inicialmente tinha receios sobre o setor de vídeo. Ao lado de seu parceiro John Melk, Huizenga percebeu o valor daquele catálogo sem pornografia e com foco familiar. Eles compraram a rede e aplicaram a disciplina logística que transformaria a marca em uma máquina de escala global.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "Low angle shot of two business executives in tailored 1980s suits standing before blueprint maps of expanding retail chain franchises across the United States",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c64"
+        },
+        {
+          "capitulo": "",
+          "narracao": "A velocidade era impressionante: a nova gestão passou a inaugurar uma loja a cada vinte e quatro horas em território norte-americano. Concorrentes inteiros como a Major Video e mais de duzentas e cinquenta lojas da rede Erol's foram comprados e engolidos. A Blockbuster patrocinou até grandes jogos de futebol americano no Joe Robbie Stadium e derrotou a Nintendo nos tribunais para manter a locação de jogos.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "Time-lapse style wide street view showing rapid construction and opening of roadside strip mall retail stores with glowing signage under daylight",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c65"
+        },
+        {
+          "capitulo": "",
+          "narracao": "No início dos anos noventa, a empresa expandiu suas garras para o ramo musical com a Blockbuster Music e adquiriu participação majoritária na produtora Spelling Entertainment de Aaron Spelling. A Blockbuster parecia um gigante invencível que nunca passaria fome. Mas sob a superfície daquele triunfo esmagador, os primeiros sussurros da tecnologia do amanhã começavam a soar como trovões distantes.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "Mid shot of endless rows of music compact discs and video cassette boxes meticulously aligned on metallic retail display racks inside a massive department store",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c66"
+        },
+        {
+          "capitulo": "O Gosto Amargo da Fartura",
+          "narracao": "Wayne Huizenga enxergava nuvens escuras onde os outros viam apenas lucro. Em 1991, bastou a Time Warner anunciar melhorias em sua rede de cabos para as ações da Blockbuster despencarem mais de dez por cento em três dias. Huizenga cogitou comprar uma operadora a cabo e até criar um parque temático na Flórida, mas sentiu que aquele terreno digital era desconhecido demais para desbravar.",
+          "foto": "File:Blockbuster in Clermont (2).jpg",
+          "fotos_extra": [],
+          "visual": "Wall Street stock exchange trading floor in 1991, monitors flashing dropping numbers, traders in silhouette against glowing ticker screens",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c67"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Sem saber como proteger as videolocadoras tradicionais do avanço iminente do vídeo sob demanda, Huizenga decidiu vender o império em 1994 para a Viacom por oito bilhões e quatrocentos milhões de dólares. A Viacom precisava desse dinheiro para financiar sua guerra de lances contra a QVC pelos estúdios Paramount. Em poucos anos, o valor da rede seria estimado em menos de cinco bilhões.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "High contrast silhouette of corporate executives shaking hands in a high-rise corner office overlooking Manhattan twilight skyscrapers",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c68"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Em 1997, John Antioco assumiu o comando como novo diretor executivo. Naquele mesmo ano, a Warner Brothers ofereceu à Blockbuster um acordo exclusivo para alugar DVDs antes da venda ao grande público, exigindo quarenta por cento das receitas de locação. Antioco recusou. A Warner reagiu cortando o preço de atacado dos discos, abrindo as portas do inferno competitivo.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "Close-up macro of a newly minted digital versatile disc shimmering under harsh showroom halogen light, reflective rainbow colors on the polycarbonate surface",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c69"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Gigantes do varejo como o Walmart aproveitaram a brecha e começaram a vender DVDs abaixo do custo de atacado para atrair multidões às suas lojas. O modelo da Blockbuster foi atingido em cheio. Pior ainda: no ano 2000, uma pequena empresa iniciante chamada Netflix bateu à porta de Antioco oferecendo ser comprada por cinquenta milhões de dólares. A Blockbuster deu as costas para a proposta.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "A modern glass-walled corporate boardroom table with a neglected red envelope resting unopened beside an empty leather chair, cold clinical lighting",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c70"
+        },
+        {
+          "capitulo": "",
+          "narracao": "No ano de 2004, a Blockbuster alcançou o topo absoluto de seu tamanho físico: noventa mil funcionários e mais de nove mil lojas espalhadas pelos continentes. Mais de quarenta e três milhões de lares americanos possuíam cartões da rede. Contudo, grande parte daquele império financeiro dependia de um pilar frágil e profundamente impopular: a cobrança implacável de multas por atraso na devolução.",
+          "foto": "File:Blockbuster Hobart Australia b (cropped).jpg",
+          "fotos_extra": [
+            "File:BlockbusterMoncton b.jpg"
+          ],
+          "visual": "Bustling Australian street corner at night with people entering a bright Blockbuster storefront, glowing windows framing packed interior displays",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c71"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Quando Antioco decidiu abolir as taxas de atraso em 2005 e lançar o programa Total Access para permitir trocas de filmes alugados pela internet, o investidor bilionário Carl Icahn comprou uma briga no conselho. Icahn atacou os salários de Antioco e exigiu cortar os custos do serviço digital. Em julho de 2007, Antioco foi demitido com uma indenização de quase vinte e cinco milhões.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "Intense close-up of a heated corporate shareholder meeting, hands slamming documents onto mahogany table, tension visible in sharp side lighting",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c72"
+        },
+        {
+          "capitulo": "A Ruína das Paredes Vazias",
+          "narracao": "O novo comandante, James Keyes, vindo da rede de conveniência 7-Eleven, deu meia-volta imediatamente. Rejeitou acordos com a Netflix, aumentou os preços do aluguel online e cortou o programa de filmes grátis, paralisando o crescimento digital. Keyes escolheu focar em aprimorar as lojas físicas e minimizou a ameaça da Netflix e dos quiosques automatizados Redbox, afirmando que seus rivais eram a Apple e o Walmart.",
+          "foto": "File:2008-09-24 Blockbuster in Durham.jpg",
+          "fotos_extra": [],
+          "visual": "Exterior day view of a quiet North Carolina retail storefront showing modest pedestrian traffic outside a commercial strip plaza",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c73"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Em 2008, no início da Grande Recessão, a Blockbuster ainda tentou comprar a decadente rede Circuit City, um lance visto por analistas como puro desespero que logo foi cancelado. A sangria financeira tornou-se incontrolável. As perdas disparavam, a dívida chegava a quase um bilhão de dólares e a empresa de auditoria PricewaterhouseCoopers emitiu um alerta formal sobre o risco iminente de colapso.",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "Piles of financial audit ledger documents stamped with urgent notices under dim office fluorescents, financial charts curving sharply downward",
+          "ambiente": "poeira",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c74"
+        },
+        {
+          "capitulo": "",
+          "narracao": "No dia 1º de julho de 2010, as ações foram banidas da Bolsa de Nova York ao caírem para centavos de dólar. Sem conseguir pagar quarenta e dois milhões de juros aos credores, a Blockbuster pediu recuperação judicial pelo Capítulo 11 em 23 de setembro daquele mesmo ano. Carregava novecentos milhões em dívidas e a constatação amarga de que o público havia migrado para as telas virtuais.",
+          "foto": "File:Blockbuster Store Closing, Ypsilanti Township, Michigan.JPG",
+          "fotos_extra": [
+            "File:Blockbuster, Moor Allerton District Centre.jpg"
+          ],
+          "visual": "Large yellow banner announcing store closing clearance sale hanging across glass shopfront windows, empty metal shelves visible through windows",
+          "ambiente": "chuva",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c75"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Em abril de 2011, a Dish Network arrematou os restos mortais da companhia em leilão por trezentos e vinte milhões de dólares. A promessa de manter quinhentas unidades vivas durou pouco diante dos prejuízos diários. Em janeiro de 2014, a Dish encerrou a operação de todas as trezentas lojas corporativas remanescentes nos Estados Unidos e desligou em definitivo o serviço de entrega postal.",
+          "foto": "File:BlockBuster-Video-Store-Closed.jpg",
+          "fotos_extra": [],
+          "visual": "Abandoned and hollowed retail store interior, bare concrete floor, stripped wiring hanging from ceiling grid, solitary sunlight beam cutting across dust",
+          "ambiente": "poeira",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c76"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Sobrou apenas um único ponto privado no planeta, resistindo isolado na cidade de Bend, no estado do Oregon, sustentado pela nostalgia de turistas e voluntários. O resto da marca que dominou o planeta transformou-se em uma casca jurídica vazia, mantida viva apenas em papéis judiciais de liquidação. A grande fortaleza ruiu quando seus tijolos perderam a utilidade.",
+          "foto": "File:Interior of last Blockbuster Video.jpg",
+          "fotos_extra": [],
+          "visual": "Solitary customer walking down a lone surviving Blockbuster aisle in Bend Oregon, rows of vintage DVDs quietly bathed in warm nostalgic light",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c77"
+        },
+        {
+          "capitulo": "O Labirinto Nunca Dorme",
+          "narracao": "A parábola de Spencer Johnson nos mostra que o queijo sempre se move. A Blockbuster acreditou que os consumidores sempre prefeririam dirigir até uma loja física, pegar uma caixa plástica nas mãos e pagar multas salgadas por atraso. Eles agiram exatamente como o personagem Hem, recusando-se a aceitar que o hábito humano de consumir histórias havia se descolado dos suportes materiais.",
+          "foto": "File:Blockbuster membership card.jpg",
+          "fotos_extra": [],
+          "visual": "Macro extreme close up of a discarded plastic movie case gathering dust on cracked sidewalk pavement under harsh overcast daylight",
+          "ambiente": "vento",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c78"
+        },
+        {
+          "capitulo": "",
+          "narracao": "Monitorar sinais sutis é o que separa a sobrevivência da ruína repentina. Os alertas foram dados quando as ações despencaram após anúncios de TV a cabo em 1991, quando o Walmart canibalizou os DVDs e quando os envelopes vermelhos da Netflix começaram a encher as caixas de correio. A liderança ignorou os pequenos cheiros de mofo até que o depósito estivesse completamente vazio.",
+          "foto": "File:Blockbuster Store Closing, Ypsilanti Township, Michigan.JPG",
+          "fotos_extra": [
+            "File:BlockBuster-Video-Store-Closed.jpg"
+          ],
+          "visual": "A row of chained glass doors of a shuttered retail outlet, reflections of passing cars speeding by without stopping",
+          "ambiente": "chuva",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c79"
+        },
+        {
+          "capitulo": "",
+          "narracao": "A verdadeira segurança não repousa em uma rede gigantesca de nove mil lojas físicas, mas na prontidão constante para correr pelo labirinto. Quem se aferra com raiva ao modelo que funcionava ontem acaba devorado pelas próprias certezas. Quando o mundo exterior se transforma, a única maneira de evitar o desaparecimento é calçar os tênis e partir em busca de um novo banquete.",
+          "foto": "File:Interior of last Blockbuster Video.jpg",
+          "fotos_extra": [],
+          "visual": "Wide panoramic composition of a lone desert highway stretching into a distant horizon at sunrise, clear open road ahead without obstacles",
+          "ambiente": "",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c80"
+        },
+        {
+          "capitulo": "Sua Vez no Labirinto",
+          "narracao": "Olhe hoje com honestidade para a sua carreira, suas fontes de renda ou seu projeto pessoal: em qual parte da sua vida você está agindo como a Blockbuster, apegado a um método antigo enquanto a realidade ao redor já mudou por completo?",
+          "foto": "",
+          "fotos_extra": [],
+          "visual": "Contemplative low key close up portrait of an individual looking through a rain-streaked window at glowing city traffic in the darkness",
+          "ambiente": "chuva",
+          "visuais": [],
+          "personagens": [],
+          "_ia": "gemini",
+          "id": "c81"
+        }
+      ],
+      "fontes": [
+        "https://en.wikipedia.org/wiki/Blockbuster_(retailer)"
+      ],
+      "titulo_cartao": "A Queda do Império Azul e Amarelo"
+    }
+  ],
+  "fontes_livro": [
+    "https://pt.wikipedia.org/wiki/Quem_Mexeu_no_Meu_Queijo%3F",
+    "https://en.wikipedia.org/wiki/Who_Moved_My_Cheese%3F"
+  ],
+  "abertura": {
+    "gancho": [
+      {
+        "id": "g1",
+        "narracao": "Ficar sentado na caverna fria esperando o passado voltar é a escolha mais perigosa de todas. A ilusão de controle mata mais projetos do que qualquer crise.",
+        "imagem_de": "c22",
+        "ambiente": "Caverna monumental de concreto frio com pedras secas no chão e sombra gigante no teto."
+      },
+      {
+        "id": "g2",
+        "narracao": "Enquanto alguns gritam com o teto exigindo de volta o que já acabou, outros simplesmente amarraram os tênis no pescoço e correram para o escuro.",
+        "imagem_de": "c35",
+        "ambiente": "Corredor úmido em curva cega com pegadas na poeira e escuridão profunda à frente."
+      },
+      {
+        "id": "g3",
+        "narracao": "O mundo não avisa quando o chão vai sumir. Quem não fareja a mudança todos os dias acorda com as prateleiras completamente vazias.",
+        "imagem_de": "c19",
+        "ambiente": "Prateleiras colossais de madeira escura cobertas de poeira e teias em câmara deserta."
+      }
+    ],
+    "apresentacao": [
+      {
+        "narracao": "Lançado nos Estados Unidos em 1998, Quem Mexeu no Meu Queijo, do médico e autor Spencer Johnson, tornou-se um fenômeno global sobre a mente humana diante da mudança.",
+        "visual": "A vintage 1998 hardcover book titled 'Who Moved My Cheese?' sitting on a dark polished mahogany desk beside an antique brass lamp emitting a warm golden glow.",
+        "foto_autor": false,
+        "ambiente": "Escritório clássico com móveis de madeira nobre e iluminação quente de luminária de mesa.",
+        "id": "a1",
+        "capa": true
+      },
+      {
+        "narracao": "Spencer Johnson transformou sua experiência clínica em parábolas diretas que decodificaram o pânico da incerteza para milhões de executivos e trabalhadores em todo o planeta.",
+        "visual": "Extreme close-up of a fountain pen signing an official document on thick paper, warm tungsten lighting, shallow depth of field.",
+        "foto_autor": false,
+        "ambiente": "Mesa de trabalho com documentos importantes e iluminação dramática focalizada no papel.",
+        "id": "a2"
+      },
+      {
+        "narracao": "O livro alcançou o topo do The New York Times por quase cinco anos, superou duzentas semanas na Publishers Weekly e vendeu quase trinta milhões de cópias em trinta e sete idiomas.",
+        "visual": "A wide angle long shot of a 1990s bustling metropolitan bookstore window display filled with stacks of books, rain dripping on glass, soft streetlights outside.",
+        "foto_autor": false,
+        "ambiente": "Vitrine de livraria nos anos 90 sob iluminação noturna e chuva leve no vidro.",
+        "id": "a3"
+      },
+      {
+        "narracao": "O impacto corporativo foi tão gigantesco que gerou uma empresa exclusiva apenas para atender aos pedidos de treinamentos de grandes companhias ao redor do mundo.",
+        "visual": "Low angle view of a sleek 1990s skyscraper glass facade reflecting the morning sun rays and passing clouds.",
+        "foto_autor": false,
+        "ambiente": "Fachada de espelho de um arranha-céu corporativo em dia ensolarado.",
+        "id": "a4"
+      },
+      {
+        "narracao": "Neste documentário, você vai entender a parábola completa, reconhecer em qual personagem você está hoje e ver a história real de um gigante que ruiu por ignorar essa lição.",
+        "visual": "Over the shoulder shot of a person standing at a dark stone doorway looking out into a vast illuminated maze of endless corridor turns.",
+        "foto_autor": false,
+        "ambiente": "Entrada de pedra escura com vista para um labirinto infinito e iluminado por tochas.",
+        "id": "a5"
+      }
+    ]
+  },
+  "titulo": "Quem Mexeu no Meu Queijo? O Segredo Mental Para Vencer Mudanças",
+  "descricao": "Neste documentário cinematográfico, exploramos os bastidores e os ensinamentos práticos de um dos maiores fenômenos editoriais de todos os tempos: Quem Mexeu no Meu Queijo?, de Spencer Johnson. Entenda como uma simples metáfora sobre um labirinto, dois ratos e dois humanos revela a mecânica exata da nossa resistência a mudanças inevitáveis na vida adulta.\n\nAcompanhe a trajetória de Hem e Haw enquanto enfrentam o esvaziamento do Posto C, confrontando a negação, a raiva e o paralisante medo do desconhecido. Ao longo do relato, mostramos como a mudança de atitude e a capacidade de rir do próprio ego são as chaves para destravar novas oportunidades nos negócios, na carreira e nos relacionamentos pessoais.\n\nDescubra por que ficar preso ao passado destrói sua saúde mental e aprenda a identificar os primeiros sinais de desgaste ao seu redor antes que seja tarde demais. Assista até o final e descubra em qual dos quatro personagens você está se transformando hoje.",
+  "tags": [
+    "quem mexeu no meu queijo",
+    "spencer johnson",
+    "resumo quem mexeu no meu queijo",
+    "desenvolvimento pessoal",
+    "inteligencia emocional",
+    "superacao de medos",
+    "mudanca de carreira",
+    "livros em cena",
+    "documentario de livro",
+    "mindset de crescimento",
+    "psicologia comportamental",
+    "gestao de mudanca",
+    "resumo de livros",
+    "livros de negocios",
+    "sucesso pessoal"
+  ],
+  "comentario": "Olhando para a sua vida hoje, no trabalho ou nas relações, você sente que está mais perto da agilidade dos ratos ou da resistência do Hem? Conta aqui nos comentários qual foi o momento em que você precisou encarar o labirinto.",
+  "miniaturas": [
+    {
+      "texto": "PARE DE TER MEDO",
+      "destaque": "MEDO",
+      "visual": "A close-up of a man's face half-drenched in cold shadow, sweat glistening on his forehead, his wide eyes looking into the darkness with a mix of terror and realization. Cinematic low-key lighting, cold blue and amber tones, high contrast, positioned on the right side of the frame with deep shadows filling the left side."
+    },
+    {
+      "texto": "A ARMADILHA DO CONFORTO",
+      "destaque": "ARMADILHA",
+      "visual": "A detailed side-profile shot of a man sitting motionlessly in an old leather chair inside a damp, shadowy stone chamber, staring into an empty pedestal. Dark atmospheric lighting, rim light illuminating his tired face, positioned on the right half of the image leaving the left side dark and empty."
+    },
+    {
+      "texto": "QUEM MEXEU AQUI?",
+      "destaque": "MEXEU",
+      "visual": "Extreme close-up of a hand clutching a small piece of old string, surrounded by dusty stone walls and cobwebs, illuminated by a faint ray of light from above. Dramatic movie lighting, golden dust particles in the air, framed on the right side with total blackness on the left."
+    }
+  ],
+  "shorts": [
+    {
+      "gancho": "Por que a mudança assusta tanto?",
+      "narracao": "Por que ficamos paralisados quando as coisas mudam sem aviso? Em Quem Mexeu no Meu Queijo, somos apresentados a dois humanos, Hem e Haw, que encontram uma reserva monumental de alimento no famoso Posto C. No início, eles celebram a conquista, mas aos poucos a euforia se transforma em complacência absoluta. Eles tiram os sapatos de corrida, guardam no fundo do armário e passam a usar pantufas confortáveis. Passam a acreditar que aquela fartura dura para sempre e que o sucesso de ontem garante o banquete de amanhã. O problema é que, enquanto eles relaxavam, o suprimento vinha diminuindo dia após dia, ressecando e perdendo o sabor. Quando o estoque finalmente zera, o choque é devastador. Em vez de aceitar a realidade e agir com rapidez, Hem surta de raiva, cerra os punhos e exige que a vida devolva o que era dele por direito. Ele desperdiça dias valiosos procurando culpados e reclamando da injustiça, enquanto a fome corrói suas forças. Esse comportamento é o retrato perfeito da nossa tendência de apego ao passado. Quando um trabalho rui ou uma relação acaba, insistir nas velhas certezas só prolonga o sofrimento. O filme completo, com o livro inteiro e a história real, está no canal. Toque no link aqui embaixo.",
+      "imagens_de": [
+        "c03",
+        "c04",
+        "c05",
+        "c06",
+        "c07",
+        "c08",
+        "c09"
+      ],
+      "titulo": "A armadilha mortal do conforto revelada #shorts",
+      "descricao": "Entenda por que a negação diante das mudanças da vida é a maior causa de sofrimento na vida adulta. 🎬 O filme completo, com o livro inteiro e a história real, está no canal Livros em Cena.",
+      "tags": [
+        "shorts",
+        "quemmexeunomeuqueijo",
+        "desenvolvimentopessoal",
+        "mindset",
+        "carreira",
+        "sucesso",
+        "psicologia",
+        "livrosemcena",
+        "livros",
+        "resumodelivros"
+      ]
+    },
+    {
+      "gancho": "A diferença entre reagir e paralisar",
+      "narracao": "Você sabe o que diferencia quem prospera de quem afunda durante uma grande crise? No clássico Quem Mexeu no Meu Queijo, quatro seres vivem em um labirinto monumental em busca de sustento. Dois deles são os ratos Sniff e Scurry, dotados apenas de cérebros simples e instinto refinado. Os outros dois são os humanos Hem e Haw, cheios de intelecto, memórias e convicções complexas. A grande virada acontece no dia em que a comida do Posto C desaparece por completo. Enquanto os humanos entram em pânico e passam dias discutindo a injustiça do destino, os roedores tomam uma atitude totalmente diferente. Eles já vinham farejando pequenas alterações no ar e sabiam que o estoque estava acabando. Sem qualquer apego emocional ao passado, sem drama ou teorias sofisticadas, os ratos simplesmente desamarram os tênis do pescoço, ajustam os nós e disparam pelos corredores escuros em busca de novas rotas. Enquanto o intelecto humano criou desculpas e paralisia, a simplicidade dos animais garantiu a sobrevivência. A maior lição é direta: quem monitora os sinais de desgaste e age rápido sofre muito menos quando a mudança chega. O filme completo, com o livro inteiro e a história real, está no canal. Toque no link aqui embaixo.",
+      "imagens_de": [
+        "c03",
+        "c04",
+        "c05",
+        "c06",
+        "c07",
+        "c08",
+        "c09"
+      ],
+      "titulo": "Como vencer o medo da mudança hoje #shorts",
+      "descricao": "Descubra como a simplicidade de atitude pode te salvar de crises e viradas inesperadas da vida. 🎬 O filme completo, com o livro inteiro e a história real, está no canal Livros em Cena.",
+      "tags": [
+        "shorts",
+        "quemmexeunomeuqueijo",
+        "inteligenciaemocional",
+        "superacao",
+        "negocios",
+        "resumodelivros",
+        "livros",
+        "livrosestratégia",
+        "livrosestudantes",
+        "livrosemcena"
+      ]
+    },
+    {
+      "gancho": "O segredo para destravar a coragem",
+      "narracao": "O que você faria se não tivesse medo? Em Quem Mexeu no Meu Queijo, Haw passa dias paralisado em uma sala vazia, vendo suas forças evaporarem enquanto espera por um milagre que nunca acontece. O terror de entrar nos corredores escuros do labirinto parecia gigante, povoado por monstros e perigos invisíveis. Mas a grande virada só acontece quando ele olha para as próprias mãos trêmulas e percebe o absurdo ridículo de sua situação. Em vez de chorar, Haw começa a rir de si mesmo, do seu ego ferido e da teimosia de ficar preso a um lugar que já não oferece nada. Esse riso sincero funciona como o antídoto mais rápido contra o pânico. Ao ridicularizar o próprio apego ao passado, a gravidade da crise desaparece e o medo perde o poder de paralisar. Haw amarra os calçados e dá o primeiro passo rumo à escuridão. Para sua surpresa, o labirinto não o ataca; pelo contrário, o simples ato de se mover traz uma onda imediata de alívio e renovação. A coragem não é a ausência de medo, mas a capacidade de rir das certezas antigas e avançar assim mesmo. O filme completo, com o livro inteiro e a história real, está no canal. Toque no link aqui embaixo.",
+      "imagens_de": [
+        "c03",
+        "c04",
+        "c05",
+        "c06",
+        "c07",
+        "c08",
+        "c09"
+      ],
+      "titulo": "O segredo mental para destravar sua coragem #shorts",
+      "descricao": "Aprenda a vencer os bloqueios mentais e o medo do desconhecido com a história de Haw no labirinto. 🎬 O filme completo, com o livro inteiro e a história real, está no canal Livros em Cena.",
+      "tags": [
+        "shorts",
+        "quemmexeunomeuqueijo",
+        "coragem",
+        "autoconhecimento",
+        "superacaodepressao",
+        "motivacao",
+        "livros",
+        "resumodelivros",
+        "livrosemcena",
+        "desenvolvimentopessoal"
+      ]
+    }
+  ],
+  "autoria": {
+    "reserva_pct": 0
+  }
+}
