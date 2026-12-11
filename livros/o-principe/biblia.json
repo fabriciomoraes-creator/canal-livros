@@ -1,0 +1,90 @@
+{
+  "personagens": [
+    {
+      "id": "p1",
+      "nome": "Nicolau Maquiavel",
+      "papel": "Diplomata florentino e autor das reflexões sobre o poder",
+      "ficha": "Italian man in his early 40s, sharp angular jaw, intense hollow brown eyes, thin pressed lips, short cropped receding dark brown hair, clean-shaven. Wears a high-collared dark crimson wool Renaissance scholar tunic with subtle fur lining at the cuffs, black undershirt, and holds a brass ink-stained quill or leather folio.",
+      "seed": 191228218
+    },
+    {
+      "id": "p2",
+      "nome": "César Bórgia",
+      "papel": "Comandante implacável e modelo da virtù calculista",
+      "ficha": "Italian nobleman in his late 20s, pale skin, piercing predatory hazel eyes, sharp cheekbones, neatly trimmed pointed dark brown goatee and mustache, wavy collar-length dark hair. Wears an ornate black velvet doublet over hammered steel chest armor engraved with gold filigree, dark leather riding gloves, and a heavy gold signet ring.",
+      "seed": 1346247524
+    },
+    {
+      "id": "p3",
+      "nome": "Remirro de Orco",
+      "papel": "Ministro tirânico e executor das ordens violentas na Romagna",
+      "ficha": "Stocky weathered Italian man in his late 40s, scarred weathered face, cold gray eyes, bristly salt-and-pepper full beard, receding graying hair. Wears a practical dark iron chainmail hauberk under a heavy, scuffed charcoal-gray leather brigandine, steel vambraces, and a thick leather sword belt.",
+      "seed": 1446369547
+    },
+    {
+      "id": "p4",
+      "nome": "Agátocles de Siracusa",
+      "papel": "Tirano clássico que tomou o trono através da traição militar",
+      "ficha": "Ancient Mediterranean man in his 50s, broad-shouldered and sun-baked, piercing dark eyes under heavy brow, thick silver-streaked dark beard, severe gaze. Dressed in classical Greek military gear: a bronze muscle cuirass with lion engravings, a draped blood-red chlamys cloak over one shoulder, and a leather baldric holding an iron xiphos sword.",
+      "seed": 1819530785
+    },
+    {
+      "id": "p5",
+      "nome": "Papa Alexandre VI (Rodrigo Bórgia)",
+      "papel": "Pontífice astuto mestre da simulação política",
+      "ficha": "Elderly Spanish-Italian man in his late 60s, heavy-set frame, hooked nose, shrewd sagging dark eyes, jowled clean-shaven face. Dressed in lavish papal vestments: an ivory silk cassock embroidered with heavy gold thread, a rich crimson velvet mozzetta with ermine fur trim, and a massive ruby pontifical ring on his index finger.",
+      "seed": 1570786123
+    },
+    {
+      "id": "p6",
+      "nome": "Capitão Mercenário Condotiero",
+      "papel": "Líder mercenário desleal que simboliza as tropas de aluguel",
+      "ficha": "Cynical mercenary captain in his late 30s, arrogant smirk, broken nose, shoulder-length unkempt sandy brown hair, stubbled chin. Wears a mix-matched suit of fluted steel plate armor over a stained saffron-yellow quilted gambeson, a peacock feather tucked into an open steel barbute helmet resting on his hip, and a pouch of gold coins tied to his chest strap.",
+      "seed": 770781551
+    }
+  ],
+  "cenarios": [
+    {
+      "id": "s1",
+      "nome": "Gabinete de Estudo Renascentista",
+      "ficha": "A dim 16th-century Italian scholar study chamber, heavy rustic oak table cluttered with open parchment codices, flickering brass oil lamps, stacked wax-sealed diplomatic missives, dark carved walnut wood-paneled walls, and a tall stone arched window showing the terracotta tiled roofs of Florence under late afternoon gloom."
+    },
+    {
+      "id": "s2",
+      "nome": "Praça Pública de Cesena",
+      "ficha": "A cobblestone public square in Renaissance northern Italy, encircled by severe stone Palazzo walls and Romanesque arches, damp morning mist rising from wet stones, wooden scaffolds, and a gathering ring of fearful townspeople wrapped in coarse wool shawls under a slate-gray dawn sky."
+    },
+    {
+      "id": "s3",
+      "nome": "Salão do Trono Ducal",
+      "ficha": "A cavernous Italian Renaissance palace council hall, high vaulted frescoed ceilings depicting Roman battles, chequered black and white marble floor, heavy crimson damask draperies, tall wrought-iron torchères casting long flickering shadows, and an elevated carved wooden throne flanked by two stone columns."
+    },
+    {
+      "id": "s4",
+      "nome": "Campo Militar das Tropas Mercenárias",
+      "ficha": "A muddy encampment outside siege-battered city walls, messy canvas tents billowing in cold wind, scattered wooden wagons, smoking campfires with brass cooking pots, abandoned halberds, crates of looted church silverware, and drinking tables strewn with dice and clay flagons."
+    },
+    {
+      "id": "s5",
+      "nome": "Muralhas da Cidade Sitiada",
+      "ficha": "Crumbling medieval defensive stone battlements overlooking a wide Italian valley, shattered parapets from cannon fire, smoking embers, wooden siege ladders splintered against stone, and heavy bronze cannon barrels pointed down at misty ravines."
+    },
+    {
+      "id": "s6",
+      "nome": "Margem do Rio Torrencial",
+      "ficha": "A wild riverbank during a raging spring flood, violent muddy churning brown waters tearing through broken wooden floodgates and earthen dikes, uprooted willow trees floating downstream, under a stormy turbulent bruised sky with heavy driving rain."
+    }
+  ],
+  "ja_contado": [
+    "A fundação do pensamento político é estabelecida pela divisão rigorosa entre repúblicas e principados, distinguindo governos hereditários de novas conquistas. O herdeiro apoia-se no hábito e na tradição ancestral, governando sem grandes fricções sociais. Já o governante novo enfrenta a hostilidade imediata do povo e necessita de firmeza imediata para não ser engolido pela instabilidade.",
+    "A anexação de novos territórios gera instabilidade imediata porque os novos súditos logo se decepcionam com a mudança de poder. Para consolidar o domínio, o governante precisa neutralizar a linhagem anterior, preservar leis e impostos familiares e preferir colônias civis a caras guarnições militares. O fracasso francês na Itália comprova que desrespeitar os equilíbrios locais custa o território recém-adquirido.",
+    "A conquista de territórios acostumados à liberdade representa o mais severo risco para um soberano. A memória da autonomia e o ódio ao invasor sobrevivem ao tempo e tornam governos conciliadores vulneráveis à revolta. Diante dessa realidade imutável, a única garantia de controle absoluto é o desmantelamento das antigas estruturas cívicas.",
+    "A conquista pelo esforço próprio e mérito cria raízes profundas, enquanto a ascensão pela sorte alheia desmorona ao menor vento de crise. Inovar as instituições atrai oponentes ferozes e apoiadores covardes, exigindo poder de coerção para além do discurso. Somente a autonomia armada e a preparação técnica garantem estabilidade contra as oscilações imprevisíveis da fortuna.",
+    "A pacificação da Romagna por César Bórgia exemplifica como o uso concentrado e frio da força pode restaurar a ordem em um Estado caótico. Ao terceirizar a violência a Remirro de Orco e depois eliminá-lo publicamente, o príncipe expiou o rancor popular e conquistou autoridade definitiva. A regra fundamental ensina que injúrias devem ser aplicadas de um só golpe, enquanto benefícios precisam ser distribuídos lentamente para serem mais bem apreciados.",
+    "A ascensão ao poder por vias criminosas permite conquistar o controle de um Estado, mas é incapaz de render verdadeira honra ou glória histórica. Para evitar o desmoronamento do regime, as medidas violentas inevitáveis devem ser desferidas de uma só vez por necessidade, jamais se transformando em método rotineiro. A liderança que se apoia no terror contínuo destrói a própria legitimidade e atrai uma ruína inevitável.",
+    "A dependência de tropas mercenárias e forças auxiliares constitui a mais fatal fraqueza para qualquer governante, resultando inevitavelmente em traição ou submissão. A devastação da Itália perante invasores estrangeiros provou que a prosperidade econômica é inútil sem a capacidade cívica de autodefesa. Somente a formação de um exército próprio de cidadãos leais garante a soberania e a sobrevivência do Estado.",
+    "Entre ser amado ou temido, a segurança do governante repousa no medo disciplinado, pois a afeição é abandonada diante de qualquer interesse egoísta. O medo do castigo impede rebeliões, contanto que o príncipe jamais confisque os bens ou ataque a honra de seus súditos, o que geraria ódio mortal. A disciplina inabalável de Aníbal sobre tropas heterogêneas demonstra que limites claros e consequências firmes garantem a estabilidade do poder.",
+    "O governante eficaz deve dominar a dupla natureza da raposa e do leão para neutralizar armadilhas e aterrorizar adversários. Alexandre VI demonstrou que a arte de simular integridade e romper promessas estratégicas é indispensável diante de um mundo volúvel e traiçoeiro. A adaptabilidade tática e o domínio das aparências garantem a preservação do Estado muito além de qualquer virtude dogmática.",
+    "A fortuna governa metade de nossas circunstâncias, mas a virtù e o preparo antecipado determinam o desfecho das crises. A audácia estratégica e a capacidade de adaptação aos tempos superam a hesitação passiva. O governante que constrói seus próprios diques e domina a realidade prática preserva o Estado e molda o próprio destino."
+  ]
+}

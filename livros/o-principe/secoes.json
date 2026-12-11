@@ -1,0 +1,1020 @@
+{
+  "1": [
+    {
+      "secao": 1,
+      "narracao": "A luz moribunda da tarde entra pela janela de pedra enquanto a pena risca o pergaminho. Para entender como o poder realmente opera, é preciso despir o governo de ilusões morais. Todo domínio exercido sobre os seres humanos assume apenas duas formas básicas: ou é uma república livre, governada por leis coletivas, ou um principado concentrado na mão de um soberano.",
+      "visual": "A dim 16th-century Italian scholar study chamber [s1]. Wide shot of [p1] sitting at a heavy rustic oak table covered in scattered parchment sheets, writing intensely with a brass quill. Dust motes float in the amber late afternoon light streaming from an arched stone window.",
+      "visuais": [
+        "A dim 16th-century Italian scholar study chamber [s1]. Extreme close-up of [p1]'s ink-stained fingers pressing the brass quill into rough cream parchment, dark black ink soaking into fresh cursive Italian script.",
+        "A dim 16th-century Italian scholar study chamber [s1]. Over the shoulder profile of [p1], hollow intense brown eyes fixed on the drying ink, the distant terracotta rooftops of Florence visible through the leaded glass window."
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "A Tipologia do Poder"
+    },
+    {
+      "secao": 1,
+      "narracao": "Entre os principados, a primeira grande divisão define o destino do regente: existem tronos hereditários e tronos inteiramente novos. O soberano que recebe a coroa pelo sangue pisa sobre terreno sólido. O hábito de obedecer àquela linhagem já corre nas veias do povo, transformando a rotina em sua maior aliada de sobrevivência.",
+      "visual": "A cavernous Italian Renaissance palace council hall [s3]. Low angle wide shot of an ornate carved throne under high vaulted frescoed ceilings. A young crowned heir sits comfortably on crimson cushions while aging noble advisors bow in respectful deference.",
+      "visuais": [
+        "A cavernous Italian Renaissance palace council hall [s3]. Close-up of ancestral bronze family seals and tarnished silver signet rings resting upon a velvet cushion beside the throne armrest, bathed in flickering torchlight.",
+        "A cavernous Italian Renaissance palace council hall [s3]. Silhouette of common citizens and guards standing in rigid respectful rows across the chequered marble floor, shadows cast long by heavy iron torchères."
+      ],
+      "ambiente": "",
+      "personagens": [],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "A Tipologia do Poder"
+    },
+    {
+      "secao": 1,
+      "narracao": "Para o herdeiro legítimo, governar exige pouco esforço extraordinário. Basta não romper os costumes dos antepassados e contemporizar com os imprevistos do tempo. Mesmo que uma força estrangeira esmague suas defesas e tome seu palácio, à primeira falha do invasor o povo clama pelo retorno do sangue familiar, restaurando a antiga ordem com facilidade surpreendente.",
+      "visual": "A cavernous Italian Renaissance palace council hall [s3]. Medium shot of the hereditary prince gesturing calmly from the throne, his hand held out in moderation toward a group of petitioning guild masters who smile in relief.",
+      "visuais": [
+        "A cavernous Italian Renaissance palace council hall [s3]. Macro detail of an ancient, polished royal scepter passed from an old withered aristocratic hand to a younger noble hand over an open ceremonial ledger.",
+        "A cavernous Italian Renaissance palace council hall [s3]. Wide shot looking past heavy crimson damask draperies toward the serene palace gates, where guards and townsfolk mingle without tension under soft daylight."
+      ],
+      "ambiente": "",
+      "personagens": [],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "A Tipologia do Poder"
+    },
+    {
+      "secao": 1,
+      "narracao": "O abismo começa quando o principado é inteiramente novo. O conquistador não conta com o manto da tradição nem com a complacência da memória. Ao tomar o poder, ele fere inevitavelmente os cidadãos com tropas invasoras, taxas emergenciais e desordem, transformando até mesmo os aliados que o ajudaram a subir em inimigos ressentidos e desconfiados.",
+      "visual": "Crumbling medieval defensive stone battlements [s5]. High angle wide shot of armored soldiers forcefully taking control of a battered stone gatehouse. Frightened local inhabitants huddle in stone doorways watching armored boots march across broken debris.",
+      "visuais": [
+        "Crumbling medieval defensive stone battlements [s5]. Close-up of a new ruler's iron-gauntleted hand planting a fresh heraldic banner into a smoking pile of fortress rubble, sparks swirling in the wind.",
+        "Crumbling medieval defensive stone battlements [s5]. Eye-level shot of armed conquerors searching wooden supply carts as town merchants glare with simmering hatred and clenched fists in the cold mist."
+      ],
+      "ambiente": "fumaca",
+      "personagens": [],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "A Tipologia do Poder"
+    },
+    {
+      "secao": 1,
+      "narracao": "A resistência popular torna-se a muralha mais dura de derrubar. Um homem que ergue um novo trono não pode satisfazer plenamente as ambições de quem o apoiou, nem pode agir com brandura ingênua. Tratar uma conquista recente com os mesmos métodos gentis usados em um reino centenário é a receita mais rápida para a própria ruína política.",
+      "visual": "A cobblestone public square in Renaissance northern Italy [s2]. Ground-level wide shot of an uneasy gathering of townspeople wrapped in coarse wool shawls, murmuring in tight circles while armed guards watch nervously from arched arcades.",
+      "visuais": [
+        "A cobblestone public square in Renaissance northern Italy [s2]. Tight close-up of a local artisan's weathered face, narrowed suspicious eyes glaring from under a woolen hood toward the palace balcony.",
+        "A cobblestone public square in Renaissance northern Italy [s2]. Medium shot of two conspirators whispering behind a stone Romanesque pillar, one secretly passing an iron dagger concealed under a heavy cloak."
+      ],
+      "ambiente": "",
+      "personagens": [],
+      "cenario": "s2",
+      "_ia": "gemini",
+      "capitulo": "A Tipologia do Poder"
+    },
+    {
+      "secao": 1,
+      "narracao": "Compreender a natureza da transição é a primeira virtude de qualquer liderança duradoura. Quem assume uma estrutura consolidada deve apenas preservar os equilíbrios existentes. Mas quem assume um cenário de ruptura precisa reconhecer o perigo invisível: quando a ordem antiga desaparece, a conciliação suave torna-se fraqueza, e a firmeza cirúrgica passa a ser questão de pura sobrevivência.",
+      "visual": "A dim 16th-century Italian scholar study chamber [s1]. Medium shot of [p1] closing an ancient heavy codex, his sharp angular face illuminated by the flickering yellow flame of a single brass oil lamp.",
+      "visuais": [
+        "A dim 16th-century Italian scholar study chamber [s1]. Macro shot of [p1]'s dark eyes reflecting the twin dancing flames of the brass lamp, his thin lips pressed in a grim, calculating expression.",
+        "A dim 16th-century Italian scholar study chamber [s1]. Wide shot of the study at twilight, [p1] standing up from the oak table, looking through the high arched window down at the dark, winding streets of the city below."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "A Tipologia do Poder"
+    }
+  ],
+  "2": [
+    {
+      "secao": 2,
+      "narracao": "Os portões da cidade se abrem sem resistência. Cidadãos exaustos aplaudem nas janelas, jogando flores sobre as armaduras dos invasores. Eles acreditavam piamente que trocar de senhor traria alívio imediato dos impostos e da tirania. Ilusão pura. Em poucos meses, descobrem que o novo ocupante cobra uma fatura muito mais pesada.",
+      "visual": "Wide establishing shot of iron city gates swinging wide open, welcoming a marching column of Renaissance armored infantry, citizens waving banners from stone balconies under soft morning light.",
+      "visuais": [
+        "Medium low angle of Renaissance townspeople leaning over stone balustrades, throwing dried petals down with hopeful smiles, early Renaissance architecture around them.",
+        "Close-up detail of heavy iron-shod boots of soldiers trampling over bruised flower petals scattered across damp cobblestones."
+      ],
+      "ambiente": "poeira",
+      "personagens": [],
+      "cenario": "s2",
+      "_ia": "gemini",
+      "capitulo": "O Desafio do Principado Misto"
+    },
+    {
+      "secao": 2,
+      "narracao": "Ao anexar uma nova província a um reino antigo, surge o principado misto, o território mais instável da política. Para mantê-lo, a primeira regra é implacável: deve-se extinguir completamente a linhagem do governante anterior. Enquanto restar um único herdeiro com sangue nobre, ele servirá de faísca para insurreições futuras.",
+      "visual": "Inside s3, medium shot of an ornate carved throne standing completely empty under high vaulted ceilings, cold daylight slicing through high windows onto the chequered marble floor.",
+      "visuais": [
+        "Close-up of a broken heraldic wax seal and a severed silver chain lying discarded on the cold marble floor of s3.",
+        "Over the shoulder view from behind a seated shadowed ruler looking down the silent expanse of s3 towards heavy guarded double doors."
+      ],
+      "ambiente": "",
+      "personagens": [],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "O Desafio do Principado Misto"
+    },
+    {
+      "secao": 2,
+      "narracao": "Se a nova província compartilha a mesma língua e costumes do conquistador, o segredo é intervir o mínimo possível. Não mexa nas leis antigas e jamais altere os tributos cobrados. Os súditos esquecem a perda da liberdade com espantosa rapidez se a sua rotina, suas posses e suas tradições diárias permanecerem intactas.",
+      "visual": "Inside s1, p1 leaning forward over the rustic oak table, dipping a brass quill into a dark inkwell while examining parchment maps of Italian provinces by flickering lamp light.",
+      "visuais": [
+        "Macro close-up of p1's hand tracing a quill along a hand-drawn map of northern Italy, showing provincial borders and river lines.",
+        "Medium close-up of p1's sharp profile, eyes narrowed in deep strategic concentration, surrounded by stacked diplomatic codices in s1."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "O Desafio do Principado Misto"
+    },
+    {
+      "secao": 2,
+      "narracao": "A catástrofe surge quando a cultura é estrangeira. Manter guarnições militares permanentes é uma loucura econômica que esgota os cofres públicos e transforma toda a população em inimiga mortal. O método correto e barato é enviar colônias de cidadãos. Poucos colonos desapropriam apenas os rebeldes locais, deixando a grande massa pacífica e amedrontada.",
+      "visual": "Extreme wide shot of a peaceful rural valley, small stone farmsteads being occupied by settler families unloading wooden carts under the golden light of late afternoon.",
+      "visuais": [
+        "Medium shot of a peasant farmer clutching his wooden plow, watching silently from a ridge as armed colonial administrators measure out property boundaries with rope.",
+        "Close-up of wooden stakes hammered firmly into damp soil, demarcating newly divided land plots with chalk lines."
+      ],
+      "ambiente": "poeira",
+      "personagens": [],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "O Desafio do Principado Misto"
+    },
+    {
+      "secao": 2,
+      "narracao": "O rei de França ignorou todas essas lições ao marchar sobre a Península Itálica. Em vez de criar colônias e proteger os pequenos principados que precisavam de apoio, ele convidou uma grande potência rival e sufocou os vizinhos fracos. O resultado foi fulminante: a França perdeu suas conquistas na mesma velocidade com que as ganhou.",
+      "visual": "Inside s4, wide shot of messy abandoned military encampment, French fleurs-de-lis banners torn and dragging in the mud, scattered baggage wagons abandoned in retreat.",
+      "visuais": [
+        "Medium shot of p6 standing with his back turned, adjusting his steel barbute helmet while staring cynically at distant retreating supply columns across the muddy field.",
+        "Close-up of spilled gold coins sinking into cold mud beside a rusted halberd head abandoned near a smoking campfire in s4."
+      ],
+      "ambiente": "chuva",
+      "personagens": [
+        "p6"
+      ],
+      "cenario": "s4",
+      "_ia": "gemini",
+      "capitulo": "O Desafio do Principado Misto"
+    },
+    {
+      "secao": 2,
+      "narracao": "Essa dinâmica segue intacta nos negócios e na liderança moderna. Quando duas organizações se fundem, ignorar as diferenças de cultura interna ou manter antigas lideranças ressentidas em cargos de influência gera sabotagem silenciosa. Ou a integração respeita as bases culturais estabelecidas, ou a resistência invisível terminará por destruir a fusão por dentro.",
+      "visual": "Inside s1, medium shot of p1 closing a heavy leather-bound volume with a solid thud, dust rising in the dim beam of light from the arched stone window.",
+      "visuais": [
+        "Close-up of p1's thin, pressed lips and intense gaze as he looks directly out toward the terracotta rooftops of Florence through the arched stone window of s1.",
+        "High angle wide shot of s1, the solitary figure of p1 surrounded by shadows, illuminated only by a single dying brass oil lamp."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "O Desafio do Principado Misto"
+    }
+  ],
+  "3": [
+    {
+      "secao": 3,
+      "narracao": "Uma cidade habitada por homens acostumados à própria liberdade é um barril de pólvora pronto para explodir. Quando um príncipe conquista um povo que vivia sob suas próprias leis, descobre rapidamente que nenhuma concessão pacifica o espírito republicano. A memória da autonomia não se apaga com promessas.",
+      "visual": "Extreme wide shot of character p1 standing before an arched stone window overlooking Florence rooftops at dusk in scenario s1, dark silhouettes of domes under heavy clouds.",
+      "visuais": [
+        "Medium shot of character p1 gripping the rough edge of an oak table in scenario s1, gaze fixed on an open parchment map of Italy, illuminated by single brass oil lamp.",
+        "Macro close-up shot of an iron quill scratching harshly across textured parchment, leaving thick trails of black ink next to a melted red wax seal."
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "Como Governar Cidades Livres"
+    },
+    {
+      "secao": 3,
+      "narracao": "Diante desse dilema mortal, restam apenas três caminhos ao novo senhor. O primeiro é arruinar por completo essa sociedade e desmantelar suas instituições. O segundo é transferir sua própria residência para o local conquistado, vigiando cada esquina. O terceiro consiste em criar um governo oligárquico de poucos cidadãos aliados.",
+      "visual": "Low-angle medium shot of character p1 leaning over stacked codices in scenario s1, finger pointing firmly at three distinct hand-drawn symbols on aged paper.",
+      "visuais": [
+        "Over the shoulder shot behind character p1 looking down at open leather-bound folios covered in meticulous Renaissance cursive script under warm flickering lamp glow.",
+        "Close-up of three carved wooden chess pieces lying knocked over beside a brass inkpot on rustic oak desk in scenario s1."
+      ],
+      "ambiente": "fumaca",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "Como Governar Cidades Livres"
+    },
+    {
+      "secao": 3,
+      "narracao": "Entregar a administração a um punhado de habitantes locais parece a escolha mais elegante, mas quase sempre falha. Aquele pequeno conselho depende inteiramente da força estrangeira para existir. Diante do ódio popular, esses magistrados acabam cedendo ao clamor das ruas, que nunca esquecem seus antigos privilégios e direitos comunais.",
+      "visual": "Wide interior shot of scenario s3 with high frescoed vaulted ceilings, where a cluster of local magistrates in dark robes argue frantically beneath tall wrought-iron torchères.",
+      "visuais": [
+        "Medium close-up of two magistrates whispering in panic between marble pillars in scenario s3, cast in dancing torchlight and heavy shadows.",
+        "Detail shot of a velvet ceremonial cushion dropped on the chequered marble floor in scenario s3, abandoned during sudden social disorder."
+      ],
+      "ambiente": "",
+      "personagens": [],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "Como Governar Cidades Livres"
+    },
+    {
+      "secao": 3,
+      "narracao": "O tempo não apaga a palavra liberdade nem perdoa as ofensas cometidas pelo invasor. Em principados acostumados a um mestre, extinguir a dinastia anterior basta para garantir a submissão, pois o povo não sabe se autogovernar. Já numa república livre, a chama da vingança arde em silêncio por gerações inteiras.",
+      "visual": "Wide shot of scenario s5, heavy bronze cannon barrels pointed toward a vast Italian valley under an overcast gray sky, crumbling parapets scarred by past conflicts.",
+      "visuais": [
+        "Close-up shot of weathered stone carved with an ancient civic emblem on a battered battlement wall in scenario s5, cracked from impact.",
+        "Over the shoulder shot looking out from arrow slits in scenario s5 toward distant green hills shrouded in morning mist."
+      ],
+      "ambiente": "poeira",
+      "personagens": [],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "Como Governar Cidades Livres"
+    },
+    {
+      "secao": 3,
+      "narracao": "A história comprova essa dura realidade através do império romano. Quando Roma tentou manter a Grécia com autonomia aparente, logo viu rebeliões brotarem em cada província. A paz só foi conquistada quando Cartago, sua grande rival, foi arrasada até os alicerces, eliminando qualquer possibilidade de ressurgimento daquela soberania rival.",
+      "visual": "Dramatic wide shot of smoking ancient Mediterranean ruins under harsh noon sun, shattered stone columns lying amidst burnt rubble and cracked paving stones.",
+      "visuais": [
+        "Low-angle shot looking past broken marble archways into a cloud of rising dust, remnants of a pulverized ancient metropolis.",
+        "Close-up macro of an armored sandal stepping down firmly onto charred fragments of an ancient civic decree stone."
+      ],
+      "ambiente": "fumaca",
+      "personagens": [],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "Como Governar Cidades Livres"
+    },
+    {
+      "secao": 3,
+      "narracao": "A lição permanece cristalina para qualquer liderança. Tentar reformar estruturas que carregam séculos de autonomia sem medidas profundas e definitivas é um convite certo ao colapso. Quem conquista uma cidade habitada pelo amor à liberdade e não a destrói, acaba destruído por ela na primeira crise.",
+      "visual": "Medium close-up of character p1 closing a thick leather folio with solemn finality in scenario s1, dark crimson wool tunic contrasting against the walnut paneling.",
+      "visuais": [
+        "Macro shot of character p1 blowing out a smoking brass oil lamp, ember glowing orange before fading into gray smoke in scenario s1.",
+        "Wide shot of scenario s1 plunged into twilight gloom, silhouette of character p1 standing motionless against the arched stone window."
+      ],
+      "ambiente": "fumaca",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "Como Governar Cidades Livres"
+    }
+  ],
+  "4": [
+    {
+      "secao": 4,
+      "narracao": "Dois homens disputam a posse da mesma colina fortificada. O primeiro ergueu suas próprias defesas com as mãos calejadas, pedra por pedra, conhecendo cada fresta da muralha. O segundo comprou o castelo pronto usando ouro emprestado e favores de aliados poderosos. Quando a tempestade desaba, apenas um deles sabe como sobreviver.",
+      "visual": "Extreme wide shot of a stone fortress atop a rugged hill under ominous dark storm clouds, rain beginning to lash the rocky slopes. In s5.",
+      "visuais": [
+        "Medium shot of rough weathered hands stacking heavy grey stones along a parapet, wet mortar oozing between cracks under driving rain. In s5.",
+        "Close-up of an ornate velvet coin purse tumbling onto a wooden strategy table, spilling shiny gold ducats beside rolled maps. In s5."
+      ],
+      "ambiente": "chuva",
+      "personagens": [],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "Virtù versus Fortuna"
+    },
+    {
+      "secao": 4,
+      "narracao": "Subir ao poder pelo próprio mérito, aquilo que os antigos chamavam de virtude e capacidade técnica, é um caminho árduo, repleto de espinhos e resistências. No entanto, uma vez fincada a bandeira no topo, conservar esse domínio torna-se uma tarefa infinitamente mais sólida e segura ao longo dos anos.",
+      "visual": "p1 stands beside an arched stone window, looking out with an intense, pensive gaze over terracotta rooftops under grey afternoon light. In s1.",
+      "visuais": [
+        "Over the shoulder view behind p1, showing an oak desk strewn with open leather-bound manuscripts and ink pots. In s1.",
+        "Close-up of p1 holding a brass quill, dipping it deliberately into black ink, quill tip hovering over aged parchment. In s1."
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "Virtù versus Fortuna"
+    },
+    {
+      "secao": 4,
+      "narracao": "O oposto acontece com quem é coroado pela fortuna ou pela generosidade alheia. A subida é meteórica, sem nenhum suor ou obstáculo aparente. Mas manter o cetro na mão é quase impossível: faltam raízes, falta lealdade autêntica e falta a sabedoria que só as provações ensinam a construir.",
+      "visual": "Medium shot of an empty carved wooden throne with crimson velvet draperies in the background, illuminated by flickering torchlight. In s3.",
+      "visuais": [
+        "Low angle shot of a gilded royal crown resting precariously on an unstable velvet cushion near the throne steps. In s3.",
+        "Close-up of long shadows stretching across the chequered marble floor as torches flicker violently in cold drafts. In s3."
+      ],
+      "ambiente": "",
+      "personagens": [],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "Virtù versus Fortuna"
+    },
+    {
+      "secao": 4,
+      "narracao": "Todo fundador enfrenta um dilema mortal: a introdução de uma nova ordem cria imediatamente inimigos furiosos, aqueles que lucravam com o antigo sistema. Em contrapartida, os que poderiam se beneficiar das novas leis mostram-se apenas defensores mornos, paralisados pelo medo e pela desconfiança do futuro incerto.",
+      "visual": "Wide shot of the council hall where solemn noblemen in dark Renaissance robes whisper among themselves behind stone pillars. In s3.",
+      "visuais": [
+        "Over the shoulder shot of a dissident nobleman glaring with tightened jaw toward the elevated council dais. In s3.",
+        "Macro detail of anxious fingers clenching the hilt of a concealed dagger beneath a heavy woolen cloak. In s3."
+      ],
+      "ambiente": "fumaca",
+      "personagens": [],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "Virtù versus Fortuna"
+    },
+    {
+      "secao": 4,
+      "narracao": "Por essa razão, profetas armados sempre triunfam, enquanto os desarmados marcham direto para a ruína. Não basta convencer os corações enquanto o entusiasmo arde. Quando a multidão inevitavelmente vacilar e a fé arrefecer, o governante precisa dispor de força suficiente para obrigá-la a obedecer pelo rigor da necessidade.",
+      "visual": "Low angle shot of iron-tipped spears and halberds held upright in tight military formation against a brooding stormy horizon. In s5.",
+      "visuais": [
+        "Close-up of cold steel vambraces tightening around leather straps as a soldier grips a battle-axe handle firmly. In s5.",
+        "Silhouette of heavily armored sentries standing resolute atop stone battlements amid driving wind and dark mist. In s5."
+      ],
+      "ambiente": "chuva",
+      "personagens": [],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "Virtù versus Fortuna"
+    },
+    {
+      "secao": 4,
+      "narracao": "Moisés e Ciro não construíram impérios eternos confiando na sorte passageira ou na caridade de vizinhos benevolentes. Eles enxergaram a oportunidade na adversidade, moldaram povos errantes através de leis implacáveis e sustentaram cada palavra com a solidez de suas próprias armas e um comando disciplinado e inflexível.",
+      "visual": "Extreme wide shot of ancient nomadic tents pitched in an arid desert valley under a blistering dramatic dawn sun.",
+      "visuais": [
+        "Medium shot of an ancient bronze shield and iron xiphos sword propped firmly against a rough stone boundary marker.",
+        "Close-up of rugged leather sandals walking steadfastly through blowing desert sand, kicking up dry dust. In s4."
+      ],
+      "ambiente": "poeira",
+      "personagens": [],
+      "cenario": "s4",
+      "_ia": "gemini",
+      "capitulo": "Virtù versus Fortuna"
+    },
+    {
+      "secao": 4,
+      "narracao": "Essa verdade atravessa os séculos e desfaz qualquer ilusão moderna. Nenhum projeto, empresa ou liderança se sustenta em cima de privilégios herdados ou favores de terceiros. A verdadeira autonomia exige construir recursos próprios e capacidade técnica impecável antes que as correntes da sorte mudem de direção.",
+      "visual": "p1 sitting at his rustic oak table, pressing a heavy signet ring into hot crimson sealing wax on an official dispatch. In s1.",
+      "visuais": [
+        "Close-up of the red wax seal cooling on folded parchment, bearing an engraved Renaissance crest. In s1.",
+        "Medium shot of p1 gazing directly toward the viewer, face sculpted in harsh contrasting candlelight and deep shadow. In s1."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "Virtù versus Fortuna"
+    }
+  ],
+  "5": [
+    {
+      "secao": 5,
+      "narracao": "A província da Romagna ardia em anarquia total. Bandos armados pilhavam vilas inteiras, camponeses desafiavam qualquer autoridade e os antigos senhores locais apenas roubavam seus súditos em vez de governá-los. Para colocar ordem naquela terra sem lei, não bastavam decretos formais nem palavras doces. Era preciso força bruta, intransigência absoluta e uma espada que não vacilasse diante do sangue.",
+      "visual": "Extreme wide shot of a lawless Italian countryside village engulfed in chaos, smoke rising from burned peasant huts, armed bandits on horseback galloping past ruined stone walls under an overcast bruised sky.",
+      "visuais": [
+        "Eye-level shot of armed raiders in battered leather brigandines looting a rustic farmhouse, ransacking grain sacks, shattering ceramic jugs on muddy cobblestones.",
+        "Close-up of a shattered wooden wagon wheel half-submersed in dark mud, broken farm tools and smoldering straw around it, smoke drifting low over the wet ground."
+      ],
+      "ambiente": "fumaca",
+      "personagens": [
+        "p2"
+      ],
+      "cenario": "s4",
+      "_ia": "gemini",
+      "capitulo": "A Anatomia da Crueldade Calculada"
+    },
+    {
+      "secao": 5,
+      "narracao": "César Bórgia compreendeu o dilema. Ele colocou no comando Remirro de Orco, um homem cruel, frio e expedito. Com poderes quase ilimitados, o novo ministro enforcou saqueadores, expurgou nobres rebeldes e impôs uma paz militar imediata e asfixiante. Em poucos meses, as estradas voltaram a ser seguras e o banditismo evaporou sob o terror implacável daquele punho de ferro.",
+      "visual": "Low-angle tracking shot of p3 Remirro de Orco marching through a fortified courtyard, cold gray eyes scanning, accompanied by armored guards carrying gleaming halberds in harsh grey light.",
+      "visuais": [
+        "Close-up profile of p3 Remirro de Orco, scarred weathered jaw set tight, bristly beard, adjusting his steel vambraces with a cold, unyielding expression.",
+        "Over the shoulder shot from behind p3 Remirro de Orco looking down at kneeling captured outlaws in a muddy courtyard, iron chains rattling against flagstones."
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p3"
+      ],
+      "cenario": "s4",
+      "_ia": "gemini",
+      "capitulo": "A Anatomia da Crueldade Calculada"
+    },
+    {
+      "secao": 5,
+      "narracao": "A ordem fora restaurada, mas o preço foi o ressentimento. O povo começava a odiar o governo com fúria silenciosa. Bórgia sabia que a tirania prolongada corrói as bases do poder. Ele precisava demonstrar que toda aquela brutalidade não partira de sua vontade, mas da natureza sádica do próprio ministro, afastando de si a sombra do ódio popular.",
+      "visual": "Interior medium shot of p2 César Bórgia standing beside tall carved stone columns in s3 Salão do Trono Ducal, arms crossed over his black velvet doublet, predatory hazel eyes calculating under torchlight.",
+      "visuais": [
+        "Macro detail shot of p2 César Bórgia's gloved fingers resting on the carved pommel of his dagger, the heavy gold signet ring catching the orange flicker of a nearby torchère.",
+        "High angle wide shot of the vast council chamber with checkered black and white marble floor, long distorted shadows cast across empty council benches."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p2"
+      ],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "A Anatomia da Crueldade Calculada"
+    },
+    {
+      "secao": 5,
+      "narracao": "Na manhã seguinte ao Natal, os habitantes de Cesena acordaram sobressaltados. No centro exato da praça pública, jazia o corpo de Remirro de Orco partido em dois pedaços, ao lado de um cepo de madeira ensanguentado e de uma espada manchada. O choque foi imediato e estarrecedor: o espetáculo macabro deixou os cidadãos ao mesmo tempo aterrorizados e profundamente satisfeitos.",
+      "visual": "Extreme wide shot of s2 Praça Pública de Cesena at dawn, cold morning mist swirling around a chilling public execution display in the plaza center, gathered fearful townspeople keeping their distance.",
+      "visuais": [
+        "Ground-level shot of damp cobblestones stained dark with blood, a heavy iron executioner's broadsword stuck upright into a splintered wooden execution block, mist rising behind it.",
+        "Close-up of townspeople wrapped in rough wool cloaks, wide frightened eyes, whispering behind trembling hands while staring in stunned disbelief at the square."
+      ],
+      "ambiente": "fumaca",
+      "personagens": [],
+      "cenario": "s2",
+      "_ia": "gemini",
+      "capitulo": "A Anatomia da Crueldade Calculada"
+    },
+    {
+      "secao": 5,
+      "narracao": "Essa é a mecânica da violência bem empregada. As atrocidades precisam ser executadas de uma só vez, concentradas num único golpe fulminante, para que não precisem ser repetidas a cada amanhecer. Golpeando rápido, o governante estanca o sangramento político e permite que a dor cicatrize. Prolongar a crueldade dia após dia só alimenta rancores inextinguíveis.",
+      "visual": "Medium shot of p1 Nicolau Maquiavel seated at an oak table in s1 Gabinete de Estudo Renascentista, dipping his brass quill into an inkpot, brow furrowed in intense analytical contemplation.",
+      "visuais": [
+        "Close-up of p1 Nicolau Maquiavel's right hand writing steady cursive script on dry parchment, candlelight trembling across the ink lines.",
+        "Low angle silhouette of p1 Nicolau Maquiavel framed against the tall stone arched window showing the somber slate roofs of Florence beneath gloomy skies."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "A Anatomia da Crueldade Calculada"
+    },
+    {
+      "secao": 5,
+      "narracao": "Os benefícios, por outro lado, devem ser dosados gota a gota. Entregar concessões em pequenas parcelas faz com que o público saboreie cada conquista com maior gratidão e esqueça os momentos de dureza. Quando o líder distribui favores de forma lenta e regular, ele constrói uma sensação duradoura de progresso, enquanto dilui no passado o custo amargo da ordem conquistada.",
+      "visual": "Wide shot of a city governor distributing freshly minted bronze coins and grain sacks to lined-up commoners from a palace portico, sunlight breaking through clouds onto the plaza.",
+      "visuais": [
+        "Over the shoulder shot of an official handing a loaf of bread and a silver coin into the cupped, weathered hands of an elderly townswoman.",
+        "Close-up of a brass balancing scale on a merchant's wooden table, small lead weights resting neatly on one tray, sunlight glinting on worn polished metal."
+      ],
+      "ambiente": "poeira",
+      "personagens": [],
+      "cenario": "s2",
+      "_ia": "gemini",
+      "capitulo": "A Anatomia da Crueldade Calculada"
+    },
+    {
+      "secao": 5,
+      "narracao": "Na administração moderna, o princípio permanece cirúrgico. Decisões duras, como cortes estruturais, demissões em massa ou cancelamento de projetos inviáveis, devem ser executadas em um único ato decisivo, sem hesitação nem arrasto. Diluir medidas amargas em crises intermináveis esvazia a moral e destrói a liderança; a clareza rápida estanca o pânico e permite que a reconstrução comece de imediato.",
+      "visual": "Eye-level shot of modern executive boardroom table, scattered printed financial spreadsheets and architectural blueprints, an empty leather swivel chair beside floor-to-ceiling glass windows overlooking a steel skyscraper skyline.",
+      "visuais": [
+        "Macro shot of a black fountain pen resting across a typed corporate restructuring document, shadows falling over crisp white pages.",
+        "Medium wide shot of an empty polished marble corporate hallway at twilight, cool recessed LED lights casting sharp geometric reflections across the silent floor."
+      ],
+      "ambiente": "",
+      "personagens": [],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "A Anatomia da Crueldade Calculada"
+    }
+  ],
+  "6": [
+    {
+      "secao": 6,
+      "narracao": "Sob o sol abrasador da Sicília, Agátocles convocou todos os senadores e cidadãos influentes para uma assembleia solene sobre os rumos da república. Quando os portões da praça se trancaram e as lanças dos soldados cercaram a multidão desarmada, o debate cedeu lugar ao expurgo metódico. Em poucas horas, toda a liderança política de Siracusa estava morta no chão de mármore.",
+      "visual": "Wide angle of a grand classical marble plaza in Syracuse under harsh midday sun, armed ancient soldiers closing heavy bronze gates while terrified noblemen realize the trap, long shadows stretching across white stone slabs",
+      "visuais": [
+        "Medium shot of p4 standing stoic on elevated stone steps, wearing his bronze muscle cuirass and blood-red chlamys, cold unforgiving eyes looking down at the gathered crowd",
+        "Close-up detail of a classical Greek iron xiphos sword slipping silently out of an embossed scabbard, fingers tightening on the hilt as chaos erupts in the background blur"
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p4"
+      ],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "A Ascensão pelo Crime"
+    },
+    {
+      "secao": 6,
+      "narracao": "O filho de um simples oleiro assumiu o trono sem dever nada à fortuna ou ao consentimento cívico, erguendo o próprio império apenas com sangue e traição premeditada. Ele provou que um homem audacioso pode arrebatar uma coroa pelo crime descarado, mas também revelou a fronteira moral da política: eliminar concidadãos e quebrar alianças garante o domínio militar, porém jamais produz verdadeira honra histórica.",
+      "visual": "Low angle shot of p4 seated heavily upon an ornate carved marble seat, wearing a golden laurel wreath, his severe bearded face looking past silent trembling courtiers standing at a distance",
+      "visuais": [
+        "Detail shot of rough, clay-stained hands of a potter juxtaposed against cold polished bronze armor and a royal scepter held without tenderness",
+        "Medium over-the-shoulder shot looking from behind p4 toward empty marble benches stained with scrubbed dark marks, echoing isolation inside the vast palace"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p4"
+      ],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "A Ascensão pelo Crime"
+    },
+    {
+      "secao": 6,
+      "narracao": "Existe uma mecânica fria para quem toma o poder por vias violentas: as medidas duras precisam ser executadas de uma só vez, com rapidez fulminante. Quando o golpe é desferido em um único movimento, a agressão cumpre sua meta de segurança imediata e cessa. Se o líder hesita e fraciona o castigo dia após dia, ele desperta um pavor crônico que sufoca qualquer reconciliação futura.",
+      "visual": "Atmospheric wide shot of s1, candlelight flickering on the heavy oak desk where p1 sits writing intently with his brass quill, deep evening shadows filling the walnut-paneled room",
+      "visuais": [
+        "Tight close-up of p1 dipping his quill in dark ink, his sharp jawline tensed and hollow brown eyes reflecting the tiny flame of the brass lamp",
+        "Overhead shot of parchment leaves covered in dense, elegant 16th-century cursive script, flanked by a dripped wax seal and a heavy iron dagger used as a paperweight"
+      ],
+      "ambiente": "fumaca",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "A Ascensão pelo Crime"
+    },
+    {
+      "secao": 6,
+      "narracao": "A crueldade só pode ser considerada eficaz quando responde à estrita necessidade do momento e se converte, logo em seguida, em benefício e proteção para a comunidade. Governantes que se apoiam no terror contínuo e transformam a violência em rotina administrativa tornam-se escravos da própria espada, forçados a dormir armados enquanto o ódio de seus subordinados amadurece inevitavelmente para a vingança.",
+      "visual": "Medium shot of p1 standing near the tall stone arched window of s1, looking out at the dim terracotta roofs of Florence as dusk settles over the city",
+      "visuais": [
+        "Silhouette of p1 against the muted amber and indigo twilight sky, hands folded behind his crimson wool tunic in deep analytical thought",
+        "Close-up of an open manuscript page on the desk showing crossed-out diplomatic notes beneath the soft, flickering glow of the oil lamp"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "A Ascensão pelo Crime"
+    },
+    {
+      "secao": 6,
+      "narracao": "O uso constante da força brutal destrói a própria sustentação de quem lidera, seja em impérios antigos ou em organizações contemporâneas. Comandar pela intimidação diária pode sufocar contestações passageiras, mas desgasta a cooperação espontânea e anula a autoridade moral indispensável para enfrentar tempestades reais. Quem reina apenas pela coação logo descobre que a muralha erguida pelo medo desmorona na primeira fraqueza.",
+      "visual": "Wide shot of s5 at dawn, fractured stone battlements overlooking an empty, mist-shrouded valley, heavy bronze cannons standing silent amid cold morning breeze",
+      "visuais": [
+        "Close-up of weathered stone blocks showing deep cracks and scorched impacts from old bombardments, moss growing into the fractures",
+        "Extreme wide shot from high above the stone parapet, a single sentry pacing along the deserted battlements under a heavy, overcast gray sky"
+      ],
+      "ambiente": "poeira",
+      "personagens": [],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "A Ascensão pelo Crime"
+    }
+  ],
+  "7": [
+    {
+      "secao": 7,
+      "narracao": "A chuva castiga o acampamento enlameado nos arredores de Florença. Soldados contratados a peso de ouro jogam dados sobre barris de pólvora, rindo alto enquanto a sentinela cochila encostada na lança. Eles vestem armaduras vistosas e exigem soldo adiantado. Mas, ao primeiro estrondo de artilharia inimiga na colina vizinha, o riso desaparece. O capitão guarda sua bolsa de moedas e dá meia-volta.",
+      "visual": "Wide angle shot of muddy camp s4 under heavy driving rain, canvas tents sagging, campfires hissing in the wet mud, mercenaries drinking around overturned barrels",
+      "visuais": [
+        "Close-up of dirty hands throwing carved bone dice onto an iron-banded powder keg, spilled wine dripping down the wood",
+        "Medium shot of p6 turning his back to distant smoke on a hill, cynical smirk gone, tucking a heavy leather purse of gold into his chest strap"
+      ],
+      "ambiente": "chuva",
+      "personagens": [
+        "p6"
+      ],
+      "cenario": "s4",
+      "_ia": "gemini",
+      "capitulo": "A Força das Próprias Armas"
+    },
+    {
+      "secao": 7,
+      "narracao": "Maquiavel adverte com frieza cirúrgica: fundar um governo sobre armas mercenárias é construir sobre areia movediça. Esses combatentes profissionais não possuem qualquer amor pela terra nem lealdade ao príncipe. O único laço que os prende à batalha é um pagamento miserável, insuficiente para convencê-los a morrer por outra pessoa. São desunidos, vaidosos, indisciplinados diante dos próprios aliados e covardes perante o inimigo real.",
+      "visual": "Medium shot of p1 standing beside the stone arched window in study s1, looking out over the roofs of Florence with a severe, penetrating expression, quill in hand",
+      "visuais": [
+        "Macro close-up of p1 dipping a brass quill into dark ink, pressing it firmly onto coarse parchment beside stacked diplomatic letters",
+        "Low angle silhouette of p1 against the pale overcast sky of Florence seen through the arched stone frame, hands folded behind his dark crimson tunic"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "A Força das Próprias Armas"
+    },
+    {
+      "secao": 7,
+      "narracao": "A armadilha opera em duas fases mortais. Em tempos de paz, o príncipe é saqueado pela ganância insolente de seus próprios contratados, que inventam pretextos e exigem pagamentos sem fim para não amotinarem. Já em tempo de guerra, diante do perigo verdadeiro, eles simplesmente abandonam o campo de batalha ou negociam a rendição pelas costas de quem os contratou. Comprar a coragem alheia é ilusão.",
+      "visual": "Full shot in s4 showing mercenary soldiers packing loot into wooden handcarts under grey skies, ignoring an empty brass trumpet discarded in the mud",
+      "visuais": [
+        "Close-up of an open wooden coffer filled with stolen silver communion chalices and heavy gold ducats, covered in muddy thumbprints",
+        "Over the shoulder shot of p6 counting golden florins inside a dim tent, a cynical grin on his broken-nosed face as soldiers dismantle camp outside"
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p6"
+      ],
+      "cenario": "s4",
+      "_ia": "gemini",
+      "capitulo": "A Força das Próprias Armas"
+    },
+    {
+      "secao": 7,
+      "narracao": "Ainda pior do que pagar mercenários é convocar tropas auxiliares, pedidas emprestadas a reis vizinhos poderosos. Essas tropas operam unidas e obedecem cegamente a ordens de outro senhor. Se forem derrotadas no confronto, seu território fica arrasado e indefeso. Porém, se vencerem a batalha, você se torna prisioneiro involuntário da vitória delas. Quem recorre a exércitos alheios já perdeu a própria soberania.",
+      "visual": "Wide shot of battlements s5 showing heavy foreign pikemen marching in locked formation along the ramparts, carrying alien banners against a grey sky",
+      "visuais": [
+        "Medium shot of foreign armored captains standing over Italian city gates, barring entrance to local magistrates in civilian robes",
+        "Detail shot of foreign halberd blades blocking a fortified palace door, iron tips glistening with damp morning mist"
+      ],
+      "ambiente": "nevoeiro",
+      "personagens": [],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "A Força das Próprias Armas"
+    },
+    {
+      "secao": 7,
+      "narracao": "A tragédia da própria Itália era a prova sangrenta dessa cegueira. Durante décadas, repúblicas ricas e nobres abastados preferiram pagar soldados errantes a treinar seus próprios cidadãos. O resultado foi devastador: quando exércitos estrangeiros cruzaram os Alpes, encontraram cidades opulentas totalmente indefesas. A península inteira foi invadida, violentada e repartida com facilidade estarrecedora, sem disparar um tiro digno de resistência.",
+      "visual": "Extreme wide shot of shattered battlements s5 overlooking a smoky valley, burning farms in the distance under heavy dark smoke clouds",
+      "visuais": [
+        "Low angle shot of cracked stone parapets, a broken bronze cannon tilted off its wooden carriage amidst cold embers",
+        "Close-up of scorched earth and splintered wooden siege ladders resting against ancient Romanesque walls"
+      ],
+      "ambiente": "fumaca",
+      "personagens": [],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "A Força das Próprias Armas"
+    },
+    {
+      "secao": 7,
+      "narracao": "César Bórgia compreendeu essa lição com extrema rapidez. Iniciou suas campanhas com franceses emprestados, passou para capitães mercenários e percebeu que ambos eram traiçoeiros. Decidiu então desmobilizá-los e formar suas próprias milícias, recrutando homens do campo que defendiam o próprio lar. Um príncipe prudente prefere perder com as suas próprias forças a vencer com o socorro de armas alheias, pois vitória emprestada não é vitória real.",
+      "visual": "Low angle medium shot of p2 standing beside an elevated carved throne in council hall s3, dressed in black velvet and hammered steel chest armor, looking down coldly",
+      "visuais": [
+        "Close-up of p2 wearing dark leather riding gloves resting his hand firmly on the hilt of his sheathed arming sword",
+        "Wide shot of s3 where p2 addresses newly uniformed citizen soldiers standing in disciplined, rigid formation beneath high vaulted ceilings"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p2"
+      ],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "A Força das Próprias Armas"
+    },
+    {
+      "secao": 7,
+      "narracao": "Esse princípio ultrapassa os campos de batalha e atinge o coração da liderança moderna. Quando qualquer organização, empresa ou indivíduo terceiriza a sua capacidade central, entrega sua sobrevivência a terceiros. Quem depende da competência e da boa vontade de estranhos para proteger o que é vital vive em estado permanente de refém. Sem força própria para sustentar as próprias decisões, qualquer projeto desmorona na primeira tempestade.",
+      "visual": "Medium shot of p1 in study s1, closing a heavy leather-bound volume and gazing directly forward with calm, uncompromising intensity under candlelight",
+      "visuais": [
+        "Macro shot of p1 pressing his signet seal into hot crimson wax on a confidential letter on the oak desk",
+        "Wide view of study s1 in evening shadows, candlelight flickering against dark walnut panels and stacked parchment folios"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "A Força das Próprias Armas"
+    }
+  ],
+  "8": [
+    {
+      "secao": 8,
+      "narracao": "Um dilema cruel cerca qualquer governante: seria melhor ser amado pelos seus súditos ou temido por eles? O ideal perfeito seria alcançar ambos os sentimentos ao mesmo tempo. Mas a natureza humana raramente tolera essa harmonia. Quando a encruzilhada se torna inevitável, a escolha mais segura é ser temido.",
+      "visual": "Italian man in his early 40s, sharp angular jaw, intense hollow brown eyes, thin pressed lips, short cropped receding dark brown hair, clean-shaven. Wears a high-collared dark crimson wool Renaissance scholar tunic with subtle fur lining at the cuffs, black undershirt, and holds a brass ink-stained quill or leather folio., looking down intensely at open parchment letters, dim desk in s1, solitary shadow against wood panels",
+      "visuais": [
+        "A close-up shot of p1 holding a brass ink-stained quill hovering motionless over blank yellowed parchment, oil lamp casting harsh golden light across ink pots and spilled sand blotters in s1",
+        "Wide interior shot of s1, tall arched stone window framing cold slate twilight clouds over Florentine roofs, rustic table strewn with sealed state dispatches and open books"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "Amado ou Temido"
+    },
+    {
+      "secao": 8,
+      "narracao": "Os homens, em sua maioria, são ingratos, volúveis, simuladores e gananciosos. Enquanto recebem favores, oferecem sangue, bens e até os próprios filhos. Mas basta a tempestade se aproximar para que virem as costas sem hesitar. Quem constrói sua segurança apenas na afeição alheia caminha rumo ao abismo de mãos atadas.",
+      "visual": "Wide shot of fearful townspeople wrapped in coarse wool shawls murmuring nervously along wet stones under damp morning mist in s2, cold dawn light creeping along Palazzo walls",
+      "visuais": [
+        "Medium shot of three Italian Renaissance citizens whispering in shadowy doorway in s2, nervous sideways glances, clutching wool cloaks tightly against damp morning chill",
+        "Low angle macro detail shot of muddy worn leather boots standing on damp cobblestones around a wooden scaffold base in s2, thick gray ground mist swirling around ankles"
+      ],
+      "ambiente": "fumaca",
+      "personagens": [],
+      "cenario": "s2",
+      "_ia": "gemini",
+      "capitulo": "Amado ou Temido"
+    },
+    {
+      "secao": 8,
+      "narracao": "O amor é sustentado por um laço frágil de obrigação moral. Como as pessoas são egoístas, quebram esse pacto assim que vislumbram o menor interesse pessoal. Ninguém hesita em magoar aquele que apenas tenta ser amável. A benevolência desarmada é frequentemente confundida com fraqueza pelos cortesãos e rivais.",
+      "visual": "Italian nobleman in his late 20s, pale skin, piercing predatory hazel eyes, sharp cheekbones, neatly trimmed pointed dark brown goatee and mustache, wavy collar-length dark hair. Wears an ornate black velvet doublet over hammered steel chest armor engraved with gold filigree, dark leather riding gloves, and a heavy gold signet ring., seated on a massive carved throne, cold calculating gaze looking down past torchères in s3",
+      "visuais": [
+        "Over the shoulder shot behind kneeling courtier dressed in rich brocade, facing p2 who sits unmoving and severe in s3, vaulted ceiling fresco visible above",
+        "Close-up shot of p2 resting his dark leather riding glove on the armrest of the wooden throne in s3, heavy gold signet ring gleaming under orange torchlight"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p2"
+      ],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "Amado ou Temido"
+    },
+    {
+      "secao": 8,
+      "narracao": "O medo, por outro lado, se apoia na certeza inegociável do castigo, um sentimento primitivo que jamais perde a força. O governante que inspira reverência pelo rigor mantém o controle mesmo nas crises mais profundas. Quando o perigo ronda as fronteiras, é o receio da punição que impede a rebelião interna.",
+      "visual": "Low angle shot of stocky weathered Italian man in his late 40s, scarred weathered face, cold gray eyes, bristly salt-and-pepper full beard, receding graying hair. Wears a practical dark iron chainmail hauberk under a heavy, scuffed charcoal-gray leather brigandine, steel vambraces, and a thick leather sword belt., standing rigid on stone battlements in s5, smoking cannon barrels beside him",
+      "visuais": [
+        "Close-up of p3 with cold scarred face, squinting into smoky valley wind on top of s5, iron chainmail collar dusted with soot and stone grit",
+        "Extreme wide shot of stone parapets in s5, splintered siege ladders against gray masonry, distant smoking valley under heavy overcast sky, single solitary guard standing vigil"
+      ],
+      "ambiente": "fumaca",
+      "personagens": [
+        "p3"
+      ],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "Amado ou Temido"
+    },
+    {
+      "secao": 8,
+      "narracao": "Mas há um limite sagrado: ser temido jamais significa ser odiado. O ódio é o veneno mortal que destrói qualquer império por dentro. Para escapar dessa armadilha, a regra é clara e inviolável: o príncipe nunca deve confiscar o patrimônio de seus cidadãos nem tocar na honra de suas famílias.",
+      "visual": "Medium shot of p1 pacing beside a massive carved walnut bookcase in s1, holding a rolled leather folio against his chest, deep frown of concentration",
+      "visuais": [
+        "Detail shot of an iron strongbox sitting open on an oak table in s1, velvet coin pouches untouched alongside stacked ledgers and brass balance scales",
+        "Wide shot of p1 framed by tall arched stone window in s1, looking out pensively over the quiet rooftops of Florence as night falls completely"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "Amado ou Temido"
+    },
+    {
+      "secao": 8,
+      "narracao": "Um homem esquece mais depressa a morte trágica do próprio pai do que a perda definitiva de sua herança. Os pretextos para arrancar riquezas dos súditos sempre ressurgem quando o líder se acostuma à rapina. Quando o povo sente que seus bens estão em risco constante, a revolta deixa de ser dúvida e vira certeza.",
+      "visual": "High angle wide shot of s2, damp cobblestones reflecting torches, empty wooden scaffold in center, small anxious crowd scattering away from the stone Palazzo facade into dark alleys",
+      "visuais": [
+        "Close-up shot of weathered hands of an artisan gripping an empty coarse cloth sack tightly against his wool tunic in s2, knuckles white with suppressed resentment",
+        "Silhouetted figures of guards carrying iron poleaxes walking past shuttered wooden shop windows under stone archways in s2, cold mist curling near the flagstones"
+      ],
+      "ambiente": "fumaca",
+      "personagens": [],
+      "cenario": "s2",
+      "_ia": "gemini",
+      "capitulo": "Amado ou Temido"
+    },
+    {
+      "secao": 8,
+      "narracao": "A história antiga comprova essa lição na figura implacável do general cartaginês Aníbal. Conduzindo um exército gigantesco e heterogêneo de mercenários por montanhas hostis e terras distantes, ele jamais enfrentou um motim sequer entre suas fileiras. Nem mesmo quando a fome e as derrotas sufocaram sua campanha.",
+      "visual": "A wide sweeping shot of an ancient multi-ethnic army camp in a rocky barren mountain pass, canvas tents battered by freezing wind, smoldering fires, shields and spears stacked on stony ground",
+      "visuais": [
+        "Medium close-up of a rugged Carthaginian commander in hammered bronze breastplate, weathered face silhouetted against cold mountain peaks, sharp intense stare",
+        "Low angle shot of rows of hardened multi-ethnic soldiers in mismatched leather and bronze armor, standing silent and completely still in freezing fog, absolute disciplined posture"
+      ],
+      "ambiente": "poeira",
+      "personagens": [],
+      "cenario": "s4",
+      "_ia": "gemini",
+      "capitulo": "Amado ou Temido"
+    },
+    {
+      "secao": 8,
+      "narracao": "Essa coesão lendária não brotou de carinho ou simpatia, mas de uma severidade inumana que fazia todos os soldados estremecerem diante de sua presença. Essa crueldade calculada, unida à sua genialidade tática, transformou Aníbal em uma lenda admirada até pelos próprios romanos. Severidade sem fraqueza constrói ordem inabalável.",
+      "visual": "Silhouette of Carthaginian general on horseback atop a rocky crag overlooking sprawling encampment tents below in s4, wind tearing at dark cloak under twilight sky",
+      "visuais": [
+        "Macro shot of an iron broadsword blade embedded upright in muddy gravel next to smoking campfire embers in s4, battered bronze shield resting against it",
+        "Medium shot of two veteran soldiers in leather armor cleaning horse tack in s4, glancing up toward the rocky ridge with quiet fearful deference"
+      ],
+      "ambiente": "poeira",
+      "personagens": [],
+      "cenario": "s4",
+      "_ia": "gemini",
+      "capitulo": "Amado ou Temido"
+    },
+    {
+      "secao": 8,
+      "narracao": "Quem lidera precisa compreender essa engrenagem crua. Como o amor depende do capricho volúvel dos outros, e o medo depende exclusivamente do pulso firme de quem governa, o sábio se apoia naquilo que pode controlar. Clareza, regras firmes e consequências imediatas geram estabilidade real; a mera busca por aprovação gera o caos.",
+      "visual": "Italian man in his early 40s, sharp angular jaw, intense hollow brown eyes, thin pressed lips, short cropped receding dark brown hair, clean-shaven. Wears a high-collared dark crimson wool Renaissance scholar tunic with subtle fur lining at the cuffs, black undershirt, and holds a brass ink-stained quill or leather folio., sealing a parchment letter with melted red wax under golden lamp glow in s1",
+      "visuais": [
+        "Close-up shot of p1 pressing an engraved brass seal ring firmly into hot scarlet sealing wax on folded parchment in s1, thin smoke rising from molten wax",
+        "Wide interior shot of s1, solitary warm candle flame cutting through dense room darkness, illuminating p1 seated upright with resolute, stoic composure"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "Amado ou Temido"
+    }
+  ],
+  "9": [
+    {
+      "secao": 9,
+      "narracao": "Nos corredores do poder, leis humanas raramente bastam. A força bruta dos animais decide o destino dos impérios quando o pacto civilizado quebra. Mas a força cega é um convite ao abismo. Quem governa apenas como uma fera selvagem cai na primeira armadilha escondida sob folhas secas pela astúcia alheia.",
+      "visual": "p1 stands in s1, looking through the tall arched window at dusk, hands clasped tightly behind his back, dramatic lantern light casting long shadows across oak furniture and scattered treaties.",
+      "visuais": [
+        "Macro close-up of p1 thin pressed lips and intense hollow eyes reflected in dark glass, expression calculating and stern.",
+        "Over the shoulder shot behind p1, looking down onto the dimly lit rustic oak desk with an open codex beside an extinguished candle with rising smoke."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "A Raposa e o Leão"
+    },
+    {
+      "secao": 9,
+      "narracao": "Para triunfar na arena dos homens, o soberano precisa aprender a encarnar duas naturezas selvagens: a raposa e o leão. O leão é imenso e feroz, capaz de aterrorizar matilhas inteiras de lobos, mas é tolo demais para perceber redes e armadilhas. Já a raposa reconhece cada laço oculto, porém sucumbe aos dentes dos predadores.",
+      "visual": "Medium shot of p2 sitting on an iron-studded field chair in s3, leaning forward with predatory hazel eyes, right hand resting on the pommel of his sheathed blade.",
+      "visuais": [
+        "Low angle wide shot of p2 in s3, dark armor gleaming under torchères, looking cold and regal as banners flutter gently along the stone pillars.",
+        "Extreme close-up of p2 gloved fingers tapping slowly against the carved armrest of the throne, ruby ring glinting under flickering firelight."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p2"
+      ],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "A Raposa e o Leão"
+    },
+    {
+      "secao": 9,
+      "narracao": "Ser apenas leão é ruína certa. Quem não possui a perspicácia da raposa é facilmente encurralado por alianças invisíveis e complôs velados. O governante prudente não pode, nem deve, manter a palavra empenhada quando essa promessa se volta contra si mesmo ou quando os motivos que a geraram deixam de existir. Palavra dada vira cinza ao vento.",
+      "visual": "Extreme close-up of p1 hands at the oak table in s1, holding a sealed wax parchment letter over a burning candle flame, watchfully burning the corners.",
+      "visuais": [
+        "Over the shoulder view in s1 of p1 watching the black ash crumble onto an open ledger full of scribbled diplomatic notes.",
+        "Medium shot of p1 gazing sideways in contemplative silence, shadowed jawline illuminated by the yellow glow of the open brass lamp."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "A Raposa e o Leão"
+    },
+    {
+      "secao": 9,
+      "narracao": "Se todos os homens fossem íntegros, essa regra seria detestável. Mas o mundo é povoado por traidores e covardes, prontos a romper promessas no primeiro tropeço. Esperar lealdade canina de rivais traiçoeiros é suicídio político. Quem governa precisa dominar com perfeição a arte de disfarçar essa natureza e fingir virtudes sem jamais se prender a elas.",
+      "visual": "Wide tracking shot of s3, p2 standing beside an open stone archway, surrounded by quiet armored guards holding halberds in deep shadows.",
+      "visuais": [
+        "Close-up of p2 sharp cheekbones and pointed goatee, face set in an icy mask of composure while watching conspirators approach.",
+        "Over the shoulder shot of two hooded diplomats bowing low on the chequered marble floor before p2, their faces obscured."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p2"
+      ],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "A Raposa e o Leão"
+    },
+    {
+      "secao": 9,
+      "narracao": "O príncipe deve aparentar ser a encarnação viva da clemência, da fé religiosa, da honestidade e da humanidade. O povo julga pelas aparências e pelo resultado final. Quase ninguém toca a verdade de perto. Todos veem aquilo que o governante parece ser, mas pouquíssimos experimentam a realidade implacável que habita por trás do manto.",
+      "visual": "Grand medium shot of p5 in lavish ivory and gold vestments inside s3, hands extended in a theatrical blessing, bathed in warm divine lantern light.",
+      "visuais": [
+        "Close-up of p5 shrewd sagging dark eyes and heavy jowls smiling benignly, holding an ornate heavy golden crucifix.",
+        "Low angle wide view of p5 standing under towering frescoed ceilings, courtiers kneeling reverently at his silk-embroidered slippers."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "A Raposa e o Leão"
+    },
+    {
+      "secao": 9,
+      "narracao": "Nenhum homem encarnou essa astúcia melhor que o Papa Alexandre VI. Sua vida inteira foi uma magistral sucessão de promessas quebradas e juramentos desfeitos. Rodrigo Bórgia prometia com a solenidade mais sagrada para obter o que desejava, e agia de forma diametralmente oposta assim que o objetivo era alcançado. Sempre encontrou pessoas prontas para serem enganadas.",
+      "visual": "p5 sitting at a carved walnut desk in s3, dipping a quill into black ink while listening intently to a kneeling envoy whispering in his ear.",
+      "visuais": [
+        "Macro shot of p5 massive ruby pontifical ring pressing into hot scarlet sealing wax on a diplomatic decree.",
+        "Over the shoulder close-up of p5 subtle, cynical smirk spreading across his clean-shaven face as the envoy retreats backward."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "A Raposa e o Leão"
+    },
+    {
+      "secao": 9,
+      "narracao": "A rigidez moral é a armadilha fatal dos ingênuos. No jogo do poder, os ventos mudam sem aviso e as circunstâncias exigem mutações instantâneas. O governante que não sabe mudar a própria pele para dobrar as regras quando a sobrevivência do Estado exige, entrega o trono aos próprios algozes. A flexibilidade da raposa é a guardiã do império.",
+      "visual": "Silhouette of p1 in s1 beside the tall stone window, the late afternoon sky turning to deep indigo over the rooftops of Florence.",
+      "visuais": [
+        "Extreme close-up of p1 brass quill scratching steady, sharp black calligraphy onto rough parchment under oil lamp light.",
+        "Wide atmospheric shot of s1, books and maps piled high on rustic shelves, p1 standing resolute in his crimson scholar tunic."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "A Raposa e o Leão"
+    }
+  ],
+  "10": [
+    {
+      "secao": 10,
+      "narracao": "A tempestade desaba sobre o vale e as águas barrentas sobem sem aviso. Árvores inteiras são arrancadas pelas raízes, pontes desmoronam e as plantações viram lamaçal. Quando a fúria da cheia se espalha, ninguém consegue erguer barreiras no meio do caos. Resta apenas fugir diante da força cega da natureza.",
+      "visual": "Extreme wide shot of a violent river overflowing earthen banks in Renaissance Italy, murky brown floodwater tearing away a wooden footbridge under pouring rain, s6.",
+      "visuais": [
+        "Medium shot of torrential water slamming against crumbling wooden posts, debris and uprooted tree trunks swirling in the foam, heavy rain streaking down, s6.",
+        "Close-up of churning mud and dark foam surging over shattered willow branches, stormy gray water spraying into the air, s6."
+      ],
+      "ambiente": "chuva",
+      "personagens": [],
+      "cenario": "s6",
+      "_ia": "gemini",
+      "capitulo": "Domando a Fortuna"
+    },
+    {
+      "secao": 10,
+      "narracao": "A sorte se comporta exatamente como esse rio violento. Ela destrói onde encontra fraqueza, inundando as planícies que não foram preparadas com diques e canais. Se os homens trabalhassem nos dias de calmaria, erguendo represas sólidas, o leito suportaria o impacto da tormenta ou desviaria sua força devastadora para longe das cidades.",
+      "visual": "Wide angle shot of muddy riverbanks where broken wooden dikes lie smashed by raging current, dark storm clouds rolling low over distant Tuscan hills, s6.",
+      "visuais": [
+        "Low angle shot of water rushing through a torn earthen embankment, splintered timbers snapping under the pressure of the brown torrent, s6.",
+        "Silhouette of distant figures on a far ridge watching the swollen river drown green fields under relentless sheets of rain, s6."
+      ],
+      "ambiente": "chuva",
+      "personagens": [],
+      "cenario": "s6",
+      "_ia": "gemini",
+      "capitulo": "Domando a Fortuna"
+    },
+    {
+      "secao": 10,
+      "narracao": "Metade de nossas ações pertence ao destino, mas a outra metade cabe à nossa virtude governar. Nenhum líder pode culpar os céus pela própria ruína se passou os anos de bonança dormindo, sem construir defesas. Aquele que apoia todo o seu poder apenas na maré favorável tomba no primeiro instante em que o vento muda de direção.",
+      "visual": "Medium shot of p1 standing beside a tall stone arched window, watching the rain strike the glass, quill pen resting idle on the dark walnut desk, s1.",
+      "visuais": [
+        "Close-up of p1's intense dark eyes reflecting the flickering oil lamp light as he gazes solemnly at parchment maps, jaw tense, s1.",
+        "Over the shoulder shot of p1 dipping a brass quill into dark ink, open manuscripts on statecraft illuminated by warm candlelight against dark oak panels, s1."
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "Domando a Fortuna"
+    },
+    {
+      "secao": 10,
+      "narracao": "Diante das incertezas, a cautela excessiva costuma paralisar. A sorte tem temperamento volúvel e costuma ceder aos que avançam com ousadia, preferindo os jovens corajosos aos hesitantes que calculam demais. Quem espera a tempestade passar para dar o primeiro passo acaba soterrado pela inércia, enquanto o audaz molda a ocasião à sua própria vontade.",
+      "visual": "Low angle dramatic shot of heavy war banners snapping violently in the wind atop fortified battlements, stormy horizon behind stone crenellations, s5.",
+      "visuais": [
+        "Close-up of a bronze cannon barrel glistening wet in the storm, raindrops bouncing off cold metal aimed toward a misty Italian valley, s5.",
+        "Wide shot of stone parapets littered with splintered wooden ladders and smoking braziers, guards standing firm against howling wind, s5."
+      ],
+      "ambiente": "vento",
+      "personagens": [],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "Domando a Fortuna"
+    },
+    {
+      "secao": 10,
+      "narracao": "O Papa Júlio Segundo triunfou em cada uma de suas campanhas militares porque sua fúria impetuosa combinava perfeitamente com a urgência de sua época. Ele marchou pessoalmente contra Bolonha sem aguardar as alianças formais, surpreendendo venezianos e franceses com uma velocidade fulminante. Se exigissem dele paciência e diplomacia lenta, ele certamente teria fracassado.",
+      "visual": "Medium shot inside a palatial chamber where an elderly pontiff in silver-embroidered crimson robes leans forcefully over an open war map spread on marble, s3.",
+      "visuais": [
+        "Close-up of heavy rings on an aged hand slamming down on parchment marked with fortress outposts, flickering torchlight catching gold embroidery, s3.",
+        "Low angle shot looking past heavy damask curtains toward the elevated throne, shadows dancing across checkered marble floors under high vaulted ceilings, s3."
+      ],
+      "ambiente": "fumaca",
+      "personagens": [],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "Domando a Fortuna"
+    },
+    {
+      "secao": 10,
+      "narracao": "Na vida prática, as crises nunca pedem licença para chegar. A segurança duradoura não nasce da esperança de tempos tranquilos, mas da capacidade de cavar trincheiras e preparar recursos enquanto reina a paz. O poder sólido exige enxergar o mundo como ele é, dominar a força e a astúcia, e erguer muralhas antes que a enxurrada comece a subir.",
+      "visual": "Wide shot of p1 rolling up a diplomatic missive on the rustic oak table, pressing a brass seal into hot red wax under golden lamp light, s1.",
+      "visuais": [
+        "Extreme close-up of dark red wax cooling around the sharp imprint of a signet seal on yellowed parchment, smoke curling from a tallow wick, s1.",
+        "Over the shoulder shot of p1 gazing out the arched window at the terracotta roofs of Florence emerging under gray clouds after the rain, s1."
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "Domando a Fortuna"
+    }
+  ]
+}

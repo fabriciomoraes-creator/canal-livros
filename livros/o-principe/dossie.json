@@ -1,0 +1,169 @@
+{
+  "autor": "Nicolau Maquiavel",
+  "ano": "1532",
+  "ficcao": false,
+  "dominio_publico": true,
+  "tese": "Para manter o poder e garantir a estabilidade do Estado, o governante deve agir com base na realidade concreta da política, separando a ética moral tradicional da eficácia prática, sabendo usar tanto a virtù quanto a gestão da fortuna.",
+  "ficha": {
+    "autor_bio": "Nicolau Maquiavel foi um diplomata, historiador e humanista florentino do Renascimento. Atuou por 14 anos na secretaria da República de Florença, onde observou de perto as disputas de poder antes de ser banido e dedicado à escrita.",
+    "lancamento": "Escrito em 1513 no exílio em San Casciano e publicado postumamente em 1532 em Florença, com autorização do Papa Clemente VII.",
+    "no_brasil": "",
+    "impacto": "É considerado a obra fundadora da filosofia política moderna e do realismo político, moldando a linguagem de governantes e dando origem ao termo 'maquiavélico'.",
+    "quem_recomenda": [
+      "Jean Bodin",
+      "Thomas Hobbes",
+      "John Locke",
+      "Jean-Jacques Rousseau",
+      "Friedrich Nietzsche"
+    ],
+    "curiosidades": [
+      "O livro foi dedicado a Lourenço de Médici como uma tentativa frustrada de Maquiavel de recuperar seu antigo emprego na chancelaria florentina.",
+      "Foi colocado no Index dos Livros Proibidos pela Igreja Católica em 1559 devido à sua abordagem amoral do poder.",
+      "Rousseau defendia que o livro não era um manual para tiranos, mas sim um texto satírico que revelava ao povo as artimanhas dos reis."
+    ]
+  },
+  "mapa": [
+    {
+      "titulo": "A Tipologia do Poder",
+      "essencia": "Todos os Estados são repúblicas ou principados, e estes dividem-se em hereditários ou novos.",
+      "pontos": [
+        "Principados hereditários são fáceis de manter pois basta respeitar o costume dos antepassados",
+        "Principados novos exigem estratégias drásticas para consolidação",
+        "A resistência da população é a primeira barreira de um novo governante"
+      ],
+      "exemplo": "Governantes que herdam reinos estáveis enfrentam pouca oposição a menos que cometam abusos extraordinários.",
+      "por_que_importa": "Diferenciar a transição de poder evita aplicar métodos suaves em contextos de profunda ruptura."
+    },
+    {
+      "titulo": "O Desafio do Principado Misto",
+      "essencia": "Anexar novos territórios a um Estado antigo gera instabilidade inevitável com os novos súditos.",
+      "pontos": [
+        "Pessoas mudam voluntariamente de senhor achando que vão melhorar, mas a experiência mostra o contrário",
+        "É preciso extinguir a linhagem do antigo governante",
+        "Não se deve alterar as leis nem os impostos antigos se a cultura for semelhante",
+        "Instalar colônias é mais barato e eficaz do que manter tropas ocupantes"
+      ],
+      "exemplo": "O Rei de França perdeu territórios na Itália rapidamente por não seguir as regras de colonização e apoio aos poderes menores.",
+      "por_que_importa": "Fusões de organizações ou territórios exigem atenção cultural e eliminação rápida de focos de resistência."
+    },
+    {
+      "titulo": "Como Governar Cidades Livres",
+      "essencia": "Dominar territórios habitados por cidadãos acostumados à liberdade é a tarefa mais perigosa.",
+      "pontos": [
+        "Três caminhos: destruí-los, ir morar lá ou criar um governo oligárquico aliado",
+        "Cidades com memória de liberdade jamais esquecem seus antigos direitos",
+        "A opção mais segura para manter o controle absoluto é a destruição da antiga estrutura"
+      ],
+      "exemplo": "Roma destruiu Cartago para garantir que a cidade jamais se levantasse contra o império.",
+      "por_que_importa": "Tentar reformar estruturas com forte cultura de autonomia sem medidas radicais gera rebelião garantida."
+    },
+    {
+      "titulo": "Virtù versus Fortuna",
+      "essencia": "O poder conquistado pelo próprio mérito e esforço dura mais do que o ganho por sorte ou ajuda alheia.",
+      "pontos": [
+        "Conquistar pela virtù é difícil, mas manter é fácil",
+        "Conquistar pela fortuna é fácil, mas manter é quase impossível",
+        "Inovar as instituições gera inimigos fervorosos e defensores mornos",
+        "Profetas armados triunfam; profetas desarmados são destruídos"
+      ],
+      "exemplo": "Moisés e Ciro fundaram estados duradouros porque dependiam de suas próprias armas e capacidade.",
+      "por_que_importa": "Sucesso sustentável exige autonomia técnica e recursos próprios, não dependência de terceiros."
+    },
+    {
+      "titulo": "A Anatomia da Crueldade Calculada",
+      "essencia": "César Bórgia exemplifica como o uso frio e pontual da violência pode restabelecer a ordem.",
+      "pontos": [
+        "Usar terceiros para realizar o trabalho sujo e depois descartá-los ganha a simpatia do povo",
+        "Violências devem ser cometidas de uma só vez para ferir menos",
+        "Benefícios devem ser concedidos aos poucos para serem mais bem degustados"
+      ],
+      "exemplo": "César Bórgia contratou Remirro de Orco para pacificar a Romagna e depois mandou cortá-lo ao meio em praça pública para acalmar a população.",
+      "por_que_importa": "Decisões impopulares precisam ser concentradas no tempo para evitar desgaste contínuo da imagem."
+    },
+    {
+      "titulo": "A Ascensão pelo Crime",
+      "essencia": "Alcançar o poder por atos criminosos pode gerar império, mas não glória.",
+      "pontos": [
+        "Golpes cruéis exigem rapidez de execução",
+        "A crueldade bem usada é a que se faz por necessidade de segurança e não se repete",
+        "O abuso continuado da violência destrói o próprio governante"
+      ],
+      "exemplo": "Agátocles de Siracusa tornou-se rei massacrando os senadores da cidade, mantendo o controle mas sem obter respeito histórico.",
+      "por_que_importa": "O uso desmedido e constante da força destrói a legitimidade de qualquer liderança."
+    },
+    {
+      "titulo": "A Força das Próprias Armas",
+      "essencia": "Depender de tropas mercenárias ou auxiliares é o caminho mais rápido para a ruína.",
+      "pontos": [
+        "Mercenários são desunidos, ambiciosos, indisciplinados e infiéis",
+        "Em tempo de paz eles roubam o Estado; em tempo de guerra fogem",
+        "Tropas auxiliares de outros reis são ainda mais perigosas: se perdem, você é derrotado; se vencem, você vira refém delas",
+        "Um governante sábio cria seu próprio exército de cidadãos"
+      ],
+      "exemplo": "A Itália foi invadida e saqueada por ter confiado a sua defesa a soldados mercenários durante décadas.",
+      "por_que_importa": "Terceirizar a atividade-fim ou o núcleo de segurança de uma organização gera vulnerabilidade mortal."
+    },
+    {
+      "titulo": "Amado ou Temido",
+      "essencia": "Se não for possível ser as duas coisas, é muito mais seguro ser temido do que amado.",
+      "pontos": [
+        "Os homens hesitam menos em prejudicar quem se faz amar do que quem se faz temer",
+        "O amor é mantido por um laço de obrigação que os homens quebram por interesse",
+        "O medo é mantido pelo receio da punição, que nunca falha",
+        "O governante deve evitar a todo custo ser odiado, não mexendo nos bens e nas mulheres dos súditos"
+      ],
+      "exemplo": "Aníbal manteve seu exército heterogêneo unido em terras estranhas graças à sua reputação de severidade inumana.",
+      "por_que_importa": "Respeito e disciplina baseados em consequências claras garantem estabilidade melhor que a busca por aprovação."
+    },
+    {
+      "titulo": "A Raposa e o Leão",
+      "essencia": "O governante deve saber simular e dissimular, adotando as qualidades da astúcia e da força.",
+      "pontos": [
+        "O leão não se defende das armadilhas; a raposa não se defende dos lobos",
+        "É preciso ser raposa para conhecer as armadilhas e leão para aterrorizar os lobos",
+        "Um príncipe prudente não deve honrar a palavra quando isso for prejudicial",
+        "É necessário parecer clemente, fiel, humano, honesto e religioso, mas estar pronto para agir de forma oposta"
+      ],
+      "exemplo": "O Papa Alexandre VI passou a vida enganando as pessoas e sempre encontrou vítimas dispostas a acreditar.",
+      "por_que_importa": "Flexibilidade tática e capacidade de adaptação às circunstâncias são superiores à rigidez dogmática."
+    },
+    {
+      "titulo": "Domando a Fortuna",
+      "essencia": "A sorte governa metade de nossas ações, mas deixa a outra metade sob o controle da nossa virtù.",
+      "pontos": [
+        "A fortuna é como um rio violento que inunda as planícies sem diques preparados",
+        "É melhor ser impetuoso do que cauteloso, pois a fortuna é mulher e prefere os jovens audaciosos",
+        "O governante que baseia seu poder apenas na sorte rui quando ela muda"
+      ],
+      "exemplo": "O Papa Júlio II teve sucesso em todas as suas empresas porque seu estilo impetuoso combinou perfeitamente com a época em que viveu.",
+      "por_que_importa": "A preparação proativa constrói defesas contra crises inevitáveis antes que elas aconteçam."
+    }
+  ],
+  "licoes": [
+    "Avalie a realidade como ela é de fato, e não como gostaria que fosse.",
+    "Construa forças e capacidades próprias em vez de depender da boa vontade alheia.",
+    "Se for necessário tomar medidas duras, execute-as de uma só vez para mitigar o desgaste.",
+    "Busque ser respeitado e temido antes de tentar agradar a todos, evitando o ódio a todo custo.",
+    "Adapte a sua estratégia aos tempos: a audácia e a prudência devem se alternar conforme as circunstâncias."
+  ],
+  "historias": [
+    {
+      "artigo_wikipedia_en": "Cesare Borgia",
+      "conexao": "Maquiavel usou as campanhas de Cesare Borgia na Romagna como o exemplo vivo de como consolidar um principado novo usando força, astúcia e crueldade calculada."
+    },
+    {
+      "artigo_wikipedia_en": "Alexander the Great",
+      "conexao": "O livro analisa como Alexandre tomou o Império Persa de Dario III e explica por que o território permaneceu estável após sua morte."
+    },
+    {
+      "artigo_wikipedia_en": "Italian War of 1494–1498",
+      "conexao": "Serviu de pano de fundo empírico para Maquiavel demonstrar o fracasso das tropas mercenárias e a ruína dos estados italianos frente às invasões estrangeiras."
+    }
+  ],
+  "fontes_livro": [
+    "https://pt.wikipedia.org/wiki/O_Pr%C3%ADncipe",
+    "https://en.wikipedia.org/wiki/The_Prince",
+    "https://pt.wikipedia.org/wiki/Nicolau_Maquiavel",
+    "https://en.wikipedia.org/wiki/Rio_Grande_do_Sul"
+  ]
+}
