@@ -1,0 +1,673 @@
+{
+  "c67": {
+    "tipo": "foto",
+    "arquivo": "File:Cesare Borgia, Duke of Valentinois.jpg",
+    "autor": "After Bartolomeo Veneto",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cesare_Borgia,_Duke_of_Valentinois.jpg",
+    "extras": []
+  },
+  "c68": {
+    "tipo": "foto",
+    "arquivo": "File:Cesare Borgia, Duke of Valentinois.jpg",
+    "autor": "After Bartolomeo Veneto",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cesare_Borgia,_Duke_of_Valentinois.jpg",
+    "extras": []
+  },
+  "c69": {
+    "tipo": "foto",
+    "arquivo": "File:Pinturicchio - Portrait of a Boy - Google Art Project.jpg",
+    "autor": "Pinturicchio",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Pinturicchio_-_Portrait_of_a_Boy_-_Google_Art_Project.jpg",
+    "extras": []
+  },
+  "c70": {
+    "tipo": "foto",
+    "arquivo": "File:Cesare-borgia-leaving-the-vatican-giuseppe-lorenzo-gatteri-Alamy.jpg",
+    "autor": "Giuseppe Lorenzo Gatteri",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cesare-borgia-leaving-the-vatican-giuseppe-lorenzo-gatteri-Alamy.jpg",
+    "extras": []
+  },
+  "c71": {
+    "tipo": "foto",
+    "arquivo": "File:Cesare-borgia-leaving-the-vatican-giuseppe-lorenzo-gatteri-Alamy.jpg",
+    "autor": "Giuseppe Lorenzo Gatteri",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cesare-borgia-leaving-the-vatican-giuseppe-lorenzo-gatteri-Alamy.jpg",
+    "extras": []
+  },
+  "c01": {
+    "tipo": "ia",
+    "seed": 191228218,
+    "prompt": "A dim 16th-century Italian scholar study chamber [s1]. Wide shot of [p1] sitting at a heavy rustic oak table covered in scattered parchment sheets, writing intensely with a brass quill. Dust motes float in the amber late afternoon light streaming from an arched stone window. Nicolau Maquiavel: Italian man in his early 40s, sharp angular jaw, intense hollow brown eyes, thin pressed lips, short cropped receding dark brown hair, clean-shaven. Wears a high-collared dark crimson wool Renaissance scholar tunic with subtle fur lining at the cuffs, black undershirt, and holds a brass ink-stained quill or leather folio. setting: A dim 16th-century Italian scholar study chamber, heavy rustic oak table cluttered with open parchment codices, flickering brass oil lamps, stacked wax-sealed diplomatic missives, dark carved walnut wood-paneled walls, and a tall stone arched window showing the terracotta tiled roofs of Florence under late afternoon gloom. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c01_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c02": {
+    "tipo": "ia",
+    "seed": 979585309,
+    "prompt": "A cavernous Italian Renaissance palace council hall [s3]. Low angle wide shot of an ornate carved throne under high vaulted frescoed ceilings. A young crowned heir sits comfortably on crimson cushions while aging noble advisors bow in respectful deference. setting: A cavernous Italian Renaissance palace council hall, high vaulted frescoed ceilings depicting Roman battles, chequered black and white marble floor, heavy crimson damask draperies, tall wrought-iron torchères casting long flickering shadows, and an elevated carved wooden throne flanked by two stone columns. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c02_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c03": {
+    "tipo": "ia",
+    "seed": 1280918598,
+    "prompt": "A cavernous Italian Renaissance palace council hall [s3]. Medium shot of the hereditary prince gesturing calmly from the throne, his hand held out in moderation toward a group of petitioning guild masters who smile in relief. setting: A cavernous Italian Renaissance palace council hall, high vaulted frescoed ceilings depicting Roman battles, chequered black and white marble floor, heavy crimson damask draperies, tall wrought-iron torchères casting long flickering shadows, and an elevated carved wooden throne flanked by two stone columns. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c03_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c04": {
+    "tipo": "ia",
+    "seed": 921833209,
+    "prompt": "Crumbling medieval defensive stone battlements [s5]. High angle wide shot of armored soldiers forcefully taking control of a battered stone gatehouse. Frightened local inhabitants huddle in stone doorways watching armored boots march across broken debris. setting: Crumbling medieval defensive stone battlements overlooking a wide Italian valley, shattered parapets from cannon fire, smoking embers, wooden siege ladders splintered against stone, and heavy bronze cannon barrels pointed down at misty ravines. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c04_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c05": {
+    "tipo": "ia",
+    "seed": 1256839842,
+    "prompt": "A cobblestone public square in Renaissance northern Italy [s2]. Ground-level wide shot of an uneasy gathering of townspeople wrapped in coarse wool shawls, murmuring in tight circles while armed guards watch nervously from arched arcades. setting: A cobblestone public square in Renaissance northern Italy, encircled by severe stone Palazzo walls and Romanesque arches, damp morning mist rising from wet stones, wooden scaffolds, and a gathering ring of fearful townspeople wrapped in coarse wool shawls under a slate-gray dawn sky. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c05_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c06": {
+    "tipo": "ia",
+    "seed": 191228218,
+    "prompt": "A dim 16th-century Italian scholar study chamber [s1]. Medium shot of [p1] closing an ancient heavy codex, his sharp angular face illuminated by the flickering yellow flame of a single brass oil lamp. Nicolau Maquiavel: Italian man in his early 40s, sharp angular jaw, intense hollow brown eyes, thin pressed lips, short cropped receding dark brown hair, clean-shaven. Wears a high-collared dark crimson wool Renaissance scholar tunic with subtle fur lining at the cuffs, black undershirt, and holds a brass ink-stained quill or leather folio. setting: A dim 16th-century Italian scholar study chamber, heavy rustic oak table cluttered with open parchment codices, flickering brass oil lamps, stacked wax-sealed diplomatic missives, dark carved walnut wood-paneled walls, and a tall stone arched window showing the terracotta tiled roofs of Florence under late afternoon gloom. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c06_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c07": {
+    "tipo": "ia",
+    "seed": 1498591189,
+    "prompt": "Wide establishing shot of iron city gates swinging wide open, welcoming a marching column of Renaissance armored infantry, citizens waving banners from stone balconies under soft morning light. setting: A cobblestone public square in Renaissance northern Italy, encircled by severe stone Palazzo walls and Romanesque arches, damp morning mist rising from wet stones, wooden scaffolds, and a gathering ring of fearful townspeople wrapped in coarse wool shawls under a slate-gray dawn sky. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c07_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c08": {
+    "tipo": "ia",
+    "seed": 1606399541,
+    "prompt": "Inside s3, medium shot of an ornate carved throne standing completely empty under high vaulted ceilings, cold daylight slicing through high windows onto the chequered marble floor. setting: A cavernous Italian Renaissance palace council hall, high vaulted frescoed ceilings depicting Roman battles, chequered black and white marble floor, heavy crimson damask draperies, tall wrought-iron torchères casting long flickering shadows, and an elevated carved wooden throne flanked by two stone columns. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c08_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c09": {
+    "tipo": "ia",
+    "seed": 191228218,
+    "prompt": "Inside s1, p1 leaning forward over the rustic oak table, dipping a brass quill into a dark inkwell while examining parchment maps of Italian provinces by flickering lamp light. Nicolau Maquiavel: Italian man in his early 40s, sharp angular jaw, intense hollow brown eyes, thin pressed lips, short cropped receding dark brown hair, clean-shaven. Wears a high-collared dark crimson wool Renaissance scholar tunic with subtle fur lining at the cuffs, black undershirt, and holds a brass ink-stained quill or leather folio. setting: A dim 16th-century Italian scholar study chamber, heavy rustic oak table cluttered with open parchment codices, flickering brass oil lamps, stacked wax-sealed diplomatic missives, dark carved walnut wood-paneled walls, and a tall stone arched window showing the terracotta tiled roofs of Florence under late afternoon gloom. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c09_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c10": {
+    "tipo": "ia",
+    "seed": 737448765,
+    "prompt": "Extreme wide shot of a peaceful rural valley, small stone farmsteads being occupied by settler families unloading wooden carts under the golden light of late afternoon. setting: Crumbling medieval defensive stone battlements overlooking a wide Italian valley, shattered parapets from cannon fire, smoking embers, wooden siege ladders splintered against stone, and heavy bronze cannon barrels pointed down at misty ravines. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c10_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c11": {
+    "tipo": "ia",
+    "seed": 770781551,
+    "prompt": "Inside s4, wide shot of messy abandoned military encampment, French fleurs-de-lis banners torn and dragging in the mud, scattered baggage wagons abandoned in retreat. Capitão Mercenário Condotiero: Cynical mercenary captain in his late 30s, arrogant smirk, broken nose, shoulder-length unkempt sandy brown hair, stubbled chin. Wears a mix-matched suit of fluted steel plate armor over a stained saffron-yellow quilted gambeson, a peacock feather tucked into an open steel barbute helmet resting on his hip, and a pouch of gold coins tied to his chest strap. setting: A muddy encampment outside siege-battered city walls, messy canvas tents billowing in cold wind, scattered wooden wagons, smoking campfires with brass cooking pots, abandoned halberds, crates of looted church silverware, and drinking tables strewn with dice and clay flagons. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c11_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c12": {
+    "tipo": "ia",
+    "seed": 191228218,
+    "prompt": "Inside s1, medium shot of p1 closing a heavy leather-bound volume with a solid thud, dust rising in the dim beam of light from the arched stone window. Nicolau Maquiavel: Italian man in his early 40s, sharp angular jaw, intense hollow brown eyes, thin pressed lips, short cropped receding dark brown hair, clean-shaven. Wears a high-collared dark crimson wool Renaissance scholar tunic with subtle fur lining at the cuffs, black undershirt, and holds a brass ink-stained quill or leather folio. setting: A dim 16th-century Italian scholar study chamber, heavy rustic oak table cluttered with open parchment codices, flickering brass oil lamps, stacked wax-sealed diplomatic missives, dark carved walnut wood-paneled walls, and a tall stone arched window showing the terracotta tiled roofs of Florence under late afternoon gloom. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c12_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c13": {
+    "tipo": "ia",
+    "seed": 191228218,
+    "prompt": "Extreme wide shot of character p1 standing before an arched stone window overlooking Florence rooftops at dusk in scenario s1, dark silhouettes of domes under heavy clouds. Nicolau Maquiavel: Italian man in his early 40s, sharp angular jaw, intense hollow brown eyes, thin pressed lips, short cropped receding dark brown hair, clean-shaven. Wears a high-collared dark crimson wool Renaissance scholar tunic with subtle fur lining at the cuffs, black undershirt, and holds a brass ink-stained quill or leather folio. setting: A dim 16th-century Italian scholar study chamber, heavy rustic oak table cluttered with open parchment codices, flickering brass oil lamps, stacked wax-sealed diplomatic missives, dark carved walnut wood-paneled walls, and a tall stone arched window showing the terracotta tiled roofs of Florence under late afternoon gloom. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c13_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c14": {
+    "tipo": "ia",
+    "seed": 191228218,
+    "prompt": "Low-angle medium shot of character p1 leaning over stacked codices in scenario s1, finger pointing firmly at three distinct hand-drawn symbols on aged paper. Nicolau Maquiavel: Italian man in his early 40s, sharp angular jaw, intense hollow brown eyes, thin pressed lips, short cropped receding dark brown hair, clean-shaven. Wears a high-collared dark crimson wool Renaissance scholar tunic with subtle fur lining at the cuffs, black undershirt, and holds a brass ink-stained quill or leather folio. setting: A dim 16th-century Italian scholar study chamber, heavy rustic oak table cluttered with open parchment codices, flickering brass oil lamps, stacked wax-sealed diplomatic missives, dark carved walnut wood-paneled walls, and a tall stone arched window showing the terracotta tiled roofs of Florence under late afternoon gloom. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c14_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c15": {
+    "tipo": "ia",
+    "seed": 1165111740,
+    "prompt": "Wide interior shot of scenario s3 with high frescoed vaulted ceilings, where a cluster of local magistrates in dark robes argue frantically beneath tall wrought-iron torchères. setting: A cavernous Italian Renaissance palace council hall, high vaulted frescoed ceilings depicting Roman battles, chequered black and white marble floor, heavy crimson damask draperies, tall wrought-iron torchères casting long flickering shadows, and an elevated carved wooden throne flanked by two stone columns. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c15_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c16": {
+    "tipo": "ia",
+    "seed": 54888298,
+    "prompt": "Wide shot of scenario s5, heavy bronze cannon barrels pointed toward a vast Italian valley under an overcast gray sky, crumbling parapets scarred by past conflicts. setting: Crumbling medieval defensive stone battlements overlooking a wide Italian valley, shattered parapets from cannon fire, smoking embers, wooden siege ladders splintered against stone, and heavy bronze cannon barrels pointed down at misty ravines. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c16_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c17": {
+    "tipo": "ia",
+    "seed": 1417131295,
+    "prompt": "Dramatic wide shot of smoking ancient Mediterranean ruins under harsh noon sun, shattered stone columns lying amidst burnt rubble and cracked paving stones. setting: Crumbling medieval defensive stone battlements overlooking a wide Italian valley, shattered parapets from cannon fire, smoking embers, wooden siege ladders splintered against stone, and heavy bronze cannon barrels pointed down at misty ravines. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c17_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c18": {
+    "tipo": "ia",
+    "seed": 191228218,
+    "prompt": "Medium close-up of character p1 closing a thick leather folio with solemn finality in scenario s1, dark crimson wool tunic contrasting against the walnut paneling. Nicolau Maquiavel: Italian man in his early 40s, sharp angular jaw, intense hollow brown eyes, thin pressed lips, short cropped receding dark brown hair, clean-shaven. Wears a high-collared dark crimson wool Renaissance scholar tunic with subtle fur lining at the cuffs, black undershirt, and holds a brass ink-stained quill or leather folio. setting: A dim 16th-century Italian scholar study chamber, heavy rustic oak table cluttered with open parchment codices, flickering brass oil lamps, stacked wax-sealed diplomatic missives, dark carved walnut wood-paneled walls, and a tall stone arched window showing the terracotta tiled roofs of Florence under late afternoon gloom. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c18_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c19": {
+    "tipo": "ia",
+    "seed": 607524413,
+    "prompt": "Extreme wide shot of a stone fortress atop a rugged hill under ominous dark storm clouds, rain beginning to lash the rocky slopes. In s5. setting: Crumbling medieval defensive stone battlements overlooking a wide Italian valley, shattered parapets from cannon fire, smoking embers, wooden siege ladders splintered against stone, and heavy bronze cannon barrels pointed down at misty ravines. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c19_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c20": {
+    "tipo": "ia",
+    "seed": 191228218,
+    "prompt": "p1 stands beside an arched stone window, looking out with an intense, pensive gaze over terracotta rooftops under grey afternoon light. In s1. Nicolau Maquiavel: Italian man in his early 40s, sharp angular jaw, intense hollow brown eyes, thin pressed lips, short cropped receding dark brown hair, clean-shaven. Wears a high-collared dark crimson wool Renaissance scholar tunic with subtle fur lining at the cuffs, black undershirt, and holds a brass ink-stained quill or leather folio. setting: A dim 16th-century Italian scholar study chamber, heavy rustic oak table cluttered with open parchment codices, flickering brass oil lamps, stacked wax-sealed diplomatic missives, dark carved walnut wood-paneled walls, and a tall stone arched window showing the terracotta tiled roofs of Florence under late afternoon gloom. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c20_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c21": {
+    "tipo": "ia",
+    "seed": 727604113,
+    "prompt": "Medium shot of an empty carved wooden throne with crimson velvet draperies in the background, illuminated by flickering torchlight. In s3. setting: A cavernous Italian Renaissance palace council hall, high vaulted frescoed ceilings depicting Roman battles, chequered black and white marble floor, heavy crimson damask draperies, tall wrought-iron torchères casting long flickering shadows, and an elevated carved wooden throne flanked by two stone columns. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c21_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c22": {
+    "tipo": "ia",
+    "seed": 1777383538,
+    "prompt": "Wide shot of the council hall where solemn noblemen in dark Renaissance robes whisper among themselves behind stone pillars. In s3. setting: A cavernous Italian Renaissance palace council hall, high vaulted frescoed ceilings depicting Roman battles, chequered black and white marble floor, heavy crimson damask draperies, tall wrought-iron torchères casting long flickering shadows, and an elevated carved wooden throne flanked by two stone columns. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c22_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c23": {
+    "tipo": "ia",
+    "seed": 1086810058,
+    "prompt": "Low angle shot of iron-tipped spears and halberds held upright in tight military formation against a brooding stormy horizon. In s5. setting: Crumbling medieval defensive stone battlements overlooking a wide Italian valley, shattered parapets from cannon fire, smoking embers, wooden siege ladders splintered against stone, and heavy bronze cannon barrels pointed down at misty ravines. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c23_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c24": {
+    "tipo": "ia",
+    "seed": 16089843,
+    "prompt": "Extreme wide shot of ancient nomadic tents pitched in an arid desert valley under a blistering dramatic dawn sun. setting: A muddy encampment outside siege-battered city walls, messy canvas tents billowing in cold wind, scattered wooden wagons, smoking campfires with brass cooking pots, abandoned halberds, crates of looted church silverware, and drinking tables strewn with dice and clay flagons. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c24_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c25": {
+    "tipo": "ia",
+    "seed": 191228218,
+    "prompt": "p1 sitting at his rustic oak table, pressing a heavy signet ring into hot crimson sealing wax on an official dispatch. In s1. Nicolau Maquiavel: Italian man in his early 40s, sharp angular jaw, intense hollow brown eyes, thin pressed lips, short cropped receding dark brown hair, clean-shaven. Wears a high-collared dark crimson wool Renaissance scholar tunic with subtle fur lining at the cuffs, black undershirt, and holds a brass ink-stained quill or leather folio. setting: A dim 16th-century Italian scholar study chamber, heavy rustic oak table cluttered with open parchment codices, flickering brass oil lamps, stacked wax-sealed diplomatic missives, dark carved walnut wood-paneled walls, and a tall stone arched window showing the terracotta tiled roofs of Florence under late afternoon gloom. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c25_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c26": {
+    "tipo": "ia",
+    "seed": 1346247524,
+    "prompt": "Extreme wide shot of a lawless Italian countryside village engulfed in chaos, smoke rising from burned peasant huts, armed bandits on horseback galloping past ruined stone walls under an overcast bruised sky. César Bórgia: Italian nobleman in his late 20s, pale skin, piercing predatory hazel eyes, sharp cheekbones, neatly trimmed pointed dark brown goatee and mustache, wavy collar-length dark hair. Wears an ornate black velvet doublet over hammered steel chest armor engraved with gold filigree, dark leather riding gloves, and a heavy gold signet ring. setting: A muddy encampment outside siege-battered city walls, messy canvas tents billowing in cold wind, scattered wooden wagons, smoking campfires with brass cooking pots, abandoned halberds, crates of looted church silverware, and drinking tables strewn with dice and clay flagons. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c26_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c27": {
+    "tipo": "ia",
+    "seed": 1446369547,
+    "prompt": "Low-angle tracking shot of p3 Remirro de Orco marching through a fortified courtyard, cold gray eyes scanning, accompanied by armored guards carrying gleaming halberds in harsh grey light. Remirro de Orco: Stocky weathered Italian man in his late 40s, scarred weathered face, cold gray eyes, bristly salt-and-pepper full beard, receding graying hair. Wears a practical dark iron chainmail hauberk under a heavy, scuffed charcoal-gray leather brigandine, steel vambraces, and a thick leather sword belt. setting: A muddy encampment outside siege-battered city walls, messy canvas tents billowing in cold wind, scattered wooden wagons, smoking campfires with brass cooking pots, abandoned halberds, crates of looted church silverware, and drinking tables strewn with dice and clay flagons. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c27_2.jpg"
+    ],
+    "revisado": true
+  },
+  "c28": {
+    "tipo": "ia",
+    "seed": 1346247524,
+    "prompt": "Interior medium shot of p2 César Bórgia standing beside tall carved stone columns in s3 Salão do Trono Ducal, arms crossed over his black velvet doublet, predatory hazel eyes calculating under torchlight. César Bórgia: Italian nobleman in his late 20s, pale skin, piercing predatory hazel eyes, sharp cheekbones, neatly trimmed pointed dark brown goatee and mustache, wavy collar-length dark hair. Wears an ornate black velvet doublet over hammered steel chest armor engraved with gold filigree, dark leather riding gloves, and a heavy gold signet ring. setting: A cavernous Italian Renaissance palace council hall, high vaulted frescoed ceilings depicting Roman battles, chequered black and white marble floor, heavy crimson damask draperies, tall wrought-iron torchères casting long flickering shadows, and an elevated carved wooden throne flanked by two stone columns. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c29": {
+    "tipo": "ia",
+    "seed": 1778663834,
+    "prompt": "Extreme wide shot of s2 Praça Pública de Cesena at dawn, cold morning mist swirling around a chilling public execution display in the plaza center, gathered fearful townspeople keeping their distance. setting: A cobblestone public square in Renaissance northern Italy, encircled by severe stone Palazzo walls and Romanesque arches, damp morning mist rising from wet stones, wooden scaffolds, and a gathering ring of fearful townspeople wrapped in coarse wool shawls under a slate-gray dawn sky. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c30": {
+    "tipo": "ia",
+    "seed": 191228218,
+    "prompt": "Medium shot of p1 Nicolau Maquiavel seated at an oak table in s1 Gabinete de Estudo Renascentista, dipping his brass quill into an inkpot, brow furrowed in intense analytical contemplation. Nicolau Maquiavel: Italian man in his early 40s, sharp angular jaw, intense hollow brown eyes, thin pressed lips, short cropped receding dark brown hair, clean-shaven. Wears a high-collared dark crimson wool Renaissance scholar tunic with subtle fur lining at the cuffs, black undershirt, and holds a brass ink-stained quill or leather folio. setting: A dim 16th-century Italian scholar study chamber, heavy rustic oak table cluttered with open parchment codices, flickering brass oil lamps, stacked wax-sealed diplomatic missives, dark carved walnut wood-paneled walls, and a tall stone arched window showing the terracotta tiled roofs of Florence under late afternoon gloom. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c31": {
+    "tipo": "ia",
+    "seed": 1652442214,
+    "prompt": "Wide shot of a city governor distributing freshly minted bronze coins and grain sacks to lined-up commoners from a palace portico, sunlight breaking through clouds onto the plaza. setting: A cobblestone public square in Renaissance northern Italy, encircled by severe stone Palazzo walls and Romanesque arches, damp morning mist rising from wet stones, wooden scaffolds, and a gathering ring of fearful townspeople wrapped in coarse wool shawls under a slate-gray dawn sky. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c32": {
+    "tipo": "ia",
+    "seed": 307171153,
+    "prompt": "Eye-level shot of modern executive boardroom table, scattered printed financial spreadsheets and architectural blueprints, an empty leather swivel chair beside floor-to-ceiling glass windows overlooking a steel skyscraper skyline. setting: A cavernous Italian Renaissance palace council hall, high vaulted frescoed ceilings depicting Roman battles, chequered black and white marble floor, heavy crimson damask draperies, tall wrought-iron torchères casting long flickering shadows, and an elevated carved wooden throne flanked by two stone columns. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c33": {
+    "tipo": "ia",
+    "seed": 1819530785,
+    "prompt": "Wide angle of a grand classical marble plaza in Syracuse under harsh midday sun, armed ancient soldiers closing heavy bronze gates while terrified noblemen realize the trap, long shadows stretching across white stone slabs. Agátocles de Siracusa: Ancient Mediterranean man in his 50s, broad-shouldered and sun-baked, piercing dark eyes under heavy brow, thick silver-streaked dark beard, severe gaze. Dressed in classical Greek military gear: a bronze muscle cuirass with lion engravings, a draped blood-red chlamys cloak over one shoulder, and a leather baldric holding an iron xiphos sword. setting: A cavernous Italian Renaissance palace council hall, high vaulted frescoed ceilings depicting Roman battles, chequered black and white marble floor, heavy crimson damask draperies, tall wrought-iron torchères casting long flickering shadows, and an elevated carved wooden throne flanked by two stone columns. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c34": {
+    "tipo": "ia",
+    "seed": 1819530785,
+    "prompt": "Low angle shot of p4 seated heavily upon an ornate carved marble seat, wearing a golden laurel wreath, his severe bearded face looking past silent trembling courtiers standing at a distance. Agátocles de Siracusa: Ancient Mediterranean man in his 50s, broad-shouldered and sun-baked, piercing dark eyes under heavy brow, thick silver-streaked dark beard, severe gaze. Dressed in classical Greek military gear: a bronze muscle cuirass with lion engravings, a draped blood-red chlamys cloak over one shoulder, and a leather baldric holding an iron xiphos sword. setting: A cavernous Italian Renaissance palace council hall, high vaulted frescoed ceilings depicting Roman battles, chequered black and white marble floor, heavy crimson damask draperies, tall wrought-iron torchères casting long flickering shadows, and an elevated carved wooden throne flanked by two stone columns. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c35": {
+    "tipo": "ia",
+    "seed": 191228218,
+    "prompt": "Atmospheric wide shot of s1, candlelight flickering on the heavy oak desk where p1 sits writing intently with his brass quill, deep evening shadows filling the walnut-paneled room. Nicolau Maquiavel: Italian man in his early 40s, sharp angular jaw, intense hollow brown eyes, thin pressed lips, short cropped receding dark brown hair, clean-shaven. Wears a high-collared dark crimson wool Renaissance scholar tunic with subtle fur lining at the cuffs, black undershirt, and holds a brass ink-stained quill or leather folio. setting: A dim 16th-century Italian scholar study chamber, heavy rustic oak table cluttered with open parchment codices, flickering brass oil lamps, stacked wax-sealed diplomatic missives, dark carved walnut wood-paneled walls, and a tall stone arched window showing the terracotta tiled roofs of Florence under late afternoon gloom. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c36": {
+    "tipo": "ia",
+    "seed": 191228218,
+    "prompt": "Medium shot of p1 standing near the tall stone arched window of s1, looking out at the dim terracotta roofs of Florence as dusk settles over the city. Nicolau Maquiavel: Italian man in his early 40s, sharp angular jaw, intense hollow brown eyes, thin pressed lips, short cropped receding dark brown hair, clean-shaven. Wears a high-collared dark crimson wool Renaissance scholar tunic with subtle fur lining at the cuffs, black undershirt, and holds a brass ink-stained quill or leather folio. setting: A dim 16th-century Italian scholar study chamber, heavy rustic oak table cluttered with open parchment codices, flickering brass oil lamps, stacked wax-sealed diplomatic missives, dark carved walnut wood-paneled walls, and a tall stone arched window showing the terracotta tiled roofs of Florence under late afternoon gloom. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c37": {
+    "tipo": "ia",
+    "seed": 714763213,
+    "prompt": "Wide shot of s5 at dawn, fractured stone battlements overlooking an empty, mist-shrouded valley, heavy bronze cannons standing silent amid cold morning breeze. setting: Crumbling medieval defensive stone battlements overlooking a wide Italian valley, shattered parapets from cannon fire, smoking embers, wooden siege ladders splintered against stone, and heavy bronze cannon barrels pointed down at misty ravines. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c38": {
+    "tipo": "ia",
+    "seed": 770781551,
+    "prompt": "Wide angle shot of muddy camp s4 under heavy driving rain, canvas tents sagging, campfires hissing in the wet mud, mercenaries drinking around overturned barrels. Capitão Mercenário Condotiero: Cynical mercenary captain in his late 30s, arrogant smirk, broken nose, shoulder-length unkempt sandy brown hair, stubbled chin. Wears a mix-matched suit of fluted steel plate armor over a stained saffron-yellow quilted gambeson, a peacock feather tucked into an open steel barbute helmet resting on his hip, and a pouch of gold coins tied to his chest strap. setting: A muddy encampment outside siege-battered city walls, messy canvas tents billowing in cold wind, scattered wooden wagons, smoking campfires with brass cooking pots, abandoned halberds, crates of looted church silverware, and drinking tables strewn with dice and clay flagons. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c39": {
+    "tipo": "ia",
+    "seed": 191228218,
+    "prompt": "Medium shot of p1 standing beside the stone arched window in study s1, looking out over the roofs of Florence with a severe, penetrating expression, quill in hand. Nicolau Maquiavel: Italian man in his early 40s, sharp angular jaw, intense hollow brown eyes, thin pressed lips, short cropped receding dark brown hair, clean-shaven. Wears a high-collared dark crimson wool Renaissance scholar tunic with subtle fur lining at the cuffs, black undershirt, and holds a brass ink-stained quill or leather folio. setting: A dim 16th-century Italian scholar study chamber, heavy rustic oak table cluttered with open parchment codices, flickering brass oil lamps, stacked wax-sealed diplomatic missives, dark carved walnut wood-paneled walls, and a tall stone arched window showing the terracotta tiled roofs of Florence under late afternoon gloom. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c40": {
+    "tipo": "ia",
+    "seed": 770781551,
+    "prompt": "Full shot in s4 showing mercenary soldiers packing loot into wooden handcarts under grey skies, ignoring an empty brass trumpet discarded in the mud. Capitão Mercenário Condotiero: Cynical mercenary captain in his late 30s, arrogant smirk, broken nose, shoulder-length unkempt sandy brown hair, stubbled chin. Wears a mix-matched suit of fluted steel plate armor over a stained saffron-yellow quilted gambeson, a peacock feather tucked into an open steel barbute helmet resting on his hip, and a pouch of gold coins tied to his chest strap. setting: A muddy encampment outside siege-battered city walls, messy canvas tents billowing in cold wind, scattered wooden wagons, smoking campfires with brass cooking pots, abandoned halberds, crates of looted church silverware, and drinking tables strewn with dice and clay flagons. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c41": {
+    "tipo": "ia",
+    "seed": 851489229,
+    "prompt": "Wide shot of battlements s5 showing heavy foreign pikemen marching in locked formation along the ramparts, carrying alien banners against a grey sky. setting: Crumbling medieval defensive stone battlements overlooking a wide Italian valley, shattered parapets from cannon fire, smoking embers, wooden siege ladders splintered against stone, and heavy bronze cannon barrels pointed down at misty ravines. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c42": {
+    "tipo": "ia",
+    "seed": 667301402,
+    "prompt": "Extreme wide shot of shattered battlements s5 overlooking a smoky valley, burning farms in the distance under heavy dark smoke clouds. setting: Crumbling medieval defensive stone battlements overlooking a wide Italian valley, shattered parapets from cannon fire, smoking embers, wooden siege ladders splintered against stone, and heavy bronze cannon barrels pointed down at misty ravines. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c43": {
+    "tipo": "ia",
+    "seed": 1346247524,
+    "prompt": "Low angle medium shot of p2 standing beside an elevated carved throne in council hall s3, dressed in black velvet and hammered steel chest armor, looking down coldly. César Bórgia: Italian nobleman in his late 20s, pale skin, piercing predatory hazel eyes, sharp cheekbones, neatly trimmed pointed dark brown goatee and mustache, wavy collar-length dark hair. Wears an ornate black velvet doublet over hammered steel chest armor engraved with gold filigree, dark leather riding gloves, and a heavy gold signet ring. setting: A cavernous Italian Renaissance palace council hall, high vaulted frescoed ceilings depicting Roman battles, chequered black and white marble floor, heavy crimson damask draperies, tall wrought-iron torchères casting long flickering shadows, and an elevated carved wooden throne flanked by two stone columns. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c44": {
+    "tipo": "ia",
+    "seed": 191228218,
+    "prompt": "Medium shot of p1 in study s1, closing a heavy leather-bound volume and gazing directly forward with calm, uncompromising intensity under candlelight. Nicolau Maquiavel: Italian man in his early 40s, sharp angular jaw, intense hollow brown eyes, thin pressed lips, short cropped receding dark brown hair, clean-shaven. Wears a high-collared dark crimson wool Renaissance scholar tunic with subtle fur lining at the cuffs, black undershirt, and holds a brass ink-stained quill or leather folio. setting: A dim 16th-century Italian scholar study chamber, heavy rustic oak table cluttered with open parchment codices, flickering brass oil lamps, stacked wax-sealed diplomatic missives, dark carved walnut wood-paneled walls, and a tall stone arched window showing the terracotta tiled roofs of Florence under late afternoon gloom. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c45": {
+    "tipo": "ia",
+    "seed": 191228218,
+    "prompt": "Italian man in his early 40s, sharp angular jaw, intense hollow brown eyes, thin pressed lips, short cropped receding dark brown hair, clean-shaven. Wears a high-collared dark crimson wool Renaissance scholar tunic with subtle fur lining at the cuffs, black undershirt, and holds a brass ink-stained quill or leather folio., looking down intensely at open parchment letters, dim desk in s1, solitary shadow against wood panels. Nicolau Maquiavel: Italian man in his early 40s, sharp angular jaw, intense hollow brown eyes, thin pressed lips, short cropped receding dark brown hair, clean-shaven. Wears a high-collared dark crimson wool Renaissance scholar tunic with subtle fur lining at the cuffs, black undershirt, and holds a brass ink-stained quill or leather folio. setting: A dim 16th-century Italian scholar study chamber, heavy rustic oak table cluttered with open parchment codices, flickering brass oil lamps, stacked wax-sealed diplomatic missives, dark carved walnut wood-paneled walls, and a tall stone arched window showing the terracotta tiled roofs of Florence under late afternoon gloom. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c46": {
+    "tipo": "ia",
+    "seed": 589181116,
+    "prompt": "Wide shot of fearful townspeople wrapped in coarse wool shawls murmuring nervously along wet stones under damp morning mist in s2, cold dawn light creeping along Palazzo walls. setting: A cobblestone public square in Renaissance northern Italy, encircled by severe stone Palazzo walls and Romanesque arches, damp morning mist rising from wet stones, wooden scaffolds, and a gathering ring of fearful townspeople wrapped in coarse wool shawls under a slate-gray dawn sky. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c47": {
+    "tipo": "ia",
+    "seed": 1346247524,
+    "prompt": "Italian nobleman in his late 20s, pale skin, piercing predatory hazel eyes, sharp cheekbones, neatly trimmed pointed dark brown goatee and mustache, wavy collar-length dark hair. Wears an ornate black velvet doublet over hammered steel chest armor engraved with gold filigree, dark leather riding gloves, and a heavy gold signet ring., seated on a massive carved throne, cold calculating gaze looking down past torchères in s3. César Bórgia: Italian nobleman in his late 20s, pale skin, piercing predatory hazel eyes, sharp cheekbones, neatly trimmed pointed dark brown goatee and mustache, wavy collar-length dark hair. Wears an ornate black velvet doublet over hammered steel chest armor engraved with gold filigree, dark leather riding gloves, and a heavy gold signet ring. setting: A cavernous Italian Renaissance palace council hall, high vaulted frescoed ceilings depicting Roman battles, chequered black and white marble floor, heavy crimson damask draperies, tall wrought-iron torchères casting long flickering shadows, and an elevated carved wooden throne flanked by two stone columns. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c48": {
+    "tipo": "ia",
+    "seed": 1446369547,
+    "prompt": "Low angle shot of stocky weathered Italian man in his late 40s, scarred weathered face, cold gray eyes, bristly salt-and-pepper full beard, receding graying hair. Wears a practical dark iron chainmail hauberk under a heavy, scuffed charcoal-gray leather brigandine, steel vambraces, and a thick leather sword belt., standing rigid on stone battlements in s5, smoking cannon barrels beside him. Remirro de Orco: Stocky weathered Italian man in his late 40s, scarred weathered face, cold gray eyes, bristly salt-and-pepper full beard, receding graying hair. Wears a practical dark iron chainmail hauberk under a heavy, scuffed charcoal-gray leather brigandine, steel vambraces, and a thick leather sword belt. setting: Crumbling medieval defensive stone battlements overlooking a wide Italian valley, shattered parapets from cannon fire, smoking embers, wooden siege ladders splintered against stone, and heavy bronze cannon barrels pointed down at misty ravines. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c49": {
+    "tipo": "ia",
+    "seed": 191228218,
+    "prompt": "Medium shot of p1 pacing beside a massive carved walnut bookcase in s1, holding a rolled leather folio against his chest, deep frown of concentration. Nicolau Maquiavel: Italian man in his early 40s, sharp angular jaw, intense hollow brown eyes, thin pressed lips, short cropped receding dark brown hair, clean-shaven. Wears a high-collared dark crimson wool Renaissance scholar tunic with subtle fur lining at the cuffs, black undershirt, and holds a brass ink-stained quill or leather folio. setting: A dim 16th-century Italian scholar study chamber, heavy rustic oak table cluttered with open parchment codices, flickering brass oil lamps, stacked wax-sealed diplomatic missives, dark carved walnut wood-paneled walls, and a tall stone arched window showing the terracotta tiled roofs of Florence under late afternoon gloom. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c50": {
+    "tipo": "ia",
+    "seed": 1596406794,
+    "prompt": "High angle wide shot of s2, damp cobblestones reflecting torches, empty wooden scaffold in center, small anxious crowd scattering away from the stone Palazzo facade into dark alleys. setting: A cobblestone public square in Renaissance northern Italy, encircled by severe stone Palazzo walls and Romanesque arches, damp morning mist rising from wet stones, wooden scaffolds, and a gathering ring of fearful townspeople wrapped in coarse wool shawls under a slate-gray dawn sky. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c51": {
+    "tipo": "ia",
+    "seed": 678890546,
+    "prompt": "A wide sweeping shot of an ancient multi-ethnic army camp in a rocky barren mountain pass, canvas tents battered by freezing wind, smoldering fires, shields and spears stacked on stony ground. setting: A muddy encampment outside siege-battered city walls, messy canvas tents billowing in cold wind, scattered wooden wagons, smoking campfires with brass cooking pots, abandoned halberds, crates of looted church silverware, and drinking tables strewn with dice and clay flagons. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c52": {
+    "tipo": "ia",
+    "seed": 885218735,
+    "prompt": "Silhouette of Carthaginian general on horseback atop a rocky crag overlooking sprawling encampment tents below in s4, wind tearing at dark cloak under twilight sky. setting: A muddy encampment outside siege-battered city walls, messy canvas tents billowing in cold wind, scattered wooden wagons, smoking campfires with brass cooking pots, abandoned halberds, crates of looted church silverware, and drinking tables strewn with dice and clay flagons. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c53": {
+    "tipo": "ia",
+    "seed": 191228218,
+    "prompt": "Italian man in his early 40s, sharp angular jaw, intense hollow brown eyes, thin pressed lips, short cropped receding dark brown hair, clean-shaven. Wears a high-collared dark crimson wool Renaissance scholar tunic with subtle fur lining at the cuffs, black undershirt, and holds a brass ink-stained quill or leather folio., sealing a parchment letter with melted red wax under golden lamp glow in s1. Nicolau Maquiavel: Italian man in his early 40s, sharp angular jaw, intense hollow brown eyes, thin pressed lips, short cropped receding dark brown hair, clean-shaven. Wears a high-collared dark crimson wool Renaissance scholar tunic with subtle fur lining at the cuffs, black undershirt, and holds a brass ink-stained quill or leather folio. setting: A dim 16th-century Italian scholar study chamber, heavy rustic oak table cluttered with open parchment codices, flickering brass oil lamps, stacked wax-sealed diplomatic missives, dark carved walnut wood-paneled walls, and a tall stone arched window showing the terracotta tiled roofs of Florence under late afternoon gloom. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c54": {
+    "tipo": "ia",
+    "seed": 191228218,
+    "prompt": "p1 stands in s1, looking through the tall arched window at dusk, hands clasped tightly behind his back, dramatic lantern light casting long shadows across oak furniture and scattered treaties. Nicolau Maquiavel: Italian man in his early 40s, sharp angular jaw, intense hollow brown eyes, thin pressed lips, short cropped receding dark brown hair, clean-shaven. Wears a high-collared dark crimson wool Renaissance scholar tunic with subtle fur lining at the cuffs, black undershirt, and holds a brass ink-stained quill or leather folio. setting: A dim 16th-century Italian scholar study chamber, heavy rustic oak table cluttered with open parchment codices, flickering brass oil lamps, stacked wax-sealed diplomatic missives, dark carved walnut wood-paneled walls, and a tall stone arched window showing the terracotta tiled roofs of Florence under late afternoon gloom. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c55": {
+    "tipo": "ia",
+    "seed": 1346247524,
+    "prompt": "Medium shot of p2 sitting on an iron-studded field chair in s3, leaning forward with predatory hazel eyes, right hand resting on the pommel of his sheathed blade. César Bórgia: Italian nobleman in his late 20s, pale skin, piercing predatory hazel eyes, sharp cheekbones, neatly trimmed pointed dark brown goatee and mustache, wavy collar-length dark hair. Wears an ornate black velvet doublet over hammered steel chest armor engraved with gold filigree, dark leather riding gloves, and a heavy gold signet ring. setting: A cavernous Italian Renaissance palace council hall, high vaulted frescoed ceilings depicting Roman battles, chequered black and white marble floor, heavy crimson damask draperies, tall wrought-iron torchères casting long flickering shadows, and an elevated carved wooden throne flanked by two stone columns. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c56": {
+    "tipo": "ia",
+    "seed": 191228218,
+    "prompt": "Extreme close-up of p1 hands at the oak table in s1, holding a sealed wax parchment letter over a burning candle flame, watchfully burning the corners. Nicolau Maquiavel: Italian man in his early 40s, sharp angular jaw, intense hollow brown eyes, thin pressed lips, short cropped receding dark brown hair, clean-shaven. Wears a high-collared dark crimson wool Renaissance scholar tunic with subtle fur lining at the cuffs, black undershirt, and holds a brass ink-stained quill or leather folio. setting: A dim 16th-century Italian scholar study chamber, heavy rustic oak table cluttered with open parchment codices, flickering brass oil lamps, stacked wax-sealed diplomatic missives, dark carved walnut wood-paneled walls, and a tall stone arched window showing the terracotta tiled roofs of Florence under late afternoon gloom. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c57": {
+    "tipo": "ia",
+    "seed": 1346247524,
+    "prompt": "Wide tracking shot of s3, p2 standing beside an open stone archway, surrounded by quiet armored guards holding halberds in deep shadows. César Bórgia: Italian nobleman in his late 20s, pale skin, piercing predatory hazel eyes, sharp cheekbones, neatly trimmed pointed dark brown goatee and mustache, wavy collar-length dark hair. Wears an ornate black velvet doublet over hammered steel chest armor engraved with gold filigree, dark leather riding gloves, and a heavy gold signet ring. setting: A cavernous Italian Renaissance palace council hall, high vaulted frescoed ceilings depicting Roman battles, chequered black and white marble floor, heavy crimson damask draperies, tall wrought-iron torchères casting long flickering shadows, and an elevated carved wooden throne flanked by two stone columns. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c58": {
+    "tipo": "ia",
+    "seed": 1570786123,
+    "prompt": "Grand medium shot of p5 in lavish ivory and gold vestments inside s3, hands extended in a theatrical blessing, bathed in warm divine lantern light. Papa Alexandre VI (Rodrigo Bórgia): Elderly Spanish-Italian man in his late 60s, heavy-set frame, hooked nose, shrewd sagging dark eyes, jowled clean-shaven face. Dressed in lavish papal vestments: an ivory silk cassock embroidered with heavy gold thread, a rich crimson velvet mozzetta with ermine fur trim, and a massive ruby pontifical ring on his index finger. setting: A cavernous Italian Renaissance palace council hall, high vaulted frescoed ceilings depicting Roman battles, chequered black and white marble floor, heavy crimson damask draperies, tall wrought-iron torchères casting long flickering shadows, and an elevated carved wooden throne flanked by two stone columns. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c59": {
+    "tipo": "ia",
+    "seed": 1570786123,
+    "prompt": "p5 sitting at a carved walnut desk in s3, dipping a quill into black ink while listening intently to a kneeling envoy whispering in his ear. Papa Alexandre VI (Rodrigo Bórgia): Elderly Spanish-Italian man in his late 60s, heavy-set frame, hooked nose, shrewd sagging dark eyes, jowled clean-shaven face. Dressed in lavish papal vestments: an ivory silk cassock embroidered with heavy gold thread, a rich crimson velvet mozzetta with ermine fur trim, and a massive ruby pontifical ring on his index finger. setting: A cavernous Italian Renaissance palace council hall, high vaulted frescoed ceilings depicting Roman battles, chequered black and white marble floor, heavy crimson damask draperies, tall wrought-iron torchères casting long flickering shadows, and an elevated carved wooden throne flanked by two stone columns. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c60": {
+    "tipo": "ia",
+    "seed": 191228218,
+    "prompt": "Silhouette of p1 in s1 beside the tall stone window, the late afternoon sky turning to deep indigo over the rooftops of Florence. Nicolau Maquiavel: Italian man in his early 40s, sharp angular jaw, intense hollow brown eyes, thin pressed lips, short cropped receding dark brown hair, clean-shaven. Wears a high-collared dark crimson wool Renaissance scholar tunic with subtle fur lining at the cuffs, black undershirt, and holds a brass ink-stained quill or leather folio. setting: A dim 16th-century Italian scholar study chamber, heavy rustic oak table cluttered with open parchment codices, flickering brass oil lamps, stacked wax-sealed diplomatic missives, dark carved walnut wood-paneled walls, and a tall stone arched window showing the terracotta tiled roofs of Florence under late afternoon gloom. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c61": {
+    "tipo": "ia",
+    "seed": 408405206,
+    "prompt": "Extreme wide shot of a violent river overflowing earthen banks in Renaissance Italy, murky brown floodwater tearing away a wooden footbridge under pouring rain, s6. setting: A wild riverbank during a raging spring flood, violent muddy churning brown waters tearing through broken wooden floodgates and earthen dikes, uprooted willow trees floating downstream, under a stormy turbulent bruised sky with heavy driving rain. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c62": {
+    "tipo": "ia",
+    "seed": 1456563536,
+    "prompt": "Wide angle shot of muddy riverbanks where broken wooden dikes lie smashed by raging current, dark storm clouds rolling low over distant Tuscan hills, s6. setting: A wild riverbank during a raging spring flood, violent muddy churning brown waters tearing through broken wooden floodgates and earthen dikes, uprooted willow trees floating downstream, under a stormy turbulent bruised sky with heavy driving rain. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c63": {
+    "tipo": "ia",
+    "seed": 191228218,
+    "prompt": "Medium shot of p1 standing beside a tall stone arched window, watching the rain strike the glass, quill pen resting idle on the dark walnut desk, s1. Nicolau Maquiavel: Italian man in his early 40s, sharp angular jaw, intense hollow brown eyes, thin pressed lips, short cropped receding dark brown hair, clean-shaven. Wears a high-collared dark crimson wool Renaissance scholar tunic with subtle fur lining at the cuffs, black undershirt, and holds a brass ink-stained quill or leather folio. setting: A dim 16th-century Italian scholar study chamber, heavy rustic oak table cluttered with open parchment codices, flickering brass oil lamps, stacked wax-sealed diplomatic missives, dark carved walnut wood-paneled walls, and a tall stone arched window showing the terracotta tiled roofs of Florence under late afternoon gloom. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c64": {
+    "tipo": "ia",
+    "seed": 1621065296,
+    "prompt": "Low angle dramatic shot of heavy war banners snapping violently in the wind atop fortified battlements, stormy horizon behind stone crenellations, s5. setting: Crumbling medieval defensive stone battlements overlooking a wide Italian valley, shattered parapets from cannon fire, smoking embers, wooden siege ladders splintered against stone, and heavy bronze cannon barrels pointed down at misty ravines. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c65": {
+    "tipo": "ia",
+    "seed": 1741372151,
+    "prompt": "Medium shot inside a palatial chamber where an elderly pontiff in silver-embroidered crimson robes leans forcefully over an open war map spread on marble, s3. setting: A cavernous Italian Renaissance palace council hall, high vaulted frescoed ceilings depicting Roman battles, chequered black and white marble floor, heavy crimson damask draperies, tall wrought-iron torchères casting long flickering shadows, and an elevated carved wooden throne flanked by two stone columns. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c66": {
+    "tipo": "ia",
+    "seed": 191228218,
+    "prompt": "Wide shot of p1 rolling up a diplomatic missive on the rustic oak table, pressing a brass seal into hot red wax under golden lamp light, s1. Nicolau Maquiavel: Italian man in his early 40s, sharp angular jaw, intense hollow brown eyes, thin pressed lips, short cropped receding dark brown hair, clean-shaven. Wears a high-collared dark crimson wool Renaissance scholar tunic with subtle fur lining at the cuffs, black undershirt, and holds a brass ink-stained quill or leather folio. setting: A dim 16th-century Italian scholar study chamber, heavy rustic oak table cluttered with open parchment codices, flickering brass oil lamps, stacked wax-sealed diplomatic missives, dark carved walnut wood-paneled walls, and a tall stone arched window showing the terracotta tiled roofs of Florence under late afternoon gloom. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c72": {
+    "tipo": "ia",
+    "seed": 231746286,
+    "prompt": "Wide shot of armor-clad cavalry marching through the stone gates of Milan, banners rustling in the wind, citizens watching warily from stone balconies. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c73": {
+    "tipo": "ia",
+    "seed": 1581413486,
+    "prompt": "Extreme wide shot of stone battlements of a medieval fortress under cannon smoke, mercenary infantry advancing with pikes across a muddy moat. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c74": {
+    "tipo": "ia",
+    "seed": 344953706,
+    "prompt": "Over the shoulder shot of a commander in gleaming plate armor receiving a ceremonial staff inside a grand Vatican chamber lit by tall candelabras. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c75": {
+    "tipo": "ia",
+    "seed": 1006182317,
+    "prompt": "Cinematic wide shot of an army encamped outside the medieval walls of Faenza at dawn, siege engines positioned on rocky ground, morning mist rolling in. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c76": {
+    "tipo": "ia",
+    "seed": 1519680043,
+    "prompt": "Low angle dramatic shot of smoke rising above broken city gates after an assault, soldiers carrying standards through ruined archways. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c77": {
+    "tipo": "ia",
+    "seed": 1474655135,
+    "prompt": "Medium shot of sentries looking outward from the high ramparts of Urbino castle as a small mounted vanguard approaches under twilight fog. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c78": {
+    "tipo": "ia",
+    "seed": 483515062,
+    "prompt": "Macro close-up of Leonardo da Vinci's hands drawing defensive bastions and canals on parchment with ink, compass and charcoal nearby on a rough wooden table. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c79": {
+    "tipo": "ia",
+    "seed": 1543071479,
+    "prompt": "Close-up of three armored condottieri conferring in whispered secrecy around a table in a dimly lit stone vault, faces half-concealed in shadow. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c80": {
+    "tipo": "ia",
+    "seed": 196109338,
+    "prompt": "Medium shot of Cesare sitting calmly beside a heavy fireplace at Imola, studying letters, expression completely cold and calculated. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c81": {
+    "tipo": "ia",
+    "seed": 239044729,
+    "prompt": "Dramatic low angle shot of an ornate palace doorway slamming shut, armored guards stepping forward with raised halberds in a shadowy corridor. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c82": {
+    "tipo": "ia",
+    "seed": 193783776,
+    "prompt": "Over the shoulder shot of Machiavelli writing rapid dispatches by candlelight, his gaze fixed on an adjoining hall where guards stand at attention. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c83": {
+    "tipo": "ia",
+    "seed": 25341100,
+    "prompt": "Extreme wide shot of Castel Sant'Angelo under a storm-swept sky in Rome, rain beating against stone parapets, distant lightning illuminating the Tiber. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c84": {
+    "tipo": "ia",
+    "seed": 201941469,
+    "prompt": "Medium close-up of a sick, pale Cesare Borgia resting against pillows, negotiating with a stern, cloaked cardinal whose face remains calculating. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c85": {
+    "tipo": "ia",
+    "seed": 1032640656,
+    "prompt": "Silhouette of a prisoner being marched in chains along the high stone ramparts of an imposing Spanish castle at sunset. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c86": {
+    "tipo": "ia",
+    "seed": 828239647,
+    "prompt": "Wide shot of a cloaked fugitive galloping on horseback across rugged, rocky northern Spanish hills under a gray, mist-covered morning sky. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c87": {
+    "tipo": "ia",
+    "seed": 1028960973,
+    "prompt": "Action wide shot of a lone knight galloping violently through muddy terrain under torrential rain, lightning revealing enemy lances waiting in ambush. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c88": {
+    "tipo": "ia",
+    "seed": 321950621,
+    "prompt": "Low angle shot of an ancient stone tomb outside the Church of Santa Maria in Viana, wet paving stones reflecting cold morning grayness. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c89": {
+    "tipo": "ia",
+    "seed": 1153687082,
+    "prompt": "Close-up of Machiavelli's hands dipping a quill into ink, writing deliberately on thick parchment in a study lit by tallow candles. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c90": {
+    "tipo": "ia",
+    "seed": 110820154,
+    "prompt": "Over the shoulder shot looking at an empty papal throne carved of dark wood and gilded accents in a cavernous stone council chamber. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c91": {
+    "tipo": "ia",
+    "seed": 982265787,
+    "prompt": "Macro shot of a fallen silver goblet spilled across a dark banquet table, reflections of candlelight on polished marble floors. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c92": {
+    "tipo": "ia",
+    "seed": 806282489,
+    "prompt": "Extreme wide shot of the rugged Spanish countryside outside Viana at dawn, silent wind blowing across open fields and historic castle ruins. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c93": {
+    "tipo": "ia",
+    "seed": 1294408855,
+    "prompt": "Cinematic close-up of a sculpted marble bust of a Renaissance warrior, side-lit with harsh contrast, gaze lost in the dark shadows. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "a1": {
+    "tipo": "ia"
+  },
+  "a2": {
+    "tipo": "foto",
+    "arquivo": "File:RenatoSoares ônibusturístico Gramado RS (27030946738).jpg",
+    "autor": "MTur Destinos",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:RenatoSoares_%C3%B4nibustur%C3%ADstico_Gramado_RS_(27030946738).jpg"
+  },
+  "a3": {
+    "tipo": "ia"
+  },
+  "a4": {
+    "tipo": "ia"
+  },
+  "a5": {
+    "tipo": "ia"
+  },
+  "a6": {
+    "tipo": "ia"
+  }
+}
