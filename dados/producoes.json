@@ -737,5 +737,36 @@
     "status": "escolhido",
     "slug": "o-principe",
     "roteiro_tentativa": "2026-12-10T22:41:50.354835-03:00"
+  },
+  {
+    "id": "2026-12-14",
+    "data_video": "2026-12-14",
+    "tema": "Liderança e gestão para executivos",
+    "publico": "líderes, gestores e executivos",
+    "opcoes": [
+      {
+        "titulo": "Pai Rico, Pai Pobre",
+        "autor": "",
+        "por_que": "Pedido seu com /livro",
+        "da_fila": true
+      },
+      {
+        "titulo": "Princípios",
+        "autor": "Ray Dalio",
+        "por_que": "Ensina a criar uma cultura corporativa baseada em transparência radical e tomada de decisão orientada por dados.",
+        "historia_real": "A quase falência da Bridgewater Associates nos anos 1980 devido a um erro de previsão de Dalio, forçando-o a reinventar seu modelo de gestão do zero.",
+        "da_fila": false
+      },
+      {
+        "titulo": "Os Cinco Desafios das Equipes",
+        "autor": "Patrick Lencioni",
+        "por_que": "Usa uma narrativa prática para diagnosticar as disfunções crônicas que sabotam a colaboração e a confiança entre executivos.",
+        "historia_real": "O desastre de comunicação da NASA na tragédia do Ônibus Espacial Challenger em 1986, onde a falta de confiança e medo de retaliação calaram os engenheiros.",
+        "da_fila": false
+      }
+    ],
+    "escolhido": null,
+    "limite": "2026-12-12T20:00:00-03:00",
+    "status": "opcoes_enviadas"
   }
 ]
