@@ -10,7 +10,7 @@ on:
   # Os horários abaixo cuidam do que depende do relógio (opções, prazo da escolha, madrugada).
   schedule:
     - cron: "5 10,16,23 * * *"                # 07h05, 13h05 e 20h05 (limite da escolha): opções e escolhas
-    - cron: "25 8 * * *"                      # 05h25: produção (logo depois de a cota do Gemini renovar, 08h UTC)
+    - cron: "25 8,9,10 * * *"                 # 05h25, 06h25, 07h25: produção (repetido porque o GitHub às vezes pula um horário)
     - cron: "35 0,2,4,6 * * *"                # 21h35, 23h35, 1h35, 3h35: escreve o roteiro de amanhã (só Gemini)
   workflow_dispatch:
     inputs:

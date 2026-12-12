@@ -158,7 +158,12 @@ def tick() -> None:
     # 05h-09h: a cota do Gemini (08h UTC) e a das imagens (00h UTC) já renovaram e dá tempo antes das 12h
     madrugada = 5 <= agora().hour < 9 or os.environ.get("FORCAR_PRODUCAO") == "1"
     # fora da janela da manhã, só produz o que foi segurado de propósito até um horário (produzir_apos)
-    produzir = [p["id"] for p in agenda.a_produzir() if madrugada or p.get("produzir_apos")]
+    # o GitHub às vezes pula o horário das 05h25: depois das 5h, qualquer rodada produz o vídeo de hoje
+    # (ou um atrasado) que ainda não foi feito, em vez de esperar o dia seguinte
+    hoje = agora().date()
+    atrasado = lambda p: (dt.date.fromisoformat(p["data_video"]) < hoje
+                          or (dt.date.fromisoformat(p["data_video"]) == hoje and agora().hour >= 5))
+    produzir = [p["id"] for p in agenda.a_produzir() if madrugada or p.get("produzir_apos") or atrasado(p)]
     produzir = sorted(set(produzir) | forcar)
     if os.environ.get("PRODUZIR_ID"):
         produzir = [os.environ["PRODUZIR_ID"]]
