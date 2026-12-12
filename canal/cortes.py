@@ -1,6 +1,8 @@
 """Cortes verticais (Shorts) e miniatura (thumbnail)."""
 from __future__ import annotations
 
+import math
+import re
 from pathlib import Path
 
 import numpy as np
@@ -147,6 +149,80 @@ def _cartao_final_vertical(fundo: Path, destino: Path, canal: str) -> Path:
     return destino
 
 
+# ---------------------------------------------------------------- imagens dos Shorts casadas com a fala
+_STOP = set("""a o os as de da do das dos e é em no na nos nas um uma uns umas que se por para com como mais mas
+ao aos à às seu sua seus suas ele ela eles elas isso esse essa este esta isto não sim foi ser era são há ter tem
+quando onde porque pois já ou também muito muita sobre entre até sem pelo pela pelos pelas lhe lhes você vocês
+cada todo toda todos todas qual quais quem mesmo mesma ainda depois antes assim então nunca sempre canal filme
+completo livro inteiro história real toque link aqui embaixo""".split())
+_USADAS: set[str] = set()      # cenas já usadas pelos Shorts deste vídeo (evita os 3 iguais)
+
+
+def _termos(t: str) -> set[str]:
+    return {w[:6] for w in re.findall(r"[a-zà-úç]+", t.lower()) if len(w) > 3 and w not in _STOP}
+
+
+def _trechos(texto: str, alvo: int = 30) -> list[str]:
+    """Divide a fala em "parágrafos" de ~30 palavras (cerca de 12 s), sem quebrar frases."""
+    frases = [f for f in re.split(r"(?<=[.!?])\s+", texto.strip()) if f]
+    grupos, atual = [], []
+    for fr in frases:
+        atual.append(fr)
+        if len(" ".join(atual).split()) >= alvo:
+            grupos.append(" ".join(atual))
+            atual = []
+    if atual:
+        if grupos and len(" ".join(atual).split()) < alvo / 2:
+            grupos[-1] += " " + " ".join(atual)
+        else:
+            grupos.append(" ".join(atual))
+    return grupos
+
+
+def _cenas_com_imagem(roteiro: dict, pasta_img: Path, manifesto: dict) -> list[dict]:
+    cenas = []
+    for parte in roteiro.get("partes", []):
+        for c in parte.get("cenas", []):
+            info = manifesto.get(c["id"], {})
+            if info.get("tipo") in ("ia", "foto") and (pasta_img / f"{c['id']}.jpg").exists():
+                extras = [pasta_img / e for e in info.get("extras", []) if (pasta_img / e).exists()]
+                cenas.append({"id": c["id"], "termos": _termos(c.get("narracao", "") + " " + c.get("capitulo", "")),
+                              "imgs": [pasta_img / f"{c['id']}.jpg", *extras]})
+    return cenas
+
+
+def _escolher_imagens(texto: str, palavras: list[dict], dur_voz: float, cenas: list[dict]) -> list[tuple]:
+    """Para cada trecho da fala, a cena do vídeo que fala da mesma coisa. Devolve (imagem, duração, id)."""
+    trechos = _trechos(texto)
+    total = max(1, sum(len(t.split()) for t in trechos))
+    usadas_aqui, saida, acum, t0 = set(), [], 0, 0.0
+    for i, tr in enumerate(trechos):
+        acum += len(tr.split())
+        if i == len(trechos) - 1 or not palavras:
+            t1 = dur_voz + 0.3 if i == len(trechos) - 1 else dur_voz * acum / total
+        else:
+            t1 = palavras[min(len(palavras) - 1, round(len(palavras) * acum / total) - 1)]["fim"]
+        q = _termos(tr)
+        melhor, nota_m = None, -1.0
+        for c in cenas:
+            if c["id"] in usadas_aqui:
+                continue
+            nota = len(q & c["termos"]) / math.sqrt(len(c["termos"]) + 4)
+            if c["id"] in _USADAS:
+                nota *= 0.4
+            if nota > nota_m:
+                melhor, nota_m = c, nota
+        if melhor is None:
+            break
+        usadas_aqui.add(melhor["id"])
+        _USADAS.add(melhor["id"])
+        dur = max(1.0, t1 - t0)
+        imgs = melhor["imgs"][:2] if dur > 9 else melhor["imgs"][:1]   # 1 ou 2 imagens da MESMA cena
+        saida += [(img, dur / len(imgs), melhor["id"]) for img in imgs]
+        t0 = t1
+    return saida
+
+
 def gerar_short(roteiro: dict, short: dict, n: int, pasta_img: Path, manifesto: dict, pasta_out: Path) -> Path | None:
     """Short com mini-roteiro próprio (gancho → revelação → convite), imagens das cenas e tela final."""
     import asyncio
@@ -157,19 +233,16 @@ def gerar_short(roteiro: dict, short: dict, n: int, pasta_img: Path, manifesto: 
     mp3 = tmp / "voz.mp3"
     palavras = asyncio.run(narracao._edge(short["narracao"], mp3, cfg["narracao"]["voz_edge"], "+4%"))
     dur_voz = montagem._ler_audio(mp3).shape[0] / montagem.SR
-    imgs = []
-    for cid in short.get("imagens_de", []):
-        info = manifesto.get(cid, {})
-        for nome in [f"{cid}.jpg"] + info.get("extras", []):
-            if (pasta_img / nome).exists():
-                imgs.append(pasta_img / nome)
-    if not imgs:
+    if n == 1:
+        _USADAS.clear()
+    escolha = _escolher_imagens(short["narracao"], palavras, dur_voz, _cenas_com_imagem(roteiro, pasta_img, manifesto))
+    if not escolha:
         return None
-    por = max(2.2, min(5.0, dur_voz / max(1, len(imgs))))
-    precisa = max(1, int(np.ceil(dur_voz / por)))
-    imgs = (imgs * (precisa // len(imgs) + 1))[:precisa]     # repete as imagens se a fala for longa
+    imgs = [e[0] for e in escolha]
+    ids_usados = sorted({e[2] for e in escolha})
+    log(f"Short {n}: {len(imgs)} imagens das cenas {', '.join(ids_usados)}")
     clipes = []
-    for i, img in enumerate(imgs):
+    for i, (img, por, _) in enumerate(escolha):
         q = _quadro_vertical(img, tmp / f"q{i}.jpg")
         destino = tmp / f"s{i:02d}.mp4"
         rodar(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-i", str(q), "-t", f"{por:.3f}", "-vf",
@@ -186,7 +259,7 @@ def gerar_short(roteiro: dict, short: dict, n: int, pasta_img: Path, manifesto: 
     lista.write_text("".join(f"file '{c.name}'\n" for c in clipes))
     mudo = tmp / "mudo.mp4"
     rodar(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lista), "-c", "copy", str(mudo)])
-    total = por * len(imgs) + 3.2
+    total = sum(e[1] for e in escolha) + 3.2
     voz = np.zeros(int(montagem.SR * (total + 0.5)), dtype=np.float32)
     a = montagem._ler_audio(mp3)
     voz[: len(a)] += a[: len(voz)]
@@ -199,7 +272,7 @@ def gerar_short(roteiro: dict, short: dict, n: int, pasta_img: Path, manifesto: 
     wav = tmp / "audio.wav"
     montagem._gravar_wav(mix, wav)
     itens = [{"offset": 0.0, "palavras": montagem.pontuar(palavras, short["narracao"])}]
-    rot = [(0.0, total - 3.2)] if any(manifesto.get(c, {}).get("tipo") == "ia" for c in short.get("imagens_de", [])) else []
+    rot = [(0.0, total - 3.2)] if any(manifesto.get(c, {}).get("tipo") == "ia" for c in ids_usados) else []
     ass = montagem.legenda_ass(itens, rot, tmp / "leg.ass", W, H, vertical=True,
                                ganchos=[(0, 3.5, short.get("gancho", ""))])
     destino = pasta_out / f"corte{n}.mp4"
