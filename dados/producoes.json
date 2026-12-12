@@ -734,7 +734,7 @@
     ],
     "escolhido": 1,
     "limite": "2026-12-09T20:00:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "slug": "o-principe",
     "roteiro_tentativa": "2026-12-10T22:41:50.354835-03:00",
     "inicio": "2026-12-12T08:46:23.243110-03:00",
@@ -814,7 +814,19 @@
         }
       ],
       "comentario": "Maquiavel afirma que manter a palavra empenhada nem sempre garante a sobrevivência de quem governa. Na sua opinião, a liderança moderna ainda exige o pragmatismo impiedoso de César Bórgia ou a ética e a transparência tornaram essas regras obsoletas?"
-    }
+    },
+    "youtube": "1xPusG4Bebs",
+    "shorts_ids": [
+      "Lbf7kXZ56_k",
+      "bLXmr82hZ4s",
+      "sbEgIQB5rTM"
+    ],
+    "shorts": [
+      "Lbf7kXZ56_k",
+      "bLXmr82hZ4s",
+      "sbEgIQB5rTM"
+    ],
+    "publica_em": "2026-12-12T16:39:06.820281-03:00"
   },
   {
     "id": "2026-12-14",
