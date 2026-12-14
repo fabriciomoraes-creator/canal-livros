@@ -857,11 +857,87 @@
     ],
     "escolhido": 1,
     "limite": "2026-12-12T20:00:00-03:00",
-    "status": "produzindo",
+    "status": "aguardando_aprovacao",
     "slug": "principios",
     "roteiro_tentativa": "2026-12-13T20:55:17.039443-03:00",
-    "inicio": "2026-12-14T11:49:49.908966-03:00",
-    "falhou": false
+    "inicio": "2026-12-14T11:50:37.589159-03:00",
+    "falhou": false,
+    "release": "https://github.com/fabriciomoraes-creator/canal-livros/releases/tag/video-2026-12-14",
+    "publicacao": {
+      "titulo": "Princípios: Como Errar Feio Pode Salvar Sua Vida",
+      "descricao": "Em 1982, um jovem investidor foi à televisão nacional garantir que a economia global enfrentaria um colapso sem precedentes. Ele apostou tudo o que tinha nessa previsão. O mercado disparou no maior ciclo de alta de uma geração, destruindo sua empresa e forçando-o a demitir todos os seus funcionários até precisar de um empréstimo do próprio pai para pagar as contas de casa.\n\nEssa humilhação devastadora deu origem a uma das filosofias de tomada de decisão mais influentes do mundo contemporâneo. Em vez de culpar o azar ou alimentar o orgulho ferido, ele transformou o próprio fracasso em uma dissecação metódica da realidade, criando regras claras para neutralizar pontos cegos e desarmar as armadilhas biológicas do ego.\n\nNeste documentário cinematográfico, você acompanha a reconstrução completa dessas lições baseadas na obra monumental de Ray Dalio. Descubra como a transparência radical, o processo rigoroso de cinco etapas e a busca deliberada por discordâncias honestas podem transformar a dor do erro no mecanismo mais potente de evolução pessoal e profissional.\n\n⏱️ Capítulos\n00:00 Abertura\n00:40 O livro e o autor\n01:53 A Forja da Falência\n03:32 Hiper-realismo e Leis da Natureza\n05:37 A Equação da Dor\n07:25 O Processo em Cinco Etapas\n09:47 A Guerra dos Dois Cérebros\n11:57 Mente Aberta Radical\n14:14 Verdade e Transparência Radicais\n16:29 Meritocracia de Ideias\n18:42 Ponderação por Credibilidade\n20:50 A Organização como Máquina\n22:56 Alinhamento de Pessoas e Funções\n24:56 Sistematização e Tomada de Decisão\n27:59 A Ilusão do Controle\n29:09 A Máquina e os Homens\n31:52 O Estrondo no Vácuo\n33:24 O Bote Salva-Vidas\n35:45 O Retorno pelo Fogo\n37:17 A Lição dos Princípios\n38:30 O Diagnóstico Final\n\n📖 Livro: Princípios — Ray Dalio\nEste vídeo é um resumo com palavras próprias, feito para estimular a leitura da obra original.\n\n📚 Fontes da história real:\n• https://en.wikipedia.org/wiki/Apollo_13\n\n📷 Créditos das imagens reais (Wikimedia Commons, licenças livres):\n• Earth-moon.jpg — Apollo 8 crewmember Bill Anders — Public domain — https://commons.wikimedia.org/wiki/File:Earth-moon.jpg\n• Apollo 13 launch (S70-34852).jpg — NASA — Public domain — https://commons.wikimedia.org/wiki/File:Apollo_13_launch_(S70-34852).jpg\n• 1970 Mission Control Apollo 13.jpg — NASA — Public domain — https://commons.wikimedia.org/wiki/File:1970_Mission_Control_Apollo_13.jpg\n• Apollo 13 Crew before launch - S70-34767.jpg — NASA — Public domain — https://commons.wikimedia.org/wiki/File:Apollo_13_Crew_before_launch_-_S70-34767.jpg\n• Apollo 13 Saturn V during rollout.jpg — NASA — Public domain — https://commons.wikimedia.org/wiki/File:Apollo_13_Saturn_V_during_rollout.jpg\n• Lovell and Haise geology training (S70-20253).jpg — NASA — Public domain — https://commons.wikimedia.org/wiki/File:Lovell_and_Haise_geology_training_(S70-20253).jpg\n• Apollo13 apparatus.jpg — Kim Dismukes — Public domain — https://commons.wikimedia.org/wiki/File:Apollo13_apparatus.jpg\n• Mission Control Celebrates - GPN-2000-001313.jpg — NASA — Public domain — https://commons.wikimedia.org/wiki/File:Mission_Control_Celebrates_-_GPN-2000-001313.jpg\n• Apollo 13 LM undocking (AS13-59-8566) (cropped).jpg — Project Apollo Archive — Public domain — https://commons.wikimedia.org/wiki/File:Apollo_13_LM_undocking_(AS13-59-8566)_(cropped).jpg\n• Apollo 13 Hasselblad image from film magazine 62-JJ (cropped).jpg — Jack Swigert / NASA — Public domain — https://commons.wikimedia.org/wiki/File:Apollo_13_Hasselblad_image_from_film_magazine_62-JJ_(cropped).jpg\n• Honeycomb panel test (S70-41982).jpg — NASA — Public domain — https://commons.wikimedia.org/wiki/File:Honeycomb_panel_test_(S70-41982).jpg\n• Honeycomb panel test (S70-41983).jpg — NASA — Public domain — https://commons.wikimedia.org/wiki/File:Honeycomb_panel_test_(S70-41983).jpg\n• Apollo 13 Astronauts on the U.S.S. Iwo Jima - GPN-2002-000054.jpg — NASA — Public domain — https://commons.wikimedia.org/wiki/File:Apollo_13_Astronauts_on_the_U.S.S._Iwo_Jima_-_GPN-2002-000054.jpg\n• Apollo 13 Mailbox at Mission Control.jpg — NASA — Public domain — https://commons.wikimedia.org/wiki/File:Apollo_13_Mailbox_at_Mission_Control.jpg\n• President Richard Nixon speaks before awarding the Apollo 13 astronauts the Presidential Medal of Freedom.jpg — NASA — Public domain — https://commons.wikimedia.org/wiki/File:President_Richard_Nixon_speaks_before_awarding_the_Apollo_13_astronauts_the_Presidential_Medal_of_Freedom.jpg\n• Apollo 14 redesigned oxygen tank (S71-16745).jpg — NASA artist — Public domain — https://commons.wikimedia.org/wiki/File:Apollo_14_redesigned_oxygen_tank_(S71-16745).jpg\n• Apollo 13 Prime Crew.jpg — NASA — Public domain — https://commons.wikimedia.org/wiki/File:Apollo_13_Prime_Crew.jpg\n• APOLLO 13 LUNAR PLAQUE replica.jpg — Image: Vybr8 Plaque: Jack Kinzler of NASA — Public domain — https://commons.wikimedia.org/wiki/File:APOLLO_13_LUNAR_PLAQUE_replica.jpg\n• Apollo 13-insignia.png — NASA — Public domain — https://commons.wikimedia.org/wiki/File:Apollo_13-insignia.png\n• Apollo13 splashdown.jpg — NASA — Public domain — https://commons.wikimedia.org/wiki/File:Apollo13_splashdown.jpg\n• Jim Lovell newspaper.jpg — NASA — Public domain — https://commons.wikimedia.org/wiki/File:Jim_Lovell_newspaper.jpg\n• Solar system.jpg — NASA/JPL — Public domain — https://commons.wikimedia.org/wiki/File:Solar_system.jpg\n• Web Summit 2018 - Forum - Day 2, November 7 HM1 7481 (44858045925).jpg — Web Summit — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Web_Summit_2018_-_Forum_-_Day_2,_November_7_HM1_7481_(44858045925).jpg\n• Apollo 13 Flown Silver Robbins Medallion (SN-354).jpg — Struck by Robbins Company for NASA — Public domain — https://commons.wikimedia.org/wiki/File:Apollo_13_Flown_Silver_Robbins_Medallion_(SN-354).jpg\n\n🎨 Cenas marcadas como \"Recriação ilustrativa\" foram geradas por inteligência artificial.\n\n🎵 Trilha sonora original composta para o canal.\n\n#principios #raydalio #livroprincipios #tomadadedecisao #gestaodepessoas",
+      "tags": [
+        "principios",
+        "ray dalio",
+        "livro principios",
+        "tomada de decisao",
+        "gestao de pessoas",
+        "desenvolvimento pessoal",
+        "sucesso financeiro",
+        "hiper-realismo",
+        "investimentos",
+        "livros em cena",
+        "resumo de livros",
+        "lideranca",
+        "inteligencia emocional",
+        "mente aberta radical",
+        "meritocracia de ideias"
+      ],
+      "shorts": [
+        {
+          "arquivo": "corte1.mp4",
+          "titulo": "O Erro de Milhões que Mudou Tudo #shorts",
+          "descricao": "Ele apostou toda a sua empresa em uma certeza absoluta na televisão americana e perdeu cada centavo. Descubra como essa ruína forçou a criação de uma das mentes mais brilhantes do mercado.\n\n🎬 O filme completo, com o livro inteiro e a história real, está no canal Livros em Cena.\n\n#principios #raydalio #fracasso #investimentos #decisoes",
+          "tags": [
+            "shorts",
+            "principios",
+            "ray dalio",
+            "investimentos",
+            "licoes de vida",
+            "fracasso",
+            "resiliencia",
+            "mindset",
+            "economia",
+            "historia real"
+          ]
+        },
+        {
+          "arquivo": "corte2.mp4",
+          "titulo": "Por Que Você Odeia Estar Errado? #shorts",
+          "descricao": "Existe uma batalha silenciosa acontecendo dentro do seu crânio toda vez que alguém aponta uma falha sua. Entenda como vencer seus pontos cegos biológicos.\n\n🎬 O filme completo, com o livro inteiro e a história real, está no canal Livros em Cena.\n\n#principios #neurociencia #ego #psicologia #lideranca",
+          "tags": [
+            "shorts",
+            "principios",
+            "ego",
+            "neurociencia",
+            "inteligencia emocional",
+            "autocontrole",
+            "lideranca",
+            "desenvolvimento pessoal",
+            "comportamento",
+            "psicologia"
+          ]
+        },
+        {
+          "arquivo": "corte3.mp4",
+          "titulo": "Ele Falou a Verdade e Não Foi Demitido #shorts",
+          "descricao": "Criticar o próprio fundador da empresa em público deveria custar o emprego de qualquer um. Mas aqui a transparência radical virou a arma mais lucrativa do negócio.\n\n🎬 O filme completo, com o livro inteiro e a história real, está no canal Livros em Cena.\n\n#principios #raydalio #carreira #trabalho #gestao",
+          "tags": [
+            "shorts",
+            "principios",
+            "ray dalio",
+            "carreira",
+            "transparencia radical",
+            "gestao de pessoas",
+            "cultura corporativa",
+            "lideranca",
+            "sucesso",
+            "verdade"
+          ]
+        }
+      ],
+      "comentario": "Quando foi a última vez que você teve certeza absoluta sobre algo e quebrou a cara feio? Você conseguiu encarar o erro para aprender com ele ou preferiu culpar as circunstâncias? Me conta aqui embaixo como você lida com a dor de estar errado."
+    }
   },
   {
     "id": "2026-12-16",
