@@ -1,0 +1,73 @@
+{
+  "personagens": [
+    {
+      "id": "p1",
+      "nome": "Ray Dalio (Anos 80)",
+      "papel": "Investidor obstinado em crise e reconstrução inicial",
+      "ficha": "Caucasian man in his early 30s, lean build, tired intelligent eyes, light brown wavy hair parted on the side, clean-shaven with faint stubble, wearing an oversized beige 1980s trench coat over a wrinkled blue dress shirt, unbuttoned collar, no tie, carrying a battered leather briefcase.",
+      "seed": 1047969339
+    },
+    {
+      "id": "p2",
+      "nome": "Ray Dalio (Maduro)",
+      "papel": "Fundador, arquiteto de princípios e observador de sistemas",
+      "ficha": "Caucasian man in his late 50s, sharp perceptive gaze, thinning silver-grey hair combed back, slight crow's feet, clean-shaven, wearing a tailored charcoal wool sweater over an open-collar white shirt, tortoiseshell reading glasses hanging on a neck cord.",
+      "seed": 1315684347
+    },
+    {
+      "id": "p3",
+      "nome": "Marcus, o Analista Crítico",
+      "papel": "Analista júnior corajoso que desafia a liderança",
+      "ficha": "Black man in his late 20s, short sharp fade haircut, intense analytical expression, thin rectangular spectacles, wearing a crisp navy-blue Oxford button-up with rolled-up sleeves, a stainless steel minimalist wristwatch.",
+      "seed": 101889042
+    },
+    {
+      "id": "p4",
+      "nome": "Dra. Elena Vance",
+      "papel": "Especialista sênior em comitê de risco e discordância ponderada",
+      "ficha": "East Asian woman in her late 40s, sleek black bob haircut with straight bangs, poised and firm posture, wearing an olive-green tailored blazer over a cream silk blouse, subtle silver stud earrings.",
+      "seed": 281820260
+    }
+  ],
+  "cenarios": [
+    {
+      "id": "s1",
+      "nome": "Apartamento/Escritório Improvisado (1982)",
+      "ficha": "Cramped 1980s converted brownstone apartment office, wooden floorboards with peeling varnish, paper financial ledgers piled haphazardly, glowing beige CRT monitor humming in the corner, heavy dim desk lamp casting warm amber pools, rain streaking across dark window panes."
+    },
+    {
+      "id": "s2",
+      "nome": "Sala de Decisão em Vidro (Sede Bridgewater)",
+      "ficha": "Ultra-modern woodland corporate boardroom, floor-to-ceiling glass walls overlooking dense autumn Connecticut trees, long natural-edge walnut table, omnidirectional conference microphones mounted on black stands, digital tablets glowing quietly, crisp architectural lighting."
+    },
+    {
+      "id": "s3",
+      "nome": "O Auditório da Verdade Radical",
+      "ficha": "Minimalist corporate amphitheater, tiered dark oak seating rows, diffused overhead recessed LED lighting, wall-mounted panoramic screens displaying real-time voting data and metrics, atmosphere of tense intellectual confrontation."
+    },
+    {
+      "id": "s4",
+      "nome": "Savana Africana (Metáfora da Realidade)",
+      "ficha": "Vast African savanna plain under harsh dry midday sun, golden parched grass, acacia trees on the distant horizon, dusty earth, dramatic natural lighting exposing raw biological predator-prey dynamics."
+    },
+    {
+      "id": "s5",
+      "nome": "Laboratório de Algoritmos e Dados",
+      "ficha": "Quiet high-tech institutional trading room, multiple dual-screen trading terminals showing cascading numeric code and correlation graphs, cool white lighting, glass marker boards covered in complex logic flowcharts and hand-drawn system equations."
+    }
+  ],
+  "ja_contado": [
+    "A seção inicial retrata o impacto brutal da previsão econômica errada de Ray Dalio em 1982 e a quase falência de sua empresa. O sofrimento de dispensar funcionários e recorrer a empréstimos familiares quebrou sua arrogância intelectual. Esse abalo transformou radicalmente sua postura mental, gerando a busca obstinada pela verdade factual que originou seus princípios.",
+    "Ray Dalio compreende que a realidade opera como uma engrenagem inflexível de causas e efeitos, alheia aos caprichos do ego humano. O exemplo da caça na savana ilustra que os sistemas naturais priorizam a evolução e o equilíbrio em vez de julgamentos morais. Para líderes e organizações, o hiper-realismo impõe a leitura fria dos dados como única base legítima para a adaptação e o progresso.",
+    "A seção 3 examina a reação psicológica diante de falhas críticas, transformando o pânico da autodefesa em uma autópsia analítica de causas raízes. Através do caso real do erro de cálculo milionário, demonstra-se a fórmula de que a dor combinada com a reflexão rigorosa gera progresso real. O princípio estabelece que tolerar o erro honesto e punir apenas o ocultamento constrói defesas institucionais permanentes.",
+    "A seção 4 detalha o processo de cinco etapas para transformar metas em realizações sistemáticas sem misturar diagnóstico e execução. Mostra-se como a confusão entre sintomas e causas profundas mantém empresas e pessoas presas em ciclos intermináveis de apagar incêndios. O método estabelece uma disciplina sequencial que transforma a superação de falhas em uma engenharia previsível de resultados.",
+    "A seção 5 desmistifica o combate interno entre o cérebro primitivo reativo e o córtex analítico diante de discordâncias intelectuais. Mostra-se como o impulso biológico de autodefesa cega executivos e cria falhas catastróficas ao tratar ideias contrárias como agressões físicas. O domínio dessa dualidade, através do convite intencional à contestação qualificada, estabelece a base para uma lucidez estratégica inabalável.",
+    "A seção 6 desmonta a ilusão da infalibilidade individual ao instituir a mente aberta radical como defesa contra pontos cegos inevitáveis. Por meio do confronto analítico entre especialistas opostos, o método comprova que a discordância ponderada busca a verdade em vez da vitória retórica. O processo protege capitais e instituições da armadilha mortal do pensamento de grupo corporativo.",
+    "A seção 7 estabelece a verdade e a transparência radicais como mecanismo para banir conversas de bastidores e politicagens corporativas. A prática de gravar todas as interações e proibir críticas pelas costas assegura que toda a organização opere sob os mesmos fatos expostos. O episódio do analista que confronta publicamente o fundador prova que a busca pela realidade deve sempre se sobrepor à hierarquia e ao ego.",
+    "A oitava seção desmonta os perigos tanto da autocracia cega quanto da democracia corporativa desinformada. Estabelece a meritocracia de ideias como o único sistema capaz de consagrar as melhores propostas com base em evidências e rigor lógico. Mostra como anular o peso da hierarquia permite que a inteligência técnica novata proteja a organização de falhas monumentais.",
+    "A seção desmonta a ilusão democrática nas decisões executivas ao instituir a ponderação por credibilidade como fiel da balança analítica. Explica que a validação de qualquer perspectiva exige histórico comprovado de entregas práticas e domínio dos princípios causais subjacentes. Mostra como o uso de algoritmos para ponderar votos protege a organização de retóricas vazias e ancora escolhas vitais na competência real.",
+    "A décima seção disseca a organização como uma máquina governada por cultura e pessoas, cabendo ao líder o papel de engenheiro analítico externo. Ao contrastar metas com resultados reais, o método separa falhas de desenho processual de deficiências de operadores individuais. O redesenho de fluxos substitui o heroísmo estéril por sistemas transparentes e escaláveis que garantem progresso contínuo.",
+    "A seção 11 detalha a importância de reconhecer a fiação mental inata dos indivíduos para alocá-los nas posições corretas. Demonstra que ferramentas psicométricas e cartões públicos de perfil eliminam ilusões sobre a eficácia de treinamentos superficiais para mudar traços essenciais. Enfatiza a coragem executiva de reposicionar ou desligar colaboradores desalinhados como condição indispensável para a harmonia e o alto desempenho.",
+    "A sistematização traduz critérios operacionais e intuições em regras auditáveis e algoritmos que protegem a organização contra o pânico e o viés cognitivo. A união entre julgamento humano e processamento computacional constrói uma máquina decisória autônoma que independe da presença física de seus fundadores. O encerramento consagra o hiper-realismo e o rigor metódico como pilares definitivos da evolução perpétua."
+  ]
+}
