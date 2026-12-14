@@ -857,7 +857,7 @@
     ],
     "escolhido": 1,
     "limite": "2026-12-12T20:00:00-03:00",
-    "status": "aguardando_aprovacao",
+    "status": "aprovado",
     "slug": "principios",
     "roteiro_tentativa": "2026-12-13T20:55:17.039443-03:00",
     "inicio": "2026-12-14T11:50:37.589159-03:00",
