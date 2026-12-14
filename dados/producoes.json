@@ -857,8 +857,41 @@
     ],
     "escolhido": 1,
     "limite": "2026-12-12T20:00:00-03:00",
-    "status": "escolhido",
+    "status": "produzindo",
     "slug": "principios",
-    "roteiro_tentativa": "2026-12-13T20:55:17.039443-03:00"
+    "roteiro_tentativa": "2026-12-13T20:55:17.039443-03:00",
+    "inicio": "2026-12-14T11:49:49.908966-03:00",
+    "falhou": false
+  },
+  {
+    "id": "2026-12-16",
+    "data_video": "2026-12-16",
+    "tema": "Mente, hábitos e produtividade",
+    "publico": "adultos que querem melhorar a vida",
+    "opcoes": [
+      {
+        "titulo": "Pai Rico, Pai Pobre",
+        "autor": "",
+        "por_que": "Pedido seu com /livro",
+        "da_fila": true
+      },
+      {
+        "titulo": "Hábitos Atômicos",
+        "autor": "James Clear",
+        "por_que": "Ensina que pequenas mudanças diárias geram transformações monumentais a longo prazo através de sistemas claros.",
+        "historia_real": "A virada histórica da equipe britânica de ciclismo liderada por Dave Brailsford, aplicando o princípio dos ganhos marginais de 1% para se tornarem campeões mundiais e olímpicos.",
+        "da_fila": false
+      },
+      {
+        "titulo": "Em Busca de Sentido",
+        "autor": "Viktor Frankl",
+        "por_que": "Mostra como o propósito e a força mental permitem superar qualquer adversidade e manter o foco no que realmente importa.",
+        "historia_real": "A sobrevivência de Ernest Shackleton e sua tripulação na Antártida após o naufrágio do navio Endurance, mantendo a disciplina e o propósito vivos no gelo por meses.",
+        "da_fila": false
+      }
+    ],
+    "escolhido": null,
+    "limite": "2026-12-14T20:00:00-03:00",
+    "status": "opcoes_enviadas"
   }
 ]
