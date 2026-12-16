@@ -267,6 +267,22 @@ def enviar_para_aprovacao(pid: str, res: dict, url: str | None) -> None:
                             [("🗑 Descartar", f"des:{pid}")]])
 
 
+def reenviar(pid: str) -> None:
+    """Manda de novo para o Telegram o pedido de aprovação de um vídeo que já está na Release."""
+    from . import montagem
+    pasta = SAIDA / "reenviar" / pid
+    arqs = {a.name: a for a in github.baixar_release(f"video-{pid}", pasta)}
+    pub = ler_json(arqs["publicacao.json"])
+    dur = float(montagem.rodar(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of",
+                                "default=nw=1:nk=1", str(arqs["video.mp4"])]).stdout)
+    res = {"publicacao": {**pub, "duracao": dur},
+           "miniaturas": [arqs[n] for n in ("miniatura.jpg", "miniatura_2.jpg", "miniatura_3.jpg") if n in arqs],
+           "previa": montagem.previa_leve(arqs["video.mp4"], pasta / "previa.mp4"),
+           "cortes": [arqs[n] for n in sorted(arqs) if n.startswith("corte")]}
+    p = next(x for x in agenda.producoes() if x["id"] == pid)
+    enviar_para_aprovacao(pid, res, p.get("release"))
+
+
 def publicar(pid: str) -> None:
     from . import youtube
     p = next(x for x in agenda.producoes() if x["id"] == pid)
@@ -389,5 +405,6 @@ if __name__ == "__main__":
     acao = sys.argv[1] if len(sys.argv) > 1 else "tick"
     arg = sys.argv[2] if len(sys.argv) > 2 else ""
     {"tick": tick, "produzir": lambda: produzir(arg), "publicar": lambda: publicar(arg),
+     "reenviar": lambda: reenviar(arg),
      "roteirizar": lambda: roteirizar(arg),
      "teste": lambda: teste(arg), "autorizar": autorizar}[acao]()

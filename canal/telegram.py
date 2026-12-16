@@ -7,6 +7,8 @@ from __future__ import annotations
 
 from pathlib import Path
 
+import time
+
 import requests
 
 from .util import DADOS, gravar_json, ler_json, log, segredo
@@ -19,7 +21,17 @@ def _api(metodo: str, **kw):
     if not token:
         log(f"(sem TELEGRAM_TOKEN) Telegram.{metodo}: {str(kw.get('data', kw.get('json', '')))[:300]}")
         return None
-    r = requests.post(f"https://api.telegram.org/bot{token}/{metodo}", timeout=300, **kw)
+    for tentativa in range(4):     # a conexão às vezes cai; um erro aqui não pode derrubar a produção
+        try:
+            for v in (kw.get("files") or {}).values():
+                v.seek(0)
+            r = requests.post(f"https://api.telegram.org/bot{token}/{metodo}", timeout=300, **kw)
+            break
+        except requests.RequestException as e:
+            log(f"Telegram {metodo}: conexão falhou ({e.__class__.__name__}), tentativa {tentativa + 1}")
+            time.sleep(10 * (tentativa + 1))
+    else:
+        return None
     if not r.ok:
         log(f"Telegram {metodo} falhou: {r.status_code} {r.text[:300]}")
         return None
