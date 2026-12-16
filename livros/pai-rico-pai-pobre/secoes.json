@@ -1,0 +1,1013 @@
+{
+  "1": [
+    {
+      "secao": 1,
+      "narracao": "No Havaí do fim dos anos 50, a luz fraca de uma luminária de mesa ilumina um amontoado de contas a pagar. De um lado da cidade, um homem com doutorado e cargo de prestígio no governo desdobra os envelopes do mês e suspira fundo. Ele trabalhou duro a vida inteira, seguiu todas as regras da academia, mas o saldo no banco continua zerado antes do próximo pagamento.",
+      "visual": "Medium close-up of p2 sitting at a cluttered desk in s1, late afternoon amber light filtering through blinds, p2 rubbing his temples with one hand while holding a red-stamped bill in the other, high-contrast shadows on his face.",
+      "visuais": [
+        "Extreme close-up of p2's hands holding a utility bill next to a stack of official government pay stubs on an oak desk.",
+        "Wide shot of s1 with p2 sitting alone under a green banker's lamp, surrounded by towering mahogany bookshelves filled with academic volumes."
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p2"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "A Encruzilhada dos Dois Pais"
+    },
+    {
+      "secao": 1,
+      "narracao": "Do outro lado da ilha, num pequeno escritório nos fundos de um comércio movimentado, outro pai contabiliza os lucros do dia. Ele não concluiu o ensino médio, mas observa cada centavo que entra como um soldado pronto para gerar mais riqueza. O Garoto Curioso caminha entre essas duas realidades, percebendo que a diferença crucial entre o fracasso e a prosperidade não está na quantidade de dinheiro que se ganha, mas na forma como se pensa sobre ele.",
+      "visual": "Wide angle shot of s2, p3 sitting behind a solid koa-wood desk in the background counting cash, while p1 stands near the doorway observing him attentively, sunbeams cutting through dusty air.",
+      "visuais": [
+        "Medium shot of p3 looking up from a heavy ledger notebook with a sharp, confident expression, brass paperweight visible on the desk.",
+        "Low angle shot of p1 wearing his yellow shirt and saddle shoes, stepping inside the doorway of s2 with a curious expression."
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p1",
+        "p3"
+      ],
+      "cenario": "s2",
+      "_ia": "gemini",
+      "capitulo": "A Encruzilhada dos Dois Pais"
+    },
+    {
+      "secao": 1,
+      "narracao": "O pai educado defendia que o caminho seguro era estudar muito, tirar notas altas e conseguir um emprego estável em uma grande empresa. Para ele, a ambição financeira era algo perigoso e o dinheiro devia ser tratado com extrema cautela. Já o pai mentor ensinava o oposto: a verdadeira segurança não vem de depender de um patrão, mas de ser dono dos seus próprios ativos e entender a mecânica dos negócios.",
+      "visual": "Medium shot of p2 in s1, pointing calmly toward a stack of thick textbooks while talking to p1, warm lamp light illuminating their faces.",
+      "visuais": [
+        "Over the shoulder shot from behind p1 looking at p2 writing notes with a fountain pen on administrative paper.",
+        "Close-up of p1 looking thoughtfully at a brass-framed diploma hanging on the mahogany wall in s1."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p1",
+        "p2"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "A Encruzilhada dos Dois Pais"
+    },
+    {
+      "secao": 1,
+      "narracao": "O contraste mais profundo estava no vocabulário diário dentro de casa. Quando surgia algo valioso, o pai instruído simplesmente dizia: 'não tenho dinheiro para pagar por isso'. Essa frase encerrava o assunto e anestesiava o cérebro, aceitando a derrota antes mesmo de tentar. O pai empresário proibia terminantemente essa expressão. Em vez disso, ele perguntava: 'como eu posso pagar por isso?'",
+      "visual": "Low angle shot of p3 standing in s4 next to p1 and p4, pointing with a firm gesture towards a commercial property across the street under bright Hawaiian sun.",
+      "visuais": [
+        "Close-up of p1's face shifting from confusion to curiosity as he listens, direct sunlight highlighting his feature.",
+        "Wide shot of s4 with palm trees and 1950s sedans, p3 walking alongside p1 and p4 while talking intently."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p1",
+        "p3",
+        "p4"
+      ],
+      "cenario": "s4",
+      "_ia": "gemini",
+      "capitulo": "A Encruzilhada dos Dois Pais"
+    },
+    {
+      "secao": 1,
+      "narracao": "Uma frase fecha a sua mente e interrompe a busca; a outra obriga a sua inteligência a trabalhar para encontrar soluções criativas. Um garoto de nove anos observou o pai acadêmico lutar contra dívidas crescentes ao longo de toda a vida pública, enquanto o mentor sem diploma transformava pequenos comércios locais em um império imobiliário. A primeira lição gravada na infância foi devastadora: as crenças que você herda sobre o dinheiro constroem o teto invisível de tudo o que você poderá conquistar.",
+      "visual": "Extreme wide shot of s4 under dramatic late afternoon lighting, p1 standing at a street corner looking toward the expanding suburb, shadow stretching long on the asphalt.",
+      "visuais": [
+        "Close-up of p1 holding his vintage metal notebook clip tight, looking determinedly into the distance.",
+        "Medium shot of p1 walking past high wooden fence posts in s4, contrast between light and shade creating a moody cinematic feel."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s4",
+      "_ia": "gemini",
+      "capitulo": "A Encruzilhada dos Dois Pais"
+    }
+  ],
+  "2": [
+    {
+      "secao": 2,
+      "narracao": "Manhãs de sábado costumavam ser feitas de praia e descanso, mas dois garotos cruzam o balcão empoeirado de uma pequena mercearia de bairro. O acordo é simples e amargo: três horas empilhando latas sob o calor do teto de zinco, em troca de moedas miseráveis que mal pagam um punhado de balas.",
+      "visual": "Low angle wide shot inside {s2}, showing {p1} and {p4} side by side carrying heavy metal crates past tall shelving units stacked with vintage canned tomatoes, dust motes floating in sharp shafts of tropical morning sunlight.",
+      "visuais": [
+        "Close-up of {p1}'s hands, dusting dusty metal cans with a rough cotton rag, small beads of sweat on his brow, the humid back-room ambiance palpable.",
+        "Over the shoulder shot from behind {p4}, looking at rows of glass soda bottles reflecting harsh fluorescent reflections while {p1} wipes shelves in the background."
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p1",
+        "p4"
+      ],
+      "cenario": "s2",
+      "_ia": "gemini",
+      "capitulo": "A Gaiola das Dez Horas"
+    },
+    {
+      "secao": 2,
+      "narracao": "A raiva não demora a queimar no estômago. O cansaço físico surge rápido, mas a verdadeira ferida é perceber o valor insignificante que o dono do lugar atribui àquele tempo. Sentados na calçada com os joelhos ralados, a revolta sussurra o impulso comum a todo trabalhador insatisfeito: exigir aumento ou simplesmente abandonar o serviço.",
+      "visual": "Medium shot outside {s2}, {p1} and {p4} sitting on a sunlit concrete curb, heads hanging in exhaustion, {p1} staring at tiny copper coins resting in his dirty palm with visible frustration.",
+      "visuais": [
+        "Extreme close-up of {p1}'s face, jaw clenched, dark eyes narrowing with youthful defiance as he questions the unfairness of the bargain.",
+        "High angle shot looking down at the worn leather saddle shoes of {p1} and scuffed canvas sneakers of {p4} resting on cracked asphalt next to discarded bottle caps."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p1",
+        "p4"
+      ],
+      "cenario": "s4",
+      "_ia": "gemini",
+      "capitulo": "A Gaiola das Dez Horas"
+    },
+    {
+      "secao": 2,
+      "narracao": "O dono do comércio então senta diante deles em silêncio. Ele não oferece desculpas nem eleva o pagamento. Explica que a maioria dos adultos vive exatamente aquela mesma frustração todos os dias. Aceitam a miséria de uma rotina opressiva porque são guiados por dois condutores implacáveis da alma humana: o pânico e o desejo.",
+      "visual": "Eye level shot inside the cramped office of {s2}, {p3} leaning back in a worn wooden swivel chair, forearms resting on the desk, piercing gaze locked onto the two boys seated before him.",
+      "visuais": [
+        "Close-up of {p3}'s weathered face, speaking with quiet authority, deep shadows cast under his brow by the single overhead tungsten bulb.",
+        "Wide shot of the dimly lit office, showing {p1} and {p4} perched on the edge of wooden stools, dwarfed by towering ledger files and the imposing figure of {p3}."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p1",
+        "p3",
+        "p4"
+      ],
+      "cenario": "s2",
+      "_ia": "gemini",
+      "capitulo": "A Gaiola das Dez Horas"
+    },
+    {
+      "secao": 2,
+      "narracao": "O medo de ficar sem comida, sem teto e sem status empurra o sujeito para o batente toda segunda-feira. Assim que o salário cai na conta, o alívio dura poucos minutos antes de a ambição despertar. A mente passa a fantasiar com sapatos novos, carros vistosos e pequenos luxos capazes de amortecer o peso da semana.",
+      "visual": "Medium tracking shot on {s4}, showing anonymous adults in mid-century suits and work clothes walking briskly past storefronts in the early morning haze, faces blank and burdened.",
+      "visuais": [
+        "Close-up of a man's hand nervously clutching an open envelope revealing a thin paper paycheck, fingers trembling slightly against the crisp paper.",
+        "Silhouette shot of a lone commuter stepping onto a crowded city bus under an overcast sky, exhaust fumes curling in the cool dawn air."
+      ],
+      "ambiente": "fumaca",
+      "personagens": [],
+      "cenario": "s4",
+      "_ia": "gemini",
+      "capitulo": "A Gaiola das Dez Horas"
+    },
+    {
+      "secao": 2,
+      "narracao": "Para bancar essas compras imediatas, a pessoa assume prestações longas e despesas extras. As contas crescem, o saldo desaparece e o terror de perder o emprego retorna com o dobro da força. O indivíduo então acorda, pega trânsito, bate o ponto e torce pelo próximo aumento, sem enxergar que a gaiola foi construída pelas próprias mãos.",
+      "visual": "Interior wide shot of {s1}, night time, {p2} slumped over the oak desk illuminated only by the green banker's lamp, surrounded by tall stacks of unpaid household bills and open utility notices.",
+      "visuais": [
+        "Macro detail shot of a black fountain pen hesitating over a bank remittance form, blue ink bleeding slightly into the coarse paper beneath.",
+        "Profile close-up of {p2}, thin silver glasses reflecting the striped pattern of venetian blinds, eyes tired and shoulders sagging under invisible weight."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p2"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "A Gaiola das Dez Horas"
+    },
+    {
+      "secao": 2,
+      "narracao": "Mais dinheiro nunca cura quem não governa as próprias emoções. Uma promoção que dobra a renda apenas expande o limite do cartão e compra uma casa maior no subúrbio. Sem discernimento, o salário mais alto apenas alimenta a mesma corrida em círculos, trocando apenas o tamanho da jaula enquanto o tempo de vida escorre pelo ralo.",
+      "visual": "Extreme wide shot of {s4} during scorching midday heat, endless rows of identical suburban ranch houses stretching toward the horizon, telephone wires cutting the pale sky into rigid grids.",
+      "visuais": [
+        "Medium shot of a brand new chrome-trimmed sedan parked in a pristine gravel driveway, its polished hood reflecting the blinding tropical sun, perfectly still and lifeless.",
+        "Low angle shot of a front door slamming shut in a suburban facade, leaving an empty manicured lawn under the oppressive silence of an empty neighborhood."
+      ],
+      "ambiente": "",
+      "personagens": [],
+      "cenario": "s4",
+      "_ia": "gemini",
+      "capitulo": "A Gaiola das Dez Horas"
+    },
+    {
+      "secao": 2,
+      "narracao": "Romper essa engrenagem exige encarar a verdade antes do primeiro gole de café: o trabalho pelo salário é uma solução temporária para um problema que é permanente. Quem usa a cabeça apenas para reagir ao desespero das despesas continuará correndo na esteira até a velhice, incapaz de notar as oportunidades que passam despercebidas ao redor.",
+      "visual": "Wide cinematic shot inside {s2}, {p1} standing in the center of the grocery aisle, looking away from the broom in his hands toward the open front door bathed in brilliant outdoor light.",
+      "visuais": [
+        "Close-up of {p1}'s dark eyes widening with a sudden dawn of understanding, stepping slightly out of the shelf's shadow.",
+        "Over the shoulder shot from {p1}, looking past dusty cans toward the street outside where palm trees sway freely in the tropical wind, symbolizing clarity and escape."
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s2",
+      "_ia": "gemini",
+      "capitulo": "A Gaiola das Dez Horas"
+    }
+  ],
+  "3": [
+    {
+      "secao": 3,
+      "narracao": "Sobre a mesa de madeira pesada, uma folha em branco divide o destino de duas vidas inteiras. De um lado, uma linha vertical separa o que entra do que sai. Sem termos complicados de contabilidade ou jargões bancários, a lição mais valiosa do dinheiro começa com uma clareza desconcertante: a riqueza se resume a saber exatamente a diferença entre ativos e passivos.",
+      "visual": "Extreme close-up shot of a hand using a vintage graphite pencil to draw a crisp vertical divider line down a textured cream notebook page, dramatic golden afternoon light raking across paper fibers, cast shadows of fingers.",
+      "visuais": [
+        "Medium shot over the shoulder of p1 and p4 sitting together at a worn wooden table, looking down intently at the notebook page, ambient light streaming through slatted wooden blinds.",
+        "Low-angle close-up of p3 leaning forward against the koa-wood desk, weathered arms crossed, eyes intense and focused as he begins explaining financial foundations."
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p1",
+        "p4",
+        "p3"
+      ],
+      "cenario": "s2",
+      "_ia": "gemini",
+      "capitulo": "A Verdadeira Linha Divisória"
+    },
+    {
+      "secao": 3,
+      "narracao": "A regra de ouro cabe em uma frase curta. Um ativo é tudo aquilo que coloca dinheiro no seu bolso sem exigir seu esforço físico constante. Podem ser pequenos comércios alugados, ações que distribuem dividendos ou direitos autorais. Enquanto você dorme, caminha ou descansa com sua família, o fluxo segue na mesma direção: para dentro da sua conta.",
+      "visual": "Macro focus on a vintage mechanical adding machine on the edge of the desk, worn paper tape spooling out with neat columns of inked sums beside stacked vintage coins.",
+      "visuais": [
+        "Close-up of p1 gazing with wide curious eyes at a hand-drawn diagram illustrating an arrow pointing steadily toward a wallet icon on the notepad.",
+        "Over-the-shoulder shot showing p3 tapping his thick finger firmly on the left column of the paper, emphasizing steady inward cash movements."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p1",
+        "p3"
+      ],
+      "cenario": "s2",
+      "_ia": "gemini",
+      "capitulo": "A Verdadeira Linha Divisória"
+    },
+    {
+      "secao": 3,
+      "narracao": "Já o passivo faz exatamente o caminho inverso. É tudo aquilo que drena seus recursos de forma contínua e silenciosa. Muitas coisas parecem conquistas grandiosas no momento da compra, mas logo se transformam em sanguessugas que exigem manutenção, impostos, seguros e consertos sem nunca entregar um único centavo de retorno. O passivo empobrece pelo próprio custo de existir.",
+      "visual": "Close-up of a fountain pen scratching an arrow pointing aggressively away from a central box toward a growing list of expense tally marks on paper.",
+      "visuais": [
+        "Medium shot of p2 sitting at his cluttered oak desk under green banker lamp illumination, wearily holding his temples beside a towering stack of utility notices and billing slips.",
+        "Extreme macro shot of unpaid envelope seals and governmental payment stubs casting deep shadows across polished mahogany wood."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p2"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "A Verdadeira Linha Divisória"
+    },
+    {
+      "secao": 3,
+      "narracao": "Aqui surge o maior engano da classe média: acreditar que a casa própria quitada ou financiada representa o ápice da segurança patrimonial. As pessoas celebram uma conquista monumental, sem perceber que uma residência gera cobranças de condomínio, reformas intermináveis e tributos municipais. Se ela apenas exige pagamentos e não gera aluguel líquido, ela opera rigidamente como um passivo.",
+      "visual": "Wide angle shot of a row of modest mid-century pastel suburban homes along a quiet street, heavy telephone poles and power lines framing the humid horizon.",
+      "visuais": [
+        "Over-the-shoulder shot of p2 standing by the window of his dining room, holding a property assessment letter with a furrowed brow, looking out at the manicured front lawn.",
+        "Close-up of p2's hand thumbing through a checkbook, writing out a recurring residential expense under the dim amber lamplight."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p2"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "A Verdadeira Linha Divisória"
+    },
+    {
+      "secao": 3,
+      "narracao": "Pense no exemplo comum de alguém que recebe um aumento e decide comemorar comprando um automóvel novo parcelado em longos anos. O cheiro de veículo zero e o brilho dos cromados trazem uma ilusão imediata de prosperidade. No entanto, o seguro dobra, o combustível sobe, a desvalorização corrói o valor inicial e as prestações devoram a sobra mensal.",
+      "visual": "Low-angle dynamic exterior shot of a gleaming chrome-bumper 1950s sedan parked beside a tropical sidewalk, heat waves shimmering off its polished turquoise hood.",
+      "visuais": [
+        "Close-up profile of a driver's hands gripping the pristine steering wheel, fingers tapping anxiously beside a glove compartment stuffed with repair bills and loan receipts.",
+        "Extreme wide shot of the automobile driving away down a sun-drenched suburban avenue, solitary and small against the massive overhead power grid."
+      ],
+      "ambiente": "poeira",
+      "personagens": [],
+      "cenario": "s4",
+      "_ia": "gemini",
+      "capitulo": "A Verdadeira Linha Divisória"
+    },
+    {
+      "secao": 3,
+      "narracao": "A verdadeira saúde financeira não se mede pelo acúmulo de brinquedos caros ou vitrines suntuosas, mas pela direção do fluxo de caixa. Sem distinguir bens que geram renda daqueles que apenas devoram proventos, até salários milionários evaporam diante de despesas galopantes. Entender essa linha divisória é o único escudo contra a falência disfarçada de sucesso.",
+      "visual": "Medium close-up of p5 in his tailored charcoal blazer, standing beside a floor-to-ceiling boardroom window, calmly reviewing a pristine cash-flow ledger resting in his hands.",
+      "visuais": [
+        "Macro shot of p5's vintage gold-framed wristwatch catching crisp sunlight beside neatly stamped property deeds and balanced cash-balance balance sheets.",
+        "Wide shot of the expansive corporate boardroom, architectural models of commercial developments resting on the polished walnut table against the coastal skyline."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "A Verdadeira Linha Divisória"
+    }
+  ],
+  "4": [
+    {
+      "secao": 4,
+      "narracao": "No silêncio da noite, uma pergunta incômoda paira sobre a mesa de jantar: qual é o seu ofício e qual é o seu verdadeiro negócio? A maioria responde citando o cargo no crachá ou a formação no diploma. Engenheiro, médico, contador. Passam décadas trabalhando para enriquecer o patrão, o banco e o governo, enquanto o próprio quintal permanece árido, sem uma única semente plantada para si.",
+      "visual": "Medium shot of p2 sitting at cluttered oak desk in s1, looking exhausted under the green banker lamp, hands resting on administrative envelopes, harsh shadows cast by wooden blinds",
+      "visuais": [
+        "Close-up of p2's silver-rimmed circular glasses reflecting unpaid utility bills and administrative stubs on the polished dark wood desk in s1",
+        "Over the shoulder shot behind p1 in the doorway of s1, observing the tired father in silence under warm amber lamplight"
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p2",
+        "p1"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "Cuidar do Próprio Terreiro"
+    },
+    {
+      "secao": 4,
+      "narracao": "Profissão é aquilo que você faz de oito da manhã às cinco da tarde para cobrir o custo de estar vivo. O negócio é o que você constrói em silêncio, acumulando propriedades, participações e investimentos que não dependem do seu suor contínuo. Dedicar-se ao emprego diário com honestidade é essencial, mas confundir essa atividade com o seu futuro patrimonial é uma armadilha que consome uma vida inteira sem deixar raízes.",
+      "visual": "Low angle wide shot of p3 standing firmly behind the koa-wood desk in s2, checking heavy ledger notebooks under the slow breeze of the industrial ceiling fan",
+      "visuais": [
+        "Macro detail of weathered hands of p3 writing entry columns into an aged financial ledger notebook with a dark fountain pen on the solid desk in s2",
+        "Medium shot of p1 and p4 sitting on crates in s2, listening intently to the business owner with wide eyes and focused postures"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p3",
+        "p1",
+        "p4"
+      ],
+      "cenario": "s2",
+      "_ia": "gemini",
+      "capitulo": "Cuidar do Próprio Terreiro"
+    },
+    {
+      "secao": 4,
+      "narracao": "O criador de um dos maiores impérios mundiais de lanchonetes certa vez perguntou a universitários em qual setor ele atuava. Todos riram, respondendo o óbvio: hambúrgueres. Ele apenas sorriu e rebateu que seu verdadeiro negócio sempre foi o imobiliário. Cada lanchonete aberta garantia a posse das esquinas mais valiosas da cidade. O sanduíche financiava a operação, mas o solo sob as lojas erguia o império.",
+      "visual": "Extreme wide shot of a bustling 1980s suburban corner with commercial buildings, palm trees under bright sunny daylight, classic vehicles driving along the avenue in s4",
+      "visuais": [
+        "Over the shoulder shot of p5 looking through panoramic glass windows at the sunny urban landscape and commercial lots in s5",
+        "Close-up of rolled drafting blueprints and architectural commercial scale models lying on the polished walnut table in s5"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "Cuidar do Próprio Terreiro"
+    },
+    {
+      "secao": 4,
+      "narracao": "O erro fatal de quem começa a ter sobras de caixa é queimar o primeiro excedente em símbolos de prestígio. Compram veículos caros, relógios brilhantes e casas maiores para simular um triunfo que ainda não existe. A mente treinada faz o caminho inverso: cada centavo que entra na coluna de ativos se torna um funcionário incansável, gerando novos recursos que só muito depois pagarão os confortos pessoais.",
+      "visual": "Medium tracking shot of p5 walking purposefully through the municipal courthouse hallway in s3, passing auction bulletin boards filled with foreclosure land notices",
+      "visuais": [
+        "Close-up of p5's hands holding auction bidding documentation and property parcel records with brass paper clips in s3",
+        "Low angle wide shot of the municipal auction room in s3 with bidders seated on gallery wooden benches under harsh fluorescent lighting"
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "Cuidar do Próprio Terreiro"
+    },
+    {
+      "secao": 4,
+      "narracao": "Manter o emprego convencional para pagar as contas básicas enquanto ergue, passo a passo, sua própria coluna de bens é o verdadeiro divisor de águas. Quem não protege o próprio terreiro passa décadas produzindo riqueza para acionistas e bancos, descobrindo tarde demais que, ao fechar das cortinas, sua dedicação só sustentou a segurança de terceiros, deixando sua própria mesa vazia.",
+      "visual": "Wide cinematic shot of p5 looking through the expansive glass windows in s5 toward the sprawling coastal city skyline at dusk, golden sunlight reflecting on the glass",
+      "visuais": [
+        "Silhouette shot of p5 standing in contemplative posture beside the boardroom table covered in blueprints in s5",
+        "Close-up of the vintage minimalist wristwatch on p5's wrist as hands rest steadily on a property acquisition contract in s5"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "Cuidar do Próprio Terreiro"
+    }
+  ],
+  "5": [
+    {
+      "secao": 5,
+      "narracao": "A lâmpada de mesa derrama um brilho âmbar sobre pilhas de formulários oficiais. O professor esfrega os olhos cansados diante do holerite governamental, estarrecido ao constatar que quase metade do seu esforço mensal sumiu antes mesmo de tocar a conta bancária. Ele cumpriu todas as regras, obteve promoções e títulos, mas quanto mais ganha, maior se torna a fatia retida na fonte.",
+      "visual": "Medium shot of character p2 seated at an oak desk in scene s1 under the warm glow of a green banker's lamp, staring despondently at official government paystubs, striped shadows falling across his exhausted face.",
+      "visuais": [
+        "Close-up shot of hands of character p2 trembling slightly as a fountain pen hovers over formal tax assessment forms covered in dense bureaucratic columns, scene s1.",
+        "Over-the-shoulder shot looking from behind character p2 toward the cluttered desk covered in unopened utility bills, formal stamped envelopes, and dark mahogany bookshelves, scene s1."
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p2"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "O Labirinto dos Tributos"
+    },
+    {
+      "secao": 5,
+      "narracao": "A tragédia silenciosa de quem vive de salário reside exatamente nessa mecânica compulsória. O trabalhador comum opera num ciclo implacável: ele trabalha, recebe o desconto fiscal imediato no contracheque e tenta sobreviver com o que sobra. Não existe margem de manobra nem trégua. O sistema tributário foi desenhado para colher primeiro daquele que não possui mecanismos jurídicos de defesa.",
+      "visual": "Extreme close-up of a vintage 1950s tax deduction sheet on a wooden desk, red ink underlines marking withheld sums, bathed in harsh desk lamp illumination.",
+      "visuais": [
+        "Low-angle shot of character p2 leaning back in his wooden chair, taking off circular glasses with a tired sigh, shadows stretching across the cluttered wall of scene s1.",
+        "Macro detail shot of stamped tax seal and inked numbers on thick cream paper, crisp paper texture, subtle dust motes floating in the amber beam of light."
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p2"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "O Labirinto dos Tributos"
+    },
+    {
+      "secao": 5,
+      "narracao": "Do outro lado da mesa executiva, a realidade funciona sob premissas inversas. As pessoas jurídicas operam sob uma lógica inteiramente diferente: primeiro faturam a receita bruta, em seguida deduzem todas as despesas necessárias para operar, expandir e manter os negócios, e só então pagam impostos sobre o lucro contábil remanescente. O escudo corporativo transforma a sobrevivência do negócio em prioridade legal reconhecida.",
+      "visual": "Wide shot of character p5 standing confidently beside a sleek walnut conference table in scene s5, floor-to-ceiling glass windows framing the glowing coastal city skyline at dusk.",
+      "visuais": [
+        "Over-the-shoulder shot behind character p5 examining architectural drafting blueprints and financial ledgers neatly spread across the boardroom table, scene s5.",
+        "Close-up of character p5 pointing with a minimalist fountain pen to a corporate balance sheet showing reinvestment deductions before bottom-line net profit, scene s5."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "O Labirinto dos Tributos"
+    },
+    {
+      "secao": 5,
+      "narracao": "Dominar as leis fiscais não é trapaça, mas a mais legítima ferramenta de autopreservação financeira. Enquanto a classe média assalariada carrega o maior fardo tributário de qualquer nação moderna, quem compreende as engrenagens societárias utiliza o próprio regulamento a seu favor. Uma empresa bem estruturada protege o patrimônio contra litígios predatórios e evita que o capital seja drenado antes de produzir novos frutos.",
+      "visual": "Low-angle medium shot of character p5 leaning over an architectural scale model of commercial buildings on the walnut table in scene s5, confident and composed posture.",
+      "visuais": [
+        "Close-up of the hands of character p5 adjusting legal charter binders and commercial deed documents under soft recessed halogen lighting, scene s5.",
+        "Wide cinematic tracking shot across scene s5, showing the quiet authority of the executive boardroom overlooking the vast urban skyline outside."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "O Labirinto dos Tributos"
+    },
+    {
+      "secao": 5,
+      "narracao": "Pense em um investidor que adquire um complexo de quitinetes degradadas. Em vez de receber aluguéis como pessoa física e entregar de imediato um terço aos cofres públicos, ele canaliza os ganhos através de uma sociedade. Antes da apuração dos tributos, essa receita financia novas fiações elétricas, telhados reforçados e despesas de gestão. O patrimônio valoriza, o caixa gira e a carga fiscal incide apenas sobre o excedente.",
+      "visual": "Wide establishing shot of character p5 walking down the corridor of scene s3, holding a leather folder while bidders inspect foreclosed property notices on cork bulletin boards.",
+      "visuais": [
+        "Medium shot of character p5 reviewing structural repair estimates and property receipts under the cold fluorescent tubes of scene s3, background slightly blurred.",
+        "Macro detail shot of a leather ledger binder open to real estate operational expense columns, fountain pen notes, harsh contrast lighting from overhead lights in scene s3."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "O Labirinto dos Tributos"
+    },
+    {
+      "secao": 5,
+      "narracao": "Ignorar o funcionamento das estruturas empresariais significa trabalhar metade do ano exclusivamente para sustentar a máquina pública, sem acumular base própria. O profissional que depende unicamente do próprio esforço físico ou intelectual permanece vulnerável e exposto. O verdadeiro divisor de águas entre a exaustão financeira e a independência sustentável é o domínio prático do tabuleiro fiscal, transformando a pessoa jurídica em fortaleza.",
+      "visual": "Dramatic split-like composition contrast: extreme wide shot of scene s1 dim and heavy with academic books, then camera pan toward the vast glass windows and sharp clean lines of scene s5.",
+      "visuais": [
+        "Close-up profile shot of character p5 looking through the floor-to-ceiling glass in scene s5, city traffic lights reflecting subtly on the glass surface.",
+        "Medium shot of character p5 closing a dark leather portfolio with calm finality, vintage gold-framed wristwatch catching the muted halogen light in scene s5."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "O Labirinto dos Tributos"
+    }
+  ],
+  "6": [
+    {
+      "secao": 6,
+      "narracao": "O salão do tribunal fervilha em um silêncio pesado. Proprietários desesperados abandonam pastas sobre os bancos de madeira enquanto o leiloeiro oficial bate o martelo em propriedades desvalorizadas. Em meio ao desânimo geral da recessão, a maioria dos presentes enxerga apenas ruína e processos judiciais intermináveis. Poucos olhos procuram além do pânico coletivo.",
+      "visual": "Wide low-angle shot of the 1980s municipal courthouse auction hallway s3, showing p5 sitting calmly on wooden gallery benches while anxious crowds clutch manila folders under harsh fluorescent lighting.",
+      "visuais": [
+        "Medium shot over the shoulder of p5 looking toward the brass railing and the wooden podium where an auctioneer gestures emphatically under cold overhead lights.",
+        "Extreme macro close-up of a legal foreclosure document pinned to a cork board, paper edges curling under harsh fluorescent tubes."
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "O Dinheiro como Invenção da Mente"
+    },
+    {
+      "secao": 6,
+      "narracao": "A riqueza real não brota de cédulas guardadas no cofre, mas da capacidade analítica do cérebro. O maior ativo de qualquer indivíduo é a mente bem afiada, apta a decifrar oportunidades onde todos só notam confusão. O dinheiro não passa de um conceito fabricado por acordos, contratos e confiança mútua entre agentes dispostos a agir.",
+      "visual": "Medium close-up profile shot of p5 in s5, looking intently through floor-to-ceiling glass windows at the sprawling coastal city skyline during an overcast afternoon.",
+      "visuais": [
+        "Over the shoulder shot of p5 studying architectural blueprints and financial ledgers spread across a large polished walnut conference table.",
+        "Macro detail shot of hands wearing a minimalist gold wristwatch aligning drafted contract papers next to a vintage brass fountain pen."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "O Dinheiro como Invenção da Mente"
+    },
+    {
+      "secao": 6,
+      "narracao": "Grandes negócios nascem da resolução de impasses ignorados pelo mercado. Quando o medo paralisa a multidão, investidores preparados utilizam a coragem tática para negociar termos antes impensáveis. Não é preciso ter cofres transbordando para fechar acordos: basta articular quem tem o capital ocioso, quem possui a propriedade parada e quem busca uma solução concreta.",
+      "visual": "Wide shot of a dusty suburban street corner in s4 during the early 1980s, where an overgrown ranch house displays a faded foreclosure sign near parked vintage sedans.",
+      "visuais": [
+        "Medium shot of p5 standing near a cracked concrete sidewalk, inspecting the exterior walls and structural rooflines of an abandoned residential property under sharp midday sun.",
+        "Close-up shot of p5 holding a folded property survey map against the peeling paint of a wooden fence post."
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s4",
+      "_ia": "gemini",
+      "capitulo": "O Dinheiro como Invenção da Mente"
+    },
+    {
+      "secao": 6,
+      "narracao": "Essa capacidade de articular soluções exige quatro pilares inseparáveis: a contabilidade para ler os números reais da operação, o entendimento de investimentos para projetar retornos seguros, a leitura precisa das oscilações de oferta e demanda e o domínio das regras jurídicas que protegem cada cláusula assinada.",
+      "visual": "Medium shot of p5 seated at the polished walnut table in s5, cross-referencing open accounting ledgers, market reports, and legal statute binders under muted halogen spotlights.",
+      "visuais": [
+        "Close-up high-angle view of handwritten cash flow balance sheets surrounded by blueprint schematics and calculating instruments on dark wood.",
+        "Low-angle shot focusing on the calm, determined face of p5 as he turns a ledger page, reflected against expansive boardroom glass windows."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "O Dinheiro como Invenção da Mente"
+    },
+    {
+      "secao": 6,
+      "narracao": "O investidor identifica uma casa penhorada por fração ínfima de seu preço histórico, bloqueada por dívidas burocráticas. Enquanto os vizinhos lamentam a crise, ele acerta a compra judicial, contrata uma reforma cirúrgica e, semanas depois, aluga o imóvel pelo valor pleno de mercado, recuperando todo o capital investido e garantindo renda contínua.",
+      "visual": "Medium wide shot of p5 standing in front of the freshly painted single-story suburban house in s4, vibrant tropical garden trimmed, keys resting in his palm under clear blue skies.",
+      "visuais": [
+        "Close-up shot of brass keys turning smoothly inside a newly installed polished front-door lock of the suburban ranch house.",
+        "Wide shot of a peaceful residential suburban street in Honolulu with well-kept pastel houses and coconut palms swaying under gentle daylight."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s4",
+      "_ia": "gemini",
+      "capitulo": "O Dinheiro como Invenção da Mente"
+    },
+    {
+      "secao": 6,
+      "narracao": "Ficar sentado à espera do momento perfeito ou de uma herança generosa apenas paralisa a vida financeira. O dinheiro obedece à velocidade do raciocínio e à precisão da execução. Quem treina os olhos para enxergar o valor invisível aos outros deixa de ser refém das circunstâncias econômicas e passa a ditar as próprias regras.",
+      "visual": "Low-angle silhouette shot of p5 standing against the panoramic glass window in s5, overlooking the glowing twilight cityscape and ocean horizon.",
+      "visuais": [
+        "Extreme wide shot of the corporate boardroom s5 bathed in deep blue dusk tones with soft interior halogen illumination highlighting drafting tables.",
+        "Close-up shot of p5's hand calmly closing an embossed leather-bound portfolio containing completed property deed agreements."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "O Dinheiro como Invenção da Mente"
+    }
+  ],
+  "7": [
+    {
+      "secao": 7,
+      "narracao": "Um homem de postura cansada entrava no escritório com um diploma recém-emoldurado debaixo do braço. Ele dominava equações complexas e processos técnicos como poucos na cidade. Mas, ao encarar o chefe para pleitear um aumento, engasgava nas próprias palavras. Sabia produzir a engrenagem com maestria cirúrgica, mas era totalmente incapaz de convencer alguém a comprá-la.",
+      "visual": "Over the shoulder shot of p2 carrying a dark wooden picture frame with an ornate certificate under his arm, walking slowly inside s1, golden evening dust motes drifting across the air",
+      "visuais": [
+        "Close-up of p2 thin silver-rimmed circular reading glasses, tired eyes looking downward with hesitant, trembling lips under the green banker's lamp",
+        "Macro detail shot of wrinkled paper stubs and utility bills piled on the dark oak desk next to the framed academic diploma"
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p2"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "Trabalhar para Aprender"
+    },
+    {
+      "secao": 7,
+      "narracao": "A grande armadilha da carreira tradicional reside na especialização cega. O sistema nos ensina a saber cada vez mais sobre cada vez menos, até sabermos quase tudo sobre quase nada. Ao fechar os olhos para o resto do tabuleiro, o especialista se torna refém de uma única mesa, preso a um único pagador porque não aprendeu a gerenciar o todo.",
+      "visual": "Medium shot of p3 leaning against the solid koa-wood desk in s2, arms crossed confidently, looking intensely forward while pointing an index finger towards the open ledger notebook",
+      "visuais": [
+        "Extreme wide shot inside s2 showing tall metal shelves filled with canned items while industrial fan blades cast rhythmic rotating shadows across the room",
+        "Low-angle shot of p1 sitting on a wooden crate in s2, writing diligently on a vintage metal notebook clip while listening with keen attention"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p1",
+        "p3"
+      ],
+      "cenario": "s2",
+      "_ia": "gemini",
+      "capitulo": "Trabalhar para Aprender"
+    },
+    {
+      "secao": 7,
+      "narracao": "Quem busca autonomia precisa priorizar o aprendizado prático antes da recompensa imediata. O mentor pragmático não colocava os aprendizes em um cargo fixo e confortável; forçava-os a carregar caixas no depósito, bater notas fiscais, atender fregueses rudes no balcão e entender o fluxo dos fornecedores. Cada tarefa modesta ensinava como os ossos e os músculos de um negócio realmente se movem.",
+      "visual": "Wide shot of p1 and p4 carrying heavy wooden crates of canned goods inside s2 under the warm tropical afternoon light filtering through the front screen door",
+      "visuais": [
+        "Close-up of p4 freckled face glistening with sweat as he counts small change over an antique brass grocery cash register counter",
+        "Over the shoulder view behind p3 watching the two boys organize inventory ledgers on the koa-wood desk from the doorway"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p1",
+        "p3",
+        "p4"
+      ],
+      "cenario": "s2",
+      "_ia": "gemini",
+      "capitulo": "Trabalhar para Aprender"
+    },
+    {
+      "secao": 7,
+      "narracao": "Entre todas as ferramentas do mundo real, a comunicação é a que define quem sobrevive. Saber negociar, ouvir objeções sem recuar e dominar a arte das vendas separa a estagnação da independência. Milhares de talentos brilhantes passam a vida no anonimato porque sentem repulsa pela persuasão comercial. Sem venda, a melhor criação do planeta permanece trancada em uma gaveta empoeirada.",
+      "visual": "Medium close-up of p5 in a tailored blazer standing before corporate partners inside s5, gesturing with calm authority with an open palm beside rolled blueprints",
+      "visuais": [
+        "Close-up of p5 hands firmly pointing at an architectural section on the polished walnut table, vintage minimalist gold wristwatch reflecting daylight",
+        "Wide angle shot of s5 capturing vast coastal skyline through floor-to-ceiling glass windows while executives listen attentively to the pitch"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "Trabalhar para Aprender"
+    },
+    {
+      "secao": 7,
+      "narracao": "O investidor adulto compreendeu essa verdade quando abandonou o porto seguro de um salário estável para assumir uma função estritamente comissionada, dependente apenas de sua lábia e resiliência. Bater de porta em porta, engolir dezenas de recusas e calibrar o tom de voz trouxeram a têmpera que nenhuma sala de aula universitária jamais poderia fornecer.",
+      "visual": "Mid shot of p5 in earlier years walking briskly along s4 under harsh midday sun, carrying a thick leather sales binder beside parked chrome-bumper sedans",
+      "visuais": [
+        "Close-up of leather dress loafers stepping firmly onto the hot sun-baked Honolulu sidewalk asphalt lined with towering royal palms",
+        "Low-angle silhouette shot of p5 knocking boldly at a pastel-painted mid-century suburban front door under strong tropical sunlight"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s4",
+      "_ia": "gemini",
+      "capitulo": "Trabalhar para Aprender"
+    },
+    {
+      "secao": 7,
+      "narracao": "Além de negociar, é indispensável controlar três artérias vitais: a gestão de pessoas, o controle de sistemas e a administração implacável do fluxo de caixa. Quem domina essas três frentes não depende de um único ofício para sobreviver; consegue conectar operários a mercados e transformar qualquer faísca de oportunidade em um organismo financeiro vigoroso e sustentável.",
+      "visual": "High-angle master shot of s5 with p5 standing beside a clear acrylic architectural scale model, reviewing detailed ledger balance sheets with colleagues",
+      "visuais": [
+        "Macro shot of clean accounting sheets showing balanced income and expense columns under cool recessed halogen spotlights",
+        "Medium shot of p5 shaking hands firmly with a prospective partner across the walnut conference table, smiling with quiet confidence"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "Trabalhar para Aprender"
+    }
+  ],
+  "8": [
+    {
+      "secao": 8,
+      "narracao": "A luz fluorescente do salão de leilões pisca sobre a multidão em silêncio. Um homem aperta o folheto em suas mãos até amarrotar o papel, os olhos fixos na lâmina do leiloeiro. Ele tem o capital, estudou os números e sabe que a oportunidade à sua frente é excelente. Mas no momento decisivo, o suor frio corre pelo pescoço, o coração dispara e a mão trava ao lado do corpo.",
+      "visual": "Low angle medium shot of a prospective investor sitting on a wooden bench inside s3, hands trembling slightly as he tightly clutches a printed auction paper, daylight coming through high windows, dramatic shadows.",
+      "visuais": [
+        "Macro close-up shot of p5's hand tightening around a crumpled auction notice paper, gold-framed wristwatch catching the harsh fluorescent light of s3.",
+        "Over the shoulder shot looking past p5 toward the elevated auctioneer podium inside s3, bidders sitting motionless on polished benches under bright lights."
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "Os Cinco Obstáculos da Travessia"
+    },
+    {
+      "secao": 8,
+      "narracao": "Mesmo dominando a contabilidade e enxergando ótimas oportunidades, muitas pessoas instruídas fracassam na construção do patrimônio. O primeiro grande obstáculo é o medo visceral de perder dinheiro. A diferença fundamental entre quem enriquece e quem continua estagnado não é a ausência de medo, mas a forma de lidar com ele. O receio da perda paralisa o indivíduo comum, enquanto o investidor treinado calcula os riscos e aceita as perdas temporárias como parte da aprendizagem.",
+      "visual": "Eye level wide shot of p5 standing near the back of s3, observing other nervous bidders seated on gallery benches, holding a fountain pen over a leather notebook.",
+      "visuais": [
+        "Close-up profile shot of p5 with a focused expression, silver temples catching light, looking straight ahead in the corridor of s3.",
+        "Detailed macro shot of an open financial ledger resting on a wooden desk inside s3, columns of handwritten figures beside a pair of reading glasses."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "Os Cinco Obstáculos da Travessia"
+    },
+    {
+      "secao": 8,
+      "narracao": "O segundo bloqueio é o ceticismo corrosivo. Enquanto a dúvida cega procura falhas em qualquer negócio para justificar a inação, a mente analítica busca oportunidades escondidas atrás dos problemas. Em momentos de pânico no mercado, a maioria corre para vender seus bens por preços irrisórios, tomada pelo pessimismo. O investidor consciente filtra o ruído dos alarmistas e aproveita as pechinchas criadas pelo medo alheio.",
+      "visual": "Wide shot of p5 looking out through the floor-to-ceiling glass windows of s5 at a coastal city skyline, holding architectural scale plans, warm halogen light.",
+      "visuais": [
+        "Over the shoulder shot of p5 analyzing a rolled drafting blueprint resting on the polished walnut conference table inside s5.",
+        "Close-up shot of p5's hands adjusting a small architectural scale model on the table in s5, focused and deliberate."
+      ],
+      "ambiente": "fumaca",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "Os Cinco Obstáculos da Travessia"
+    },
+    {
+      "secao": 8,
+      "narracao": "O terceiro obstáculo é a preguiça disfarçada de ocupação constante. Muitas pessoas mantêm uma rotina frenética de trabalho justamente para não encarar sua realidade financeira. Trabalham até a exaustão para pagar contas e fogem de dedicar uma hora que seja ao planejamento de longo prazo. A verdadeira preguiça oculta-se por trás dessa hiperatividade fútil que evita a mudança.",
+      "visual": "Medium shot of p2 sitting slumped over a cluttered oak desk in s1, surrounded by pay stubs and utility bills under amber banker lamp light.",
+      "visuais": [
+        "Close-up shot of p2's tired face, silver-rimmed circular reading glasses resting low on his nose, striped shadow lines across his features in s1.",
+        "Macro shot of a stack of stamped manila administrative envelopes and unpaid bills resting on dark mahogany desk in s1."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p2"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "Os Cinco Obstáculos da Travessia"
+    },
+    {
+      "secao": 8,
+      "narracao": "Somam-se a isso os maus hábitos e a arrogância desinformada. A maioria paga todas as suas contas, impostos e credores primeiro, deixando apenas as sobras para seus próprios investimentos — o que geralmente resulta em nada. Além disso, a pretensão de achar que já se sabe tudo impede o aprendizado. Sempre que o orgulho se junta à falta de conhecimento, a consequência inevitável é a perda de dinheiro.",
+      "visual": "Wide shot inside s2 showing p3 leaning calmly against a solid koa-wood desk, talking to p1 and p4 who are standing attentivelly nearby.",
+      "visuais": [
+        "Medium shot of p3 pointing at an open ledger notebook on his desk in s2, three-blade industrial fan spinning slowly overhead.",
+        "Close-up of p1 in yellow short-sleeve shirt listening intently to p3 inside s2, inquisitive eyes fixed on the ledger."
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p1",
+        "p3",
+        "p4"
+      ],
+      "cenario": "s2",
+      "_ia": "gemini",
+      "capitulo": "Os Cinco Obstáculos da Travessia"
+    },
+    {
+      "secao": 8,
+      "narracao": "Pense naquele profissional que passa décadas criticando o mercado de imóveis ou a bolsa de valores. Ele conhece cada desastre histórico de cor, aponta com precisão os riscos catastróficos de cada empreendimento e ridiculariza quem decide arriscar. Ao evitar qualquer movimento, ele se mantém perfeitamente seguro contra perdas imediatas, mas permanece eternamente estagnado na mesma posição financeira.",
+      "visual": "Wide shot of p4 and p1 walking down the sun-drenched suburban street of s4, palm trees and mid-century sedans lining the asphalt road.",
+      "visuais": [
+        "Low angle shot of p4 in striped blue shirt looking up at telephone poles with crisscrossing wires along s4 under bright sun.",
+        "Over the shoulder shot following p1 and p4 as they walk past single-story ranch homes on the sidewalk of s4."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p1",
+        "p4"
+      ],
+      "cenario": "s4",
+      "_ia": "gemini",
+      "capitulo": "Os Cinco Obstáculos da Travessia"
+    },
+    {
+      "secao": 8,
+      "narracao": "Entender esse mecanismo é vital para não cair nas próprias armadilhas emocionais. A teoria nos livros e as planilhas perfeitas perdem todo o valor quando o medo ou a ganância descontrolada assumem o comando da decisão. Reconhecer esses cinco bloqueios psicológicos é a única forma de transformar conhecimento técnico em liberdade financeira duradoura.",
+      "visual": "Medium close-up shot of p5 in light blue shirt sitting at the end of the walnut table in s5, looking steadily into camera, cityscape outside.",
+      "visuais": [
+        "Macro shot of p5 placing a fountain pen beside clean financial documents on the dark wood surface of s5.",
+        "Wide shot of p5 standing erect near the glass window of s5, sunlight illuminating the modern office environment."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "Os Cinco Obstáculos da Travessia"
+    }
+  ],
+  "9": [
+    {
+      "secao": 9,
+      "narracao": "Na penumbra de uma manhã silenciosa, um homem senta-se diante de uma mesa de trabalho coberta de papéis. Em vez de abrir os extratos bancários com desespero, ele fixa os olhos em um pequeno bloco de notas onde escreveu, em letras garrafais, o motivo pelo qual recusa a mediocridade. Não se trata de uma meta vaga de enriquecer, mas da promessa solene de nunca mais trocar sua liberdade por uma rotina sufocante de dívidas. Essa razão profunda é a âncora que o impede de desistir quando a fadiga bate à porta.",
+      "visual": "Low angle medium close-up of p5 sitting at a solid walnut desk in early morning light, staring intently at a handwritten note, focused expression, crisp office surroundings.",
+      "visuais": [
+        "Macro shot of p5's hand holding a fountain pen, underscoring strong handwritten words on a notepad over blurred ledger sheets.",
+        "Over the shoulder shot looking at p5's calm reflection in the tall glass window of s5 with the sunrise illuminating the urban horizon."
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "O Ponto de Partida Prático"
+    },
+    {
+      "secao": 9,
+      "narracao": "Transformar a intenção em patrimônio exige uma disciplina diária inflexível. A mente precisa ser alimentada constantemente com conhecimentos práticos, leituras de mercado e conversas com pessoas que desafiem o conformismo. Aqueles que buscam a independência financeira filtram cautelosamente quem escutam, cercando-se de mentores e parceiros que enxergam oportunidades onde a maioria só enxerga riscos e desculpas.",
+      "visual": "Wide shot inside s5 showing p5 seated around a walnut conference table with two sharp business associates examining architectural blueprints, natural sunlight streaming through floor-to-ceiling glass.",
+      "visuais": [
+        "Close-up of p5 listening attentively during a negotiation, subtle confident smile, polished charcoal blazer detail.",
+        "Over the shoulder view of blueprinted commercial land layouts spread across the polished table next to a minimalist gold wristwatch."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "O Ponto de Partida Prático"
+    },
+    {
+      "secao": 9,
+      "narracao": "O hábito mais decisivo dessa engrenagem é o princípio de pagar a si mesmo em primeiro lugar. Antes de quitar qualquer conta de consumo ou boleto utilitário, uma parcela sagrada dos ganhos é canalizada diretamente para a conta de investimentos. Quando as faturas chegam e o caixa parece apertado, a pressão resultante não gera pânico, mas sim uma descarga de adrenalina que força a inteligência financeira a inventar novas fontes de receita.",
+      "visual": "Medium shot of p5 sitting at the koa-wood desk in s2, dividing paper currency into two distinct stacks, allocating the larger portion toward an investment ledger.",
+      "visuais": [
+        "Macro detail of hand moving silver coins and crisp bills into a dedicated wooden asset box on a desk.",
+        "Profile view of p5 looking calm while sorting through administrative envelopes, unaffected by the stack of upcoming bills."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s2",
+      "_ia": "gemini",
+      "capitulo": "O Ponto de Partida Prático"
+    },
+    {
+      "secao": 9,
+      "narracao": "Além disso, a verdadeira maturidade financeira altera radicalmente a relação com o luxo. Em vez de recorrer ao crédito fácil ou comprometer o salário para financiar confortos imediatos, exige-se que os próprios ativos paguem por esses privilégios. Se surge o desejo de adquirir um veículo novo ou um bem de alto valor, o capital inicial não é destruído na compra; ele é aplicado em um negócio ou imóvel cuja renda mensal arcará com as parcelas.",
+      "visual": "Extreme wide shot of p5 standing outside on s4 near a sleek chrome-bumper vintage sedan parked along the palm-lined street, looking calm and in complete control.",
+      "visuais": [
+        "Close-up of p5's hand resting on the polished chrome door handle of a classic car under bright daylight.",
+        "Low angle view of p5 looking down the sun-drenched suburban avenue, symbolizing financial sovereignty and control."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s4",
+      "_ia": "gemini",
+      "capitulo": "O Ponto de Partida Prático"
+    },
+    {
+      "secao": 9,
+      "narracao": "Considere o caso de alguém que deseja um carro de luxo. A reação impulsiva seria dar uma entrada com o que restou na poupança e parcelar o saldo em dezenas de vezes, sangrando o orçamento pelos anos seguintes. O investidor consciente age diferente: ele usa esse mesmo valor de entrada para adquirir um pequeno imóvel comercial para locação. A receita gerada pelo aluguel passa a cobrir integralmente a prestação do veículo. No fim do financiamento, o carro perde valor, mas o imóvel continua gerando caixa para sempre.",
+      "visual": "Medium long shot of p5 standing inside s3 near cork bulletin boards, reviewing foreclosure notices and real estate blueprints with absolute poise.",
+      "visuais": [
+        "Close-up of p5 marking specific property parcels on a blueprint with a red pencil in the auction hallway.",
+        "Over the shoulder shot looking at the municipal courthouse auction floor where bidders compete while p5 calmly observes."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "O Ponto de Partida Prático"
+    },
+    {
+      "secao": 9,
+      "narracao": "Essa inversão mental protege o patrimônio contra a corrosão permanente provocada pelo consumo impensado. Quando você condiciona a satisfação de um desejo à criação prévia de um ativo gerador de renda, transforma a tentação de gastar em um poderoso combustível para a expansão da sua riqueza.",
+      "visual": "Extreme wide shot of s5 at dusk, p5 silhouetted against the expansive glass window overlooking the glowing city skyline.",
+      "visuais": [
+        "Close-up profile of p5 looking out at the city light grid with complete serenity and financial mastery.",
+        "Macro detail of the gold vintage wristwatch on p5's wrist reflecting the evening halogen spotlights of the executive boardroom."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "O Ponto de Partida Prático"
+    }
+  ],
+  "10": [
+    {
+      "secao": 10,
+      "narracao": "Pilhas de anotações e apostilas acumuladas em estantes não pagam contas nem constroem patrimônio. Há uma armadilha silenciosa que aprisiona mentes brilhantes: a ilusão de que saber a teoria equivale a dominar o jogo. O mundo real não recompensa o acúmulo passivo de dados, mas sim o choque inevitável com a realidade prática do mercado.",
+      "visual": "Medium shot of p5 sitting beside a desk covered in financial notebooks and folded blueprints, staring intently through a window under moody late afternoon light.",
+      "visuais": [
+        "Extreme close-up of hands turning pages of a worn notebook covered with numerical sketches, fingers tapping impatiently against the wood.",
+        "Low angle wide shot of s5, corporate boardroom shadows lengthening as daylight fades over the distant coastal skyline."
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "O Plano de Ação Sem Desculpas"
+    },
+    {
+      "secao": 10,
+      "narracao": "O primeiro passo exige coragem cirúrgica: interromper imediatamente aquilo que se mostrou ineficaz. Insistir em métodos falhos por mero apego ou teimosia consome energia vital e esgota reservas. Quem deseja resultados diferentes precisa pausar a engrenagem, avaliar os erros sem vaidade e abrir espaço deliberado para novas fórmulas de operação.",
+      "visual": "Close-up of p5 crossing out an entry in an open leather ledger with a fountain pen, jaw set in firm decision.",
+      "visuais": [
+        "Over the shoulder shot of p5 pushing aside thick binders and architectural folios to clear space on the dark polished walnut table.",
+        "Extreme wide shot of s5 under harsh halogen spotlighting, solitary figure standing erect beside the expansive glass window."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "O Plano de Ação Sem Desculpas"
+    },
+    {
+      "secao": 10,
+      "narracao": "A busca por novos referenciais deve ser contínua. Encontrar indivíduos que já trilharam o caminho desejado encurta anos de tropeços cegos. Seminários específicos, literatura técnica focada e conversas francas com operadores experientes trazem insights práticos imediatos. Investir tempo e recursos na própria instrução sempre rende os maiores dividendos operacionais.",
+      "visual": "Eye-level shot of p5 listening intently to a seasoned veteran broker in s3, courthouse auction hallway buzzing in the background.",
+      "visuais": [
+        "Detail macro shot of hands exchanging a folded handwritten property brochure and business card under fluorescent courthouse lamps.",
+        "Medium wide shot of p5 taking notes on a pocket pad while observing the animated bidding crowd along the brass railings of s3."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "O Plano de Ação Sem Desculpas"
+    },
+    {
+      "secao": 10,
+      "narracao": "Nenhum ativo muda de mãos sem propostas formais na mesa. Muitas pessoas temem a rejeição e nunca formulam ofertas concretas, esperando o negócio perfeito cair do céu. Negociar significa apresentar propostas firmes, muitas vezes bem abaixo da pedida inicial, sabendo que cada resposta negativa é apenas uma etapa regular do processo de aprendizado.",
+      "visual": "Over the shoulder shot of p5 sliding a signed formal offer document across a solid desk toward an unseen seller.",
+      "visuais": [
+        "Close-up of the paper document showing bold ink signatures and stamped legal clauses under warm indoor lighting.",
+        "Profile view of p5 maintaining a calm, unreadable expression while waiting for a response during tense negotiations."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s2",
+      "_ia": "gemini",
+      "capitulo": "O Plano de Ação Sem Desculpas"
+    },
+    {
+      "secao": 10,
+      "narracao": "O melhor laboratório de treino custa apenas um par de sapatos e atenção plena. Caminhar pelos bairros, reparar em placas desbotadas de venda esquecidas em muros antigos e anotar contatos diretos revela barganhas invisíveis ao grande público. Ligar para proprietários e conversar sem intermediários expõe motivações ocultas e permite estruturar negócios altamente vantajosos.",
+      "visual": "Wide tracking shot of p5 walking along the cracked asphalt sidewalk of s4 under bright midday sun, observing suburban ranch homes.",
+      "visuais": [
+        "Medium shot of p5 stopping near a rusted metal fence, pulling a small notebook to copy details from a weathered wooden sale board.",
+        "Close-up of p5 dialing a black rotary phone in a public telephone booth, sunlight filtering through palm leaves in the background."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s4",
+      "_ia": "gemini",
+      "capitulo": "O Plano de Ação Sem Desculpas"
+    },
+    {
+      "secao": 10,
+      "narracao": "Diante de uma barganha evidente, a hesitação custa fortunas. A agilidade para assinar contratos com cláusulas de escape e estruturar parcerias financeiras separa quem prospera de quem apenas contempla o sucesso alheio. A riqueza pessoal não surge de diplomas ou salários elevados, mas de ativos sólidos adquiridos com perseverança.",
+      "visual": "Low angle dramatic shot of p5 standing firmly outside a newly acquired commercial property in s4, key held securely in hand.",
+      "visuais": [
+        "Detail macro shot of a brass key turning smoothly inside an old commercial door lock, sunlight reflecting off the metal.",
+        "Wide shot of s4 bathed in golden morning light, palm trees framing the suburban avenue as daily commerce begins to stir."
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p5"
+      ],
+      "cenario": "s4",
+      "_ia": "gemini",
+      "capitulo": "O Plano de Ação Sem Desculpas"
+    },
+    {
+      "secao": 10,
+      "narracao": "O dinheiro é apenas uma ideia moldada pela ação disciplinada. Quem desenvolve letramento financeiro, constrói colunas de ativos geradores de renda e coloca cada centavo para trabalhar conquista a verdadeira liberdade. O caminho está traçado; a decisão final de caminhar pertence exclusivamente a você.",
+      "visual": "Wide cinematic shot of p1 as a boy looking toward p5 as an adult, both silhouettes standing against a golden coastal horizon.",
+      "visuais": [
+        "Close-up of p5 smiling faintly with determined, calm eyes as the ocean breeze stirs his hair.",
+        "Extreme wide shot of the Hawaiian coast at sunset, waves breaking gently over the shoreline beneath a vibrant amber sky."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p1",
+        "p5"
+      ],
+      "cenario": "s4",
+      "_ia": "gemini",
+      "capitulo": "O Plano de Ação Sem Desculpas"
+    }
+  ]
+}

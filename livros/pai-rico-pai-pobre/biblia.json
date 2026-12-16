@@ -1,0 +1,78 @@
+{
+  "personagens": [
+    {
+      "id": "p1",
+      "nome": "O Garoto Curioso",
+      "papel": "Versão jovem e observadora do aprendiz que transita entre as duas figuras paternas nos anos 1950 e 1960.",
+      "ficha": "9-year-old Japanese-American boy, short straight black hair with classic 1950s side parting, inquisitive dark brown eyes, wearing a faded mustard-yellow short-sleeve collared shirt, cuffed navy blue cotton shorts, white ankle socks, worn brown leather saddle shoes, holding a vintage metal notebook clip.",
+      "seed": 1354979934
+    },
+    {
+      "id": "p2",
+      "nome": "O Pai Educador",
+      "papel": "Figura paterna acadêmica, dedicada aos títulos e ao trabalho público estável, sobrecarregada por contas.",
+      "ficha": "42-year-old tall Japanese-American man, slim build, receding slicked-back black hair, thin silver-rimmed circular reading glasses, perpetually tired posture, wearing a pressed cream-colored long-sleeve dress shirt, muted brown wool trousers with suspenders, polished dark oxfords, holding a stack of stamped manila administrative envelopes.",
+      "seed": 655225813
+    },
+    {
+      "id": "p3",
+      "nome": "O Mentor Pragmático",
+      "papel": "Empresário local astuto e determinado que constrói patrimônio independente por meio de comércios e terras.",
+      "ficha": "45-year-old broad-shouldered Pacific Islander Hawaiian man, tanned weathered skin, thick graying wavy black hair combed straight back, sharp confident gaze, rolled-up white linen guayabera shirt open at the collar, olive-drab work trousers, thick braided brown leather watchband on his left wrist.",
+      "seed": 772902935
+    },
+    {
+      "id": "p4",
+      "nome": "O Amigo de Infância",
+      "papel": "Companheiro de infância e trabalho do Garoto Curioso, filho do mentor de negócios.",
+      "ficha": "9-year-old Hawaiian-Asian mixed boy, sun-bleached unruly dark brown hair, round freckled face, energetic posture, wearing a loose horizontal-striped sky-blue and off-white t-shirt, khaki dungarees with one brass buckle slightly tarnished, scuffed canvas boat sneakers.",
+      "seed": 1958458903
+    },
+    {
+      "id": "p5",
+      "nome": "O Investidor Adulto",
+      "papel": "O aprendiz na maturidade, executando negociações imobiliárias, leilões e controle financeiro corporativo.",
+      "ficha": "38-year-old Japanese-American man, short neat black hair with silver temples, focused sharp gaze, wearing a tailored charcoal-gray lightweight blazer over an open-collar light blue oxford shirt, tailored beige slacks, dark leather dress loafers, wearing a minimalist gold-framed vintage wristwatch.",
+      "seed": 647514728
+    }
+  ],
+  "cenarios": [
+    {
+      "id": "s1",
+      "nome": "Gabinete Acadêmico e Sala de Jantar",
+      "ficha": "1950s modest mid-century suburban home interior in Hawaii, dark mahogany bookshelves packed with heavy academic reference volumes, warm amber lamplight from a green glass banker's lamp, cluttered oak desk covered with utility bills, ink blotters, and formal government pay stubs, wooden venetian blinds casting striped shadows."
+    },
+    {
+      "id": "s2",
+      "nome": "Minimercado e Escritório dos Fundos",
+      "ficha": "Humid 1950s Hawaiian local grocery store, tall metal shelves packed with canned goods and glass soda bottles, ceiling slowly turned by a three-blade industrial fan, connected to a cramped back office with a solid koa-wood desk, ledger notebooks, brass paperweights, and a black rotary telephone."
+    },
+    {
+      "id": "s3",
+      "nome": "Salão de Leilões e Negociações Imobiliárias",
+      "ficha": "Early 1980s municipal courthouse auction hallway, polished linoleum floors reflecting fluorescent ceiling tubes, wooden gallery benches, brass railing separating bidders, cork bulletin boards overflowing with paper foreclosure notices and blueprinted land parcels under harsh contrast lighting."
+    },
+    {
+      "id": "s4",
+      "nome": "Avenida Comercial e Subúrbio em Expansão",
+      "ficha": "Sun-drenched mid-century suburban street in Honolulu, asphalt road lined with royal palms, telephone poles with crisscrossing black cables, pastel-painted single-story ranch homes with corrugated metal roofs, chrome-bumper 1950s sedans parked under bright tropical daylight."
+    },
+    {
+      "id": "s5",
+      "nome": "Sala de Reuniões Corporativas e Planejamento",
+      "ficha": "1980s corporate executive boardroom, expansive floor-to-ceiling glass windows overlooking a coastal city skyline, polished walnut conference table, architectural scale models of commercial developments, rolled drafting blueprints, muted recessed halogen spotlighting."
+    }
+  ],
+  "ja_contado": [
+    "A Seção 1 estabelece o contraste fundamental entre a mentalidade acadêmica voltada à busca por estabilidade empregatícia e a postura pragmática focada na construção de ativos. Por meio da observação do Garoto Curioso sobre as duas figuras paternas, o relato demonstra como a linguagem cotidiana molda o comportamento financeiro. A lição central revela que os padrões de pensamento assimilados na infância determinam os limites da independência econômica na vida adulta.",
+    "O trabalho pesado no minimercado revela aos garotos que a rotina profissional comum é movida pelo medo e pela ambição desmedida. Sem controle emocional, rendas maiores apenas aceleram despesas e aprofundam a prisão cotidiana de pagar contas. Romper esse ciclo exige dominar o desespero financeiro e parar de vender horas sem reflexão estratégica.",
+    "A Seção 3 desmistifica o vocabulário contábil ao definir ativos como instrumentos que geram fluxo de caixa positivo e passivos como despesas disfarçadas de posses. Desmonta a crença convencional sobre a casa própria e o carro novo como símbolos máximos de segurança patrimonial. Demonstra que a verdadeira solidez financeira depende da direção contínua do fluxo de capital, e não do volume de bens acumulados.",
+    "A Seção 4 diferencia rigorosamente a profissão cotidiana, exercida para cobrir custos imediatos, do negócio pessoal focado no acúmulo contínuo de ativos independentes. O exemplo clássico da rede global de lanchonetes ilustra que a verdadeira riqueza reside no controle de imóveis e participações duradouras, e não apenas no produto vendido na ponta. Por fim, reforça a urgência de manter a disciplina para não desviar recursos em símbolos vazios de status, garantindo solidez patrimonial de longo prazo.",
+    "A quinta seção desmistifica o labirinto dos tributos ao contrastar a alta carga incidente sobre o trabalho assalariado com as prerrogativas legais concedidas às pessoas jurídicas. Explica detalhadamente como empresas ganham, gastam para operar e são tributadas somente sobre o resíduo líquido, protegendo o patrimônio contra a exaustão fiscal compulsória. O domínio do aparato legal revela-se, assim, como uma das maiores salvaguardas para a preservação e a multiplicação contínua da riqueza.",
+    "A mente humana treinada constitui o ativo supremo capaz de criar riqueza do absoluto nada ao identificar valor oculto em períodos de retração. A união de contabilidade, conhecimento de mercado, leitura jurídica e visão prática permite estruturar transações rentáveis mesmo com capital reduzido. Superar a paralisia do medo transforma crises imobiliárias em fontes sustentáveis de fluxo de caixa contínuo.",
+    "A sétima seção confronta os perigos da ultraespecialização profissional que acorrenta talentos a empregos fixos e dependentes. Destaca o aprendizado prático multifacetado em vendas, comunicação e negociação como o pilar mais seguro da independência. Conclui demonstrando que gerenciar pessoas, sistemas e fluxo de caixa supera qualquer competência técnica isolada.",
+    "A oitava seção mapeia as barreiras psicológicas internas que impedem pessoas instruídas de enriquecer, detalhando medo, ceticismo, preguiça, maus hábitos e arrogância. Ilustra como a busca obsessiva por segurança paralisa o indivíduo e corrói oportunidades de crescimento patrimonial. Conclui que o domínio das emoções e a superação dos bloqueios mentais são pré-requisitos indispensáveis para aplicar com sucesso o conhecimento financeiro.",
+    "A nona seção delineia o ponto de partida prático para construir autonomia financeira por meio de escolhas diárias deliberadas. Ensina a priorizar o pagamento a si mesmo antes das despesas e a utilizar a pressão financeira para estimular a criação de novas receitas. Conclui demonstrando como exigir que os ativos paguem pelos luxos protege o patrimônio e garante expansão contínua.",
+    "A última etapa do aprendizado exige abandonar a inércia teórica e executar ações práticas no mercado real, fazendo propostas e buscando oportunidades ocultas. O domínio financeiro se consolida quando se interrompe o que não funciona e se adquire ativos reais com perseverança e agilidade. A liberdade definitiva resulta de educar a mente e colocar o dinheiro para trabalhar de forma contínua."
+  ]
+}

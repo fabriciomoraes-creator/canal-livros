@@ -1,0 +1,170 @@
+{
+  "autor": "Robert Kiyosaki e Sharon Lechter",
+  "ano": "1997",
+  "ficcao": false,
+  "dominio_publico": false,
+  "tese": "A independência financeira não depende de altos salários ou diplomas formais, mas sim do letramento financeiro que ensina a adquirir ativos geradores de renda e a fazer o dinheiro trabalhar para você.",
+  "ficha": {
+    "autor_bio": "Robert Kiyosaki é um empresário, investidor e escritor norte-americano descendente de japoneses. Sharon Lechter é contadora pública e coautora de negócios financeiros.",
+    "lancamento": "1997, nos Estados Unidos, inicialmente por autopublicação antes de se tornar sucesso comercial.",
+    "no_brasil": "",
+    "impacto": "Mais de 32 milhões de cópias vendidas, traduzido para mais de 51 idiomas em 109 países, com presença na lista de mais vendidos do The New York Times por mais de seis anos.",
+    "quem_recomenda": [
+      "Will Smith",
+      "Daymond John",
+      "Donald Trump"
+    ],
+    "curiosidades": [
+      "O livro foi inicialmente rejeitado por grandes editoras e livrarias, sendo publicado de forma independente pelo próprio autor.",
+      "A identidade do mentor fictício ou real apelidado de 'pai rico' gerou décadas de debate até ser apontado o hoteleiro havaiano Richard Kimi.",
+      "A aparição no The Oprah Winfrey Show foi o divisor de águas que transformou a obra em fenômeno editorial mundial."
+    ]
+  },
+  "mapa": [
+    {
+      "titulo": "A Encruzilhada dos Dois Pais",
+      "essencia": "Duas figuras paternas moldam visões opostas sobre segurança de emprego e inteligência patrimonial.",
+      "pontos": [
+        "A mentalidade do pai biológico focada em diplomas e estabilidade",
+        "A visão pragmática do pai mentor focada em posse de negócios",
+        "O impacto da linguagem cotidiana na relação com o dinheiro",
+        "Como 'não posso pagar' fecha a mente e 'como posso pagar' a ativa"
+      ],
+      "exemplo": "Um jovem observa o contraste entre o pai acadêmico endividado e o comerciante que constrói um império com raciocínio prático.",
+      "por_que_importa": "Revela que crenças familiares sobre dinheiro definem seu teto de crescimento econômico antes mesmo da vida adulta."
+    },
+    {
+      "titulo": "A Gaiola das Dez Horas",
+      "essencia": "O ciclo sem fim de trabalhar para pagar contas imediatas consome o tempo e a mente da maioria.",
+      "pontos": [
+        "A ilusão de que aumentos de salário resolvem o problema financeiro",
+        "A espiral de medo do desemprego e ambição por compras rápidas",
+        "A rotina de acordar, pagar contas e voltar ao trabalho",
+        "A corrida dos ratos como armadilha psicológica e não matemática"
+      ],
+      "exemplo": "Dois garotos aceitam trabalhar quase de graça limpando prateleiras em um minimercado apenas para entender a dor de vender as próprias horas.",
+      "por_que_importa": "Mostra que sem autodomínio emocional, qualquer quantia de dinheiro novo é drenada por novos confortos passageiros."
+    },
+    {
+      "titulo": "A Verdadeira Linha Divisória",
+      "essencia": "A regra de ouro da riqueza é saber a diferença técnica e prática entre ativos e passivos.",
+      "pontos": [
+        "Definição de ativo como aquilo que coloca dinheiro no seu bolso",
+        "Definição de passivo como aquilo que tira dinheiro de você de forma contínua",
+        "O erro comum de considerar a casa própria como o principal ativo",
+        "A leitura simples do fluxo de caixa versus acumulação de posses sem retorno"
+      ],
+      "exemplo": "Comprar um automóvel financiado gera despesas mensais de manutenção e juros, tornando-se um ralo contínuo enquanto se acredita possuir patrimônio.",
+      "por_que_importa": "Sem discernir fluxo de caixa real de meros bens de consumo, qualquer pessoa permanece vulnerável mesmo recebendo quantias expressivas."
+    },
+    {
+      "titulo": "Cuidar do Próprio Terreiro",
+      "essencia": "Há uma diferença profunda entre sua profissão cotidiana e o seu verdadeiro negócio.",
+      "pontos": [
+        "A distinção entre o ofício técnico e a formação de patrimônio",
+        "Construir a própria coluna de ativos em paralelo ao emprego diário",
+        "Não confundir a atividade profissional com os bens que sustentam o futuro",
+        "A disciplina de blindar o patrimônio contra despesas pessoais imediatas"
+      ],
+      "exemplo": "O fundador de uma rede global de lanchonetes afirmava que seu real negócio não eram sanduíches, mas a compra dos terrenos de cada filial.",
+      "por_que_importa": "Trabalhar com dedicação em uma empresa é vital, mas deixar de erguer a própria base de bens condena você a depender de terceiros para sempre."
+    },
+    {
+      "titulo": "O Labirinto dos Tributos",
+      "essencia": "Pessoas jurídicas e estruturas societárias operam com regras legais radicalmente diferentes dos indivíduos comuns.",
+      "pontos": [
+        "Empregados ganham, são tributados na fonte e gastam o que sobra",
+        "Estruturas societárias faturam, investem para operar e pagam tributos sobre o lucro residual",
+        "O conhecimento das leis fiscais como ferramenta legítima de preservação",
+        "A vulnerabilidade severa da classe média assalariada perante o fisco"
+      ],
+      "exemplo": "Um investidor utiliza entidades empresariais para reinvestir receitas em melhorias antes do cálculo final dos impostos sobre o resultado.",
+      "por_que_importa": "Ignorar a lógica fiscal de negócios faz com que grande parte do esforço diário seja retido compulsoriamente antes de gerar poupança."
+    },
+    {
+      "titulo": "O Dinheiro como Invenção da Mente",
+      "essencia": "O maior ativo disponível é a mente humana bem treinada para identificar valor oculto.",
+      "pontos": [
+        "Oportunidades de negócios nascem da resolução de problemas ignorados",
+        "A coragem para agir quando os outros estão paralisados pelo pânico",
+        "Compor negócios conectando pessoas, recursos e contratos sem grande capital prévio",
+        "A inteligência financeira como combinação de contabilidade, investimento, mercado e leis"
+      ],
+      "exemplo": "Adquirir imóveis em leilões judiciais com desconto expressivo em momentos de recessão econômica, reformá-los e gerar aluguéis contínuos.",
+      "por_que_importa": "Esperar pelo momento ideal ou por capital farto atrasa iniciativas; enxergar valor invisível aos outros é o que destrava riqueza."
+    },
+    {
+      "titulo": "Trabalhar para Aprender",
+      "essencia": "A especialização excessiva e cega prende profissionais, enquanto habilidades multifacetadas geram autonomia.",
+      "pontos": [
+        "O valor do aprendizado prático acima da remuneração imediata",
+        "A maestria indispensável em comunicação, negociação e vendas",
+        "Gestão de pessoas, sistemas e fluxo de recursos",
+        "Por que profissionais brilhantes fracassam por não saberem vender seus serviços"
+      ],
+      "exemplo": "Um profissional com domínio técnico troca um salário alto em uma vaga estável por uma posição comercial comissionada para dominar a arte de persuadir.",
+      "por_que_importa": "Conhecimentos isolados perdem valor; conectar operações, vendas e liderança multiplica seu poder de realização."
+    },
+    {
+      "titulo": "Os Cinco Obstáculos da Travessia",
+      "essencia": "Mesmo pessoas educadas financeiramente fracassam se forem dominadas por bloqueios psicológicos internos.",
+      "pontos": [
+        "O medo de perder dinheiro paralisando decisões calculadas",
+        "O ceticismo e o pessimismo que buscam defeitos em toda oportunidade",
+        "A preguiça disfarçada de agenda cheia e hiperatividade fútil",
+        "Maus hábitos que colocam credores à frente da reserva própria e a arrogância desinformada"
+      ],
+      "exemplo": "Alguém passa a vida criticando investimentos alheios e apontando riscos catastróficos, mantendo-se eternamente seguro, mas estagnado.",
+      "por_que_importa": "A teoria financeira não produz frutos se as reações emocionais sabotarem a tomada de risco consciente."
+    },
+    {
+      "titulo": "O Ponto de Partida Prático",
+      "essencia": "Passos deliberados e diários transformam o desejo vago de mudança em hábitos de construção patrimonial.",
+      "pontos": [
+        "Encontrar uma razão pessoal profunda que supere o cansaço cotidiano",
+        "Alimentar diariamente a mente com conhecimentos e amizades construtivas",
+        "Pagar a si mesmo primeiro antes de quitar qualquer outro compromisso",
+        "Exigir dos ativos adquiridos que paguem pelos luxos e confortos desejados"
+      ],
+      "exemplo": "Em vez de comprar um bem supérfluo a prazo, o indivíduo economiza para adquirir um ativo cuja renda mensal cubra a parcela daquele luxo.",
+      "por_que_importa": "Converter consumo impulsivo em exigência de retorno patrimonial impede a erosão do dinheiro ao longo dos anos."
+    },
+    {
+      "titulo": "O Plano de Ação Sem Desculpas",
+      "essencia": "A inação é o destino daqueles que apenas acumulam dados sem executar movimentos reais no mundo.",
+      "pontos": [
+        "Interromper o que não está funcionando em vez de insistir por teimosia",
+        "Procurar novas ideias, cursos e mentores práticos no mercado",
+        "Fazer ofertas concretas e aceitar as rejeições como parte do aprendizado",
+        "Agir com agilidade diante de barganhas evidentes e manter a perseverança"
+      ],
+      "exemplo": "Caminhar pelo próprio bairro observando placas de venda esquecidas, telefonando para proprietários e buscando negociar diretamente as condições.",
+      "por_que_importa": "O conhecimento desprovido de iniciativa prática torna-se apenas vaidade intelectual sem impacto na vida material."
+    }
+  ],
+  "licoes": [
+    "Adquira ativos reais que geram renda mensal contínua e evite acumular passivos disfarçados de bens de valor.",
+    "Trabalhe primordialmente para adquirir habilidades duradouras — como vendas e gestão —, não apenas por um contracheque no fim do mês.",
+    "Pague a si mesmo primeiro, separando a fatia de investimentos antes de comprometer toda a renda com despesas cotidianas.",
+    "Aprenda o funcionamento das leis fiscais e societárias para proteger legitimamente os frutos do seu trabalho.",
+    "Exija que os seus luxos pessoais sejam integralmente financiados pela renda dos seus ativos, nunca pelo seu salário principal."
+  ],
+  "historias": [
+    {
+      "artigo_wikipedia_en": "Ray Kroc",
+      "conexao": "Kroc personificou a tese do livro sobre 'cuidar do próprio negócio' ao compreender que a riqueza de sua cadeia vinha dos terrenos imobiliários das lojas, não apenas do comércio alimentar."
+    },
+    {
+      "artigo_wikipedia_en": "Andrew Carnegie",
+      "conexao": "Nascido em condições humildes, utilizou investimentos disciplinados para acumular ativos industriais em grande escala, exemplificando a passagem de trabalhador assalariado para detentor dos meios de produção."
+    },
+    {
+      "artigo_wikipedia_en": "Standard Oil",
+      "conexao": "Demonstrou pioneiramente o uso do planejamento societário e da reinvestimento de capital antes da incidência tributária e de desperdícios operacionais para erguer um império corporativo duradouro."
+    }
+  ],
+  "fontes_livro": [
+    "https://pt.wikipedia.org/wiki/Pai_Rico,_Pai_Pobre",
+    "https://en.wikipedia.org/wiki/Rich_Dad_Poor_Dad"
+  ]
+}
