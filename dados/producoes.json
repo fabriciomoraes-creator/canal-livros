@@ -981,6 +981,39 @@
     "escolhido": 0,
     "limite": "2026-12-14T20:00:00-03:00",
     "status": "escolhido",
-    "slug": "pai-rico-pai-pobre"
+    "slug": "pai-rico-pai-pobre",
+    "roteiro_tentativa": "2026-12-16T00:48:35.316694-03:00"
+  },
+  {
+    "id": "2026-12-18",
+    "data_video": "2026-12-18",
+    "tema": "História, estratégia e grandes ideias",
+    "publico": "curiosos por história e estratégia",
+    "opcoes": [
+      {
+        "titulo": "Armas, Germes e Aço",
+        "autor": "Jared Diamond",
+        "por_que": "Explica como a geografia e a tecnologia moldaram o destino das civilizações de forma implacável.",
+        "historia_real": "A queda do Império Inca e a captura do imperador Atahualpa por Francisco Pizarro e um punhado de espanhóis em Cajamarca.",
+        "da_fila": false
+      },
+      {
+        "titulo": "Em Busca de Sentido",
+        "autor": "Viktor Frankl",
+        "por_que": "Apresenta a estratégia psicológica máxima de resiliência e sobrevivência nas piores condições humanas possíveis.",
+        "historia_real": "A rotina de resistência e sobrevivência do próprio autor nos campos de concentração nazistas de Auschwitz e Dachau durante a Segunda Guerra Mundial.",
+        "da_fila": false
+      },
+      {
+        "titulo": "A Ascensão do Dinheiro",
+        "autor": "Niall Ferguson",
+        "por_que": "Mostra como o sistema financeiro foi a maior arma invisível por trás das guerras e impérios.",
+        "historia_real": "Como a dinastia de banqueiros Rothschild financiou a vitória britânica contra Napoleão Bonaparte na Batalha de Waterloo.",
+        "da_fila": false
+      }
+    ],
+    "escolhido": null,
+    "limite": "2026-12-16T20:00:00-03:00",
+    "status": "opcoes_enviadas"
   }
 ]
