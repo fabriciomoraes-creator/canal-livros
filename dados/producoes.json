@@ -980,7 +980,7 @@
     ],
     "escolhido": 0,
     "limite": "2026-12-14T20:00:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "slug": "pai-rico-pai-pobre",
     "roteiro_tentativa": "2026-12-16T00:48:35.316694-03:00",
     "inicio": "2026-12-16T08:54:28.561567-03:00",
@@ -1060,7 +1060,19 @@
         }
       ],
       "comentario": "Muita gente passa a vida inteira acreditando que comprar uma casa própria financiada é o ápice da segurança patrimonial, até perceber que ela só tira dinheiro do bolso todo mês. Olhando para os seus gastos atuais, você tem acumulado mais ativos que geram renda ou passivos que drenam o seu salário?"
-    }
+    },
+    "youtube": "SvB_UEy6SVw",
+    "shorts_ids": [
+      "TzUQScv_b54",
+      "S5BHxAuUHIo",
+      "pUCRcTqNue0"
+    ],
+    "shorts": [
+      "TzUQScv_b54",
+      "S5BHxAuUHIo",
+      "pUCRcTqNue0"
+    ],
+    "publica_em": "2026-12-16T16:54:31.933237-03:00"
   },
   {
     "id": "2026-12-18",
