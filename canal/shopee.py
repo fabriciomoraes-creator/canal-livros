@@ -54,7 +54,7 @@ def livro(titulo: str, autor: str = "") -> dict | None:
     if not ativo():
         return None
     busca = json.dumps(f"livro {titulo} {autor}".strip(), ensure_ascii=False)
-    q = ("{productOfferV2(keyword:%s,limit:30,page:1){nodes{itemId productName offerLink price sales "
+    q = ("{productOfferV2(keyword:%s,sortType:2,limit:40,page:1){nodes{productName offerLink priceMin sales "
          "ratingStar shopName}}}" % busca)
     try:
         nos = (_gql(q).get("productOfferV2") or {}).get("nodes") or []
@@ -76,9 +76,11 @@ def livro(titulo: str, autor: str = "") -> dict | None:
     if not bons:
         log(f"Shopee: nenhum anúncio confiável de '{titulo}' ({len(nos)} resultados)")
         return None
-    n = max(bons, key=lambda x: (int(x.get("sales") or 0), float(x.get("ratingStar") or 0)))
-    log(f"Shopee: {n['productName'][:80]} — R$ {n.get('price')} ({n.get('sales')} vendidos)")
-    return {"link": n["offerLink"], "nome": n["productName"], "preco": n.get("price"), "loja": n.get("shopName"),
+    # prefere o livro avulso (kits com vários livros só se não houver outro)
+    kit = lambda x: bool(re.search(r"\bkit\b|\+|\bcombo\b|\d+ livros", _sem_acento(x["productName"])))
+    n = max(bons, key=lambda x: (not kit(x), int(x.get("sales") or 0), float(x.get("ratingStar") or 0)))
+    log(f"Shopee: {n['productName'][:80]} — R$ {n.get('priceMin')} ({n.get('sales')} vendidos)")
+    return {"link": n["offerLink"], "nome": n["productName"], "preco": n.get("priceMin"), "loja": n.get("shopName"),
             "vendas": n.get("sales"), "nota": n.get("ratingStar")}
 
 
