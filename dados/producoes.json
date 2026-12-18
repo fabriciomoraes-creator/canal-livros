@@ -978,7 +978,16 @@
       "eO67lqohuDk",
       "olcYqDOWnvg"
     ],
-    "publica_em": "2026-12-14T16:31:29.852929-03:00"
+    "publica_em": "2026-12-14T16:31:29.852929-03:00",
+    "shopee": {
+      "link": "https://s.shopee.com.br/3VmgavEaVY",
+      "nome": "Livro Princípios para a ordem mundial em transformação: Por que as nações prosperam e fracassam Ray Dalio - Intrínseca",
+      "preco": "111.92",
+      "loja": "Intrínseca",
+      "vendas": 14,
+      "nota": "5"
+    },
+    "link_na_descricao": true
   },
   {
     "id": "2026-12-16",
@@ -1101,7 +1110,16 @@
       "S5BHxAuUHIo",
       "pUCRcTqNue0"
     ],
-    "publica_em": "2026-12-16T16:54:31.933237-03:00"
+    "publica_em": "2026-12-16T16:54:31.933237-03:00",
+    "shopee": {
+      "link": "https://s.shopee.com.br/8fUmjvGJGi",
+      "nome": "LIVRO PAI RICO PAI POBRE ROBERT T KIYOSAKI SHARON L LECHTER - ECONOMIA",
+      "preco": "43",
+      "loja": "Livraria e Sebo do Marcão",
+      "vendas": 0,
+      "nota": "0"
+    },
+    "link_na_descricao": true
   },
   {
     "id": "2026-12-18",
