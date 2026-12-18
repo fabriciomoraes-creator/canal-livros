@@ -1151,8 +1151,10 @@
     ],
     "escolhido": 1,
     "limite": "2026-12-16T20:00:00-03:00",
-    "status": "escolhido",
+    "status": "produzindo",
     "slug": "em-busca-de-sentido",
-    "roteiro_tentativa": "2026-12-17T22:58:53.654193-03:00"
+    "roteiro_tentativa": "2026-12-17T22:58:53.654193-03:00",
+    "inicio": "2026-12-18T10:14:24.958863-03:00",
+    "falhou": false
   }
 ]
