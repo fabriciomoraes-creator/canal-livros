@@ -459,7 +459,16 @@
       "PryU4djHuTE",
       "kAT9RdW2MHw"
     ],
-    "publica_em": "2026-12-04T12:00:00-03:00"
+    "publica_em": "2026-12-04T12:00:00-03:00",
+    "shopee": {
+      "link": "https://s.shopee.com.br/907d8gOT0Y",
+      "nome": "Livro: Sapiens: Uma Breve História da Humanidade Autor: Yuval Noah Harari",
+      "preco": "70.99",
+      "loja": "Bazar Reciclando com Amor",
+      "vendas": 0,
+      "nota": "0"
+    },
+    "link_na_descricao": true
   },
   {
     "id": "2026-12-07",
@@ -581,7 +590,9 @@
       "HNlES6VRzCE",
       "U15Jku772uY"
     ],
-    "publica_em": "2026-12-07T12:00:00-03:00"
+    "publica_em": "2026-12-07T12:00:00-03:00",
+    "shopee": {},
+    "link_na_descricao": true
   },
   {
     "id": "2026-12-09",
@@ -703,7 +714,16 @@
       "vxYlq5sJ9T0",
       "KiYB8fI1XRM"
     ],
-    "publica_em": "2026-12-09T12:00:00-03:00"
+    "publica_em": "2026-12-09T12:00:00-03:00",
+    "shopee": {
+      "link": "https://s.shopee.com.br/3LTGOHJIzq",
+      "nome": "Spencer Johnson - Quem mexeu no meu queijo?",
+      "preco": "23.9",
+      "loja": "dizemtocando",
+      "vendas": 1,
+      "nota": "4.7"
+    },
+    "link_na_descricao": true
   },
   {
     "id": "2026-12-11",
@@ -826,7 +846,16 @@
       "bLXmr82hZ4s",
       "sbEgIQB5rTM"
     ],
-    "publica_em": "2026-12-12T16:39:06.820281-03:00"
+    "publica_em": "2026-12-12T16:39:06.820281-03:00",
+    "shopee": {
+      "link": "https://s.shopee.com.br/9fNJvvCj04",
+      "nome": "O Príncipe | Nicolau Maquiavel",
+      "preco": "11.9",
+      "loja": "Livraria Cordeiro",
+      "vendas": 231,
+      "nota": "4.9"
+    },
+    "link_na_descricao": true
   },
   {
     "id": "2026-12-14",
@@ -1105,6 +1134,7 @@
     "escolhido": 1,
     "limite": "2026-12-16T20:00:00-03:00",
     "status": "escolhido",
-    "slug": "em-busca-de-sentido"
+    "slug": "em-busca-de-sentido",
+    "roteiro_tentativa": "2026-12-17T22:58:53.654193-03:00"
   }
 ]
