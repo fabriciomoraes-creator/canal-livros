@@ -1,0 +1,920 @@
+{
+  "c75": {
+    "tipo": "foto",
+    "arquivo": "File:James Stockdale Formal Portrait.jpg",
+    "autor": "U.S. Navy File Photo",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:James_Stockdale_Formal_Portrait.jpg",
+    "extras": []
+  },
+  "c76": {
+    "tipo": "foto",
+    "arquivo": "File:US Navy 050723-N-5390M-002 The casket of Medal of Honor recipient, retired Vice Adm. James B. Stockdale, is carried from the U.S. Naval Academy Chapel by the ceremonial guard.jpg",
+    "autor": "U.S. Navy photo by Ken Mierzejewski",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:US_Navy_050723-N-5390M-002_The_casket_of_Medal_of_Honor_recipient,_retired_Vice_Adm._James_B._Stockdale,_is_carried_from_the_U.S._Naval_Academy_Chapel_by_the_ceremonial_guard.jpg",
+    "extras": []
+  },
+  "c77": {
+    "tipo": "foto",
+    "arquivo": "File:Naval Aviator Badge.jpg",
+    "autor": "Photographed by Ntk53s; modified by SGT141.",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Naval_Aviator_Badge.jpg",
+    "extras": []
+  },
+  "c78": {
+    "tipo": "foto",
+    "arquivo": "File:Aviacionavion.png",
+    "autor": "Turkmenistan.airlines.frontview.arp.jpg: elfuser\nderivative work: Elfuser (talk)",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Aviacionavion.png",
+    "extras": []
+  },
+  "c91": {
+    "tipo": "foto",
+    "arquivo": "File:James Stockdale Formal Portrait.jpg",
+    "autor": "U.S. Navy File Photo",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:James_Stockdale_Formal_Portrait.jpg",
+    "extras": []
+  },
+  "c97": {
+    "tipo": "foto",
+    "arquivo": "File:US Navy 050723-N-5390M-002 The casket of Medal of Honor recipient, retired Vice Adm. James B. Stockdale, is carried from the U.S. Naval Academy Chapel by the ceremonial guard.jpg",
+    "autor": "U.S. Navy photo by Ken Mierzejewski",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:US_Navy_050723-N-5390M-002_The_casket_of_Medal_of_Honor_recipient,_retired_Vice_Adm._James_B._Stockdale,_is_carried_from_the_U.S._Naval_Academy_Chapel_by_the_ceremonial_guard.jpg",
+    "extras": []
+  },
+  "c01": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Extreme wide shot of a massive black steam locomotive stopped at a desolate railway siding at twilight, thick white steam escaping around rusted wheels, barbed wire fences vanishing into harsh freezing mist. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: Auschwitz arrival platform, winter 1944, twilight, harsh cold mist, massive steam locomotive silhouette, endless barbed wire fences in the background, muddy ground covered in melting snow, dark and oppressive atmosphere. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c01_2.jpg",
+      "c01_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c02": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Medium shot of p1 standing near the open train door, gaunt face framed by the cold twilight mist, deep-set thoughtful eyes reflecting sudden apprehension, breath visible in the freezing air. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: Auschwitz arrival platform, winter 1944, twilight, harsh cold mist, massive steam locomotive silhouette, endless barbed wire fences in the background, muddy ground covered in melting snow, dark and oppressive atmosphere. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c02_2.jpg",
+      "c02_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c03": {
+    "tipo": "ia",
+    "seed": 72845707,
+    "prompt": "Low-angle medium shot of p2 standing in a crisp dark uniform on the muddy platform, gloved hand slightly raised, index finger casually pointing toward the side. Oficial da SS: SS Officer, 30s, tall and imposing, sharp-featured, cold blue eyes, wearing crisp, perfectly tailored dark gray Nazi uniform with silver insignia, polished black leather boots, holding a thin wooden riding crop, clean-shaven, arrogant posture. Idoso prisioneiro: Elderly prisoner, 65, extremely frail, bent posture, hollow cheeks, patchy gray stubble, wearing baggy, tattered, dirty prison rags, eyes wide with terror, trembling hands. setting: Auschwitz arrival platform, winter 1944, twilight, harsh cold mist, massive steam locomotive silhouette, endless barbed wire fences in the background, muddy ground covered in melting snow, dark and oppressive atmosphere. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c03_2.jpg",
+      "c03_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c04": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Wide silhouette shot of a dense crowd of elderly people, women, and children being led away toward dark industrial brick buildings in the distance, swallowed by thick winter fog. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. Idoso prisioneiro: Elderly prisoner, 65, extremely frail, bent posture, hollow cheeks, patchy gray stubble, wearing baggy, tattered, dirty prison rags, eyes wide with terror, trembling hands. setting: Auschwitz arrival platform, winter 1944, twilight, harsh cold mist, massive steam locomotive silhouette, endless barbed wire fences in the background, muddy ground covered in melting snow, dark and oppressive atmosphere. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c04_2.jpg",
+      "c04_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c05": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Over the shoulder shot of p1 desperately clutching the inner lining of his worn civilian coat, revealing hidden hand-written paper sheets, inside a dim concrete room. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. O Kapo: Kapo, 40s, slightly heavier frame than other prisoners, greasy unkempt hair, wearing a worn-out prisoner uniform with a distinct armband, jagged fingernails, aggressive and shifty expression, looking over his shoulder constantly. setting: Interior of a prisoner barrack, cramped and dark, triple-tiered wooden bunks stacked closely, dust particles floating in dim light, freezing cold interior, wooden walls showing age and wear, shadows dominating the corners. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c05_2.jpg",
+      "c05_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c06": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Medium close-up of p1 standing shivering in the oversized, coarse striped uniform, dirt smudges on his hollow cheekbones, looking upward with raw internal resolve. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: Interior of a prisoner barrack, cramped and dark, triple-tiered wooden bunks stacked closely, dust particles floating in dim light, freezing cold interior, wooden walls showing age and wear, shadows dominating the corners. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c06_2.jpg",
+      "c06_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c07": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Wide shot of a stark, cold disinfection room with peeling paint and exposed pipes, dense gray steam rising, water pooling on raw concrete floors, harsh overhead industrial bulb illuminating naked gaunt figures shivering in line. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: Interior of a prisoner barrack, cramped and dark, triple-tiered wooden bunks stacked closely, dust particles floating in dim light, freezing cold interior, wooden walls showing age and wear, shadows dominating the corners. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c07_2.jpg",
+      "c07_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c08": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Extreme close-up of an inked metal needle puncturing the pale skin of an emaciated forearm, dark blue ink seeping into the fresh tattoo of a sequential number, trembling fingers in background. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: Interior of a prisoner barrack, cramped and dark, triple-tiered wooden bunks stacked closely, dust particles floating in dim light, freezing cold interior, wooden walls showing age and wear, shadows dominating the corners. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c08_2.jpg",
+      "c08_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c09": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Medium shot of p1 and p4 standing shivering under dripping wet wooden beams, naked and wet, exchanging an incredulous glance with faint, bitter smiles on gaunt faces. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. Idoso prisioneiro: Elderly prisoner, 65, extremely frail, bent posture, hollow cheeks, patchy gray stubble, wearing baggy, tattered, dirty prison rags, eyes wide with terror, trembling hands. setting: Interior of a prisoner barrack, cramped and dark, triple-tiered wooden bunks stacked closely, dust particles floating in dim light, freezing cold interior, wooden walls showing age and wear, shadows dominating the corners. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c09_2.jpg",
+      "c09_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c10": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Wide interior shot of s2, cramped triple-tiered wooden bunks filled with men in oversized striped rags, p1 sitting on the edge of rough splintered wood beside p4. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. Idoso prisioneiro: Elderly prisoner, 65, extremely frail, bent posture, hollow cheeks, patchy gray stubble, wearing baggy, tattered, dirty prison rags, eyes wide with terror, trembling hands. setting: Interior of a prisoner barrack, cramped and dark, triple-tiered wooden bunks stacked closely, dust particles floating in dim light, freezing cold interior, wooden walls showing age and wear, shadows dominating the corners. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c10_2.jpg",
+      "c10_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c11": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Dynamic low angle shot of p3 with an aggressive posture, wearing prisoner uniform with Kapo armband, shouting violently and gesturing harshly with dirt-caked hands inside dim barrack corridor. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. O Kapo: Kapo, 40s, slightly heavier frame than other prisoners, greasy unkempt hair, wearing a worn-out prisoner uniform with a distinct armband, jagged fingernails, aggressive and shifty expression, looking over his shoulder constantly. setting: Interior of a prisoner barrack, cramped and dark, triple-tiered wooden bunks stacked closely, dust particles floating in dim light, freezing cold interior, wooden walls showing age and wear, shadows dominating the corners. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c11_2.jpg",
+      "c11_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c12": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Silhouetted medium shot of p1 sitting alone in the corner of s2, dramatic side lighting cutting through wood planks, posture dignified despite threadbare rags. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: Interior of a prisoner barrack, cramped and dark, triple-tiered wooden bunks stacked closely, dust particles floating in dim light, freezing cold interior, wooden walls showing age and wear, shadows dominating the corners. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c12_2.jpg",
+      "c12_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c13": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Medium shot of p1 standing numbly in s2, eyes glazed and devoid of reaction, dim light filtering through wooden planks onto his gaunt face. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: Interior of a prisoner barrack, cramped and dark, triple-tiered wooden bunks stacked closely, dust particles floating in dim light, freezing cold interior, wooden walls showing age and wear, shadows dominating the corners. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c13_2.jpg",
+      "c13_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c14": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Low angle shot of p2 raising a riding crop aggressively against p4 lying on the frozen mud in s3, while other prisoners walk past without looking. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. Oficial da SS: SS Officer, 30s, tall and imposing, sharp-featured, cold blue eyes, wearing crisp, perfectly tailored dark gray Nazi uniform with silver insignia, polished black leather boots, holding a thin wooden riding crop, clean-shaven, arrogant posture. Idoso prisioneiro: Elderly prisoner, 65, extremely frail, bent posture, hollow cheeks, patchy gray stubble, wearing baggy, tattered, dirty prison rags, eyes wide with terror, trembling hands. setting: Frozen work site, desolate industrial landscape, gray muddy terrain, thick fog, silhouette of brick factory chimneys in the distance, scattered debris, oppressive gray sky, brutalist aesthetic. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c14_2.jpg",
+      "c14_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c15": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Close-up of a pair of emaciated hands breaking a tiny moldy crust of dark bread with meticulous precision inside s2. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: Interior of a prisoner barrack, cramped and dark, triple-tiered wooden bunks stacked closely, dust particles floating in dim light, freezing cold interior, wooden walls showing age and wear, shadows dominating the corners. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c15_2.jpg",
+      "c15_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c16": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Medium shot of a gaunt prisoner pulling worn leather shoes from the limp feet of a deceased man lying on a wooden bunk in s2. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: Interior of a prisoner barrack, cramped and dark, triple-tiered wooden bunks stacked closely, dust particles floating in dim light, freezing cold interior, wooden walls showing age and wear, shadows dominating the corners. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c16_2.jpg",
+      "c16_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c17": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Wide tracking shot of weary prisoners trudging in single file through s3, heads bowed low under an oppressive overcast sky. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: Frozen work site, desolate industrial landscape, gray muddy terrain, thick fog, silhouette of brick factory chimneys in the distance, scattered debris, oppressive gray sky, brutalist aesthetic. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c17_2.jpg",
+      "c17_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c18": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "A wide shot of tired prisoners marching in harsh freezing mud at dawn, heavy cold fog, p1 stumbling slightly under an overcast sky. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. Oficial da SS: SS Officer, 30s, tall and imposing, sharp-featured, cold blue eyes, wearing crisp, perfectly tailored dark gray Nazi uniform with silver insignia, polished black leather boots, holding a thin wooden riding crop, clean-shaven, arrogant posture. setting: Frozen work site, desolate industrial landscape, gray muddy terrain, thick fog, silhouette of brick factory chimneys in the distance, scattered debris, oppressive gray sky, brutalist aesthetic. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c18_2.jpg",
+      "c18_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c19": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Over-the-shoulder view of a warm 1930s study with amber sunset light spilling across shelves lined with antique books, cinematic soft vignette. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: Memory of a 1930s study, warm golden hour sunlight, soft focus, comfortable armchair, shelves filled with old leather-bound books, cozy and nostalgic atmosphere, vignette effect on edges, warm orange and brown tones. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c19_2.jpg",
+      "c19_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c20": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Extreme close-up of p1's eyes reflecting a faint warm light amidst the desolate gray work site, expression deeply moved. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: Frozen work site, desolate industrial landscape, gray muddy terrain, thick fog, silhouette of brick factory chimneys in the distance, scattered debris, oppressive gray sky, brutalist aesthetic. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c20_2.jpg",
+      "c20_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c21": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "A medium shot of p1 gazing upward against the dark industrial factory silhouette, frost clinging to his striped collar. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: Frozen work site, desolate industrial landscape, gray muddy terrain, thick fog, silhouette of brick factory chimneys in the distance, scattered debris, oppressive gray sky, brutalist aesthetic. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c21_2.jpg",
+      "c21_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c22": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Wide panoramic shot of emaciated prisoners in striped uniforms standing outside wooden barracks, staring up at an incandescent crimson sunset over distant mountains. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. Idoso prisioneiro: Elderly prisoner, 65, extremely frail, bent posture, hollow cheeks, patchy gray stubble, wearing baggy, tattered, dirty prison rags, eyes wide with terror, trembling hands. setting: Interior of a prisoner barrack, cramped and dark, triple-tiered wooden bunks stacked closely, dust particles floating in dim light, freezing cold interior, wooden walls showing age and wear, shadows dominating the corners. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c22_2.jpg",
+      "c22_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c23": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "A wide dramatic shot of the muddy camp ground at dusk, lantern light flickering softly against the dark wooden barracks. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: Interior of a prisoner barrack, cramped and dark, triple-tiered wooden bunks stacked closely, dust particles floating in dim light, freezing cold interior, wooden walls showing age and wear, shadows dominating the corners. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c23_2.jpg",
+      "c23_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c24": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Wide interior shot of cramped prisoner barrack at night, triple-tiered wooden bunks stacked closely, dim candlelight casting long shadows, frost visible on wooden beams, silhouette of an emaciated prisoner slowly walking down the narrow corridor. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: Interior of a prisoner barrack, cramped and dark, triple-tiered wooden bunks stacked closely, dust particles floating in dim light, freezing cold interior, wooden walls showing age and wear, shadows dominating the corners. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c24_2.jpg",
+      "c24_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c25": {
+    "tipo": "ia",
+    "seed": 405921960,
+    "prompt": "Close-up shot of trembling, dirty, calloused hands breaking a hard, dark dry crust of bread in half under faint yellowish light, showing extreme care and gentleness. Idoso prisioneiro: Elderly prisoner, 65, extremely frail, bent posture, hollow cheeks, patchy gray stubble, wearing baggy, tattered, dirty prison rags, eyes wide with terror, trembling hands. setting: Interior of a prisoner barrack, cramped and dark, triple-tiered wooden bunks stacked closely, dust particles floating in dim light, freezing cold interior, wooden walls showing age and wear, shadows dominating the corners. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c25_2.jpg",
+      "c25_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c26": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Extreme wide shot of frozen work site in harsh daylight, thick winter fog, ragged prisoners pulling a heavy wooden cart through deep gray mud under the gaze of guards. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. O Kapo: Kapo, 40s, slightly heavier frame than other prisoners, greasy unkempt hair, wearing a worn-out prisoner uniform with a distinct armband, jagged fingernails, aggressive and shifty expression, looking over his shoulder constantly. setting: Frozen work site, desolate industrial landscape, gray muddy terrain, thick fog, silhouette of brick factory chimneys in the distance, scattered debris, oppressive gray sky, brutalist aesthetic. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c26_2.jpg",
+      "c26_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c27": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Medium shot of Viktor Frankl kneeling beside a fallen wooden beam, dirty striped uniform, face tense with solemn resolve as other prisoners rush past in blurred motion. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: Frozen work site, desolate industrial landscape, gray muddy terrain, thick fog, silhouette of brick factory chimneys in the distance, scattered debris, oppressive gray sky, brutalist aesthetic. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c27_2.jpg",
+      "c27_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c28": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Low-angle shot of SS Officer in crisp tailored dark gray uniform and polished boots, silhouette stark against the overcast winter sky, riding crop resting against his side. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. Oficial da SS: SS Officer, 30s, tall and imposing, sharp-featured, cold blue eyes, wearing crisp, perfectly tailored dark gray Nazi uniform with silver insignia, polished black leather boots, holding a thin wooden riding crop, clean-shaven, arrogant posture. setting: Auschwitz arrival platform, winter 1944, twilight, harsh cold mist, massive steam locomotive silhouette, endless barbed wire fences in the background, muddy ground covered in melting snow, dark and oppressive atmosphere. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c28_2.jpg",
+      "c28_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c29": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Medium tracking shot through prisoner barrack, cold pale morning light cutting through wall wooden cracks, illuminating dust motes hanging motionless in freezing air. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: Interior of a prisoner barrack, cramped and dark, triple-tiered wooden bunks stacked closely, dust particles floating in dim light, freezing cold interior, wooden walls showing age and wear, shadows dominating the corners. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c29_2.jpg",
+      "c29_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c30": {
+    "tipo": "ia",
+    "seed": 63649899,
+    "prompt": "Medium shot, p3 gripping a wooden club, menacing glare, standing aggressive over another prisoner in the muddy yard, twilight gloom. O Kapo: Kapo, 40s, slightly heavier frame than other prisoners, greasy unkempt hair, wearing a worn-out prisoner uniform with a distinct armband, jagged fingernails, aggressive and shifty expression, looking over his shoulder constantly. setting: Frozen work site, desolate industrial landscape, gray muddy terrain, thick fog, silhouette of brick factory chimneys in the distance, scattered debris, oppressive gray sky, brutalist aesthetic. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c30_2.jpg",
+      "c30_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c31": {
+    "tipo": "ia",
+    "seed": 63649899,
+    "prompt": "Wide shot of desolate camp yard, p3 shouting and gesturing aggressively at frail men, cold fog drifting around them. O Kapo: Kapo, 40s, slightly heavier frame than other prisoners, greasy unkempt hair, wearing a worn-out prisoner uniform with a distinct armband, jagged fingernails, aggressive and shifty expression, looking over his shoulder constantly. Idoso prisioneiro: Elderly prisoner, 65, extremely frail, bent posture, hollow cheeks, patchy gray stubble, wearing baggy, tattered, dirty prison rags, eyes wide with terror, trembling hands. setting: Frozen work site, desolate industrial landscape, gray muddy terrain, thick fog, silhouette of brick factory chimneys in the distance, scattered debris, oppressive gray sky, brutalist aesthetic. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c31_2.jpg",
+      "c31_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c32": {
+    "tipo": "ia",
+    "seed": 72845707,
+    "prompt": "Medium shot, back view of p2 sliding a small paper parcel of medicine bottles across a rough wooden desk in shadows. Oficial da SS: SS Officer, 30s, tall and imposing, sharp-featured, cold blue eyes, wearing crisp, perfectly tailored dark gray Nazi uniform with silver insignia, polished black leather boots, holding a thin wooden riding crop, clean-shaven, arrogant posture. setting: Interior of a prisoner barrack, cramped and dark, triple-tiered wooden bunks stacked closely, dust particles floating in dim light, freezing cold interior, wooden walls showing age and wear, shadows dominating the corners. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c32_2.jpg",
+      "c32_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c33": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Over the shoulder shot of p1 gazing intently through a frost-covered window pane into the darkness, thoughtful and somber. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: Interior of a prisoner barrack, cramped and dark, triple-tiered wooden bunks stacked closely, dust particles floating in dim light, freezing cold interior, wooden walls showing age and wear, shadows dominating the corners. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c33_2.jpg",
+      "c33_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c34": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Low angle shot of p1 offering a small dried crust of bread to p4, hands meeting in silence, dim dusty atmosphere. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. Idoso prisioneiro: Elderly prisoner, 65, extremely frail, bent posture, hollow cheeks, patchy gray stubble, wearing baggy, tattered, dirty prison rags, eyes wide with terror, trembling hands. setting: Interior of a prisoner barrack, cramped and dark, triple-tiered wooden bunks stacked closely, dust particles floating in dim light, freezing cold interior, wooden walls showing age and wear, shadows dominating the corners. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c34_2.jpg",
+      "c34_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c35": {
+    "tipo": "ia",
+    "seed": 405921960,
+    "prompt": "A frail prisoner sitting motionless on a rotting wooden bunk inside a dark barrack, holding a single crushed cigarette, strike of a match illuminating his hollow cheeks and defeated eyes, cinematic side lighting. Idoso prisioneiro: Elderly prisoner, 65, extremely frail, bent posture, hollow cheeks, patchy gray stubble, wearing baggy, tattered, dirty prison rags, eyes wide with terror, trembling hands. setting: Interior of a prisoner barrack, cramped and dark, triple-tiered wooden bunks stacked closely, dust particles floating in dim light, freezing cold interior, wooden walls showing age and wear, shadows dominating the corners. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c35_2.jpg",
+      "c35_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c36": {
+    "tipo": "ia",
+    "seed": 405921960,
+    "prompt": "Close-up of the elderly prisoner exhaling a thin cloud of gray smoke, eyes closed in total surrender, surrounded by heavy wooden beams and deep shadows. Idoso prisioneiro: Elderly prisoner, 65, extremely frail, bent posture, hollow cheeks, patchy gray stubble, wearing baggy, tattered, dirty prison rags, eyes wide with terror, trembling hands. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: Interior of a prisoner barrack, cramped and dark, triple-tiered wooden bunks stacked closely, dust particles floating in dim light, freezing cold interior, wooden walls showing age and wear, shadows dominating the corners. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c36_2.jpg",
+      "c36_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c37": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Medium close-up of Viktor Frankl kneeling beside a sick inmate on a straw-covered bunk, gently placing a hand on the man's burning forehead, dim cold daylight cutting through wall cracks. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: Interior of a prisoner barrack, cramped and dark, triple-tiered wooden bunks stacked closely, dust particles floating in dim light, freezing cold interior, wooden walls showing age and wear, shadows dominating the corners. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c37_2.jpg",
+      "c37_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c38": {
+    "tipo": "ia",
+    "seed": 539920295,
+    "prompt": "Extreme wide shot of the prisoner barrack courtyard under heavy winter snowfall, silhouettes of emaciated men dragging wooden carts through deep slush, bleak twilight sky. setting: Auschwitz arrival platform, winter 1944, twilight, harsh cold mist, massive steam locomotive silhouette, endless barbed wire fences in the background, muddy ground covered in melting snow, dark and oppressive atmosphere. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c38_2.jpg",
+      "c38_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c39": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Medium shot of a delirious prisoner lying on a wooden bunk, drenched in sweat and shivering violently under a thin ragged blanket, eyes rolling upward in fever. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: Interior of a prisoner barrack, cramped and dark, triple-tiered wooden bunks stacked closely, dust particles floating in dim light, freezing cold interior, wooden walls showing age and wear, shadows dominating the corners. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c39_2.jpg",
+      "c39_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c40": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Medium shot of Viktor Frankl standing beside a wooden pillar in the barrack, speaking intently to a desperate, weeping young prisoner, gripping his shoulder firmly. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: Interior of a prisoner barrack, cramped and dark, triple-tiered wooden bunks stacked closely, dust particles floating in dim light, freezing cold interior, wooden walls showing age and wear, shadows dominating the corners. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c40_2.jpg",
+      "c40_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c41": {
+    "tipo": "ia",
+    "seed": 1533919217,
+    "prompt": "Low angle shot of a modern young man in a corduroy jacket standing on an overcast urban bridge, hands resting on the cold iron rail, looking toward a misty distant skyline. Estudante moderno: Modern student, 20s, clean-shaven, wearing a brown corduroy jacket and a white button-up shirt, 1950s style, distressed facial expression, holding a pen and a small leather notebook, restless posture, looking slightly downward. setting: European city 1945, post-war reconstruction, bombed-out brick buildings with shattered windows, piles of rubble on cobblestone streets, overcast sky, muted colors, somber mood, pedestrians in heavy dark wool coats walking quickly. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c41_2.jpg",
+      "c41_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c42": {
+    "tipo": "ia",
+    "seed": 405921960,
+    "prompt": "Wide angle shot, dimly lit prisoner barrack s2, cold darkness, emaciated men lying on wooden bunks, exhausted postures, deep blue and gray shadows, somber mood. Idoso prisioneiro: Elderly prisoner, 65, extremely frail, bent posture, hollow cheeks, patchy gray stubble, wearing baggy, tattered, dirty prison rags, eyes wide with terror, trembling hands. setting: Interior of a prisoner barrack, cramped and dark, triple-tiered wooden bunks stacked closely, dust particles floating in dim light, freezing cold interior, wooden walls showing age and wear, shadows dominating the corners. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c42_2.jpg",
+      "c42_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c43": {
+    "tipo": "ia",
+    "seed": 1010581149,
+    "prompt": "Over the shoulder shot, detailed carved wooden chess pieces on a worn wooden board, dim warm candlelight, shadowy hands poised above the pieces, strategic stillness. setting: Memory of a 1930s study, warm golden hour sunlight, soft focus, comfortable armchair, shelves filled with old leather-bound books, cozy and nostalgic atmosphere, vignette effect on edges, warm orange and brown tones. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c43_2.jpg",
+      "c43_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c44": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Medium shot of p1, standing inside the dark barrack s2, gaunt face lit by a sliver of pale light, determined and serious gaze, ragged uniform visible. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: Interior of a prisoner barrack, cramped and dark, triple-tiered wooden bunks stacked closely, dust particles floating in dim light, freezing cold interior, wooden walls showing age and wear, shadows dominating the corners. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c44_2.jpg",
+      "c44_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c45": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Wide interior shot of barrack s2, dense black shadows, crowded bunks with huddled figures, tense silence, cold breath visible in the air. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. Idoso prisioneiro: Elderly prisoner, 65, extremely frail, bent posture, hollow cheeks, patchy gray stubble, wearing baggy, tattered, dirty prison rags, eyes wide with terror, trembling hands. setting: Interior of a prisoner barrack, cramped and dark, triple-tiered wooden bunks stacked closely, dust particles floating in dim light, freezing cold interior, wooden walls showing age and wear, shadows dominating the corners. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c45_2.jpg",
+      "c45_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c46": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Soft focus silhouette of a woman standing in a sunlit doorway from a past memory s4, warm nostalgic light, gentle breeze moving curtains. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: Interior of a prisoner barrack, cramped and dark, triple-tiered wooden bunks stacked closely, dust particles floating in dim light, freezing cold interior, wooden walls showing age and wear, shadows dominating the corners. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c46_2.jpg",
+      "c46_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c47": {
+    "tipo": "ia",
+    "seed": 1533919217,
+    "prompt": "Medium shot of modern student p5 walking through post-war European streets s5, rubble around, overcast sky, determined expression emerging on his face. Estudante moderno: Modern student, 20s, clean-shaven, wearing a brown corduroy jacket and a white button-up shirt, 1950s style, distressed facial expression, holding a pen and a small leather notebook, restless posture, looking slightly downward. setting: European city 1945, post-war reconstruction, bombed-out brick buildings with shattered windows, piles of rubble on cobblestone streets, overcast sky, muted colors, somber mood, pedestrians in heavy dark wool coats walking quickly. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c47_2.jpg",
+      "c47_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c48": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Wide angle view of open rusty iron gates of the camp, pale sunlight breaking through overcast clouds, p1 stepping forward slowly in ragged clothes, long shadows on muddy ground. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: Auschwitz arrival platform, winter 1944, twilight, harsh cold mist, massive steam locomotive silhouette, endless barbed wire fences in the background, muddy ground covered in melting snow, dark and oppressive atmosphere. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c48_2.jpg",
+      "c48_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c49": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Eye-level shot of p1 kneeling in a green meadow filled with yellow dandelions, touching the soft grass with dirty trembling fingers, neutral expression. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: Frozen work site, desolate industrial landscape, gray muddy terrain, thick fog, silhouette of brick factory chimneys in the distance, scattered debris, oppressive gray sky, brutalist aesthetic. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c49_2.jpg",
+      "c49_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c50": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Interior shot of s2, p1 sitting on a wooden bunk eating dry coarse bread ravenously with both hands, intense primal focus. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: Interior of a prisoner barrack, cramped and dark, triple-tiered wooden bunks stacked closely, dust particles floating in dim light, freezing cold interior, wooden walls showing age and wear, shadows dominating the corners. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c50_2.jpg",
+      "c50_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c51": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Low-angle medium shot of a former prisoner in tattered uniform striding aggressively through a ripe wheat field, crushing wheat stalks underfoot. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: Frozen work site, desolate industrial landscape, gray muddy terrain, thick fog, silhouette of brick factory chimneys in the distance, scattered debris, oppressive gray sky, brutalist aesthetic. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c51_2.jpg",
+      "c51_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c52": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Medium shot of p1 walking past oblivious townspeople on a busy sidewalk in s5, people in warm coats turning their heads away. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: European city 1945, post-war reconstruction, bombed-out brick buildings with shattered windows, piles of rubble on cobblestone streets, overcast sky, muted colors, somber mood, pedestrians in heavy dark wool coats walking quickly. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c52_2.jpg",
+      "c52_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c53": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Medium wide shot of p1 standing in the empty, dust-covered living room of an abandoned apartment, soft sunlight hitting bare floorboards. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: European city 1945, post-war reconstruction, bombed-out brick buildings with shattered windows, piles of rubble on cobblestone streets, overcast sky, muted colors, somber mood, pedestrians in heavy dark wool coats walking quickly. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c53_2.jpg",
+      "c53_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c54": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Medium shot of p1 seated behind a wooden desk in s4, listening attentively with deep empathy, soft warm daylight cutting through dusty air. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: Memory of a 1930s study, warm golden hour sunlight, soft focus, comfortable armchair, shelves filled with old leather-bound books, cozy and nostalgic atmosphere, vignette effect on edges, warm orange and brown tones. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c54_2.jpg",
+      "c54_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c55": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Close-up of p1 speaking calmly, intense and compassionate gaze, warm cinematic lighting emphasizing sharp cheekbones and thoughtful brow. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: Memory of a 1930s study, warm golden hour sunlight, soft focus, comfortable armchair, shelves filled with old leather-bound books, cozy and nostalgic atmosphere, vignette effect on edges, warm orange and brown tones. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c55_2.jpg",
+      "c55_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c56": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Medium close-up of the elderly patient sitting slightly more upright, wiping a tear, a solemn sense of peace washing over worn features. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: Memory of a 1930s study, warm golden hour sunlight, soft focus, comfortable armchair, shelves filled with old leather-bound books, cozy and nostalgic atmosphere, vignette effect on edges, warm orange and brown tones. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c56_2.jpg",
+      "c56_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c57": {
+    "tipo": "ia",
+    "seed": 985277658,
+    "prompt": "Wide shot of s5 during late afternoon, pedestrians in heavy overcoats walking briskly past rubble, determined expressions on weathered faces. setting: European city 1945, post-war reconstruction, bombed-out brick buildings with shattered windows, piles of rubble on cobblestone streets, overcast sky, muted colors, somber mood, pedestrians in heavy dark wool coats walking quickly. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c57_2.jpg",
+      "c57_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c58": {
+    "tipo": "ia",
+    "seed": 1891524694,
+    "prompt": "Close-up of an artisan's soot-covered hands meticulously shaping a piece of metal with a hammer at an anvil, sparks flying. setting: Memory of a 1930s study, warm golden hour sunlight, soft focus, comfortable armchair, shelves filled with old leather-bound books, cozy and nostalgic atmosphere, vignette effect on edges, warm orange and brown tones. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c58_2.jpg",
+      "c58_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c59": {
+    "tipo": "ia",
+    "seed": 54902601,
+    "prompt": "Wide shot of a person standing at the edge of a mountain cliff at sunrise, looking out at layers of golden-lit alpine peaks. setting: Memory of a 1930s study, warm golden hour sunlight, soft focus, comfortable armchair, shelves filled with old leather-bound books, cozy and nostalgic atmosphere, vignette effect on edges, warm orange and brown tones. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c59_2.jpg",
+      "c59_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c60": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Medium close-up of p1 standing in s2 amidst dim wooden bunks, eyes resolute, carrying quiet moral strength despite prisoner uniform. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: Interior of a prisoner barrack, cramped and dark, triple-tiered wooden bunks stacked closely, dust particles floating in dim light, freezing cold interior, wooden walls showing age and wear, shadows dominating the corners. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c60_2.jpg",
+      "c60_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c61": {
+    "tipo": "ia",
+    "seed": 1045739877,
+    "prompt": "Low angle shot of a middle-aged man sitting alone at a polished mahogany dining table, wearing a crisp post-war 1940s suit, staring blankly at an untouched silver plate, high ceiling room with long draperies, overcast light filtering through tall windows. setting: European city 1945, post-war reconstruction, bombed-out brick buildings with shattered windows, piles of rubble on cobblestone streets, overcast sky, muted colors, somber mood, pedestrians in heavy dark wool coats walking quickly. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c61_2.jpg",
+      "c61_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c62": {
+    "tipo": "ia",
+    "seed": 1533919217,
+    "prompt": "Extreme wide shot of a empty post-war European street in soft fog, cobblestone paths, wet asphalt reflecting dim street lamps, lonely distant figure walking away under a dark wool coat. Estudante moderno: Modern student, 20s, clean-shaven, wearing a brown corduroy jacket and a white button-up shirt, 1950s style, distressed facial expression, holding a pen and a small leather notebook, restless posture, looking slightly downward. setting: European city 1945, post-war reconstruction, bombed-out brick buildings with shattered windows, piles of rubble on cobblestone streets, overcast sky, muted colors, somber mood, pedestrians in heavy dark wool coats walking quickly. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c62_2.jpg",
+      "c62_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c63": {
+    "tipo": "ia",
+    "seed": 1533919217,
+    "prompt": "Medium close-up of p5 sitting on a wooden desk, head resting in his hands, brown corduroy jacket wrinkled, shadows stretching across the room from low afternoon light. Estudante moderno: Modern student, 20s, clean-shaven, wearing a brown corduroy jacket and a white button-up shirt, 1950s style, distressed facial expression, holding a pen and a small leather notebook, restless posture, looking slightly downward. setting: Memory of a 1930s study, warm golden hour sunlight, soft focus, comfortable armchair, shelves filled with old leather-bound books, cozy and nostalgic atmosphere, vignette effect on edges, warm orange and brown tones. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c63_2.jpg",
+      "c63_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c64": {
+    "tipo": "ia",
+    "seed": 118550974,
+    "prompt": "Wide shot of a dimly lit, smoky 1940s cabaret bar, patrons sitting at small round tables drinking glass of amber liquor, harsh spotlight cutting through haze. setting: European city 1945, post-war reconstruction, bombed-out brick buildings with shattered windows, piles of rubble on cobblestone streets, overcast sky, muted colors, somber mood, pedestrians in heavy dark wool coats walking quickly. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c64_2.jpg",
+      "c64_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c65": {
+    "tipo": "ia",
+    "seed": 1377321870,
+    "prompt": "Extreme wide shot, high angle of a massive crowd of pedestrians dressed in identical dark coats walking in unison across a foggy plaza, high contrast monochrome style. setting: European city 1945, post-war reconstruction, bombed-out brick buildings with shattered windows, piles of rubble on cobblestone streets, overcast sky, muted colors, somber mood, pedestrians in heavy dark wool coats walking quickly. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c65_2.jpg",
+      "c65_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c66": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Side profile shot of p1 in a dim study, taking notes with a fountain pen in a dimly lit office surrounded by stacks of books on a desk, warm lamp illumination. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. Estudante moderno: Modern student, 20s, clean-shaven, wearing a brown corduroy jacket and a white button-up shirt, 1950s style, distressed facial expression, holding a pen and a small leather notebook, restless posture, looking slightly downward. setting: Memory of a 1930s study, warm golden hour sunlight, soft focus, comfortable armchair, shelves filled with old leather-bound books, cozy and nostalgic atmosphere, vignette effect on edges, warm orange and brown tones. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c66_2.jpg",
+      "c66_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c67": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Medium wide shot of p1 standing near a large window, pointing gently toward the distant skyline, teaching with calm authority to p5 who listens intently. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. Estudante moderno: Modern student, 20s, clean-shaven, wearing a brown corduroy jacket and a white button-up shirt, 1950s style, distressed facial expression, holding a pen and a small leather notebook, restless posture, looking slightly downward. setting: Memory of a 1930s study, warm golden hour sunlight, soft focus, comfortable armchair, shelves filled with old leather-bound books, cozy and nostalgic atmosphere, vignette effect on edges, warm orange and brown tones. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c67_2.jpg",
+      "c67_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c68": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Low angle extreme wide shot of p1 standing on a grassy hill overlooking post-war European city s5 at twilight, heavy dark coat flapping in cold wind, holding leather notebook, majestic sky. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: European city 1945, post-war reconstruction, bombed-out brick buildings with shattered windows, piles of rubble on cobblestone streets, overcast sky, muted colors, somber mood, pedestrians in heavy dark wool coats walking quickly. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c68_2.jpg",
+      "c68_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c69": {
+    "tipo": "ia",
+    "seed": 1533919217,
+    "prompt": "Medium shot of p5 sitting at a cluttered wooden desk in dim room, looking at open blank notebook with troubled expression, holding pen idle. Estudante moderno: Modern student, 20s, clean-shaven, wearing a brown corduroy jacket and a white button-up shirt, 1950s style, distressed facial expression, holding a pen and a small leather notebook, restless posture, looking slightly downward. setting: Memory of a 1930s study, warm golden hour sunlight, soft focus, comfortable armchair, shelves filled with old leather-bound books, cozy and nostalgic atmosphere, vignette effect on edges, warm orange and brown tones. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c69_2.jpg",
+      "c69_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c70": {
+    "tipo": "ia",
+    "seed": 1533919217,
+    "prompt": "Low angle medium shot of p5 standing near tall arched window of s4, looking outside at gloomy day, hands resting behind back, posture erect and resolute. Estudante moderno: Modern student, 20s, clean-shaven, wearing a brown corduroy jacket and a white button-up shirt, 1950s style, distressed facial expression, holding a pen and a small leather notebook, restless posture, looking slightly downward. setting: European city 1945, post-war reconstruction, bombed-out brick buildings with shattered windows, piles of rubble on cobblestone streets, overcast sky, muted colors, somber mood, pedestrians in heavy dark wool coats walking quickly. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c70_2.jpg",
+      "c70_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c71": {
+    "tipo": "ia",
+    "seed": 80286738,
+    "prompt": "Wide shot of a monumental bronze sculpture of two massive hands interlocking together, set against an overcast sea background, cinematic stone pedestal. setting: European city 1945, post-war reconstruction, bombed-out brick buildings with shattered windows, piles of rubble on cobblestone streets, overcast sky, muted colors, somber mood, pedestrians in heavy dark wool coats walking quickly. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c71_2.jpg",
+      "c71_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c72": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Medium close up of p1 sitting at a rustic wooden table inside barrack s2, writing intensely in small paper scraps under dim candlelight. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: Interior of a prisoner barrack, cramped and dark, triple-tiered wooden bunks stacked closely, dust particles floating in dim light, freezing cold interior, wooden walls showing age and wear, shadows dominating the corners. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c72_2.jpg",
+      "c72_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c73": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Extreme wide shot of frozen work site s3, fog rolling over muddy terrain, distant factory chimneys, lonely silhouette of p1 walking with shovel over shoulder. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: Frozen work site, desolate industrial landscape, gray muddy terrain, thick fog, silhouette of brick factory chimneys in the distance, scattered debris, oppressive gray sky, brutalist aesthetic. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c73_2.jpg",
+      "c73_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c74": {
+    "tipo": "ia",
+    "seed": 1462849500,
+    "prompt": "Wide shot of p1 standing in warm sunlight at the center of post-war European city square s5, surrounded by rebuilding buildings and passing people. Viktor Frankl: Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance. setting: European city 1945, post-war reconstruction, bombed-out brick buildings with shattered windows, piles of rubble on cobblestone streets, overcast sky, muted colors, somber mood, pedestrians in heavy dark wool coats walking quickly. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c74_2.jpg",
+      "c74_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c79": {
+    "tipo": "ia",
+    "seed": 35530906,
+    "prompt": "Medium shot of a military pilot inside a cockpit looking out at a stormy dark sky, reflection of control lights on the helmet visor. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c80": {
+    "tipo": "ia",
+    "seed": 1681294296,
+    "prompt": "Wide shot of a damaged jet exploding in mid-air against a clouded gray sky, a parachute descending slowly in the distance. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c81": {
+    "tipo": "ia",
+    "seed": 1035669688,
+    "prompt": "Ground level shot of heavy military boots surrounded by dusty soil, shadowed figures standing around in a tense atmosphere. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c82": {
+    "tipo": "ia",
+    "seed": 133854035,
+    "prompt": "Over the shoulder shot looking down a dark corridor of an old prison with heavy wooden cell doors, dim light leaking from iron bars. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c83": {
+    "tipo": "ia",
+    "seed": 359730,
+    "prompt": "Close-up detail of a hand tapping rhythmically on a cold rough concrete wall, extreme focus on knuckles and shadows. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c84": {
+    "tipo": "ia",
+    "seed": 113597337,
+    "prompt": "Wide shot of a small, windowless concrete yard surrounded by high walls topped with barbed wire under a harsh gray sky. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c85": {
+    "tipo": "ia",
+    "seed": 1407767174,
+    "prompt": "Low angle close-up of iron shackles locked around ankles on a cold stone floor, dim yellow bulb light casting long shadows. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c86": {
+    "tipo": "ia",
+    "seed": 893085340,
+    "prompt": "Silhouette of a man sitting on a wooden stool in a dark cramped room, backlit by a faint light source, dramatic atmosphere. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c87": {
+    "tipo": "ia",
+    "seed": 467788548,
+    "prompt": "Macro close-up of a broken wooden stool edge lying on a dark stone floor, shadow falling across the scene. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c88": {
+    "tipo": "ia",
+    "seed": 885013372,
+    "prompt": "Close-up of a man's hands clenched tightly into fists on a dark background, dramatic chiaroscuro lighting depicting inner resolve. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c89": {
+    "tipo": "ia",
+    "seed": 263605261,
+    "prompt": "Medium shot of a woman in 1960s attire speaking at a press conference microphone, retro television camera blurred in foreground. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c90": {
+    "tipo": "ia",
+    "seed": 1842768251,
+    "prompt": "Close-up of the Medal of Honor medal with its blue ribbon on a dark velvet display, side lighting highlighting the gold details. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c92": {
+    "tipo": "ia",
+    "seed": 1342215358,
+    "prompt": "Close-up of an old pocket watch with a cracked glass face resting on a dark surface, time frozen, dramatic lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c93": {
+    "tipo": "ia",
+    "seed": 510695518,
+    "prompt": "Extreme close-up of a person's eyes reflecting a faint light in the dark, intense focus, calm and unwavering gaze. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c94": {
+    "tipo": "ia",
+    "seed": 185896117,
+    "prompt": "Low angle wide shot of a solitary figure standing upright in a dark room facing a bright narrow light beam from an open doorway. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c95": {
+    "tipo": "ia",
+    "seed": 1854719896,
+    "prompt": "Medium shot of two prisoners leaning against a shared wall in low light, subtle hand gestures indicating silent communication. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c96": {
+    "tipo": "ia",
+    "seed": 603289985,
+    "prompt": "Close-up of hands carving small lines into a stone surface to track days, precise movement, dramatic side lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c98": {
+    "tipo": "ia",
+    "seed": 316554256,
+    "prompt": "Wide shot of a peaceful ocean horizon at dusk, calm water reflecting deep blue and orange sky, cinematic atmosphere. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "a1": {
+    "tipo": "ia"
+  },
+  "a2": {
+    "tipo": "foto",
+    "arquivo": "File:Viktor Frankl2.jpg",
+    "autor": "Prof. Dr. Franz Vesely",
+    "licenca": "CC BY-SA 3.0 de",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Viktor_Frankl2.jpg"
+  },
+  "a3": {
+    "tipo": "ia"
+  },
+  "a4": {
+    "tipo": "ia"
+  },
+  "a5": {
+    "tipo": "ia"
+  },
+  "a6": {
+    "tipo": "ia"
+  }
+}
