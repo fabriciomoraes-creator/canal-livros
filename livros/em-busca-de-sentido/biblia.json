@@ -1,0 +1,80 @@
+{
+  "personagens": [
+    {
+      "id": "p1",
+      "nome": "Viktor Frankl",
+      "papel": "Protagonista e narrador",
+      "ficha": "Viktor Frankl, 40s, lean build, gaunt face with high cheekbones, deep-set thoughtful brown eyes, short-cropped dark hair, wearing oversized, coarse, gray-and-blue vertically striped prison uniform, dirt-stained face and hands, ragged appearance.",
+      "seed": 1462849500
+    },
+    {
+      "id": "p2",
+      "nome": "Oficial da SS",
+      "papel": "Antagonista e símbolo da desumanização",
+      "ficha": "SS Officer, 30s, tall and imposing, sharp-featured, cold blue eyes, wearing crisp, perfectly tailored dark gray Nazi uniform with silver insignia, polished black leather boots, holding a thin wooden riding crop, clean-shaven, arrogant posture.",
+      "seed": 72845707
+    },
+    {
+      "id": "p3",
+      "nome": "O Kapo",
+      "papel": "Prisioneiro de confiança, colaborador",
+      "ficha": "Kapo, 40s, slightly heavier frame than other prisoners, greasy unkempt hair, wearing a worn-out prisoner uniform with a distinct armband, jagged fingernails, aggressive and shifty expression, looking over his shoulder constantly.",
+      "seed": 63649899
+    },
+    {
+      "id": "p4",
+      "nome": "Idoso prisioneiro",
+      "papel": "Símbolo da fragilidade e desespero",
+      "ficha": "Elderly prisoner, 65, extremely frail, bent posture, hollow cheeks, patchy gray stubble, wearing baggy, tattered, dirty prison rags, eyes wide with terror, trembling hands.",
+      "seed": 405921960
+    },
+    {
+      "id": "p5",
+      "nome": "Estudante moderno",
+      "papel": "Representação do vazio existencial",
+      "ficha": "Modern student, 20s, clean-shaven, wearing a brown corduroy jacket and a white button-up shirt, 1950s style, distressed facial expression, holding a pen and a small leather notebook, restless posture, looking slightly downward.",
+      "seed": 1533919217
+    }
+  ],
+  "cenarios": [
+    {
+      "id": "s1",
+      "nome": "Plataforma de trem",
+      "ficha": "Auschwitz arrival platform, winter 1944, twilight, harsh cold mist, massive steam locomotive silhouette, endless barbed wire fences in the background, muddy ground covered in melting snow, dark and oppressive atmosphere."
+    },
+    {
+      "id": "s2",
+      "nome": "Barracão",
+      "ficha": "Interior of a prisoner barrack, cramped and dark, triple-tiered wooden bunks stacked closely, dust particles floating in dim light, freezing cold interior, wooden walls showing age and wear, shadows dominating the corners."
+    },
+    {
+      "id": "s3",
+      "nome": "Campo de trabalho",
+      "ficha": "Frozen work site, desolate industrial landscape, gray muddy terrain, thick fog, silhouette of brick factory chimneys in the distance, scattered debris, oppressive gray sky, brutalist aesthetic."
+    },
+    {
+      "id": "s4",
+      "nome": "Refúgio interior",
+      "ficha": "Memory of a 1930s study, warm golden hour sunlight, soft focus, comfortable armchair, shelves filled with old leather-bound books, cozy and nostalgic atmosphere, vignette effect on edges, warm orange and brown tones."
+    },
+    {
+      "id": "s5",
+      "nome": "Cidade pós-guerra",
+      "ficha": "European city 1945, post-war reconstruction, bombed-out brick buildings with shattered windows, piles of rubble on cobblestone streets, overcast sky, muted colors, somber mood, pedestrians in heavy dark wool coats walking quickly."
+    }
+  ],
+  "ja_contado": [
+    "A chegada ao campo de extermínio marca o confronto imediato entre a ilusão de salvação e o choque violento da realidade. A triagem silenciosa na plataforma sela o destino de quase todo o comboio sem que os recém-chegados compreendam a gravidade do momento. Despojado de manuscritos, roupas e identidade social, o ser humano é reduzido à sua existência essencial e nua.",
+    "A perda violenta de pelos corporais, roupas e nomes reduz os prisioneiros a uma existência puramente biológica identificada por números. O humor macabro surge como primeiro mecanismo de defesa psicológica diante da queda total de status e convenções sociais. Ao encarar a crueza do confinamento e a agressividade dos veteranos, o indivíduo descobre o que permanece quando tudo o que é externo desaparece.",
+    "Com o prolongamento do cárcere, os prisioneiros desenvolvem uma couraça de profunda apatia como defesa psicológica contra o sofrimento contínuo. Todos os sentimentos nobres e a repulsa ao horror se extinguem, enquanto as necessidades biológicas mais básicas passam a dominar cada pensamento. A perda total da sensibilidade diante da morte alheia revela o mecanismo extremo da mente para preservar a própria sobrevivência.",
+    "Mesmo cercado por lama e violência, o prisioneiro descobre uma cidadela interna inviolável através das memórias familiares e do diálogo mudo com a pessoa amada. Essa vivência revela que o amor e o sentido independem da presença física ou das condições do ambiente externo. A contemplação da beleza natural e da arte torna-se a última trincheira da dignidade humana contra a brutalidade.",
+    "A seção 5 demonstra a quebra definitiva do determinismo biológico através dos prisioneiros que compartilhavam seu último pão no barracão. Viktor Frankl revela que, mesmo desprovido de tudo, o homem retém a liberdade espiritual inalienável de definir sua própria atitude perante a dor. Essa autonomia interior comprova que as circunstâncias nunca anulam nossa responsabilidade moral de escolher quem nos tornamos.",
+    "A experiência direta do cárcere prova que a crueldade e a bondade não respeitam fronteiras de uniforme, classe ou nacionalidade. O surgimento de prisioneiros colaboracionistas e de guardas compassivos demonstra que a linha ética divide apenas indivíduos, nunca coletividades. A decência humana revela-se, portanto, como uma escolha pessoal sustentada pela conduta moral perante o próximo.",
+    "A perda irreversível de uma perspectiva futura compromete o sistema imunológico com mais rapidez que a fome e as enfermidades. O pico brutal de óbitos após o Natal de 1944 e o caso do prisioneiro iludido por um sonho provam o colapso físico decorrente da desilusão. Sustentar um propósito concreto no horizonte temporal revela-se a principal âncora de resiliência e sobrevivência do organismo humano.",
+    "A seção 8 expõe a revolução copernicana da mente humana ao demonstrar que devemos parar de exigir sentido da vida e entender que somos nós os interrogados por ela. A metáfora do xadrez e o episódio do jejum no barracão provam que cada circunstância concreta exige uma resposta prática, ética e intransferível. Essa postura arranca o indivíduo do papel passivo de vítima e restitui sua responsabilidade intransferível perante a dor e o dever.",
+    "A libertação física dos campos de concentração não produz euforia instantânea, expondo o estado de despersonalização e o despertar violento das necessidades biológicas básicas. Os libertados enfrentam o risco grave de deformação moral pelo desejo de vingança, bem como a amargura diante da apatia da sociedade civil comum. Ao retornarem para casas vazias e constatarem a morte de suas famílias, compreendem que a restauração psicológica exige uma reconstrução paciente do próprio sentido.",
+    "A Logoterapia estabelece a vontade de sentido como a principal força motriz do ser humano, sobrepondo-se ao prazer e ao poder. O propósito é desvelado por meio do trabalho criativo, da apreciação do amor e da arte, e da postura digna perante o sofrimento inescapável. O caso do médico enlutado comprova que conferir significado à dor transforma o desespero paralisante em triunfo ético.",
+    "A seção 11 investiga o vácuo existencial como a grande moléstia da sociedade moderna, manifestada no tédio da neurose de domingo. Mostra como a falta de propósito faz o indivíduo recorrer ao consumo de prazeres efêmeros, ao conformismo cego ou à submissão totalitária. A libertação dessa armadilha exige o resgate da responsabilidade pessoal através do compromisso com tarefas e valores reais.",
+    "Mesmo na privação absoluta, a última das liberdades humanas é a escolha da própria atitude. O sentido da vida não é algo abstrato a ser exigido, mas uma resposta concreta dada através das ações, do amor e da postura diante da dor. Ao unir a liberdade à responsabilidade, o ser humano descobre que a capacidade de suportar qualquer adversidade nasce da clareza de seu propósito."
+  ]
+}
