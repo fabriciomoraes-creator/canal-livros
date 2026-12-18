@@ -1151,7 +1151,7 @@
     ],
     "escolhido": 1,
     "limite": "2026-12-16T20:00:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "slug": "em-busca-de-sentido",
     "roteiro_tentativa": "2026-12-17T22:58:53.654193-03:00",
     "inicio": "2026-12-18T10:15:07.671602-03:00",
@@ -1232,6 +1232,19 @@
         }
       ],
       "comentario": "Quando tudo na sua vida é arrancado à força, o que ainda mantém a sua dignidade de pé? A história de Viktor Frankl mostra que a última liberdade humana é a escolha da nossa atitude. O que você faz quando se vê diante de uma situação que não pode mudar?"
-    }
+    },
+    "youtube": "Gr2jbO2k3V4",
+    "link_na_descricao": false,
+    "shorts_ids": [
+      "VgY93_isk5A",
+      "clJAO3smfTI",
+      "NYc0RYoLJj0"
+    ],
+    "shorts": [
+      "VgY93_isk5A",
+      "clJAO3smfTI",
+      "NYc0RYoLJj0"
+    ],
+    "publica_em": "2026-12-18T18:26:06.077524-03:00"
   }
 ]
