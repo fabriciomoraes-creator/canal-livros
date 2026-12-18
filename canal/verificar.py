@@ -29,6 +29,17 @@ def checar() -> list[str]:
             linhas.append(f"✅ YouTube: canal <b>{nome}</b>" if itens else "❌ YouTube: essa conta não tem canal")
         except Exception as e:
             linhas.append(f"❌ YouTube: {str(e)[:200]}")
+    from . import shopee
+    if not shopee.ativo():
+        linhas.append("⏳ Shopee: sem chaves (SHOPEE_APP_ID e SHOPEE_SECRET)")
+    else:
+        try:
+            shopee._gql('{productOfferV2(keyword:"livro pai rico pai pobre",limit:1,page:1){nodes{productName}}}')
+            achado = shopee.livro("Pai Rico, Pai Pobre", "Robert Kiyosaki")
+            linhas.append("✅ Shopee: " + (f"achei <i>{achado['nome'][:70]}</i>" if achado
+                                          else "chaves ok, mas não achei o livro de teste"))
+        except Exception as e:
+            linhas.append(f"❌ Shopee: {str(e)[:200]}")
     for nome, fn in (("Gemini", llm._gemini), ("Groq", llm._groq)):
         try:
             fn("Responda só: ok", "Responda em uma palavra.", False)  # teste curto

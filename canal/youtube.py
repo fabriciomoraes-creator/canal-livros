@@ -119,6 +119,24 @@ def numeros(ids: list[str]) -> tuple[dict, dict]:
     return canal.get("statistics", {}), videos
 
 
+def trocar_descricao(vid: str, mudar) -> bool:
+    """Edita a descrição de um vídeo já enviado: mudar(descrição_atual) -> nova descrição."""
+    tok = _token()
+    itens = _api("GET", "videos", tok, params={"part": "snippet", "id": vid}).get("items") or []
+    if not itens:
+        return False
+    sn = itens[0]["snippet"]
+    nova = mudar(sn.get("description", ""))[:4900]
+    if nova == sn.get("description", ""):
+        return True
+    corpo = {"id": vid, "snippet": {k: sn[k] for k in ("title", "categoryId", "tags", "defaultLanguage",
+                                                       "defaultAudioLanguage") if k in sn}}
+    corpo["snippet"]["description"] = nova
+    _api("PUT", "videos", tok, params={"part": "snippet"}, json=corpo)
+    log(f"Descrição de {vid} atualizada")
+    return True
+
+
 def colocar_na_playlist(nome: str, vid: str) -> None:
     """Põe o vídeo na playlist do tema (cria a playlist na primeira vez). Guarda tudo em dados/playlists.json."""
     from .util import DADOS, gravar_json, ler_json

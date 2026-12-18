@@ -10,10 +10,11 @@ from __future__ import annotations
 
 import datetime as dt
 import os
+import re
 import sys
 
-from . import agenda, github, pipeline, telegram
-from .util import DADOS, SAIDA, agora, config, gravar_json, ler_json, log, slug
+from . import agenda, github, pipeline, shopee, telegram
+from .util import DADOS, LIVROS, SAIDA, agora, config, gravar_json, ler_json, log, slug
 
 AJUDA = """🤖 <b>Comandos</b>
 /livro Nome do livro — coloca na fila (tem prioridade)
@@ -26,6 +27,7 @@ AJUDA = """🤖 <b>Comandos</b>
 /agora — produz agora o vídeo já escolhido
 /testar Nome do livro — faz um vídeo completo de teste (não publica)
 /relatorio — números do canal agora (sai sozinho toda segunda)
+/link https://s.shopee.com.br/... — usa este link de afiliado no vídeo esperando aprovação (ou no último publicado)
 Os botões das mensagens fazem o mesmo."""
 
 
@@ -106,6 +108,8 @@ def tratar_comandos() -> set[str]:
             forcar.add(pid)
             telegram.enviar(f"🎬 Fazendo um vídeo de teste de <b>{arg.strip()}</b>. Leva uns 30 a 60 minutos; "
                             "te mando a prévia aqui. Não vai para o YouTube.")
+        elif cmd == "/link":
+            _link_manual(arg.strip())
         elif cmd == "/relatorio":
             relatorio(forcado=True)
         elif cmd == "/agora":
@@ -153,7 +157,7 @@ def _opcoes_ja() -> None:
 
 def tick() -> None:
     forcar = tratar_comandos()
-    for etapa in (agenda.propor_se_preciso, agenda.escolher_vencidos, relatorio):
+    for etapa in (agenda.propor_se_preciso, agenda.escolher_vencidos, relatorio, afiliado_publicados):
         try:   # um erro aqui (ex.: IA fora) não pode travar o resto do robô
             etapa()
         except Exception as e:
@@ -182,6 +186,79 @@ def tick() -> None:
     _saida("roteirizar", "" if produzir else (a_roteirizar() or ""))
     aprovados = [p["id"] for p in agenda.producoes() if p["status"] == "aprovado"]
     _saida("publicar", aprovados[0] if aprovados else "")
+
+
+def _livro_de(p: dict) -> tuple[str, str]:
+    r = ler_json(LIVROS / (p.get("slug") or "-") / "roteiro.json", {}) or {}
+    lv = r.get("livro") or {}
+    op = (p.get("opcoes") or [{}])[p.get("escolhido") or 0]
+    return lv.get("titulo") or op.get("titulo", ""), lv.get("autor") or op.get("autor", "")
+
+
+def _link_shopee(p: dict) -> str:
+    """Link de afiliado do livro: o que já foi achado/mandado, ou busca agora."""
+    if p.get("shopee") is None and shopee.ativo():
+        achado = shopee.livro(*_livro_de(p)) or {}
+        agenda.marcar(p["id"], shopee=achado)
+        p["shopee"] = achado
+    return (p.get("shopee") or {}).get("link", "")
+
+
+def _aviso_shopee(pid: str) -> str:
+    p = next((x for x in agenda.producoes() if x["id"] == pid), None)
+    if not p or not shopee.ativo():
+        return ""
+    if not _link_shopee(p):
+        return ("🛒 Não achei um anúncio confiável do livro na Shopee. Se quiser, gere o link no app de "
+                "afiliados e mande aqui: /link endereço\n\n")
+    s = p["shopee"]
+    return (f"🛒 Link da Shopee que vai na descrição: <b>{s.get('nome', '')[:90]}</b> — R$ {s.get('preco')} "
+            f"({s.get('vendas')} vendidos, nota {s.get('nota')})\n{s['link']}\n"
+            "Se não for o livro certo, mande outro com /link endereço\n\n")
+
+
+def _link_manual(url: str) -> None:
+    if not re.match(r"https?://\S*shope", url):
+        telegram.enviar("Mande assim: /link https://s.shopee.com.br/... (o link gerado no app de afiliados)")
+        return
+    ps = agenda.producoes()
+    p = (next((x for x in ps if x["status"] in ("aguardando_aprovacao", "aprovado")), None)
+         or next((x for x in reversed(ps) if x.get("youtube")), None))
+    if not p:
+        telegram.enviar("Não achei vídeo para pôr o link.")
+        return
+    agenda.marcar(p["id"], shopee={"link": url, "manual": True}, link_na_descricao=False)
+    titulo = _livro_de(p)[0]
+    if p.get("youtube"):
+        afiliado_publicados()
+        telegram.enviar(f"🛒 Link trocado na descrição do vídeo de <b>{titulo}</b> no YouTube.")
+    else:
+        telegram.enviar(f"🛒 Anotado! Esse link vai na descrição de <b>{titulo}</b> quando for publicado.")
+
+
+def afiliado_publicados(limite: int = 3) -> None:
+    """Põe (ou troca) o link da Shopee na descrição dos vídeos já publicados, poucos por rodada."""
+    if not shopee.ativo() and not any((x.get("shopee") or {}).get("manual") for x in agenda.producoes()):
+        return
+    from . import youtube
+    feitos = 0
+    for p in agenda.producoes():
+        if feitos >= limite or not p.get("youtube") or p.get("teste") or p.get("link_na_descricao"):
+            continue
+        loja = _link_shopee(p)
+        if not loja:
+            if shopee.ativo():
+                agenda.marcar(p["id"], link_na_descricao=True)    # sem anúncio confiável: não tenta toda hora
+            continue
+        def mudar(d: str) -> str:
+            d = re.sub(r"\n*📚 Compre o livro na Shopee:.*\n\(link de afiliado[^\n]*\)", "", d)
+            return shopee.com_link(d, loja)
+        try:
+            youtube.trocar_descricao(p["youtube"], mudar)
+        except RuntimeError:
+            return       # autorização vencida: o aviso já foi para o Telegram
+        agenda.marcar(p["id"], link_na_descricao=True)
+        feitos += 1
 
 
 def relatorio(forcado: bool = False) -> None:
@@ -316,6 +393,7 @@ def enviar_para_aprovacao(pid: str, res: dict, url: str | None) -> None:
     if res.get("sem_imagem"):
         aviso = (f"⚠️ <b>{res['sem_imagem']} cenas ficaram sem imagem</b> (cartão escuro com texto): a cota grátis "
                  "diária de imagens acabou. Se não gostar, toque em 🔁 Refazer e eu faço de novo amanhã com a cota renovada.\n\n")
+    aviso += _aviso_shopee(pid)
     texto = (aviso + f"📝 <b>{pub['titulo']}</b>\n\n{pub['descricao'][:1500]}\n\n"
              + (f"🎥 Vídeo em qualidade total: {url}\n\n" if url else "")
              + "Nada vai para o YouTube sem o seu OK.")
@@ -363,9 +441,11 @@ def publicar(pid: str) -> None:
         return   # o aviso já foi para o Telegram; o vídeo continua aprovado e sai na próxima rodada
     vid = p.get("youtube")          # se uma tentativa anterior já enviou o vídeo, não envia de novo
     if not vid:
-        vid = youtube.enviar_video(arqs["video.mp4"], pub["titulo"], pub["descricao"], pub["tags"], utc(quando),
+        loja = _link_shopee(p)
+        desc = shopee.com_link(pub["descricao"], loja) if loja else pub["descricao"]
+        vid = youtube.enviar_video(arqs["video.mp4"], pub["titulo"], desc, pub["tags"], utc(quando),
                                    arqs.get("miniatura.jpg"), arqs.get("legenda.srt"))
-        agenda.marcar(pid, youtube=vid)
+        agenda.marcar(pid, youtube=vid, link_na_descricao=bool(loja))
     try:
         youtube.colocar_na_playlist(p.get("tema") or "Livros", vid)
     except Exception as e:
