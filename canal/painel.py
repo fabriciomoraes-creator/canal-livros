@@ -13,7 +13,7 @@ import os
 import sys
 
 from . import agenda, github, pipeline, telegram
-from .util import SAIDA, agora, config, ler_json, log, slug
+from .util import DADOS, SAIDA, agora, config, gravar_json, ler_json, log, slug
 
 AJUDA = """🤖 <b>Comandos</b>
 /livro Nome do livro — coloca na fila (tem prioridade)
@@ -25,6 +25,7 @@ AJUDA = """🤖 <b>Comandos</b>
 /refazer — refaz o vídeo que está esperando
 /agora — produz agora o vídeo já escolhido
 /testar Nome do livro — faz um vídeo completo de teste (não publica)
+/relatorio — números do canal agora (sai sozinho toda segunda)
 Os botões das mensagens fazem o mesmo."""
 
 
@@ -105,6 +106,8 @@ def tratar_comandos() -> set[str]:
             forcar.add(pid)
             telegram.enviar(f"🎬 Fazendo um vídeo de teste de <b>{arg.strip()}</b>. Leva uns 30 a 60 minutos; "
                             "te mando a prévia aqui. Não vai para o YouTube.")
+        elif cmd == "/relatorio":
+            relatorio(forcado=True)
         elif cmd == "/agora":
             ps = sorted([x for x in agenda.producoes() if agenda.livre_para_produzir(x)], key=lambda x: x["data_video"])
             p = ps[0] if ps else None
@@ -150,7 +153,7 @@ def _opcoes_ja() -> None:
 
 def tick() -> None:
     forcar = tratar_comandos()
-    for etapa in (agenda.propor_se_preciso, agenda.escolher_vencidos):
+    for etapa in (agenda.propor_se_preciso, agenda.escolher_vencidos, relatorio):
         try:   # um erro aqui (ex.: IA fora) não pode travar o resto do robô
             etapa()
         except Exception as e:
@@ -179,6 +182,59 @@ def tick() -> None:
     _saida("roteirizar", "" if produzir else (a_roteirizar() or ""))
     aprovados = [p["id"] for p in agenda.producoes() if p["status"] == "aprovado"]
     _saida("publicar", aprovados[0] if aprovados else "")
+
+
+def relatorio(forcado: bool = False) -> None:
+    """Toda segunda (ou com /relatorio): números do canal e de cada vídeo, com o que mudou na semana.
+    De quebra, põe nas playlists de tema os vídeos publicados que ainda não estão em nenhuma."""
+    from . import youtube
+    arq = DADOS / "relatorio.json"
+    antes = ler_json(arq, {}) or {}
+    hoje = agora().date()
+    if not forcado and (hoje.weekday() != 0 or agora().hour < 7 or antes.get("data") == hoje.isoformat()):
+        return
+    if not config()["youtube"].get("auditoria_aprovada"):
+        return
+    ps = [p for p in agenda.producoes() if p.get("youtube") and not p.get("teste")]
+    for p in ps:
+        try:
+            youtube.colocar_na_playlist(p.get("tema") or "Livros", p["youtube"])
+        except Exception as e:
+            log(f"Playlist falhou para {p['id']}: {e}")
+    ids = [p["youtube"] for p in ps] + [s for p in ps for s in (p.get("shorts") or p.get("shorts_ids") or [])]
+    try:
+        canal, vids = youtube.numeros(ids)
+    except RuntimeError:
+        return       # autorização vencida: o aviso já foi para o Telegram
+    v_ant = antes.get("videos", {})
+    dif = lambda vid: vids[vid]["views"] - v_ant.get(vid, 0)
+    insc, insc_ant = int(canal.get("subscriberCount", 0)), antes.get("inscritos")
+    views, views_ant = int(canal.get("viewCount", 0)), antes.get("views")
+    mais = lambda a, b: f" (+{a - b} na semana)" if b is not None else ""
+    longos = [p["youtube"] for p in ps if p["youtube"] in vids and vids[p["youtube"]]["publico"]]
+    shorts = [s for s in ids[len(ps):] if s in vids and vids[s]["publico"]]
+    linhas = [f"📊 <b>Relatório do canal</b> — {hoje.strftime('%d/%m')}",
+              f"👥 Inscritos: <b>{insc}</b>{mais(insc, insc_ant)} — faltam {max(0, 1000 - insc)} para 1.000",
+              f"👁 Visualizações totais: <b>{views}</b>{mais(views, views_ant)}", "",
+              "🎬 <b>Vídeos longos</b> (views na semana · total · curtidas · comentários)"]
+    for vid in sorted(longos, key=dif, reverse=True):
+        v = vids[vid]
+        linhas.append(f"• +{dif(vid)} · {v['views']} · 👍{v['likes']} · 💬{v['comentarios']} — {v['titulo'][:60]}")
+    if shorts:
+        tot = sum(vids[s]["views"] for s in shorts)
+        top = max(shorts, key=dif)
+        linhas += ["", f"📱 <b>Shorts</b>: {len(shorts)} no ar, {tot} views no total",
+                   f"🏆 Short da semana: +{dif(top)} views — {vids[top]['titulo'][:60]}"]
+    linhas += ["", "⏱ Horas assistidas, cliques na capa e retenção: YouTube Studio → Análises "
+               "(meta para ganhar dinheiro: 1.000 inscritos e 4.000 horas)."]
+    if v_ant:
+        campeao = max(longos, key=dif, default=None)
+        if campeao and dif(campeao) > 0:
+            linhas.append(f"\n💡 O que mais cresceu: <b>{vids[campeao]['titulo'][:70]}</b>. "
+                          "Livros parecidos com esse tendem a ir bem: vale pedir com /livro.")
+    telegram.enviar("\n".join(linhas))
+    gravar_json(arq, {"data": hoje.isoformat(), "inscritos": insc, "views": views,
+                      "videos": {k: v["views"] for k, v in vids.items()}})
 
 
 def a_roteirizar() -> str | None:
@@ -310,6 +366,10 @@ def publicar(pid: str) -> None:
         vid = youtube.enviar_video(arqs["video.mp4"], pub["titulo"], pub["descricao"], pub["tags"], utc(quando),
                                    arqs.get("miniatura.jpg"), arqs.get("legenda.srt"))
         agenda.marcar(pid, youtube=vid)
+    try:
+        youtube.colocar_na_playlist(p.get("tema") or "Livros", vid)
+    except Exception as e:
+        log(f"Playlist falhou (o vídeo segue normal): {e}")
     shorts = list(p.get("shorts_ids") or [])
     textos = {sh.get("arquivo"): sh for sh in pub.get("shorts") or []}
     for i, c in enumerate(pub.get("cortes", [])):

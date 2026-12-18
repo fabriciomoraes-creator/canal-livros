@@ -401,9 +401,13 @@ def metadados(livro, roteiro) -> dict:
     texto = " ".join(c["narracao"] for p in roteiro["partes"] for c in p["cenas"])[:14000]
     prompt = f"""Crie os dados de publicação no YouTube para este vídeo sobre "{livro['titulo']}".
 Roteiro: {texto}
-- "titulo": até 70 caracteres, curioso e honesto (sem clickbait enganoso), com o nome do livro.
-- "descricao": 3 parágrafos curtos sobre o vídeo (o livro completo + a história real), sem links.
-- "tags": 15 tags.
+- "titulo": até 70 caracteres, COMEÇANDO pelo nome exato do livro (é o que as pessoas digitam na busca),
+  seguido de ":" e uma promessa curiosa e honesta (sem clickbait enganoso).
+  Ex.: "Pai Rico, Pai Pobre: o que a escola nunca te ensinou sobre dinheiro".
+- "descricao": 3 parágrafos curtos sobre o vídeo (o livro completo + a história real), sem links. A 1ª frase
+  diz com naturalidade que é o resumo completo do livro, com o nome do livro e do autor (ajuda na busca).
+- "tags": 15 tags, começando pelas buscas reais: "resumo do livro <nome>", "<nome> resumo", "<nome>",
+  "<autor>", "<nome> audiobook resumo"; depois o tema.
 - "comentario": o comentário que o canal fixa logo depois de publicar: 2 a 4 frases, tom de conversa,
   uma pergunta instigante sobre o livro ou a história real que dê vontade de responder (sem pedir like).
 - "miniaturas": 3 conceitos DIFERENTES de capa (thumbnail) que dão vontade irresistível de clicar,
@@ -419,13 +423,13 @@ Roteiro: {texto}
   livro ou da história, contada de um jeito completo e satisfatório; última frase = convite natural para
   o filme completo no canal (ex.: "O filme completo, com o livro inteiro e a história real, está no
   canal. Toque no link aqui embaixo."). Cada um com "gancho" (até 7 palavras para o topo da tela),
-  "narracao", "imagens_de" (7 a 10 ids de cenas, na ordem da fala, cujas imagens combinam com o que é dito)
-  e os dados para publicar o Short: "titulo" (até 80 caracteres, curioso, terminando com #shorts),
+  "narracao" e os dados para publicar o Short: "titulo" (até 80 caracteres, curioso, com o nome do livro,
+  terminando com #shorts),
   "descricao" (2 ou 3 frases que contam o essencial sem entregar tudo + "🎬 O filme completo, com o livro
   inteiro e a história real, está no canal Livros em Cena." + 5 hashtags) e "tags" (10 tags, incluindo "shorts").
 JSON: {{"titulo":"","descricao":"","tags":[],"comentario":"",
 "miniaturas":[{{"texto":"","destaque":"","visual":"english prompt"}}],
-"shorts":[{{"gancho":"","narracao":"","imagens_de":["c03","c04","c05","c06","c07","c08","c09"],
+"shorts":[{{"gancho":"","narracao":"",
 "titulo":"","descricao":"","tags":[]}}]}}"""
     def _shorts_ok(r):
         curtos = [len(str(x.get("narracao", "")).split()) for x in r.get("shorts") or [] if isinstance(x, dict)]

@@ -67,7 +67,9 @@ def gerar_opcoes(tema: dict, pedidos: list[dict]) -> list[dict]:
         prompt = f"""Sugira {faltam + 3} livros para um vídeo de YouTube de resumo de livro.
 Tema do dia: {tema['tema']}. Público: {tema['publico']}.
 Regras:
-- Livros conhecidos e procurados no Brasil (que tenham edição em português), bons para contar como história.
+- O canal é novo e cresce pela BUSCA: escolha livros MUITO procurados no Brasil (best-sellers e clássicos
+  que as pessoas pesquisam como "resumo do livro ..." no YouTube e no Google), com edição em português e
+  bons para contar como história. Ordene do mais procurado para o menos procurado.
 - Prefira NÃO-FICÇÃO. Ficção somente se estiver em DOMÍNIO PÚBLICO (autor morto há mais de 70 anos).
 - Cada livro precisa combinar com uma história real famosa e bem documentada (ex.: um evento histórico).
 - NÃO sugira nenhum destes (já feitos): {evitar}

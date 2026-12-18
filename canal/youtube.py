@@ -93,6 +93,57 @@ def enviar_video(video: Path, titulo: str, descricao: str, tags: list[str], publ
     return vid
 
 
+# ---------------------------------------------------------------- números do canal e playlists
+API = "https://www.googleapis.com/youtube/v3"
+
+
+def _api(metodo: str, caminho: str, tok: str | None = None, **kw) -> dict:
+    r = requests.request(metodo, f"{API}/{caminho}", headers={"Authorization": f"Bearer {tok or _token()}"},
+                         timeout=60, **kw)
+    r.raise_for_status()
+    return r.json() if r.text else {}
+
+
+def numeros(ids: list[str]) -> tuple[dict, dict]:
+    """(estatísticas do canal, {id do vídeo: {titulo, views, likes, comentarios}})."""
+    tok = _token()
+    canal = (_api("GET", "channels", tok, params={"part": "statistics", "mine": "true"}).get("items") or [{}])[0]
+    videos = {}
+    for i in range(0, len(ids), 50):
+        for v in _api("GET", "videos", tok, params={"part": "statistics,snippet,status",
+                                                    "id": ",".join(ids[i:i + 50])}).get("items", []):
+            st = v.get("statistics", {})
+            videos[v["id"]] = {"titulo": v["snippet"]["title"], "views": int(st.get("viewCount", 0)),
+                               "likes": int(st.get("likeCount", 0)), "comentarios": int(st.get("commentCount", 0)),
+                               "publico": v.get("status", {}).get("privacyStatus") == "public"}
+    return canal.get("statistics", {}), videos
+
+
+def colocar_na_playlist(nome: str, vid: str) -> None:
+    """Põe o vídeo na playlist do tema (cria a playlist na primeira vez). Guarda tudo em dados/playlists.json."""
+    from .util import DADOS, gravar_json, ler_json
+    arq = DADOS / "playlists.json"
+    dados = ler_json(arq, {}) or {}
+    pl = dados.setdefault(nome, {"id": "", "videos": []})
+    if vid in pl["videos"]:
+        return
+    tok = _token()
+    if not pl["id"]:
+        canal = config()["canal"]["nome"]
+        r = _api("POST", "playlists", tok, params={"part": "snippet,status"}, json={
+            "snippet": {"title": f"{nome} | Resumos de livros"[:150], "defaultLanguage": "pt-BR",
+                        "description": f"Resumos completos de livros sobre {nome.lower()}, contados como cinema, "
+                                       f"cada um com uma história real. Canal {canal}."},
+            "status": {"privacyStatus": "public"}})
+        pl["id"] = r["id"]
+        log(f"Playlist criada: {nome} ({r['id']})")
+    _api("POST", "playlistItems", tok, params={"part": "snippet"}, json={
+        "snippet": {"playlistId": pl["id"], "resourceId": {"kind": "youtube#video", "videoId": vid}}})
+    pl["videos"].append(vid)
+    gravar_json(arq, dados)
+    log(f"Vídeo {vid} posto na playlist {nome}")
+
+
 # ---------------------------------------------------------------- autorização (uma vez só)
 def autorizar_pelo_celular(avisar) -> str:
     """Fluxo de dispositivo do Google: mostra um código para digitar em google.com/device."""
