@@ -188,6 +188,26 @@ def tick() -> None:
     _saida("publicar", aprovados[0] if aprovados else "")
 
 
+FRASE_LINK = ("E se você quiser ter este livro na estante e ler cada página com calma, "
+              "deixei o link aqui na descrição.")
+
+
+def _frase_do_link(slug_livro: str) -> None:
+    """Fecha a parte do livro com o convite para o link da descrição (uma vez só)."""
+    arq = LIVROS / slug_livro / "roteiro.json"
+    r = ler_json(arq, {}) or {}
+    cenas = ((r.get("partes") or [{}])[0]).get("cenas") or []
+    if cenas and FRASE_LINK not in cenas[-1].get("narracao", ""):
+        cenas[-1]["narracao"] = cenas[-1].get("narracao", "").rstrip() + " " + FRASE_LINK
+        gravar_json(arq, r)
+        log("Frase do link da Shopee incluída no fim da parte do livro")
+
+
+def _comentario(pub: dict, p: dict) -> str:
+    loja = (p.get("shopee") or {}).get("link")
+    return pub["comentario"] + (f"\n\n📚 Quer o livro? Está aqui: {loja}" if loja else "")
+
+
 def _livro_de(p: dict) -> tuple[str, str]:
     r = ler_json(LIVROS / (p.get("slug") or "-") / "roteiro.json", {}) or {}
     lv = r.get("livro") or {}
@@ -360,6 +380,11 @@ def produzir(pid: str) -> None:
     # sem permissão, a IA reserva não escreve roteiro (qualidade menor): se o Gemini estiver fora, espera
     llm.SO_GEMINI = not config()["roteiro"].get("reserva_permitida", False)
     try:
+        if _link_shopee(p):
+            _frase_do_link(p["slug"])
+    except Exception as e:
+        log(f"Shopee falhou (o vídeo sai sem a frase do link): {e}")
+    try:
         res = pipeline.produzir(livro, {"tema": p["tema"], "publico": p["publico"]}, p["slug"])
     except Exception as e:
         agenda.marcar(pid, status="produzindo", falhou=True)   # libera para a próxima tentativa
@@ -469,7 +494,7 @@ def publicar(pid: str) -> None:
                     f"https://youtu.be/{vid}\nShorts: {len(shorts)} agendados (fim do dia de hoje e dias seguintes, 18h).")
     if pub.get("comentario"):
         telegram.enviar("💬 <b>COMENTÁRIO PARA FIXAR</b> (quando o vídeo ficar público, comente e toque em ⋮ → Fixar):"
-                        f"\n\n<code>{pub['comentario']}</code>")
+                        f"\n\n<code>{_comentario(pub, p)}</code>")
 
 
 def publicar_manual(p: dict) -> None:
@@ -504,7 +529,7 @@ def publicar_manual(p: dict) -> None:
             telegram.enviar(f"🏷 <b>TAGS</b>:\n\n<code>{', '.join(pub['tags'])}</code>")
     if pub.get("comentario"):
         telegram.enviar("💬 <b>COMENTÁRIO PARA FIXAR</b> (depois de publicar, comente no vídeo e toque em ⋮ → Fixar):"
-                        f"\n\n<code>{pub['comentario']}</code>")
+                        f"\n\n<code>{_comentario(pub, p)}</code>")
     for i, sh in enumerate(pub.get("shorts") or [], 1):
         telegram.enviar(f"📱 <b>SHORT {i}</b> ({sh.get('arquivo', f'corte{i}.mp4')}) — publique "
                         + ("hoje" if i == 1 else "amanhã" if i == 2 else f"daqui a {i - 1} dias")
