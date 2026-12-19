@@ -1246,5 +1246,37 @@
       "NYc0RYoLJj0"
     ],
     "publica_em": "2026-12-18T18:26:06.077524-03:00"
+  },
+  {
+    "id": "2026-12-21",
+    "data_video": "2026-12-21",
+    "tema": "Liderança e gestão para executivos",
+    "publico": "líderes, gestores e executivos",
+    "opcoes": [
+      {
+        "titulo": "Os 7 Hábitos das Pessoas Altamente Eficazes",
+        "autor": "Stephen R. Covey",
+        "por_que": "Um dos maiores clássicos mundiais de desenvolvimento pessoal e gestão, com volume colossal de buscas mensais por resumos.",
+        "historia_real": "O resgate dos 33 mineiros chilenos soterrados em San José em 2010, ilustrando liderança proativa, foco no círculo de influência e início com o objetivo em mente.",
+        "da_fila": false
+      },
+      {
+        "titulo": "Comece pelo Porquê",
+        "autor": "Simon Sinek",
+        "por_que": "Best-seller moderno e viral no ambiente corporativo brasileiro, fundamental para executivos que buscam inspirar equipes.",
+        "historia_real": "A corrida pelo primeiro voo motorizado entre Samuel Pierpont Langley (focado em recursos e fama) e os Irmãos Wright (movidos por um propósito claro).",
+        "da_fila": false
+      },
+      {
+        "titulo": "Antifrágil: Coisas que se Beneficiam com o Caos",
+        "autor": "Nassim Nicholas Taleb",
+        "por_que": "Conceito indispensável para a alta liderança lidar com crises e volatilidade, gerando alto interesse orgânico de busca.",
+        "historia_real": "A virada operacional e logística da Domino's Pizza entre 2008 e 2010 sob Patrick Doyle, que usou o caos e críticas ferozes para redesenhar a empresa e multiplicar o valor das ações.",
+        "da_fila": false
+      }
+    ],
+    "escolhido": null,
+    "limite": "2026-12-19T20:00:00-03:00",
+    "status": "opcoes_enviadas"
   }
 ]
