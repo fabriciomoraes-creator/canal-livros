@@ -1275,8 +1275,9 @@
         "da_fila": false
       }
     ],
-    "escolhido": null,
+    "escolhido": 0,
     "limite": "2026-12-19T20:00:00-03:00",
-    "status": "opcoes_enviadas"
+    "status": "escolhido",
+    "slug": "os-7-habitos-das-pessoas-altamente-eficazes"
   }
 ]
