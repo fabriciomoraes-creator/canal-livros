@@ -1,0 +1,174 @@
+{
+  "autor": "Stephen R. Covey",
+  "ano": "1989",
+  "ficcao": false,
+  "dominio_publico": false,
+  "tese": "A verdadeira eficácia duradoura nasce de dentro para fora: não de técnicas superficiais de persuasão ou imagem, mas do alinhamento do caráter a princípios universais, evoluindo da dependência para a independência e, finalmente, para a interdependência cooperativa.",
+  "ficha": {
+    "autor_bio": "Stephen Richards Covey foi educador, empresário e professor universitário norte-americano, mestre por Harvard e doutor pela BYU. Eleito uma das 25 pessoas mais influentes dos Estados Unidos pela revista Time em 1996, fundou o Covey Leadership Center e dedicou décadas ao ensino de liderança corporativa e integridade pessoal.",
+    "lancamento": "1989, nos Estados Unidos, publicado pela Free Press (Simon & Schuster).",
+    "no_brasil": "Lançado no Brasil pela editora BestSeller em 1989 (com o título 'Os 7 Hábitos das Pessoas Muito Eficientes') e relançado em 2000 como 'Os 7 Hábitos das Pessoas Altamente Eficazes'.",
+    "impacto": "Vendeu dezenas de milhões de cópias em quase 40 idiomas, tornando-se o primeiro audiolivro de não ficção na história editorial dos EUA a ultrapassar um milhão de cópias vendidas.",
+    "quem_recomenda": [
+      "Bill Clinton",
+      "Vicente Fox",
+      "Kim Dae-jung",
+      "Peter Drucker",
+      "CEOs de diversas empresas globais"
+    ],
+    "curiosidades": [
+      "Na juventude, Covey era atleta promissor, mas sofreu uma grave lesão no fêmur na adolescência, o que o forçou a abandonar os esportes e migrar para o debate acadêmico.",
+      "Para sua tese de doutorado, ele analisou duzentos anos de literatura norte-americana sobre sucesso, descobrindo uma ruptura dramática após a Primeira Guerra Mundial: o abandono da ética do caráter em favor da ética da personalidade.",
+      "Quando cursava MBA em Harvard, costumava discursar e pregar para multidões ao ar livre no Boston Common."
+    ]
+  },
+  "mapa": [
+    {
+      "titulo": "De Dentro Para Fora",
+      "essencia": "O sucesso superficial baseado em técnicas de imagem falha; a eficácia real exige raízes fincadas no caráter.",
+      "pontos": [
+        "A Ética da Personalidade (truques sociais, carisma superficial, manipulação rápida)",
+        "A Ética do Caráter (integridade, humildade, coragem, paciência, trabalho árduo)",
+        "A diferença crítica entre valores subjetivos e princípios universais imutáveis",
+        "Mudança de paradigmas: as lentes pelas quais enxergamos o mundo determinam nossas ações"
+      ],
+      "exemplo": "A experiência de Covey ao perceber que ele e sua esposa tentavam proteger o filho com técnicas externas de incentivo para manter as aparências sociais, em vez de aceitar e nutrir a verdadeira identidade e valor do garoto.",
+      "por_que_importa": "Executivos que tentam liderar apenas com técnicas de oratória e manipulação perdem a confiança das equipes no primeiro sinal de crise real."
+    },
+    {
+      "titulo": "O Equilíbrio P/CP",
+      "essencia": "A eficácia reside no equilíbrio exato entre a produção desejada e a capacidade de continuar produzindo.",
+      "pontos": [
+        "P representa a Produção (os ovos de ouro, resultados imediatos, lucros trimestrais)",
+        "CP representa a Capacidade de Produção (a galinha, a máquina, a saúde do profissional, o moral da equipe)",
+        "Destruir a CP em nome do P imediato gera colapso inevitável",
+        "A eficácia em ativos físicos, financeiros e humanos depende do mesmo princípio"
+      ],
+      "exemplo": "A fábula da galinha dos ovos de ouro: o fazendeiro ganancioso abre a barriga da ave para pegar todos os ovos de uma vez e acaba sem ovos e sem galinha.",
+      "por_que_importa": "Gestores que esgotam suas equipes com sobrecarga brutal batem metas no trimestre presente, mas implodem a capacidade de entrega e inovação no longo prazo."
+    },
+    {
+      "titulo": "Hábito 1: Seja Proativo",
+      "essencia": "Entre o estímulo e a resposta reside a liberdade de escolha do ser humano.",
+      "pontos": [
+        "Hábito 1: Seja Proativo",
+        "Reatividade versus Proatividade: a linguagem dos que culpam as circunstâncias contra a dos responsáveis",
+        "Círculo de Preocupação (fatores externos incontroláveis) versus Círculo de Influência (onde podemos agir)",
+        "Foco proativo expande a influência; foco reativo alimenta a impotência e o ressentimento"
+      ],
+      "exemplo": "A postura de prisioneiros em campos de concentração que, despojados de tudo, descobriram a última das liberdades humanas: decidir a própria atitude mental diante do sofrimento.",
+      "por_que_importa": "Líderes que terceirizam culpas para o mercado, o governo ou a matriz perdem a autoridade moral e imobilizam seus times."
+    },
+    {
+      "titulo": "Hábito 2: Comece com o Objetivo em Mente",
+      "essencia": "Toda criação acontece duas vezes: primeiro na mente, depois na realidade física.",
+      "pontos": [
+        "Hábito 2: Comece com o Objetivo em Mente",
+        "A liderança como bússola (primeira criação) versus a gestão como velocidade (segunda criação)",
+        "Construção de uma Declaração de Missão Pessoal fundamentada em princípios",
+        "Identificação do centro de vida: segurança, orientação, sabedoria e poder"
+      ],
+      "exemplo": "Trabalhadores abrindo caminho numa floresta tropical com facões com enorme eficiência operacional, até que o líder sobe na árvore mais alta e grita: 'Floresta errada!'.",
+      "por_que_importa": "Empresas ágeis que avançam velozmente sem rumo estratégico claro apenas aceleram a própria bancarrota."
+    },
+    {
+      "titulo": "Hábito 3: Primeiro o Mais Importante",
+      "essencia": "Gerenciar a si mesmo significa ter a disciplina de priorizar o que é importante sobre o que é urgente.",
+      "pontos": [
+        "Hábito 3: Primeiro o Mais Importante",
+        "A Matriz de Gestão do Tempo de quatro quadrantes (Urgente vs. Importante)",
+        "O perigo do Quadrante 1 (crises contínuas) e o desperdício dos Quadrantes 3 e 4 (ilusões e distrações)",
+        "O poder transformador do Quadrante 2: planejamento, prevenção, relacionamento e desenvolvimento pessoal",
+        "A coragem de dizer 'não' ao secundário para dizer 'sim' ao essencial"
+      ],
+      "exemplo": "O experimento de colocar pedras grandes em um vaso antes de tentar colocar cascalho, areia e água; se a areia entrar primeiro, as pedras essenciais jamais caberão.",
+      "por_que_importa": "Executivos viciados em apagar incêndios nunca encontram espaço para inovação, governança e desenvolvimento de talentos."
+    },
+    {
+      "titulo": "A Vitória Privada e a Conta Bancária Emocional",
+      "essencia": "Ninguém consegue construir relações sólidas no ambiente externo sem antes conquistar a integridade interna.",
+      "pontos": [
+        "A transição da dependência infantil para a independência madura",
+        "A falácia de tentar a cooperação sem autodomínio prévio",
+        "O conceito da Conta Bancária Emocional: depósitos de confiança e retiradas de desrespeito",
+        "Os seis depósitos fundamentais: compreender o outro, prestar atenção a detalhes, cumprir promessas, esclarecer expectativas, demonstrar integridade e pedir desculpas sinceras"
+      ],
+      "exemplo": "Um pai que promete repetidamente levar o filho a um jogo importante e cancela de última hora por trabalho, esgotando o saldo de confiança a ponto de nenhuma conversa futura ser levada a sério.",
+      "por_que_importa": "A desconfiança em equipes executivas atua como um imposto invisível sobre todas as decisões, atrasando processos e multiplicando reuniões inúteis."
+    },
+    {
+      "titulo": "Hábito 4: Pense Ganha-Ganha",
+      "essencia": "Acordos sustentáveis e relações duradouras exigem a busca mútua por benefícios reais.",
+      "pontos": [
+        "Hábito 4: Pense Ganha-Ganha",
+        "Os seis paradigmas de interação humana: Ganha-Ganha, Ganha-Perde, Perde-Ganha, Perde-Perde, Ganha e Ganha-Ganha ou Nada Feito",
+        "A Mentalidade de Abundância contra a Mentalidade de Escassez",
+        "O equilíbrio essencial entre consideração empática e coragem profissional"
+      ],
+      "exemplo": "Uma negociação entre fornecedor e comprador onde a imposição de margens esmagadoras pelo cliente quebra o fornecedor, destruindo a própria cadeia de suprimentos do comprador.",
+      "por_que_importa": "Negociações corporativas predatórias destroem parcerias de longo prazo e criam sabotagens silenciosas no ecossistema de negócios."
+    },
+    {
+      "titulo": "Hábito 5: Procure Primeiro Compreender, Depois Ser Compreendido",
+      "essencia": "A comunicação eficaz exige diagnóstico rigoroso antes de qualquer prescrição.",
+      "pontos": [
+        "Hábito 5: Procure Primeiro Compreender, Depois Ser Compreendido",
+        "A escuta empática profunda contra os quatro níveis superficiais de escuta",
+        "As quatro respostas autobiográficas destrutivas: avaliar, sondar, aconselhar e interpretar",
+        "A sequência clássica grega de influência: Ethos (credibilidade moral), Pathos (conexão emocional) e Logos (lógica do raciocínio)"
+      ],
+      "exemplo": "Um oftalmologista que tira os próprios óculos, entrega-os ao paciente com problemas de visão e diz: 'Use estes, funcionam perfeitamente para mim há dez anos'.",
+      "por_que_importa": "Líderes que impõem soluções corporativas sem diagnosticar a dor real da operação geram resistência implacável e produtos inúteis."
+    },
+    {
+      "titulo": "Hábito 6: Crie Sinergia",
+      "essencia": "O todo é maior do que a simples soma das partes quando as diferenças são valorizadas.",
+      "pontos": [
+        "Hábito 6: Crie Sinergia",
+        "Sinergia como o ápice de todos os hábitos anteriores",
+        "Valorizar as diferenças psicológicas, emocionais e intelectuais em vez de buscar conformidade",
+        "A Terceira Alternativa: transcender o compromisso medíocre para encontrar uma solução inteiramente nova e superior",
+        "A cooperação criativa em ambientes de alta confiança"
+      ],
+      "exemplo": "Duas árvores plantadas juntas cujas raízes se entrelaçam no solo, permitindo sustentar ventanias muito mais fortes do que cada uma resistiria isoladamente.",
+      "por_que_importa": "Diretorias homogêneas e complacentes sofrem de pensamento de grupo e não conseguem responder a disrupções de mercado."
+    },
+    {
+      "titulo": "Hábito 7: Afine o Instrumento",
+      "essencia": "A preservação e o aprimoramento contínuo dos recursos pessoais mantêm viva a capacidade de produzir valor.",
+      "pontos": [
+        "Hábito 7: Afine o Instrumento (Sharpen the Saw)",
+        "As quatro dimensões da renovação humana: física (exercício, sono, nutrição), mental (leitura, escrita, estudo), espiritual (valores, meditação, reflexão) e socioemocional (serviço, empatia)",
+        "A espiral ascendente de crescimento contínuo: aprender, comprometer-se e agir",
+        "A disciplina de investir tempo diário em si mesmo sem culpa"
+      ],
+      "exemplo": "Um lenhador que serra exausto uma árvore há cinco horas, sem conseguir derrubá-la, mas se recusa a parar trinta minutos para afiar o serrote porque 'está ocupado demais serrando'.",
+      "por_que_importa": "Executivos exaustos e em burnout tomam decisões catastróficas que anulam anos de lucro em minutos."
+    }
+  ],
+  "licoes": [
+    "A autoridade de liderança flui do caráter ético e da integridade, jamais de artifícios de manipulação ou carisma superficial.",
+    "O equilíbrio P/CP é a lei universal dos negócios: nunca destrua as pessoas ou a infraestrutura para extrair metas imediatistas.",
+    "Foque obsessivamente no Círculo de Influência, assumindo responsabilidade radical em vez de culpar o cenário macroeconômico.",
+    "O tempo nobre do líder deve residir no Quadrante 2: prevenção, planejamento e mentoria, longe do vício nas urgências.",
+    "Antes de propor planos de ação, pratique a escuta empática para diagnosticar o problema com precisão cirúrgica."
+  ],
+  "historias": [
+    {
+      "artigo_wikipedia_en": "Viktor Frankl",
+      "conexao": "O neurologista e psiquiatra austríaco sobreviveu a campos de concentração nazistas e articulou a essência do Hábito 1: o espaço inviolável entre o estímulo e a resposta, onde o ser humano escolhe sua postura moral e preserva sua dignidade."
+    },
+    {
+      "artigo_wikipedia_en": "Ernest Shackleton",
+      "conexao": "Durante o naufrágio do navio Endurance na Antártica, o explorador demonstrou o Hábito 2 e o equilíbrio P/CP ao redefinir imediatamente a missão central de sua liderança: não mais a glória da travessia, mas a preservação absoluta da vida e do moral de cada um de seus homens."
+    },
+    {
+      "artigo_wikipedia_en": "Camp David Accords",
+      "conexao": "As negociações históricas mediadas em 1978 exemplificam os Hábitos 4, 5 e 6, onde líderes com históricos de guerra romperam o paradigma Perde-Ganha ao descerem às raízes de segurança e soberania para criar uma solução cooperativa que parecia impossível."
+    }
+  ],
+  "fontes_livro": [
+    "https://pt.wikipedia.org/wiki/Stephen_Covey",
+    "https://en.wikipedia.org/wiki/Stephen_Covey"
+  ]
+}

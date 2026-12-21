@@ -1,0 +1,78 @@
+{
+  "personagens": [
+    {
+      "id": "p1",
+      "nome": "O Mentor Reflexivo",
+      "papel": "Representação visual do sábio educador e observador humano",
+      "ficha": "A 55-year-old Caucasian man, bald crown with short silver hair on sides, clean-shaven, thoughtful brown eyes, wearing a charcoal wool sweater over a crisp white collared shirt, tortoise-shell reading glasses hanging from his collar, classic leather wristwatch.",
+      "seed": 412491948
+    },
+    {
+      "id": "p2",
+      "nome": "O Executivo Reativo",
+      "papel": "Líder corporativo estressado focado em urgências e imagem",
+      "ficha": "A 42-year-old Hispanic man, sharp angular face, dark slicked-back hair with slight gray at temples, subtle five o'clock shadow, wearing a disheveled navy blue slim-fit suit, loosened burgundy silk tie, unbuttoned top collar, carrying a sleek black leather portfolio.",
+      "seed": 286104856
+    },
+    {
+      "id": "p3",
+      "nome": "A Líder Empática",
+      "papel": "Líder focada em sinergia, escuta empática e longo prazo",
+      "ficha": "A 38-year-old Black woman, elegant braided updo hairstyle, calm expressive hazel eyes, wearing a minimalist camel-colored tailored blazer, ivory crew-neck top, simple gold hoop earrings, and a slim brass fountain pen in her hand.",
+      "seed": 1857706762
+    },
+    {
+      "id": "p4",
+      "nome": "O Fazendeiro Pragmático",
+      "papel": "Figura histórica rústica da fábula dos ovos de ouro",
+      "ficha": "A 50-year-old weathered Caucasian farmer, rugged sun-tanned skin, bushy graying beard, messy brown hair peeking under a coarse flat cap, wearing dirt-stained brown canvas overalls over a faded indigo work shirt, heavy leather boots.",
+      "seed": 122601764
+    },
+    {
+      "id": "p5",
+      "nome": "O Lenhador Exausto",
+      "papel": "Trabalhador obstinado da parábola do afiar a serra",
+      "ficha": "A 35-year-old rugged Caucasian woodsman, broad shoulders, sweat-drenched brown messy hair, heavy stubble, wearing a red-and-black buffalo check flannel shirt with rolled-up sleeves, dark denim work trousers, heavy leather suspenders, and worn leather work gloves.",
+      "seed": 818683332
+    }
+  ],
+  "cenarios": [
+    {
+      "id": "s1",
+      "nome": "Gabinete de Estudos Clássico",
+      "ficha": "A warm, quiet personal library study, floor-to-ceiling dark mahogany bookshelves packed with hardcovers, a heavy oak writing desk with green leather inlay, classic brass banker lamp casting warm light, rain gently streaking on tall leaded glass windows, leather armchairs."
+    },
+    {
+      "id": "s2",
+      "nome": "Sala de Reuniões Corporativa de Alta Pressão",
+      "ficha": "A high-floor corporate boardroom in a modern skyscraper, sprawling dusk skyline visible through floor-to-ceiling glass, polished black marble conference table surrounded by sleek ergonomic chairs, cold minimalist recessed architectural lighting."
+    },
+    {
+      "id": "s3",
+      "nome": "Celeiro e Campo Rústico",
+      "ficha": "A 19th-century rustic timber barn interior opening onto rolling misty pasture at early dawn, weathered wooden beams, dusty sunbeams piercing through slatted wooden walls, dry golden straw scattered across dirt ground, vintage iron farming tools hanging."
+    },
+    {
+      "id": "s4",
+      "nome": "Floresta Densa e Arbórea",
+      "ficha": "An ancient temperate pine forest, towering moss-covered trees, thick damp morning mist hovering between trunks, dappled sunlight filtering through high canopy, decaying logs on earthy forest floor covered with ferns and pine needles."
+    },
+    {
+      "id": "s5",
+      "nome": "Consultório Clínico Acolhedor",
+      "ficha": "A quiet and intimate mid-century consultation office, muted warm beige walls, large window showing soft afternoon garden light, simple wooden table with an old-fashioned optical trial lens set, warm fabric armchairs, feeling of deep listening and calm focus."
+    }
+  ],
+  "ja_contado": [
+    "A primeira seção estabelece a fundação do pensamento de Covey, contrastando a superficialidade da Ética da Personalidade com a solidez da Ética do Caráter. Explica-se como nossos paradigmas moldam a maneira como interpretamos a realidade e agimos. Através do exemplo familiar e do ambiente corporativo, demonstra-se que a transformação autêntica e a confiança exigem um alinhamento interno com princípios universais antes de qualquer técnica externa.",
+    "A seção disseca o equilíbrio fundamental entre Produção (P) e Capacidade de Produção (CP), usando a clássica fábula da galinha dos ovos de ouro. Demonstra-se que focar exclusivamente nos resultados imediatos destrói o ativo que gera esses mesmos resultados em máquinas, finanças e na saúde física. Por fim, aplica-se a lição à liderança moderna, provando que sobrecarregar equipes drena a confiança e liquida o potencial de inovação no longo prazo.",
+    "A seção aprofunda o Hábito 1 ao demonstrar que a liberdade humana reside no espaço entre o estímulo externo e a resposta consciente. Explica a diferença vital entre a linguagem reativa da culpa e a postura proativa de quem assume o leme de suas escolhas. Por meio dos Círculos de Preocupação e Influência e do exemplo de resiliência extrema em campos de concentração, prova que líderes transformadores agem onde têm controle em vez de se paralisar pelas circunstâncias.",
+    "A quarta seção detalha o Hábito 2 através do princípio de que toda criação ocorre primeiro na mente e depois na prática. Explica a crucial distinção entre a eficácia da liderança e a velocidade da gestão por meio da parábola da floresta errada. Finaliza ensinando a elaboração de uma missão pessoal ancorada em princípios para guiar decisões seguras em momentos de turbulência.",
+    "A seção 5 estrutura o Hábito 3 explorando a Matriz de Gestão do Tempo e revelando o perigo da tirania da urgência. Demonstra-se que o verdadeiro progresso ocorre no Quadrante Dois, onde o foco reside em planejamento, prevenção e relacionamentos essenciais. Por fim, a analogia do vaso com pedras grandes prova a necessidade inegociável de dizer não ao secundário para honrar as prioridades vitais.",
+    "A seção estabelece a transição essencial da independência individual para a interdependência madura através da Conta Bancária Emocional. Revela como depósitos diários de integridade e escuta constroem reservas vitais de confiança interpessoal. Demonstra, por fim, como a falta de crédito emocional encarece e paralisa tanto os laços familiares quanto as decisões executivas.",
+    "A sétima seção disseca o Hábito 4 contrapondo as seis matrizes de interação humana, evidenciando o veneno das vitórias unilaterais. Demonstra como a Mentalidade de Abundância viabiliza o Ganha-Ganha através do balanço estrito entre coragem pessoal e empatia pelo outro. Por fim, o colapso de uma cadeia de suprimentos sufocada prova que negócios duradouros exigem prosperidade compartilhada.",
+    "A oitava seção examina o Hábito 5 por meio da clássica metáfora do optometrista que prescreve os próprios óculos sem examinar a visão do paciente. Estabelece a distinção entre os níveis superficiais de escuta e a potência restauradora da escuta empática, que fornece oxigênio psicológico. Demonstra como evitar os quatro filtros autobiográficos destrutivos e respeitar a tríade grega de Ethos, Pathos e Logos para conquistar influência duradoura.",
+    "A nona seção consagra o Hábito 6 ao demonstrar como a sinergia transforma oposições estéreis em criação cooperativa superior. A analogia das árvores com raízes entrelaçadas comprova que a união de forças distintas gera resistência e potência inalcançáveis pelo esforço isolado. Por fim, a busca pela Terceira Alternativa revela como valorizar diferenças salva organizações da cegueira paralisante do pensamento de grupo.",
+    "A parábola do lenhador exausto revela a tolice autodestrutiva de negligenciar a manutenção do instrumento produtivo. A renovação deliberada nas dimensões física, mental, espiritual e socioemocional sustenta a espiral ascendente de maestria e integridade. O filme encerra consagrando a transição do caráter da dependência à interdependência duradoura fundamentada em princípios universais."
+  ]
+}
