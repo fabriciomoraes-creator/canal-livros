@@ -1277,9 +1277,11 @@
     ],
     "escolhido": 0,
     "limite": "2026-12-19T20:00:00-03:00",
-    "status": "escolhido",
+    "status": "produzindo",
     "slug": "os-7-habitos-das-pessoas-altamente-eficazes",
-    "roteiro_tentativa": "2026-12-20T22:57:39.954222-03:00"
+    "roteiro_tentativa": "2026-12-20T22:57:39.954222-03:00",
+    "inicio": "2026-12-21T12:31:33.847651-03:00",
+    "falhou": false
   },
   {
     "id": "2026-12-23",
@@ -1309,8 +1311,9 @@
         "da_fila": false
       }
     ],
-    "escolhido": null,
+    "escolhido": 0,
     "limite": "2026-12-21T20:00:00-03:00",
-    "status": "opcoes_enviadas"
+    "status": "escolhido",
+    "slug": "habitos-atomicos"
   }
 ]
