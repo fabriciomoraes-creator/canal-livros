@@ -56,10 +56,15 @@ def livro(titulo: str, autor: str = "") -> dict | None:
     busca = json.dumps(f"livro {titulo} {autor}".strip(), ensure_ascii=False)
     q = ("{productOfferV2(keyword:%s,sortType:2,limit:40,page:1){nodes{productName offerLink priceMin sales "
          "ratingStar shopName}}}" % busca)
-    try:
-        nos = (_gql(q).get("productOfferV2") or {}).get("nodes") or []
-    except Exception as e:
-        log(f"Shopee: busca falhou ({e})")
+    nos = None
+    for tentativa in range(4):    # a Shopee às vezes devolve "System Error" passageiro
+        try:
+            nos = (_gql(q if tentativa < 2 else q.replace("sortType:2,", "")).get("productOfferV2") or {}).get("nodes") or []
+            break
+        except Exception as e:
+            log(f"Shopee: busca falhou ({e}), tentativa {tentativa + 1}")
+            time.sleep(5 * (tentativa + 1))
+    if nos is None:
         return None
     chave = _palavras(titulo)
     bons = []
