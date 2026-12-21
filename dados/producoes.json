@@ -1280,5 +1280,37 @@
     "status": "escolhido",
     "slug": "os-7-habitos-das-pessoas-altamente-eficazes",
     "roteiro_tentativa": "2026-12-20T22:57:39.954222-03:00"
+  },
+  {
+    "id": "2026-12-23",
+    "data_video": "2026-12-23",
+    "tema": "Mente, hábitos e produtividade",
+    "publico": "adultos que querem melhorar a vida",
+    "opcoes": [
+      {
+        "titulo": "Hábitos Atômicos",
+        "autor": "James Clear",
+        "por_que": "É atualmente o livro sobre hábitos mais buscado no Brasil e no mundo, oferecendo um método prático de melhoria contínua altamente clicável.",
+        "historia_real": "A transformação da equipe britânica de ciclismo com Dave Brailsford, que saiu de décadas de fracasso para dominar as Olimpíadas e a Volta da França aplicando a teoria dos ganhos marginais de 1%.",
+        "da_fila": false
+      },
+      {
+        "titulo": "A Psicologia do Financeiro (A Psicologia Financeira)",
+        "autor": "Morgan Housel",
+        "por_que": "Fenômeno recente de buscas no Brasil, aborda como nossa mentalidade, ego e emoções controlam nossas decisões práticas do dia a dia.",
+        "historia_real": "O contraste fascinante entre Ronald Read, o humilde faxineiro que morreu com uma fortuna secreta de 8 milhões de dólares, e Richard Fuscone, o executivo de Harvard que faliu por puro excesso de confiança e ganância.",
+        "da_fila": false
+      },
+      {
+        "titulo": "Rápido e Devagar: Duas Formas de Pensar",
+        "autor": "Daniel Kahneman",
+        "por_que": "Um clássico absoluto sobre vieses cognitivos e tomada de decisão que gera enorme volume de pesquisa acadêmica e de desenvolvimento pessoal.",
+        "historia_real": "O desastre da Baía dos Porcos em 1961, onde o presidente John F. Kennedy e sua brilhante equipe cometeram erros grotescos de julgamento devido ao 'pensamento de grupo' e ao excesso de confiança intuitiva.",
+        "da_fila": false
+      }
+    ],
+    "escolhido": null,
+    "limite": "2026-12-21T20:00:00-03:00",
+    "status": "opcoes_enviadas"
   }
 ]
