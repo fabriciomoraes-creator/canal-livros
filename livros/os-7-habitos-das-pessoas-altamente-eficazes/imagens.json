@@ -1,0 +1,938 @@
+{
+  "c72": {
+    "tipo": "foto",
+    "arquivo": "File:The Three Polar Stars, 1913 (8889621500).jpg",
+    "autor": "Nasjonalbiblioteket from Norway",
+    "licenca": "CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:The_Three_Polar_Stars,_1913_(8889621500).jpg",
+    "extras": []
+  },
+  "c73": {
+    "tipo": "foto",
+    "arquivo": "File:Ernest Shackleton before 1909.jpg",
+    "autor": "George Charles Beresford / Adam Cuerden",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ernest_Shackleton_before_1909.jpg",
+    "extras": []
+  },
+  "c74": {
+    "tipo": "foto",
+    "arquivo": "File:Ernest Shackleton before 1909.jpg",
+    "autor": "George Charles Beresford / Adam Cuerden",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ernest_Shackleton_before_1909.jpg",
+    "extras": []
+  },
+  "c75": {
+    "tipo": "foto",
+    "arquivo": "File:Emily Dorman (Lady Shackelton).jpg",
+    "autor": "Bain News Service, publisher",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Emily_Dorman_(Lady_Shackelton).jpg",
+    "extras": []
+  },
+  "c76": {
+    "tipo": "foto",
+    "arquivo": "File:Ernest Shackleton Plaque.jpg",
+    "autor": "QuintusPetillius",
+    "licenca": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ernest_Shackleton_Plaque.jpg",
+    "extras": []
+  },
+  "c77": {
+    "tipo": "foto",
+    "arquivo": "File:LaunchingTheJamesCaird2.jpg",
+    "autor": "Probably Frank Hurley, the expedition's photographer",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:LaunchingTheJamesCaird2.jpg",
+    "extras": []
+  },
+  "c82": {
+    "tipo": "foto",
+    "arquivo": "File:Emily Dorman (Lady Shackelton).jpg",
+    "autor": "Bain News Service, publisher",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Emily_Dorman_(Lady_Shackelton).jpg",
+    "extras": []
+  },
+  "c88": {
+    "tipo": "foto",
+    "arquivo": "File:2008 South Pole marker 1.jpg",
+    "autor": "Alan Light",
+    "licenca": "CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2008_South_Pole_marker_1.jpg",
+    "extras": []
+  },
+  "c92": {
+    "tipo": "foto",
+    "arquivo": "File:LaunchingTheJamesCaird2.jpg",
+    "autor": "Probably Frank Hurley, the expedition's photographer",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:LaunchingTheJamesCaird2.jpg",
+    "creditos_extras": [
+      {
+        "arquivo": "File:AllSafeAllWell.jpg",
+        "autor": "Frank Hurley",
+        "licenca": "Public domain",
+        "pagina": "https://commons.wikimedia.org/wiki/File:AllSafeAllWell.jpg"
+      }
+    ],
+    "extras": [
+      "c92_2.jpg"
+    ]
+  },
+  "c01": {
+    "tipo": "ia",
+    "seed": 286104856,
+    "prompt": "Low angle over-the-shoulder shot of p2 looking into a dimly lit restroom mirror, adjusting his burgundy tie with a tired, stressed expression in s2. O Executivo Reativo: A 42-year-old Hispanic man, sharp angular face, dark slicked-back hair with slight gray at temples, subtle five o'clock shadow, wearing a disheveled navy blue slim-fit suit, loosened burgundy silk tie, unbuttoned top collar, carrying a sleek black leather portfolio. setting: A high-floor corporate boardroom in a modern skyscraper, sprawling dusk skyline visible through floor-to-ceiling glass, polished black marble conference table surrounded by sleek ergonomic chairs, cold minimalist recessed architectural lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c01_2.jpg",
+      "c01_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c02": {
+    "tipo": "ia",
+    "seed": 286104856,
+    "prompt": "Extreme wide shot of p2 sitting at the edge of a massive black marble table in s2, small against the cold corporate architecture. O Executivo Reativo: A 42-year-old Hispanic man, sharp angular face, dark slicked-back hair with slight gray at temples, subtle five o'clock shadow, wearing a disheveled navy blue slim-fit suit, loosened burgundy silk tie, unbuttoned top collar, carrying a sleek black leather portfolio. setting: A high-floor corporate boardroom in a modern skyscraper, sprawling dusk skyline visible through floor-to-ceiling glass, polished black marble conference table surrounded by sleek ergonomic chairs, cold minimalist recessed architectural lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c02_2.jpg",
+      "c02_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c03": {
+    "tipo": "ia",
+    "seed": 412491948,
+    "prompt": "Medium shot of p1 sitting gracefully at a heavy oak writing desk in s1, warm brass lamp light glowing on classic leather books. O Mentor Reflexivo: A 55-year-old Caucasian man, bald crown with short silver hair on sides, clean-shaven, thoughtful brown eyes, wearing a charcoal wool sweater over a crisp white collared shirt, tortoise-shell reading glasses hanging from his collar, classic leather wristwatch. setting: A warm, quiet personal library study, floor-to-ceiling dark mahogany bookshelves packed with hardcovers, a heavy oak writing desk with green leather inlay, classic brass banker lamp casting warm light, rain gently streaking on tall leaded glass windows, leather armchairs. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c03_2.jpg",
+      "c03_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c04": {
+    "tipo": "ia",
+    "seed": 412491948,
+    "prompt": "Wide eye-level shot of p1 walking slowly along floor-to-ceiling mahogany bookshelves in s1, rain gently streaking the tall glass windows. O Mentor Reflexivo: A 55-year-old Caucasian man, bald crown with short silver hair on sides, clean-shaven, thoughtful brown eyes, wearing a charcoal wool sweater over a crisp white collared shirt, tortoise-shell reading glasses hanging from his collar, classic leather wristwatch. setting: A warm, quiet personal library study, floor-to-ceiling dark mahogany bookshelves packed with hardcovers, a heavy oak writing desk with green leather inlay, classic brass banker lamp casting warm light, rain gently streaking on tall leaded glass windows, leather armchairs. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c04_2.jpg",
+      "c04_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c05": {
+    "tipo": "ia",
+    "seed": 412491948,
+    "prompt": "Close-up of p1 putting on his reading glasses in s1, the room lights and sharp book spines reflecting in the lenses. O Mentor Reflexivo: A 55-year-old Caucasian man, bald crown with short silver hair on sides, clean-shaven, thoughtful brown eyes, wearing a charcoal wool sweater over a crisp white collared shirt, tortoise-shell reading glasses hanging from his collar, classic leather wristwatch. setting: A warm, quiet personal library study, floor-to-ceiling dark mahogany bookshelves packed with hardcovers, a heavy oak writing desk with green leather inlay, classic brass banker lamp casting warm light, rain gently streaking on tall leaded glass windows, leather armchairs. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c05_2.jpg",
+      "c05_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c06": {
+    "tipo": "ia",
+    "seed": 412491948,
+    "prompt": "Medium shot of p1 sitting at the oak desk in s1, looking thoughtfully ahead with a sympathetic expression. O Mentor Reflexivo: A 55-year-old Caucasian man, bald crown with short silver hair on sides, clean-shaven, thoughtful brown eyes, wearing a charcoal wool sweater over a crisp white collared shirt, tortoise-shell reading glasses hanging from his collar, classic leather wristwatch. setting: A warm, quiet personal library study, floor-to-ceiling dark mahogany bookshelves packed with hardcovers, a heavy oak writing desk with green leather inlay, classic brass banker lamp casting warm light, rain gently streaking on tall leaded glass windows, leather armchairs. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c06_2.jpg",
+      "c06_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c07": {
+    "tipo": "ia",
+    "seed": 412491948,
+    "prompt": "Wide shot of p1 looking out the rain-streaked window in s1, warm golden ambient light filling the library. O Mentor Reflexivo: A 55-year-old Caucasian man, bald crown with short silver hair on sides, clean-shaven, thoughtful brown eyes, wearing a charcoal wool sweater over a crisp white collared shirt, tortoise-shell reading glasses hanging from his collar, classic leather wristwatch. setting: A warm, quiet personal library study, floor-to-ceiling dark mahogany bookshelves packed with hardcovers, a heavy oak writing desk with green leather inlay, classic brass banker lamp casting warm light, rain gently streaking on tall leaded glass windows, leather armchairs. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c07_2.jpg",
+      "c07_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c08": {
+    "tipo": "ia",
+    "seed": 286104856,
+    "prompt": "Medium shot of p2 standing alone in s2, holding his sleek leather portfolio as the dark city lights reflect on the glass wall behind him. O Executivo Reativo: A 42-year-old Hispanic man, sharp angular face, dark slicked-back hair with slight gray at temples, subtle five o'clock shadow, wearing a disheveled navy blue slim-fit suit, loosened burgundy silk tie, unbuttoned top collar, carrying a sleek black leather portfolio. setting: A high-floor corporate boardroom in a modern skyscraper, sprawling dusk skyline visible through floor-to-ceiling glass, polished black marble conference table surrounded by sleek ergonomic chairs, cold minimalist recessed architectural lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c08_2.jpg",
+      "c08_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c09": {
+    "tipo": "ia",
+    "seed": 286104856,
+    "prompt": "Medium shot of p2 in s2, leaning aggressively over the polished black marble conference table, loosened burgundy silk tie swinging slightly, glowing laptop screens casting cool blue reflections on his tense angular face against the dusk skyscraper skyline. O Executivo Reativo: A 42-year-old Hispanic man, sharp angular face, dark slicked-back hair with slight gray at temples, subtle five o'clock shadow, wearing a disheveled navy blue slim-fit suit, loosened burgundy silk tie, unbuttoned top collar, carrying a sleek black leather portfolio. setting: A high-floor corporate boardroom in a modern skyscraper, sprawling dusk skyline visible through floor-to-ceiling glass, polished black marble conference table surrounded by sleek ergonomic chairs, cold minimalist recessed architectural lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c09_2.jpg",
+      "c09_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c10": {
+    "tipo": "ia",
+    "seed": 122601764,
+    "prompt": "Medium shot inside s3 of p4 kneeling in dry golden straw, eyes wide with disbelief as dusty dawn sunbeams illuminate a heavy, gleaming solid gold egg resting in a rustic straw nest. O Fazendeiro Pragmático: A 50-year-old weathered Caucasian farmer, rugged sun-tanned skin, bushy graying beard, messy brown hair peeking under a coarse flat cap, wearing dirt-stained brown canvas overalls over a faded indigo work shirt, heavy leather boots. setting: A 19th-century rustic timber barn interior opening onto rolling misty pasture at early dawn, weathered wooden beams, dusty sunbeams piercing through slatted wooden walls, dry golden straw scattered across dirt ground, vintage iron farming tools hanging. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c10_2.jpg",
+      "c10_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c11": {
+    "tipo": "ia",
+    "seed": 122601764,
+    "prompt": "Dramatic close-up of p4 in s3, face shadowed with sudden feverish greed, gripping an old iron carving knife, warm barn shadows shifting dramatically across his rugged features. O Fazendeiro Pragmático: A 50-year-old weathered Caucasian farmer, rugged sun-tanned skin, bushy graying beard, messy brown hair peeking under a coarse flat cap, wearing dirt-stained brown canvas overalls over a faded indigo work shirt, heavy leather boots. setting: A 19th-century rustic timber barn interior opening onto rolling misty pasture at early dawn, weathered wooden beams, dusty sunbeams piercing through slatted wooden walls, dry golden straw scattered across dirt ground, vintage iron farming tools hanging. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c11_2.jpg",
+      "c11_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c12": {
+    "tipo": "ia",
+    "seed": 412491948,
+    "prompt": "Medium shot of p1 in s1, sitting at the heavy oak writing desk under the warm glow of a brass banker lamp, looking thoughtfully toward the viewer while sketching a neat diagram on clean parchment. O Mentor Reflexivo: A 55-year-old Caucasian man, bald crown with short silver hair on sides, clean-shaven, thoughtful brown eyes, wearing a charcoal wool sweater over a crisp white collared shirt, tortoise-shell reading glasses hanging from his collar, classic leather wristwatch. setting: A warm, quiet personal library study, floor-to-ceiling dark mahogany bookshelves packed with hardcovers, a heavy oak writing desk with green leather inlay, classic brass banker lamp casting warm light, rain gently streaking on tall leaded glass windows, leather armchairs. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c12_2.jpg",
+      "c12_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c13": {
+    "tipo": "ia",
+    "seed": 1420856530,
+    "prompt": "Wide tracking shot inside an industrial workshop floor, heavy metallic machinery running intensely, friction sparks flying gently near a weathered conveyor belt under harsh fluorescent light. setting: A high-floor corporate boardroom in a modern skyscraper, sprawling dusk skyline visible through floor-to-ceiling glass, polished black marble conference table surrounded by sleek ergonomic chairs, cold minimalist recessed architectural lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c13_2.jpg",
+      "c13_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c14": {
+    "tipo": "ia",
+    "seed": 286104856,
+    "prompt": "Close-up of p2 at his executive desk in s2 late at night, rubbing tired red eyes beneath sharp office glare, an untouched porcelain cup of cold black coffee sitting next to an open medical prescription bottle. O Executivo Reativo: A 42-year-old Hispanic man, sharp angular face, dark slicked-back hair with slight gray at temples, subtle five o'clock shadow, wearing a disheveled navy blue slim-fit suit, loosened burgundy silk tie, unbuttoned top collar, carrying a sleek black leather portfolio. setting: A high-floor corporate boardroom in a modern skyscraper, sprawling dusk skyline visible through floor-to-ceiling glass, polished black marble conference table surrounded by sleek ergonomic chairs, cold minimalist recessed architectural lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c14_2.jpg",
+      "c14_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c15": {
+    "tipo": "ia",
+    "seed": 1857706762,
+    "prompt": "Medium wide shot of p3 standing calmly in s2, watching with compassionate concern as frustrated young team members quietly pack their notebooks after a grueling review meeting. A Líder Empática: A 38-year-old Black woman, elegant braided updo hairstyle, calm expressive hazel eyes, wearing a minimalist camel-colored tailored blazer, ivory crew-neck top, simple gold hoop earrings, and a slim brass fountain pen in her hand. setting: A high-floor corporate boardroom in a modern skyscraper, sprawling dusk skyline visible through floor-to-ceiling glass, polished black marble conference table surrounded by sleek ergonomic chairs, cold minimalist recessed architectural lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c15_2.jpg",
+      "c15_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c16": {
+    "tipo": "ia",
+    "seed": 286104856,
+    "prompt": "A high-floor corporate boardroom s2 during an intense thunderstorm, rain lashing floor-to-ceiling glass windows overlooking a stormy dusk city skyline, cold recessed lighting reflecting harshly on a polished black marble conference table where papers and laptops sit in disarray, p2 standing at the head of the table in agitation. O Executivo Reativo: A 42-year-old Hispanic man, sharp angular face, dark slicked-back hair with slight gray at temples, subtle five o'clock shadow, wearing a disheveled navy blue slim-fit suit, loosened burgundy silk tie, unbuttoned top collar, carrying a sleek black leather portfolio. setting: A high-floor corporate boardroom in a modern skyscraper, sprawling dusk skyline visible through floor-to-ceiling glass, polished black marble conference table surrounded by sleek ergonomic chairs, cold minimalist recessed architectural lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c16_2.jpg",
+      "c16_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c17": {
+    "tipo": "ia",
+    "seed": 412491948,
+    "prompt": "Inside the warm, quiet personal library study s1, p1 stands thoughtfully before tall leaded glass windows wet with rain, his hands loosely clasped behind his back, bathed in the gentle amber glow of a brass desk lamp surrounded by towering mahogany bookshelves. O Mentor Reflexivo: A 55-year-old Caucasian man, bald crown with short silver hair on sides, clean-shaven, thoughtful brown eyes, wearing a charcoal wool sweater over a crisp white collared shirt, tortoise-shell reading glasses hanging from his collar, classic leather wristwatch. setting: A warm, quiet personal library study, floor-to-ceiling dark mahogany bookshelves packed with hardcovers, a heavy oak writing desk with green leather inlay, classic brass banker lamp casting warm light, rain gently streaking on tall leaded glass windows, leather armchairs. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c17_2.jpg",
+      "c17_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c18": {
+    "tipo": "ia",
+    "seed": 286104856,
+    "prompt": "Split visual composition inside s2, on one side p2 pacing nervously while clutching his forehead under cold blue neon lights, while in a warm adjoining office space visible through clear glass, p3 sits calmly writing notes in a ledger with a brass fountain pen. O Executivo Reativo: A 42-year-old Hispanic man, sharp angular face, dark slicked-back hair with slight gray at temples, subtle five o'clock shadow, wearing a disheveled navy blue slim-fit suit, loosened burgundy silk tie, unbuttoned top collar, carrying a sleek black leather portfolio. A Líder Empática: A 38-year-old Black woman, elegant braided updo hairstyle, calm expressive hazel eyes, wearing a minimalist camel-colored tailored blazer, ivory crew-neck top, simple gold hoop earrings, and a slim brass fountain pen in her hand. setting: A high-floor corporate boardroom in a modern skyscraper, sprawling dusk skyline visible through floor-to-ceiling glass, polished black marble conference table surrounded by sleek ergonomic chairs, cold minimalist recessed architectural lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c18_2.jpg",
+      "c18_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c19": {
+    "tipo": "ia",
+    "seed": 412491948,
+    "prompt": "Macro top-down view of the oak desk in s1, where p1 draws two concentric circles with a charcoal pencil on thick parchment paper: a vast outer boundary and a solid, radiant inner circle under the warm light of the brass banker lamp. O Mentor Reflexivo: A 55-year-old Caucasian man, bald crown with short silver hair on sides, clean-shaven, thoughtful brown eyes, wearing a charcoal wool sweater over a crisp white collared shirt, tortoise-shell reading glasses hanging from his collar, classic leather wristwatch. setting: A warm, quiet personal library study, floor-to-ceiling dark mahogany bookshelves packed with hardcovers, a heavy oak writing desk with green leather inlay, classic brass banker lamp casting warm light, rain gently streaking on tall leaded glass windows, leather armchairs. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c19_2.jpg",
+      "c19_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c20": {
+    "tipo": "ia",
+    "seed": 286104856,
+    "prompt": "Wide shot of the boardroom s2 after the heated argument, p2 sitting slouched alone in a swivel chair staring blankly at a cold whiteboard covered in scribbled complaints, the room vast and hollow around his isolated figure. O Executivo Reativo: A 42-year-old Hispanic man, sharp angular face, dark slicked-back hair with slight gray at temples, subtle five o'clock shadow, wearing a disheveled navy blue slim-fit suit, loosened burgundy silk tie, unbuttoned top collar, carrying a sleek black leather portfolio. A Líder Empática: A 38-year-old Black woman, elegant braided updo hairstyle, calm expressive hazel eyes, wearing a minimalist camel-colored tailored blazer, ivory crew-neck top, simple gold hoop earrings, and a slim brass fountain pen in her hand. setting: A high-floor corporate boardroom in a modern skyscraper, sprawling dusk skyline visible through floor-to-ceiling glass, polished black marble conference table surrounded by sleek ergonomic chairs, cold minimalist recessed architectural lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c20_2.jpg",
+      "c20_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c21": {
+    "tipo": "ia",
+    "seed": 1339040795,
+    "prompt": "Cinematic historical reconstruction of a harsh, desaturated concentration camp yard in bleak winter dawn, barbed wire fences silhouetted against a freezing gray sky, a solitary male prisoner seen only from behind, standing tall and motionless in threadbare convict garb. setting: A warm, quiet personal library study, floor-to-ceiling dark mahogany bookshelves packed with hardcovers, a heavy oak writing desk with green leather inlay, classic brass banker lamp casting warm light, rain gently streaking on tall leaded glass windows, leather armchairs. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c21_2.jpg",
+      "c21_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c22": {
+    "tipo": "ia",
+    "seed": 1857706762,
+    "prompt": "A wide interior view of s2 at early morning dawn, clean golden sunlight cutting through the skyline windows, where p3 gathers her files and notebook with purposeful calm, prepared to lead the new day with total clarity. A Líder Empática: A 38-year-old Black woman, elegant braided updo hairstyle, calm expressive hazel eyes, wearing a minimalist camel-colored tailored blazer, ivory crew-neck top, simple gold hoop earrings, and a slim brass fountain pen in her hand. setting: A high-floor corporate boardroom in a modern skyscraper, sprawling dusk skyline visible through floor-to-ceiling glass, polished black marble conference table surrounded by sleek ergonomic chairs, cold minimalist recessed architectural lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c22_2.jpg",
+      "c22_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c23": {
+    "tipo": "ia",
+    "seed": 412491948,
+    "prompt": "Extreme wide shot of a solemn, dim memorial hall, soft candle glow illuminating heavy mahogany pews, long shadows on stone floor, dignified stillness. O Mentor Reflexivo: A 55-year-old Caucasian man, bald crown with short silver hair on sides, clean-shaven, thoughtful brown eyes, wearing a charcoal wool sweater over a crisp white collared shirt, tortoise-shell reading glasses hanging from his collar, classic leather wristwatch. setting: A warm, quiet personal library study, floor-to-ceiling dark mahogany bookshelves packed with hardcovers, a heavy oak writing desk with green leather inlay, classic brass banker lamp casting warm light, rain gently streaking on tall leaded glass windows, leather armchairs. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c23_2.jpg",
+      "c23_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c24": {
+    "tipo": "ia",
+    "seed": 412491948,
+    "prompt": "Close-up of p1 sitting at a heavy oak desk in s1, hands folded calmly, thoughtful eyes staring into the distance, soft light from a green banker lamp. O Mentor Reflexivo: A 55-year-old Caucasian man, bald crown with short silver hair on sides, clean-shaven, thoughtful brown eyes, wearing a charcoal wool sweater over a crisp white collared shirt, tortoise-shell reading glasses hanging from his collar, classic leather wristwatch. setting: A warm, quiet personal library study, floor-to-ceiling dark mahogany bookshelves packed with hardcovers, a heavy oak writing desk with green leather inlay, classic brass banker lamp casting warm light, rain gently streaking on tall leaded glass windows, leather armchairs. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c24_2.jpg",
+      "c24_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c25": {
+    "tipo": "ia",
+    "seed": 286104856,
+    "prompt": "Wide cinematic shot inside s2, floor-to-ceiling glass windows revealing an overcast dusk skyline, polished black marble table with glowing digital tablets. O Executivo Reativo: A 42-year-old Hispanic man, sharp angular face, dark slicked-back hair with slight gray at temples, subtle five o'clock shadow, wearing a disheveled navy blue slim-fit suit, loosened burgundy silk tie, unbuttoned top collar, carrying a sleek black leather portfolio. A Líder Empática: A 38-year-old Black woman, elegant braided updo hairstyle, calm expressive hazel eyes, wearing a minimalist camel-colored tailored blazer, ivory crew-neck top, simple gold hoop earrings, and a slim brass fountain pen in her hand. setting: A high-floor corporate boardroom in a modern skyscraper, sprawling dusk skyline visible through floor-to-ceiling glass, polished black marble conference table surrounded by sleek ergonomic chairs, cold minimalist recessed architectural lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c25_2.jpg",
+      "c25_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c26": {
+    "tipo": "ia",
+    "seed": 818683332,
+    "prompt": "Extreme wide shot of dense morning mist inside s4, towering mossy pine trunks rising into a damp canopy, ferns covering the forest floor. O Lenhador Exausto: A 35-year-old rugged Caucasian woodsman, broad shoulders, sweat-drenched brown messy hair, heavy stubble, wearing a red-and-black buffalo check flannel shirt with rolled-up sleeves, dark denim work trousers, heavy leather suspenders, and worn leather work gloves. setting: An ancient temperate pine forest, towering moss-covered trees, thick damp morning mist hovering between trunks, dappled sunlight filtering through high canopy, decaying logs on earthy forest floor covered with ferns and pine needles. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c26_2.jpg",
+      "c26_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c27": {
+    "tipo": "ia",
+    "seed": 412491948,
+    "prompt": "Medium shot of p1 in s1, writing carefully with a brass pen in a blank leather-bound journal on the oak desk, warm light illuminating clean parchment. O Mentor Reflexivo: A 55-year-old Caucasian man, bald crown with short silver hair on sides, clean-shaven, thoughtful brown eyes, wearing a charcoal wool sweater over a crisp white collared shirt, tortoise-shell reading glasses hanging from his collar, classic leather wristwatch. setting: A warm, quiet personal library study, floor-to-ceiling dark mahogany bookshelves packed with hardcovers, a heavy oak writing desk with green leather inlay, classic brass banker lamp casting warm light, rain gently streaking on tall leaded glass windows, leather armchairs. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c27_2.jpg",
+      "c27_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c28": {
+    "tipo": "ia",
+    "seed": 286104856,
+    "prompt": "Medium close-up of p2 in s2, leaning over the marble table, gripping his hair in frustration as red stock metrics glow on his tablet screen. O Executivo Reativo: A 42-year-old Hispanic man, sharp angular face, dark slicked-back hair with slight gray at temples, subtle five o'clock shadow, wearing a disheveled navy blue slim-fit suit, loosened burgundy silk tie, unbuttoned top collar, carrying a sleek black leather portfolio. A Líder Empática: A 38-year-old Black woman, elegant braided updo hairstyle, calm expressive hazel eyes, wearing a minimalist camel-colored tailored blazer, ivory crew-neck top, simple gold hoop earrings, and a slim brass fountain pen in her hand. setting: A high-floor corporate boardroom in a modern skyscraper, sprawling dusk skyline visible through floor-to-ceiling glass, polished black marble conference table surrounded by sleek ergonomic chairs, cold minimalist recessed architectural lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c28_2.jpg",
+      "c28_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c29": {
+    "tipo": "ia",
+    "seed": 286104856,
+    "prompt": "Medium shot of p2 in s2, loosened burgundy silk tie, looking intensely stressed at glowing laptop screen, phone pressed to his ear, stacks of chaotic documents around. O Executivo Reativo: A 42-year-old Hispanic man, sharp angular face, dark slicked-back hair with slight gray at temples, subtle five o'clock shadow, wearing a disheveled navy blue slim-fit suit, loosened burgundy silk tie, unbuttoned top collar, carrying a sleek black leather portfolio. setting: A high-floor corporate boardroom in a modern skyscraper, sprawling dusk skyline visible through floor-to-ceiling glass, polished black marble conference table surrounded by sleek ergonomic chairs, cold minimalist recessed architectural lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c29_2.jpg",
+      "c29_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c30": {
+    "tipo": "ia",
+    "seed": 412491948,
+    "prompt": "Medium shot of p1 in s1, sitting at heavy oak writing desk, brass banker lamp casting warm light, thoughtfully adjusting tortoise-shell glasses while reviewing a leather-bound journal. O Mentor Reflexivo: A 55-year-old Caucasian man, bald crown with short silver hair on sides, clean-shaven, thoughtful brown eyes, wearing a charcoal wool sweater over a crisp white collared shirt, tortoise-shell reading glasses hanging from his collar, classic leather wristwatch. setting: A warm, quiet personal library study, floor-to-ceiling dark mahogany bookshelves packed with hardcovers, a heavy oak writing desk with green leather inlay, classic brass banker lamp casting warm light, rain gently streaking on tall leaded glass windows, leather armchairs. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c30_2.jpg",
+      "c30_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c31": {
+    "tipo": "ia",
+    "seed": 286104856,
+    "prompt": "Low angle shot of p2 in s2, leaning over the conference table clutching his forehead with both hands, surrounding papers disorganized under harsh fluorescent ceiling lights. O Executivo Reativo: A 42-year-old Hispanic man, sharp angular face, dark slicked-back hair with slight gray at temples, subtle five o'clock shadow, wearing a disheveled navy blue slim-fit suit, loosened burgundy silk tie, unbuttoned top collar, carrying a sleek black leather portfolio. setting: A high-floor corporate boardroom in a modern skyscraper, sprawling dusk skyline visible through floor-to-ceiling glass, polished black marble conference table surrounded by sleek ergonomic chairs, cold minimalist recessed architectural lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c31_2.jpg",
+      "c31_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c32": {
+    "tipo": "ia",
+    "seed": 286104856,
+    "prompt": "Eye-level shot of p2 slumping in an ergonomic chair, staring blankly at a glowing smartphone screen while ignoring an open strategic planning binder. O Executivo Reativo: A 42-year-old Hispanic man, sharp angular face, dark slicked-back hair with slight gray at temples, subtle five o'clock shadow, wearing a disheveled navy blue slim-fit suit, loosened burgundy silk tie, unbuttoned top collar, carrying a sleek black leather portfolio. setting: A high-floor corporate boardroom in a modern skyscraper, sprawling dusk skyline visible through floor-to-ceiling glass, polished black marble conference table surrounded by sleek ergonomic chairs, cold minimalist recessed architectural lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c32_2.jpg",
+      "c32_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c33": {
+    "tipo": "ia",
+    "seed": 1857706762,
+    "prompt": "Warm medium shot of p3 in s1, sitting across from a rustic wooden table, calmly sketching a strategic blueprint with a brass fountain pen. A Líder Empática: A 38-year-old Black woman, elegant braided updo hairstyle, calm expressive hazel eyes, wearing a minimalist camel-colored tailored blazer, ivory crew-neck top, simple gold hoop earrings, and a slim brass fountain pen in her hand. setting: A warm, quiet personal library study, floor-to-ceiling dark mahogany bookshelves packed with hardcovers, a heavy oak writing desk with green leather inlay, classic brass banker lamp casting warm light, rain gently streaking on tall leaded glass windows, leather armchairs. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c33_2.jpg",
+      "c33_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c34": {
+    "tipo": "ia",
+    "seed": 412491948,
+    "prompt": "Medium eye-level shot of p1 in s1 gently placing a large, smooth river rock into a clear glass cylindrical vase on the oak desk. O Mentor Reflexivo: A 55-year-old Caucasian man, bald crown with short silver hair on sides, clean-shaven, thoughtful brown eyes, wearing a charcoal wool sweater over a crisp white collared shirt, tortoise-shell reading glasses hanging from his collar, classic leather wristwatch. setting: A warm, quiet personal library study, floor-to-ceiling dark mahogany bookshelves packed with hardcovers, a heavy oak writing desk with green leather inlay, classic brass banker lamp casting warm light, rain gently streaking on tall leaded glass windows, leather armchairs. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c34_2.jpg",
+      "c34_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c35": {
+    "tipo": "ia",
+    "seed": 1857706762,
+    "prompt": "Medium close-up of p3 in s2, gesturing with an open, polite hand refusing an enormous pile of trivial paperwork offered by an out-of-focus colleague. A Líder Empática: A 38-year-old Black woman, elegant braided updo hairstyle, calm expressive hazel eyes, wearing a minimalist camel-colored tailored blazer, ivory crew-neck top, simple gold hoop earrings, and a slim brass fountain pen in her hand. setting: A high-floor corporate boardroom in a modern skyscraper, sprawling dusk skyline visible through floor-to-ceiling glass, polished black marble conference table surrounded by sleek ergonomic chairs, cold minimalist recessed architectural lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c35_2.jpg",
+      "c35_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c36": {
+    "tipo": "ia",
+    "seed": 412491948,
+    "prompt": "Cinematic wide shot in s1, soft rain outside, p1 standing by tall bookshelves holding an antique leather ledger, warm brass light reflecting on his glasses, pensive atmosphere. O Mentor Reflexivo: A 55-year-old Caucasian man, bald crown with short silver hair on sides, clean-shaven, thoughtful brown eyes, wearing a charcoal wool sweater over a crisp white collared shirt, tortoise-shell reading glasses hanging from his collar, classic leather wristwatch. setting: A warm, quiet personal library study, floor-to-ceiling dark mahogany bookshelves packed with hardcovers, a heavy oak writing desk with green leather inlay, classic brass banker lamp casting warm light, rain gently streaking on tall leaded glass windows, leather armchairs. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c36_2.jpg",
+      "c36_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c37": {
+    "tipo": "ia",
+    "seed": 286104856,
+    "prompt": "Eye-level medium shot in s2, cold evening skyline outside, p2 leaning against a dark marble table, nervously adjusting his loosened tie while checking his glowing smartphone. O Executivo Reativo: A 42-year-old Hispanic man, sharp angular face, dark slicked-back hair with slight gray at temples, subtle five o'clock shadow, wearing a disheveled navy blue slim-fit suit, loosened burgundy silk tie, unbuttoned top collar, carrying a sleek black leather portfolio. setting: A high-floor corporate boardroom in a modern skyscraper, sprawling dusk skyline visible through floor-to-ceiling glass, polished black marble conference table surrounded by sleek ergonomic chairs, cold minimalist recessed architectural lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c37_2.jpg",
+      "c37_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c38": {
+    "tipo": "ia",
+    "seed": 1857706762,
+    "prompt": "Warm medium shot in s5, soft afternoon sunbeams cutting through window, p3 sitting in a comfortable armchair, listening with calm empathy to an unseen person. A Líder Empática: A 38-year-old Black woman, elegant braided updo hairstyle, calm expressive hazel eyes, wearing a minimalist camel-colored tailored blazer, ivory crew-neck top, simple gold hoop earrings, and a slim brass fountain pen in her hand. setting: A quiet and intimate mid-century consultation office, muted warm beige walls, large window showing soft afternoon garden light, simple wooden table with an old-fashioned optical trial lens set, warm fabric armchairs, feeling of deep listening and calm focus. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c38_2.jpg",
+      "c38_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c39": {
+    "tipo": "ia",
+    "seed": 412491948,
+    "prompt": "Low-angle tracking shot inside s1, p1 walking past towering bookcases, pulling out an ancient key and holding it toward the brass light. O Mentor Reflexivo: A 55-year-old Caucasian man, bald crown with short silver hair on sides, clean-shaven, thoughtful brown eyes, wearing a charcoal wool sweater over a crisp white collared shirt, tortoise-shell reading glasses hanging from his collar, classic leather wristwatch. setting: A warm, quiet personal library study, floor-to-ceiling dark mahogany bookshelves packed with hardcovers, a heavy oak writing desk with green leather inlay, classic brass banker lamp casting warm light, rain gently streaking on tall leaded glass windows, leather armchairs. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c39_2.jpg",
+      "c39_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c40": {
+    "tipo": "ia",
+    "seed": 848135087,
+    "prompt": "Dramatic medium shot in a dim suburban hallway, a disappointed young boy standing in baseball uniform holding a leather glove, casting a long solitary shadow. setting: A warm, quiet personal library study, floor-to-ceiling dark mahogany bookshelves packed with hardcovers, a heavy oak writing desk with green leather inlay, classic brass banker lamp casting warm light, rain gently streaking on tall leaded glass windows, leather armchairs. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c40_2.jpg",
+      "c40_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c41": {
+    "tipo": "ia",
+    "seed": 247756335,
+    "prompt": "Over the shoulder shot inside a dim garage, an untouched brand-new bicycle parked against concrete wall under cold fluorescent tube light. setting: A warm, quiet personal library study, floor-to-ceiling dark mahogany bookshelves packed with hardcovers, a heavy oak writing desk with green leather inlay, classic brass banker lamp casting warm light, rain gently streaking on tall leaded glass windows, leather armchairs. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c41_2.jpg",
+      "c41_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c42": {
+    "tipo": "ia",
+    "seed": 286104856,
+    "prompt": "Tense wide shot in s2, p2 standing at the end of the marble table opposite p3, cold corporate lighting heightening the psychological friction. O Executivo Reativo: A 42-year-old Hispanic man, sharp angular face, dark slicked-back hair with slight gray at temples, subtle five o'clock shadow, wearing a disheveled navy blue slim-fit suit, loosened burgundy silk tie, unbuttoned top collar, carrying a sleek black leather portfolio. A Líder Empática: A 38-year-old Black woman, elegant braided updo hairstyle, calm expressive hazel eyes, wearing a minimalist camel-colored tailored blazer, ivory crew-neck top, simple gold hoop earrings, and a slim brass fountain pen in her hand. setting: A high-floor corporate boardroom in a modern skyscraper, sprawling dusk skyline visible through floor-to-ceiling glass, polished black marble conference table surrounded by sleek ergonomic chairs, cold minimalist recessed architectural lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c42_2.jpg",
+      "c42_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c43": {
+    "tipo": "ia",
+    "seed": 286104856,
+    "prompt": "A tense wide shot of p2 in s2 pushing a thick printed contract across the black marble table under cold recessed lighting, dusk skyline glowing orange outside. O Executivo Reativo: A 42-year-old Hispanic man, sharp angular face, dark slicked-back hair with slight gray at temples, subtle five o'clock shadow, wearing a disheveled navy blue slim-fit suit, loosened burgundy silk tie, unbuttoned top collar, carrying a sleek black leather portfolio. setting: A high-floor corporate boardroom in a modern skyscraper, sprawling dusk skyline visible through floor-to-ceiling glass, polished black marble conference table surrounded by sleek ergonomic chairs, cold minimalist recessed architectural lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c43_2.jpg",
+      "c43_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c44": {
+    "tipo": "ia",
+    "seed": 286104856,
+    "prompt": "A medium shot of p2 leaning back in his ergonomic leather chair, crossing arms defensively against the glass wall in s2, cold modern architecture around him. O Executivo Reativo: A 42-year-old Hispanic man, sharp angular face, dark slicked-back hair with slight gray at temples, subtle five o'clock shadow, wearing a disheveled navy blue slim-fit suit, loosened burgundy silk tie, unbuttoned top collar, carrying a sleek black leather portfolio. setting: A high-floor corporate boardroom in a modern skyscraper, sprawling dusk skyline visible through floor-to-ceiling glass, polished black marble conference table surrounded by sleek ergonomic chairs, cold minimalist recessed architectural lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c44_2.jpg",
+      "c44_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c45": {
+    "tipo": "ia",
+    "seed": 286104856,
+    "prompt": "A dramatic wide view in s2 showing two facing leather executive chairs bathed in contrasting harsh artificial light and cold dusk shadows. O Executivo Reativo: A 42-year-old Hispanic man, sharp angular face, dark slicked-back hair with slight gray at temples, subtle five o'clock shadow, wearing a disheveled navy blue slim-fit suit, loosened burgundy silk tie, unbuttoned top collar, carrying a sleek black leather portfolio. setting: A high-floor corporate boardroom in a modern skyscraper, sprawling dusk skyline visible through floor-to-ceiling glass, polished black marble conference table surrounded by sleek ergonomic chairs, cold minimalist recessed architectural lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c45_2.jpg",
+      "c45_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c46": {
+    "tipo": "ia",
+    "seed": 286104856,
+    "prompt": "A balanced medium shot of p3 entering s2 with calm posture, holding a brass fountain pen and meeting the room with steady hazel eyes. O Executivo Reativo: A 42-year-old Hispanic man, sharp angular face, dark slicked-back hair with slight gray at temples, subtle five o'clock shadow, wearing a disheveled navy blue slim-fit suit, loosened burgundy silk tie, unbuttoned top collar, carrying a sleek black leather portfolio. A Líder Empática: A 38-year-old Black woman, elegant braided updo hairstyle, calm expressive hazel eyes, wearing a minimalist camel-colored tailored blazer, ivory crew-neck top, simple gold hoop earrings, and a slim brass fountain pen in her hand. setting: A high-floor corporate boardroom in a modern skyscraper, sprawling dusk skyline visible through floor-to-ceiling glass, polished black marble conference table surrounded by sleek ergonomic chairs, cold minimalist recessed architectural lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c46_2.jpg",
+      "c46_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c47": {
+    "tipo": "ia",
+    "seed": 412491948,
+    "prompt": "A serene medium shot of p1 in s1 sitting by the oak desk, tortoise-shell reading glasses in hand, brass banker lamp illuminating his thoughtful face. O Mentor Reflexivo: A 55-year-old Caucasian man, bald crown with short silver hair on sides, clean-shaven, thoughtful brown eyes, wearing a charcoal wool sweater over a crisp white collared shirt, tortoise-shell reading glasses hanging from his collar, classic leather wristwatch. setting: A warm, quiet personal library study, floor-to-ceiling dark mahogany bookshelves packed with hardcovers, a heavy oak writing desk with green leather inlay, classic brass banker lamp casting warm light, rain gently streaking on tall leaded glass windows, leather armchairs. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c47_2.jpg",
+      "c47_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c48": {
+    "tipo": "ia",
+    "seed": 51566765,
+    "prompt": "A wide atmospheric shot of an empty, silent manufacturing floor seen through a dark glass partition, conveyor belts halted and machines dormant. setting: A high-floor corporate boardroom in a modern skyscraper, sprawling dusk skyline visible through floor-to-ceiling glass, polished black marble conference table surrounded by sleek ergonomic chairs, cold minimalist recessed architectural lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c48_2.jpg",
+      "c48_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c49": {
+    "tipo": "ia",
+    "seed": 286104856,
+    "prompt": "A wide two-shot in s2 of p3 and p2 seated across the table, documents neatly aligned between them as dawn light begins to soften the skyline. O Executivo Reativo: A 42-year-old Hispanic man, sharp angular face, dark slicked-back hair with slight gray at temples, subtle five o'clock shadow, wearing a disheveled navy blue slim-fit suit, loosened burgundy silk tie, unbuttoned top collar, carrying a sleek black leather portfolio. A Líder Empática: A 38-year-old Black woman, elegant braided updo hairstyle, calm expressive hazel eyes, wearing a minimalist camel-colored tailored blazer, ivory crew-neck top, simple gold hoop earrings, and a slim brass fountain pen in her hand. setting: A high-floor corporate boardroom in a modern skyscraper, sprawling dusk skyline visible through floor-to-ceiling glass, polished black marble conference table surrounded by sleek ergonomic chairs, cold minimalist recessed architectural lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c49_2.jpg",
+      "c49_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c50": {
+    "tipo": "ia",
+    "seed": 412491948,
+    "prompt": "Medium shot of p1 in s5, sitting across a small wooden desk, taking off his tortoise-shell reading glasses with an assured, earnest expression and extending them toward the viewer. O Mentor Reflexivo: A 55-year-old Caucasian man, bald crown with short silver hair on sides, clean-shaven, thoughtful brown eyes, wearing a charcoal wool sweater over a crisp white collared shirt, tortoise-shell reading glasses hanging from his collar, classic leather wristwatch. setting: A quiet and intimate mid-century consultation office, muted warm beige walls, large window showing soft afternoon garden light, simple wooden table with an old-fashioned optical trial lens set, warm fabric armchairs, feeling of deep listening and calm focus. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c50_2.jpg",
+      "c50_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c51": {
+    "tipo": "ia",
+    "seed": 412491948,
+    "prompt": "Medium close-up of p1 in s5, leaning back in his chair with a thoughtful, sorrowful expression, folding his hands over the desk while looking intently at an unseen conversationalist. O Mentor Reflexivo: A 55-year-old Caucasian man, bald crown with short silver hair on sides, clean-shaven, thoughtful brown eyes, wearing a charcoal wool sweater over a crisp white collared shirt, tortoise-shell reading glasses hanging from his collar, classic leather wristwatch. setting: A quiet and intimate mid-century consultation office, muted warm beige walls, large window showing soft afternoon garden light, simple wooden table with an old-fashioned optical trial lens set, warm fabric armchairs, feeling of deep listening and calm focus. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c51_2.jpg",
+      "c51_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c52": {
+    "tipo": "ia",
+    "seed": 286104856,
+    "prompt": "Medium shot of p2 in s2, sitting at the polished black marble conference table, impatiently tapping his sleek black leather portfolio while leaning forward with restless energy. O Executivo Reativo: A 42-year-old Hispanic man, sharp angular face, dark slicked-back hair with slight gray at temples, subtle five o'clock shadow, wearing a disheveled navy blue slim-fit suit, loosened burgundy silk tie, unbuttoned top collar, carrying a sleek black leather portfolio. setting: A high-floor corporate boardroom in a modern skyscraper, sprawling dusk skyline visible through floor-to-ceiling glass, polished black marble conference table surrounded by sleek ergonomic chairs, cold minimalist recessed architectural lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c52_2.jpg",
+      "c52_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c53": {
+    "tipo": "ia",
+    "seed": 1857706762,
+    "prompt": "Close-up of p3 in s5, sitting calmly in an armchair with her hands folded gently over a notepad, eyes radiating intense patience and total focused presence. A Líder Empática: A 38-year-old Black woman, elegant braided updo hairstyle, calm expressive hazel eyes, wearing a minimalist camel-colored tailored blazer, ivory crew-neck top, simple gold hoop earrings, and a slim brass fountain pen in her hand. setting: A quiet and intimate mid-century consultation office, muted warm beige walls, large window showing soft afternoon garden light, simple wooden table with an old-fashioned optical trial lens set, warm fabric armchairs, feeling of deep listening and calm focus. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c53_2.jpg",
+      "c53_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c54": {
+    "tipo": "ia",
+    "seed": 286104856,
+    "prompt": "Medium shot of p2 leaning aggressively across the polished marble table in s2, pointing an index finger during an intense discussion, caught in the act of advising without hearing. O Executivo Reativo: A 42-year-old Hispanic man, sharp angular face, dark slicked-back hair with slight gray at temples, subtle five o'clock shadow, wearing a disheveled navy blue slim-fit suit, loosened burgundy silk tie, unbuttoned top collar, carrying a sleek black leather portfolio. setting: A high-floor corporate boardroom in a modern skyscraper, sprawling dusk skyline visible through floor-to-ceiling glass, polished black marble conference table surrounded by sleek ergonomic chairs, cold minimalist recessed architectural lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c54_2.jpg",
+      "c54_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c55": {
+    "tipo": "ia",
+    "seed": 412491948,
+    "prompt": "Wide shot of p1 in s1, walking slowly beside tall mahogany bookshelves, picking up an ancient leather-bound tome under the warm glow of the banker lamp. O Mentor Reflexivo: A 55-year-old Caucasian man, bald crown with short silver hair on sides, clean-shaven, thoughtful brown eyes, wearing a charcoal wool sweater over a crisp white collared shirt, tortoise-shell reading glasses hanging from his collar, classic leather wristwatch. A Líder Empática: A 38-year-old Black woman, elegant braided updo hairstyle, calm expressive hazel eyes, wearing a minimalist camel-colored tailored blazer, ivory crew-neck top, simple gold hoop earrings, and a slim brass fountain pen in her hand. setting: A warm, quiet personal library study, floor-to-ceiling dark mahogany bookshelves packed with hardcovers, a heavy oak writing desk with green leather inlay, classic brass banker lamp casting warm light, rain gently streaking on tall leaded glass windows, leather armchairs. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c55_2.jpg",
+      "c55_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c56": {
+    "tipo": "ia",
+    "seed": 286104856,
+    "prompt": "Wide cinematic shot of p3 standing at the edge of the corporate boardroom in s2, turning away from the panoramic glass to address a quiet room with open palms and compassionate dignity. O Executivo Reativo: A 42-year-old Hispanic man, sharp angular face, dark slicked-back hair with slight gray at temples, subtle five o'clock shadow, wearing a disheveled navy blue slim-fit suit, loosened burgundy silk tie, unbuttoned top collar, carrying a sleek black leather portfolio. A Líder Empática: A 38-year-old Black woman, elegant braided updo hairstyle, calm expressive hazel eyes, wearing a minimalist camel-colored tailored blazer, ivory crew-neck top, simple gold hoop earrings, and a slim brass fountain pen in her hand. setting: A high-floor corporate boardroom in a modern skyscraper, sprawling dusk skyline visible through floor-to-ceiling glass, polished black marble conference table surrounded by sleek ergonomic chairs, cold minimalist recessed architectural lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c56_2.jpg",
+      "c56_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c57": {
+    "tipo": "ia",
+    "seed": 286104856,
+    "prompt": "Eye-level medium shot in s2, p2 leaning forward tensely across the polished black marble table with aggressive posture, while p3 sits opposite him with steady calm composure, city dusk skyline glowing cool blue through the panoramic windows behind them. O Executivo Reativo: A 42-year-old Hispanic man, sharp angular face, dark slicked-back hair with slight gray at temples, subtle five o'clock shadow, wearing a disheveled navy blue slim-fit suit, loosened burgundy silk tie, unbuttoned top collar, carrying a sleek black leather portfolio. A Líder Empática: A 38-year-old Black woman, elegant braided updo hairstyle, calm expressive hazel eyes, wearing a minimalist camel-colored tailored blazer, ivory crew-neck top, simple gold hoop earrings, and a slim brass fountain pen in her hand. setting: A high-floor corporate boardroom in a modern skyscraper, sprawling dusk skyline visible through floor-to-ceiling glass, polished black marble conference table surrounded by sleek ergonomic chairs, cold minimalist recessed architectural lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c57_2.jpg",
+      "c57_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c58": {
+    "tipo": "ia",
+    "seed": 412491948,
+    "prompt": "Wide cinematic shot inside s1, p1 standing beside the heavy oak desk illuminated by the warm banker lamp, pointing gently toward two open leather-bound folios resting side by side against dark mahogany shelves. O Mentor Reflexivo: A 55-year-old Caucasian man, bald crown with short silver hair on sides, clean-shaven, thoughtful brown eyes, wearing a charcoal wool sweater over a crisp white collared shirt, tortoise-shell reading glasses hanging from his collar, classic leather wristwatch. setting: A warm, quiet personal library study, floor-to-ceiling dark mahogany bookshelves packed with hardcovers, a heavy oak writing desk with green leather inlay, classic brass banker lamp casting warm light, rain gently streaking on tall leaded glass windows, leather armchairs. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c58_2.jpg",
+      "c58_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c59": {
+    "tipo": "ia",
+    "seed": 286104856,
+    "prompt": "Medium shot in s2, p3 standing up calmly and stepping toward a clear presentation board, sketching two overlapping conceptual loops while p2 leans back, visibly dropping his defensive posture to listen intently. O Executivo Reativo: A 42-year-old Hispanic man, sharp angular face, dark slicked-back hair with slight gray at temples, subtle five o'clock shadow, wearing a disheveled navy blue slim-fit suit, loosened burgundy silk tie, unbuttoned top collar, carrying a sleek black leather portfolio. A Líder Empática: A 38-year-old Black woman, elegant braided updo hairstyle, calm expressive hazel eyes, wearing a minimalist camel-colored tailored blazer, ivory crew-neck top, simple gold hoop earrings, and a slim brass fountain pen in her hand. setting: A high-floor corporate boardroom in a modern skyscraper, sprawling dusk skyline visible through floor-to-ceiling glass, polished black marble conference table surrounded by sleek ergonomic chairs, cold minimalist recessed architectural lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c59_2.jpg",
+      "c59_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c60": {
+    "tipo": "ia",
+    "seed": 1281526360,
+    "prompt": "Wide angle panoramic shot in s4, two ancient towering pine trees growing close together amidst thick swirling morning mist, their gnarled trunks rising majestically into the forest canopy. setting: An ancient temperate pine forest, towering moss-covered trees, thick damp morning mist hovering between trunks, dappled sunlight filtering through high canopy, decaying logs on earthy forest floor covered with ferns and pine needles. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c60_2.jpg",
+      "c60_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c61": {
+    "tipo": "ia",
+    "seed": 286104856,
+    "prompt": "Low-angle medium shot in s2, p2 and p3 standing side by side looking at a newly drafted architectural plan unfurled on the marble table, unified in purposeful dialogue as dusk turns to night. O Executivo Reativo: A 42-year-old Hispanic man, sharp angular face, dark slicked-back hair with slight gray at temples, subtle five o'clock shadow, wearing a disheveled navy blue slim-fit suit, loosened burgundy silk tie, unbuttoned top collar, carrying a sleek black leather portfolio. A Líder Empática: A 38-year-old Black woman, elegant braided updo hairstyle, calm expressive hazel eyes, wearing a minimalist camel-colored tailored blazer, ivory crew-neck top, simple gold hoop earrings, and a slim brass fountain pen in her hand. setting: A high-floor corporate boardroom in a modern skyscraper, sprawling dusk skyline visible through floor-to-ceiling glass, polished black marble conference table surrounded by sleek ergonomic chairs, cold minimalist recessed architectural lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c61_2.jpg",
+      "c61_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c62": {
+    "tipo": "ia",
+    "seed": 818683332,
+    "prompt": "Medium eye-level shot of woodsman p5 in ancient pine forest s4, violently sawing into a massive fallen mossy tree trunk with a rusted two-man crosscut saw, morning mist clinging to conifers, heavy sweat dripping from his brow. O Lenhador Exausto: A 35-year-old rugged Caucasian woodsman, broad shoulders, sweat-drenched brown messy hair, heavy stubble, wearing a red-and-black buffalo check flannel shirt with rolled-up sleeves, dark denim work trousers, heavy leather suspenders, and worn leather work gloves. setting: An ancient temperate pine forest, towering moss-covered trees, thick damp morning mist hovering between trunks, dappled sunlight filtering through high canopy, decaying logs on earthy forest floor covered with ferns and pine needles. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c62_2.jpg",
+      "c62_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c63": {
+    "tipo": "ia",
+    "seed": 412491948,
+    "prompt": "Over-the-shoulder shot from behind mentor p1 looking at woodsman p5, who pauses breathless, wiping sweat with his forearm, glaring fiercely with exhaustion in the damp forest s4. O Mentor Reflexivo: A 55-year-old Caucasian man, bald crown with short silver hair on sides, clean-shaven, thoughtful brown eyes, wearing a charcoal wool sweater over a crisp white collared shirt, tortoise-shell reading glasses hanging from his collar, classic leather wristwatch. O Lenhador Exausto: A 35-year-old rugged Caucasian woodsman, broad shoulders, sweat-drenched brown messy hair, heavy stubble, wearing a red-and-black buffalo check flannel shirt with rolled-up sleeves, dark denim work trousers, heavy leather suspenders, and worn leather work gloves. setting: An ancient temperate pine forest, towering moss-covered trees, thick damp morning mist hovering between trunks, dappled sunlight filtering through high canopy, decaying logs on earthy forest floor covered with ferns and pine needles. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c63_2.jpg",
+      "c63_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c64": {
+    "tipo": "ia",
+    "seed": 412491948,
+    "prompt": "Interior shot in personal library study s1, mentor p1 standing thoughtfully beside the oak writing desk, looking down at an open leather-bound journal under the warm glow of the brass banker lamp. O Mentor Reflexivo: A 55-year-old Caucasian man, bald crown with short silver hair on sides, clean-shaven, thoughtful brown eyes, wearing a charcoal wool sweater over a crisp white collared shirt, tortoise-shell reading glasses hanging from his collar, classic leather wristwatch. setting: A warm, quiet personal library study, floor-to-ceiling dark mahogany bookshelves packed with hardcovers, a heavy oak writing desk with green leather inlay, classic brass banker lamp casting warm light, rain gently streaking on tall leaded glass windows, leather armchairs. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c64_2.jpg",
+      "c64_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c65": {
+    "tipo": "ia",
+    "seed": 286104856,
+    "prompt": "Crisp morning interior shot, executive p2 standing quietly by a high window at dawn, drinking a glass of water, running shoes laced up, posture upright and determined, morning light cutting through minimalist blinds. O Executivo Reativo: A 42-year-old Hispanic man, sharp angular face, dark slicked-back hair with slight gray at temples, subtle five o'clock shadow, wearing a disheveled navy blue slim-fit suit, loosened burgundy silk tie, unbuttoned top collar, carrying a sleek black leather portfolio. setting: A warm, quiet personal library study, floor-to-ceiling dark mahogany bookshelves packed with hardcovers, a heavy oak writing desk with green leather inlay, classic brass banker lamp casting warm light, rain gently streaking on tall leaded glass windows, leather armchairs. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c65_2.jpg",
+      "c65_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c66": {
+    "tipo": "ia",
+    "seed": 1857706762,
+    "prompt": "Quiet corner of personal library s1, leader p3 seated in a leather armchair with a brass fountain pen in hand, annotating the margins of a thick classic hardcover volume in lap. A Líder Empática: A 38-year-old Black woman, elegant braided updo hairstyle, calm expressive hazel eyes, wearing a minimalist camel-colored tailored blazer, ivory crew-neck top, simple gold hoop earrings, and a slim brass fountain pen in her hand. setting: A warm, quiet personal library study, floor-to-ceiling dark mahogany bookshelves packed with hardcovers, a heavy oak writing desk with green leather inlay, classic brass banker lamp casting warm light, rain gently streaking on tall leaded glass windows, leather armchairs. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c66_2.jpg",
+      "c66_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c67": {
+    "tipo": "ia",
+    "seed": 412491948,
+    "prompt": "Atmospheric wide shot of mentor p1 walking quietly along a mossy woodland trail in misty forest s4, hands behind his back, tall dark pines framing soft golden morning shafts. O Mentor Reflexivo: A 55-year-old Caucasian man, bald crown with short silver hair on sides, clean-shaven, thoughtful brown eyes, wearing a charcoal wool sweater over a crisp white collared shirt, tortoise-shell reading glasses hanging from his collar, classic leather wristwatch. setting: An ancient temperate pine forest, towering moss-covered trees, thick damp morning mist hovering between trunks, dappled sunlight filtering through high canopy, decaying logs on earthy forest floor covered with ferns and pine needles. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c67_2.jpg",
+      "c67_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c68": {
+    "tipo": "ia",
+    "seed": 1857706762,
+    "prompt": "Warm interior in consultation office s5, leader p3 seated across a wooden table leaning forward with attentive hazel eyes, hands clasped softly over a notepad, listening intently to someone off-camera. A Líder Empática: A 38-year-old Black woman, elegant braided updo hairstyle, calm expressive hazel eyes, wearing a minimalist camel-colored tailored blazer, ivory crew-neck top, simple gold hoop earrings, and a slim brass fountain pen in her hand. setting: A quiet and intimate mid-century consultation office, muted warm beige walls, large window showing soft afternoon garden light, simple wooden table with an old-fashioned optical trial lens set, warm fabric armchairs, feeling of deep listening and calm focus. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c68_2.jpg",
+      "c68_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c69": {
+    "tipo": "ia",
+    "seed": 412491948,
+    "prompt": "High-angle shot inside boardroom s2 during quiet dusk, mentor p1 and leader p3 standing beside the black marble table, examining strategic blueprints and notes laid under warm light. O Mentor Reflexivo: A 55-year-old Caucasian man, bald crown with short silver hair on sides, clean-shaven, thoughtful brown eyes, wearing a charcoal wool sweater over a crisp white collared shirt, tortoise-shell reading glasses hanging from his collar, classic leather wristwatch. A Líder Empática: A 38-year-old Black woman, elegant braided updo hairstyle, calm expressive hazel eyes, wearing a minimalist camel-colored tailored blazer, ivory crew-neck top, simple gold hoop earrings, and a slim brass fountain pen in her hand. setting: A high-floor corporate boardroom in a modern skyscraper, sprawling dusk skyline visible through floor-to-ceiling glass, polished black marble conference table surrounded by sleek ergonomic chairs, cold minimalist recessed architectural lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c69_2.jpg",
+      "c69_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c70": {
+    "tipo": "ia",
+    "seed": 286104856,
+    "prompt": "Tense low-angle shot in high-floor corporate boardroom s2, executive p2 slumping alone at midnight, head in hands, loosened silk tie, surrounded by glowing cold laptop screens and untouched coffee cups. O Executivo Reativo: A 42-year-old Hispanic man, sharp angular face, dark slicked-back hair with slight gray at temples, subtle five o'clock shadow, wearing a disheveled navy blue slim-fit suit, loosened burgundy silk tie, unbuttoned top collar, carrying a sleek black leather portfolio. setting: A high-floor corporate boardroom in a modern skyscraper, sprawling dusk skyline visible through floor-to-ceiling glass, polished black marble conference table surrounded by sleek ergonomic chairs, cold minimalist recessed architectural lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c70_2.jpg",
+      "c70_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c71": {
+    "tipo": "ia",
+    "seed": 412491948,
+    "prompt": "Final panoramic composition in personal library s1, mentor p1, leader p3, and a newly composed, dignified p2 standing together in warm morning sunlight pouring through tall windows. O Mentor Reflexivo: A 55-year-old Caucasian man, bald crown with short silver hair on sides, clean-shaven, thoughtful brown eyes, wearing a charcoal wool sweater over a crisp white collared shirt, tortoise-shell reading glasses hanging from his collar, classic leather wristwatch. O Executivo Reativo: A 42-year-old Hispanic man, sharp angular face, dark slicked-back hair with slight gray at temples, subtle five o'clock shadow, wearing a disheveled navy blue slim-fit suit, loosened burgundy silk tie, unbuttoned top collar, carrying a sleek black leather portfolio. A Líder Empática: A 38-year-old Black woman, elegant braided updo hairstyle, calm expressive hazel eyes, wearing a minimalist camel-colored tailored blazer, ivory crew-neck top, simple gold hoop earrings, and a slim brass fountain pen in her hand. setting: A warm, quiet personal library study, floor-to-ceiling dark mahogany bookshelves packed with hardcovers, a heavy oak writing desk with green leather inlay, classic brass banker lamp casting warm light, rain gently streaking on tall leaded glass windows, leather armchairs. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c71_2.jpg",
+      "c71_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c78": {
+    "tipo": "ia",
+    "seed": 1992465598,
+    "prompt": "Interior of a brass-fitted ship officer wardroom, young maritime officer in crisp dark uniform conversing animatedly across a wooden chart table. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c79": {
+    "tipo": "ia",
+    "seed": 1449902493,
+    "prompt": "Interior of a frozen wooden cabin lit by kerosene lamp, polar expedition crew gathered around a table reading hand-printed winter expedition papers. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c80": {
+    "tipo": "ia",
+    "seed": 536403076,
+    "prompt": "Extreme wide shot of three heavily burdened polar explorers trudging through deep sastrugi ice pulling heavy supply sledges across white wasteland. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c81": {
+    "tipo": "ia",
+    "seed": 73673059,
+    "prompt": "Medium shot of a weakened officer wrapped in blankets on the cold deck of a wooden relief steamship watching the Antarctic coastline fade away. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c83": {
+    "tipo": "ia",
+    "seed": 546730643,
+    "prompt": "Wide panoramic shot of smoking snowy crater of Mount Erebus volcano under a pale polar sky, tiny silhouetted figures on the ridge. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c84": {
+    "tipo": "ia",
+    "seed": 835275157,
+    "prompt": "Four frost-encrusted explorers in windproof canvas gear standing beside a small sledge planted with a small Union Jack in an endless snow plateau. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c85": {
+    "tipo": "ia",
+    "seed": 1370290099,
+    "prompt": "Close-up of frozen brass compass held in tattered wool glove, trembling fingers pointing towards a blinding blizzard on the horizon. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c86": {
+    "tipo": "ia",
+    "seed": 407708273,
+    "prompt": "Interior of a small weathered canvas tent, rough gloved hand offering a single hardtack biscuit to an emaciated shivering companion. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c87": {
+    "tipo": "ia",
+    "seed": 454632689,
+    "prompt": "Grand London lecture hall packed with high-society Edwardian audience in formal evening attire listening intently to a speaker on stage. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c89": {
+    "tipo": "ia",
+    "seed": 1670520883,
+    "prompt": "Overnight low angle view of the wooden ship trapped motionless in massive pressure ridges of ice, starry polar night sky above. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c90": {
+    "tipo": "ia",
+    "seed": 582543081,
+    "prompt": "Dramatic medium shot of the splintered stern of the ship sliding down into dark churning water between jagged floating ice floes. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c91": {
+    "tipo": "ia",
+    "seed": 1486561684,
+    "prompt": "Group shot of twenty-eight rugged men huddled together on drifting sea ice beside canvas tents, looking up at their leader speaking. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c93": {
+    "tipo": "ia",
+    "seed": 1445743100,
+    "prompt": "Low angle shot of a tiny six-meter wooden boat with improvised canvas decking battling colossal stormy ocean swells in freezing rain. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c94": {
+    "tipo": "ia",
+    "seed": 936807584,
+    "prompt": "Long shot of three ragged mountaineers with rope around their waists walking across a snowy mountain ridge toward distant ocean fjord. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c95": {
+    "tipo": "ia",
+    "seed": 123524141,
+    "prompt": "Men cheering and waving arms wildly from a desolate pebble beach under dark cliffs as a small steam tugboat approaches in the bay. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c96": {
+    "tipo": "ia",
+    "seed": 117308402,
+    "prompt": "Solemn wide shot of an old windswept coastal cemetery in Grytviken, granite headstone standing against dramatic snow-covered mountains. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c97": {
+    "tipo": "ia",
+    "seed": 148162209,
+    "prompt": "Close-up on antique leather-bound journal and brass navigational instruments laid out on a weathered wooden table by candlelight. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c98": {
+    "tipo": "ia",
+    "seed": 931601660,
+    "prompt": "Silhouette of a polar captain looking out over a desolate expanse of ice floes under a pale sun, resolute posture. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c99": {
+    "tipo": "ia",
+    "seed": 151479511,
+    "prompt": "Medium interior shot of a group of Edwardian sailors seated inside an improvised shelter, laughing together while listening to a comrade play banjo. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c100": {
+    "tipo": "ia",
+    "seed": 248703329,
+    "prompt": "Dramatic cinematic low angle of an explorer standing on a high snowy bluff, looking toward the distant horizon with quiet dignity. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c101": {
+    "tipo": "ia",
+    "seed": 1908416120,
+    "prompt": "A lone modern wooden bench facing a vast stormy dark ocean under dramatic breaking cloud light, contemplative atmosphere. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "a1": {
+    "tipo": "ia"
+  },
+  "a2": {
+    "tipo": "ia"
+  },
+  "a3": {
+    "tipo": "ia"
+  },
+  "a4": {
+    "tipo": "ia"
+  },
+  "a5": {
+    "tipo": "ia"
+  },
+  "a6": {
+    "tipo": "ia"
+  }
+}

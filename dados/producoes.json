@@ -1277,11 +1277,88 @@
     ],
     "escolhido": 0,
     "limite": "2026-12-19T20:00:00-03:00",
-    "status": "produzindo",
+    "status": "aguardando_aprovacao",
     "slug": "os-7-habitos-das-pessoas-altamente-eficazes",
     "roteiro_tentativa": "2026-12-20T22:57:39.954222-03:00",
-    "inicio": "2026-12-21T12:31:33.847651-03:00",
-    "falhou": false
+    "inicio": "2026-12-21T12:32:26.190662-03:00",
+    "falhou": false,
+    "shopee": {},
+    "release": "https://github.com/fabriciomoraes-creator/canal-livros/releases/tag/video-2026-12-21",
+    "publicacao": {
+      "titulo": "Os 7 Hábitos das Pessoas Altamente Eficazes: o mapa do caráter",
+      "descricao": "Este é o resumo completo de Os 7 Hábitos das Pessoas Altamente Eficazes, clássico definitivo de Stephen Covey sobre liderança, produtividade e desenvolvimento pessoal. Neste documentário cinematográfico, você vai entender por que as técnicas superficiais de carisma falham quando as grandes crises chegam e como a verdadeira eficácia se constrói de dentro para fora.\n\nPercorremos a diferença crucial entre a Ética da Personalidade e a Ética do Caráter, o princípio do equilíbrio entre produção e capacidade de produção na fábula do fazendeiro, e a distinção libertadora entre o Círculo de Preocupação e o Círculo de Influência. Você aprenderá como definir seu centro de vida e organizar sua rotina no Quadrante Dois antes que o barulho das falsas urgências destrua suas prioridades.\n\nDescubra também as regras fundamentais da Conta Bancária Emocional para construir parcerias duradouras baseadas na confiança mútua e no ganha-ganha. Uma aula profunda para quem deseja parar de apagar incêndios e assumir o leme da própria história.\n\n⏱️ Capítulos\n00:00 Abertura\n00:32 O livro e o autor\n01:41 De Dentro Para Fora\n05:09 O Equilíbrio P/CP\n07:39 Hábito 1: Seja Proativo\n10:35 Hábito 2: Comece com o Objetivo em Mente\n13:15 Hábito 3: Primeiro o Mais Importante\n15:41 A Vitória Privada e a Conta Bancária Emocional\n18:12 Hábito 4: Pense Ganha-Ganha\n20:48 Hábito 5: Procure Primeiro Compreender, Depois Ser Compreendido\n23:40 Hábito 6: Crie Sinergia\n25:52 Hábito 7: Afine o Instrumento\n30:08 A Prova Máxima do Caráter\n31:13 A Juventude de um Marinheiro Inquieto\n33:47 A Marcha do Nimrod e a Escolha pela Vida\n35:57 O Naufrágio e a Provação do Endurance\n38:52 O Legado Imortal nas Ilhas do Sul\n39:16 A Conexão com os Sete Hábitos\n40:45 Reflexão Final\n\n📖 Livro: Os 7 Hábitos das Pessoas Altamente Eficazes — Stephen R. Covey\nEste vídeo é um resumo com palavras próprias, feito para estimular a leitura da obra original.\n\n📚 Fontes da história real:\n• https://en.wikipedia.org/wiki/Ernest_Shackleton\n\n📷 Créditos das imagens reais (Wikimedia Commons, licenças livres):\n• The Three Polar Stars, 1913 (8889621500).jpg — Nasjonalbiblioteket from Norway — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:The_Three_Polar_Stars,_1913_(8889621500).jpg\n• Ernest Shackleton before 1909.jpg — George Charles Beresford / Adam Cuerden — Public domain — https://commons.wikimedia.org/wiki/File:Ernest_Shackleton_before_1909.jpg\n• Emily Dorman (Lady Shackelton).jpg — Bain News Service, publisher — Public domain — https://commons.wikimedia.org/wiki/File:Emily_Dorman_(Lady_Shackelton).jpg\n• Ernest Shackleton Plaque.jpg — QuintusPetillius — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Ernest_Shackleton_Plaque.jpg\n• LaunchingTheJamesCaird2.jpg — Probably Frank Hurley, the expedition's photographer — Public domain — https://commons.wikimedia.org/wiki/File:LaunchingTheJamesCaird2.jpg\n• 2008 South Pole marker 1.jpg — Alan Light — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:2008_South_Pole_marker_1.jpg\n• AllSafeAllWell.jpg — Frank Hurley — Public domain — https://commons.wikimedia.org/wiki/File:AllSafeAllWell.jpg\n\n🎨 Cenas marcadas como \"Recriação ilustrativa\" foram geradas por inteligência artificial.\n\n🎵 Trilha sonora original composta para o canal.\n\n#resumodolivroos7habitosdaspessoasaltamenteeficazes #os7habitosdaspessoasaltamenteeficazesresumo #os7habitosdaspessoasaltamenteeficazes #stephencovey #os7habitosdaspessoasaltamenteeficazesaudiobookresumo",
+      "tags": [
+        "resumo do livro os 7 habitos das pessoas altamente eficazes",
+        "os 7 habitos das pessoas altamente eficazes resumo",
+        "os 7 habitos das pessoas altamente eficazes",
+        "stephen covey",
+        "os 7 habitos das pessoas altamente eficazes audiobook resumo",
+        "os 7 habitos resumo",
+        "stephen covey 7 habitos",
+        "resumo do livro os sete habitos",
+        "desenvolvimento pessoal",
+        "produtividade",
+        "liderança",
+        "gestao do tempo",
+        "resumo de livros",
+        "livros em cena",
+        "livros de negocios"
+      ],
+      "shorts": [
+        {
+          "arquivo": "corte1.mp4",
+          "titulo": "O erro fatal que destrói sua produtividade: Os 7 Hábitos #shorts",
+          "descricao": "Descubra o equilíbrio entre produção e capacidade de produção explicado em Os 7 Hábitos das Pessoas Altamente Eficazes por Stephen Covey.\n\n🎬 O filme completo, com o livro inteiro e a história real, está no canal Livros em Cena.\n\n#produtividade #os7habitos #stephencovey #livros #desenvolvimentopessoal",
+          "tags": [
+            "shorts",
+            "os 7 habitos",
+            "stephen covey",
+            "produtividade",
+            "livros",
+            "sucesso",
+            "desenvolvimento pessoal",
+            "resumo de livros",
+            "habitos",
+            "foco"
+          ]
+        },
+        {
+          "arquivo": "corte2.mp4",
+          "titulo": "Pare de se preocupar com o que você não controla: Os 7 Hábitos #shorts",
+          "descricao": "Aprenda a diferença prática entre o Círculo de Preocupação e o Círculo de Influência segundo Stephen Covey em Os 7 Hábitos.\n\n🎬 O filme completo, com o livro inteiro e a história real, está no canal Livros em Cena.\n\n#proatividade #os7habitos #liderança #mindset #stephencovey",
+          "tags": [
+            "shorts",
+            "os 7 habitos",
+            "proatividade",
+            "stephen covey",
+            "liderança",
+            "inteligencia emocional",
+            "estoicismo",
+            "resumo de livros",
+            "mindset",
+            "autocontrole"
+          ]
+        },
+        {
+          "arquivo": "corte3.mp4",
+          "titulo": "O teste do funeral que mudará suas decisões: Os 7 Hábitos #shorts",
+          "descricao": "Descubra como o exercício do funeral em Os 7 Hábitos das Pessoas Altamente Eficazes define suas prioridades de vida.\n\n🎬 O filme completo, com o livro inteiro e a história real, está no canal Livros em Cena.\n\n#proposito #os7habitos #stephencovey #filosofia #reflexao",
+          "tags": [
+            "shorts",
+            "os 7 habitos",
+            "stephen covey",
+            "proposito",
+            "legado",
+            "prioridades",
+            "liderança",
+            "vida",
+            "resumo de livros",
+            "livros em cena"
+          ]
+        }
+      ],
+      "comentario": "Se você pudesse voltar no tempo e mudar apenas uma decisão que tomou no calor da raiva ou da correria, qual seria? A maioria das pessoas passa a vida inteira apagando incêndios no automático em vez de construir o que realmente importa. Quero saber a sua experiência sincera nos comentários."
+    }
   },
   {
     "id": "2026-12-23",
