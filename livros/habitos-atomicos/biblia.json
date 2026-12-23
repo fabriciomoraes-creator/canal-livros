@@ -1,0 +1,68 @@
+{
+  "personagens": [
+    {
+      "id": "p1",
+      "nome": "James",
+      "papel": "Protagonista e observador visual (representando o indivíduo em busca de maestria)",
+      "ficha": "A 30-year-old Caucasian man with short, neat brown hair, clean-shaven, light skin tone. Wears a minimalist dark navy crewneck sweater, slate-gray tailored trousers, and a silver wristwatch with a brown leather strap.",
+      "seed": 998016713
+    },
+    {
+      "id": "p2",
+      "nome": "Piloto de Avião",
+      "papel": "Piloto comercial demonstrando o conceito do desvio de 1 grau na rota",
+      "ficha": "A 45-year-old Hispanic man with salt-and-pepper short hair, neatly trimmed mustache, wearing a crisp dark blue airline pilot uniform with gold shoulder epaulets and a pilot cap resting nearby.",
+      "seed": 59063037
+    },
+    {
+      "id": "p3",
+      "nome": "Executivo de Vendas",
+      "papel": "Profissional usando a tática dos clipes de papel no escritório",
+      "ficha": "A 40-year-old Black man with short cropped hair, light stubble, wearing a crisp white button-down shirt, dark red tie, and silver-framed eyeglasses.",
+      "seed": 1797021539
+    },
+    {
+      "id": "p4",
+      "nome": "Atleta de Alta Performance",
+      "papel": "Atleta aplicando a Regra de Cachinhos Dourados no treino",
+      "ficha": "A 25-year-old athletic East Asian man with short black hair, wearing a dark green breathable sleeveless athletic shirt and black training shorts.",
+      "seed": 984625892
+    }
+  ],
+  "cenarios": [
+    {
+      "id": "s1",
+      "nome": "Quarto e Escritório Doméstico Minimalista",
+      "ficha": "A modern, sunlit minimalist bedroom and study area with beige walls, light oak hardwood floors, a neat wooden desk, a cozy reading armchair near a large window, and clean Scandinavian interior design."
+    },
+    {
+      "id": "s2",
+      "nome": "Cabine de Comando do Avião",
+      "ficha": "Detailed commercial airplane cockpit with illuminated instrument panels, backlit dials, digital flight displays, and a panoramic view of clouds through the front windshield."
+    },
+    {
+      "id": "s3",
+      "nome": "Escritório Corporativo",
+      "ficha": "A contemporary glass-walled corporate office interior with dark walnut desk, minimalist desk lamps, sleek modern chair, and soft ambient city lighting outside the window."
+    },
+    {
+      "id": "s4",
+      "nome": "Centro de Treinamento Esportivo",
+      "ficha": "A high-performance modern athletic gym, polished wooden basketball court on one side, clean gym equipment area on the other, lit by bright natural sunlight from overhead skylights."
+    }
+  ],
+  "ja_contado": [
+    "A primeira seção estabelece a fundação matemática e comportamental dos hábitos atômicos. Ela demonstra como pequenas melhorias diárias de 1% geram resultados exponenciais graças aos juros compostos do tempo. Através do exemplo da rota de avião, fica claro que pequenos ajustes invisíveis hoje determinam destinos completamente diferentes no futuro.",
+    "",
+    "A seção 3 explora como a verdadeira mudança comportamental precisa ser fundamentada na revisão da própria identidade. Enquanto tentar modificar apenas os resultados gera atrito permanente, adotar pequenos hábitos diários serve como votos acumulativos que validam quem a pessoa deseja se tornar. Assim, a execução de rotinas deixa de ser um sacrifício externo para virar a manifestação autêntica de sua nova natureza.",
+    "A quarta seção detalha o Ciclo do Hábito, dissecando os quatro passos biológicos que formam qualquer comportamento automático: estímulo, desejo, resposta e recompensa. Através da cena cotidiana da notificação no celular, a dinâmica neurológica é explicada passo a passo sem rodeios. Fica evidente que dominar essa sequência mecânica é a chave para diagnosticar e reformular qualquer rotina humana com precisão.",
+    "A Quinta Seção apresenta a Primeira Lei da Mudança de Comportamento: Torne Claro. Explora ferramentas como a intenção de implementação e o empilhamento de hábitos para eliminar ambiguidades no dia a dia. Demonstra como o design consciente do ambiente e o posicionamento visível de gatilhos garantem a execução sem depender de memória ou força de vontade.",
+    "A sexta seção apresenta a Segunda Lei da Mudança de Comportamento ao destacar como o ambiente físico atua como uma força invisível sobre as escolhas diárias. É demonstrado que a disciplina depende mais da eliminação de gatilhos negativos e da exposição a estímulos positivos do que da força de vontade pura. Assim, a reorganização intencional do espaço torna as decisões corretas o caminho automático e natural.",
+    "A Segunda Lei estabelece que a atração impulsiona a execução de qualquer hábito através da antecipação da dopamina. O agrupamento de tentações combina deveres necessários a prazeres imediatos para reduzir a resistência inicial. A influência do meio social reforça comportamentos quando o hábito almejado é a norma aceita pelo grupo.",
+    "A seção 8 apresenta a Terceira Lei da Mudança de Comportamento ao focar na redução sistemática do atrito para a consolidação de hábitos. Revela-se que a frequência das repetições é o catalisador neurológico essencial para a automação, superando o mero decurso do tempo. Com a Regra dos Dois Minutos, a simplificação drástica das tarefas impede que o perfeccionismo bloqueie o início da ação.",
+    "A inversão da Terceira Lei estabelece que tornar os maus hábitos difíceis é a chave para interromper comportamentos indesejados. O uso de dispositivos de compromisso e a automação por tecnologia criam barreiras físicas e mentais entre o impulso e a ação. Ao aumentar o atrito para as tentações, você protege suas metas contra decisões impulsivas e garante foco contínuo.",
+    "A Quarta Lei enfatiza a necessidade de recompensas imediatas para consolidar comportamentos diários. O uso de sinalizadores visuais de progresso e a aplicação da regra de nunca falhar duas vezes mantêm a motivação viva. Associar o cumprimento do sistema a uma satisfação presente garante a permanência dos novos hábitos a longo prazo.",
+    "A seção 11 detalha o uso de contratos de hábitos e parceiros de responsabilidade para tornar as consequências de uma falha imediatas e públicas. Explica como a pressão social positiva e penalidades reais combatem o desconto hiperbólico do cérebro. Mostra que o compromisso externo sustenta a disciplina quando a motivação interna falha.",
+    "A maestria não exige grandes saltos, mas a constância inabalável nas pequenas ações diárias. Quando você constrói sistemas em vez de perseguir metas, transforma sua identidade de dentro para fora. No fim das contas, melhorias de um por cento não mudam apenas o seu dia; elas moldam silenciosamente quem você se torna."
+  ]
+}

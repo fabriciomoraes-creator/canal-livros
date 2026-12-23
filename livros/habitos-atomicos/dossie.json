@@ -1,0 +1,185 @@
+{
+  "autor": "James Clear",
+  "ano": "2018",
+  "ficcao": false,
+  "dominio_publico": false,
+  "tese": "Pequenas mudanças diárias de 1% acumulam-se através do juros compostos dos hábitos, gerando resultados extraordinários a longo prazo quando o foco muda dos alvos para os sistemas e para a identidade.",
+  "ficha": {
+    "autor_bio": "James Clear é um escritor e palestrante norte-americano especializado em hábitos, tomada de decisão e melhoria contínua. Ficou mundialmente conhecido após transformar seu boletim informativo sobre produtividade em um dos livros mais vendidos do século.",
+    "lancamento": "Lançado em 2018 nos Estados Unidos pela editora Avery.",
+    "no_brasil": "Publicado no Brasil pela Editora Alta Life.",
+    "impacto": "Mais de 15 milhões de cópias vendidas mundialmente, traduzido para mais de 50 idiomas e mantido por anos nas listas de mais vendidos do The New York Times.",
+    "quem_recomenda": [
+      "Empresários",
+      "Atletas olímpicos",
+      "Treinadores de equipes esportivas de alto rendimento"
+    ],
+    "curiosidades": [
+      "O autor sofreu um grave acidente na infância jogando beisebol que lesionou seu cérebro, e o processo de recuperação o levou a estudar o poder das pequenas rotinas.",
+      "O conceito central baseia-se na biologia comportamental e na psicologia cognitiva aplicadas de forma prática.",
+      "O livro popularizou a regra dos dois minutos e o conceito de empilhamento de hábitos."
+    ]
+  },
+  "mapa": [
+    {
+      "titulo": "O Poder Surpreendente dos Hábitos Atômicos",
+      "essencia": "Melhorar 1% a cada dia gera uma transformação gigantesca ao longo do tempo devido aos juros compostos do comportamento.",
+      "pontos": [
+        "A regra do 1% diário",
+        "O impacto do tempo como multiplicador do sucesso ou do fracasso",
+        "Onde os hábitos se escondem no cotidiano"
+      ],
+      "exemplo": "Uma aeronave que muda a rota no manche apenas um grau para o lado acaba pousando em um destino completamente diferente a milhares de quilômetros.",
+      "por_que_importa": "Esclarece por que pequenas escolhas sem impacto aparente hoje determinam onde você estará daqui a dez anos."
+    },
+    {
+      "titulo": "Sistemas em Vez de Metas",
+      "essencia": "Metas servem para definir uma direção, mas os sistemas são os verdadeiros responsáveis pelo progresso real.",
+      "pontos": [
+        "Vencedores e perdedores têm exatamente as mesmas metas",
+        "Alcançar um objetivo altera a vida apenas por um momento",
+        "Metas reduzem a felicidade ao criar um estado de ansiedade perpétua até a conquista"
+      ],
+      "exemplo": "Limpar um quarto bagunçado resolve o problema temporariamente; mudar o sistema que gera a bagunça mantém o quarto limpo para sempre.",
+      "por_que_importa": "Ensina a focar na rotina diária em vez de sofrer pela distância do objetivo final."
+    },
+    {
+      "titulo": "Mudança Baseada em Identidade",
+      "essencia": "A verdadeira mudança de comportamento é uma mudança de identidade, não apenas de resultados.",
+      "pontos": [
+        "As três camadas da mudança: resultados, processos e identidade",
+        "O perigo de focar no que você quer alcançar em vez de quem deseja se tornar",
+        "Cada ação é um voto para o tipo de pessoa que você quer ser"
+      ],
+      "exemplo": "Duas pessoas recusando um cigarro: uma diz 'não obrigado, estou tentando parar', enquanto a outra diz 'não obrigado, eu não sou fumante'.",
+      "por_que_importa": "Elimina a resistência interna fazendo com que o novo hábito seja uma expressão natural de quem você é."
+    },
+    {
+      "titulo": "O Ciclo do Hábito",
+      "essencia": "Todo comportamento automatizado passa por quatro etapas biológicas: Estímulo, Desejo, Resposta e Recompensa.",
+      "pontos": [
+        "O estímulo aciona a atenção do cérebro",
+        "O desejo fornece a motivação para agir",
+        "A resposta é a execução do hábito propriamente dito",
+        "A recompensa satisfaz o desejo e ensina o cérebro a repetir a ação"
+      ],
+      "exemplo": "O som da notificação no celular (estímulo), a curiosidade (desejo), olhar a tela (resposta) e a sensação de novidade (recompensa).",
+      "por_que_importa": "Fornece a estrutura exata para diagnosticar qualquer comportamento humano e alterá-lo conscientemente."
+    },
+    {
+      "titulo": "A Primeira Lei: Torne Claro",
+      "essencia": "Para criar um novo hábito, é preciso tornar os gatilhos no ambiente visíveis e explícitos.",
+      "pontos": [
+        "O mapa de hábitos e a conscientização da rotina atual",
+        "A intenção de implementação: definir exatamente quando e onde agir",
+        "Empilhamento de hábitos: ancorar uma nova ação em um hábito já consolidado"
+      ],
+      "exemplo": "Colocar um livro exatamente sobre o travesseiro de manhã para garantir a leitura antes de dormir.",
+      "por_que_importa": "Remove a ambiguidade e a dependência da memória para executar ações desejadas."
+    },
+    {
+      "titulo": "O Ambiente É a Força Invisível",
+      "essencia": "O contexto ao seu redor molda suas escolhas mais do que a sua própria força de vontade.",
+      "pontos": [
+        "Pessoas com grande autocontrole apenas passam menos tempo em situações tentadoras",
+        "Criar pistas ambientais claras para bons hábitos",
+        "Ocultar as pistas dos maus hábitos para eliminá-los"
+      ],
+      "exemplo": "Esconder o controle da televisão na gaveta e deixar uma fruteira no centro da mesa da cozinha.",
+      "por_que_importa": "Facilita decisões corretas ao projetar um ambiente que trabalha a seu favor."
+    },
+    {
+      "titulo": "A Segunda Lei: Torne Atraente",
+      "essencia": "Quanto mais atraente for uma oportunidade, maior a probabilidade de ela se transformar em hábito.",
+      "pontos": [
+        "O papel do pico de dopamina na antecipação da recompensa",
+        "Agrupamento de tentações: juntar uma ação necessária com uma ação desejada",
+        "A influência das normas sociais (a família, os muitos e os poderosos)"
+      ],
+      "exemplo": "Só ouvir seu podcast favorito enquanto corre na esteira da academia.",
+      "por_que_importa": "Aumenta a motivação inicial conectando deveres difíceis a fontes imediatas de prazer."
+    },
+    {
+      "titulo": "A Terceira Lei: Torne Fácil",
+      "essencia": "Reduzir o atrito associado a bons comportamentos faz com que a execução exija o mínimo de esforço.",
+      "pontos": [
+        "A lei do menor esforço na biologia humana",
+        "A importância da quantidade de repetições versus o tempo investido",
+        "A Regra dos 2 Minutos para combater a procrastinação"
+      ],
+      "exemplo": "Reduzir o hábito de 'ler um livro inteiro' para apenas 'ler uma página por dia'.",
+      "por_que_importa": "Impede que o perfeccionismo e a sobrecarga paralisem o início das ações."
+    },
+    {
+      "titulo": "Inversão da Terceira Lei: Torne Difícil",
+      "essencia": "Aumentar o atrito para maus comportamentos reduz a chance de eles ocorrerem.",
+      "pontos": [
+        "Uso de dispositivos de compromisso para travar escolhas futuras",
+        "Automação de decisões por meio da tecnologia",
+        "Aumentar o número de passos necessários para cair em tentações"
+      ],
+      "exemplo": "Desconectar o roteador da internet e entregar a senha a outra pessoa durante momentos de trabalho focado.",
+      "por_que_importa": "Protege suas intenções contra impulsos de momento."
+    },
+    {
+      "titulo": "A Quarta Lei: Torne Satisfatório",
+      "essencia": "O que é recompensado imediatamente é repetido; o que é punido imediatamente é evitado.",
+      "pontos": [
+        "A incompatibilidade entre recompensas imediatas e atrasadas no cérebro humano",
+        "O rastreamento de hábitos e a satisfação de marcar um 'X' no calendário",
+        "Nunca quebrar a corrente: a regra de não falhar duas vezes seguidas"
+      ],
+      "exemplo": "Mover um clipe de papel de um pote para o outro a cada ligação de vendas realizada no dia.",
+      "por_que_importa": "Garante a retenção do comportamento a longo prazo ao associar o progresso a um prazer presente."
+    },
+    {
+      "titulo": "Contratos de Hábitos e Parceiros de Responsabilidade",
+      "essencia": "Tornar as consequências de uma falha públicas e imediatas previne o desleixo com as próprias regras.",
+      "pontos": [
+        "O impacto de saber que alguém está observando suas ações",
+        "Criar contratos sociais com custos bem definidos para descumprimentos",
+        "Transformar o custo da preguiça em algo doloroso no presente"
+      ],
+      "exemplo": "Assinar um acordo estipulando o pagamento de uma quantia em dinheiro ao seu parceiro toda vez que faltar ao treino.",
+      "por_que_importa": "Utiliza a pressão social positiva para manter a disciplina em momentos de desmotivação."
+    },
+    {
+      "titulo": "Táticas Avançadas: Genética, Talentos e a Regra de Cachinhos Dourados",
+      "essencia": "Alinhar seus hábitos aos seus talentos naturais e manter o desafio no limite das suas capacidades maximiza os resultados.",
+      "pontos": [
+        "Escolher o jogo certo onde as probabilidades jogam a seu favor",
+        "A Regra de Cachinhos Dourados: trabalhar em tarefas que não são nem fáceis demais nem difíceis demais",
+        "O perigo do tédio no caminho da maestria"
+      ],
+      "exemplo": "Um atleta alto focar no basquete enquanto um atleta baixo foca na ginástica olímpica.",
+      "por_que_importa": "Sustenta o alto rendimento ao evitar a frustração de remar contra a própria natureza e a apatia do progresso sem desafio."
+    }
+  ],
+  "licoes": [
+    "Foque em melhorar 1% a cada dia em vez de buscar transformações radicais repentinas.",
+    "Mude o foco dos objetivos finais para a construção de sistemas sustentáveis diários.",
+    "Mude sua mentalidade focado na sua identidade: decida quem quer ser e prove isso com pequenas vitórias diárias.",
+    "Aplique a Regra dos 2 Minutos para simplificar o início de qualquer nova rotina.",
+    "Projete seu ambiente físico e digital para tornar bons hábitos inevitáveis e maus hábitos difíceis."
+  ],
+  "historias": [
+    {
+      "artigo_wikipedia_en": "LeBron James",
+      "conexao": "O atleta investe milhões de dólares e horas diárias no cuidado do próprio corpo por meio de rotinas rigorosas e contínuas de recuperação, alimentação e treino, provando a tese do livro de que a excelência a longo prazo é o resultado direto da manutenção consistente de pequenos sistemas diários."
+    },
+    {
+      "artigo_wikipedia_en": "Donald Trump's disclosures of classified information",
+      "conexao": "Os incidentes repetidos de manuseio negligente de documentos governamentais sigilosos ilustram a tese do livro sobre como o descuido constante em pequenas rotinas de trabalho gera vulnerabilidades sistêmicas acumuladas com sérias consequências ao longo do tempo."
+    },
+    {
+      "artigo_wikipedia_en": "Presidential Records Act",
+      "conexao": "A lei exemplifica a aplicação direta da Terceira e da Quarta Leis do livro ao tentar estabelecer protocolos sistemáticos obrigatórios para garantir a preservação de dados e registros institucionais, reduzindo a dependência da vontade individual de cada gestão."
+    }
+  ],
+  "fontes_livro": [
+    "https://pt.wikipedia.org/wiki/Divulga%C3%A7%C3%B5es_de_informa%C3%A7%C3%B5es_confidenciais_por_Donald_Trump",
+    "https://en.wikipedia.org/wiki/Donald_Trump%27s_disclosures_of_classified_information",
+    "https://pt.wikipedia.org/wiki/LeBron_James",
+    "https://en.wikipedia.org/wiki/LeBron_James"
+  ]
+}
