@@ -1404,6 +1404,39 @@
     "escolhido": 0,
     "limite": "2026-12-21T20:00:00-03:00",
     "status": "escolhido",
-    "slug": "habitos-atomicos"
+    "slug": "habitos-atomicos",
+    "roteiro_tentativa": "2026-12-23T00:16:50.210327-03:00"
+  },
+  {
+    "id": "2026-12-25",
+    "data_video": "2026-12-25",
+    "tema": "História, estratégia e grandes ideias",
+    "publico": "curiosos por história e estratégia",
+    "opcoes": [
+      {
+        "titulo": "Armas, Germes e Aço",
+        "autor": "Jared Diamond",
+        "por_que": "Best-seller global e extremamente pesquisado no Brasil por explicar os fatores geográficos e ambientais que moldaram o destino das civilizações.",
+        "historia_real": "A conquista do Império Inca por Francisco Pizarro em Cajamarca, onde um pequeno grupo de espanhóis derrotou milhares de nativos devido à tecnologia, armas e germes.",
+        "da_fila": false
+      },
+      {
+        "titulo": "Rápido e Devagar: Duas Formas de Pensar",
+        "autor": "Daniel Kahneman",
+        "por_que": "Um dos livros de não-ficção mais buscados da última década, essencial para entender vieses cognitivos e tomadas de decisão estratégicas.",
+        "historia_real": "O desastre do reator nuclear de Chernobyl em 1986, provocado por uma sucessão de vieses de confirmação, excesso de confiança e erros de julgamento dos operadores.",
+        "da_fila": false
+      },
+      {
+        "titulo": "A Origem das Espécies",
+        "autor": "Charles Darwin",
+        "por_que": "Clássico em domínio público altamente pesquisado que estabeleceu a ideia de adaptação e evolução, conceito central para estratégia e sobrevivência.",
+        "historia_real": "A viagem do HMS Beagle e a observação dos tentilhões nas Ilhas Galápagos, que levou à formulação da teoria da seleção natural.",
+        "da_fila": false
+      }
+    ],
+    "escolhido": null,
+    "limite": "2026-12-23T20:00:00-03:00",
+    "status": "opcoes_enviadas"
   }
 ]
