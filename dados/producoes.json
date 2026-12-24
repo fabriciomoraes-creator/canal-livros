@@ -1403,7 +1403,7 @@
     ],
     "escolhido": 0,
     "limite": "2026-12-21T20:00:00-03:00",
-    "status": "aguardando_aprovacao",
+    "status": "aprovado",
     "slug": "habitos-atomicos",
     "roteiro_tentativa": "2026-12-23T00:16:50.210327-03:00",
     "inicio": "2026-12-23T11:07:07.485456-03:00",
