@@ -1403,7 +1403,7 @@
     ],
     "escolhido": 0,
     "limite": "2026-12-21T20:00:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "slug": "habitos-atomicos",
     "roteiro_tentativa": "2026-12-23T00:16:50.210327-03:00",
     "inicio": "2026-12-23T11:07:07.485456-03:00",
@@ -1484,7 +1484,20 @@
         }
       ],
       "comentario": "A maioria das pessoas falha porque tenta mudar focando apenas nos resultados, ignorando a identidade e o ambiente. Qual é o pequeno ajuste que você poderia fazer hoje mesmo no seu espaço físico para facilitar a sua rotina?"
-    }
+    },
+    "youtube": "fazLLnIyQpY",
+    "link_na_descricao": false,
+    "shorts_ids": [
+      "_GfzdkM6g6A",
+      "VPwLPPhdW9w",
+      "vBEWM-IpMAo"
+    ],
+    "shorts": [
+      "_GfzdkM6g6A",
+      "VPwLPPhdW9w",
+      "vBEWM-IpMAo"
+    ],
+    "publica_em": "2026-12-24T14:19:07.444861-03:00"
   },
   {
     "id": "2026-12-25",
