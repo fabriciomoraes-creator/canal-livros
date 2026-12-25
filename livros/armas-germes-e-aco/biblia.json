@@ -1,0 +1,75 @@
+{
+  "personagens": [
+    {
+      "id": "p1",
+      "nome": "Yali",
+      "papel": "Líder político da Papua-Nova Guiné (década de 1970)",
+      "ficha": "A 40-year-old Papua New Guinean man with dark skin, short curly black hair, expressive brown eyes, wearing a simple light beige short-sleeved cotton shirt and dark shorts.",
+      "seed": 1586365804
+    },
+    {
+      "id": "p2",
+      "nome": "Pesquisador",
+      "papel": "Representação visual do cientista/autor em campo",
+      "ficha": "A 35-year-old Caucasian man with short light brown hair, wearing broad wire-rimmed glasses, a khaki short-sleeved safari shirt, dark beige trousers, and a leather strap field bag.",
+      "seed": 638573622
+    },
+    {
+      "id": "p3",
+      "nome": "Francisco Pizarro",
+      "papel": "Conquistador espanhol (1532)",
+      "ficha": "A 54-year-old Spanish conquistador with weather-beaten light skin, a dark graying beard and mustache, wearing steel breastplate armor over a padded dark red doublet, with a heavy steel sword at his belt.",
+      "seed": 144998632
+    },
+    {
+      "id": "p4",
+      "nome": "Atahualpa",
+      "papel": "Imperador Inca (1532)",
+      "ficha": "A 35-year-old Inca Emperor with copper-toned skin, strong jawline, black hair wrapped in a royal fringed headband (mascapaycha), wearing a finely woven patterned tunic of gold and crimson alpaca wool, with gold ear spools.",
+      "seed": 1908129469
+    },
+    {
+      "id": "p5",
+      "nome": "Zheng He",
+      "papel": "Almirante chinês da Dinastia Ming (século XV)",
+      "ficha": "A 50-year-old Chinese admiral with stern features, wearing a high-ranking Ming Dynasty dark blue silk robe with golden dragon embroidery, and a black official tall cap.",
+      "seed": 1786276287
+    }
+  ],
+  "cenarios": [
+    {
+      "id": "s1",
+      "nome": "Praia de Papua-Nova Guiné (1972)",
+      "ficha": "Tropical coastline in Papua New Guinea, vibrant blue ocean, palm trees leaning over white sand under clear bright daylight."
+    },
+    {
+      "id": "s2",
+      "nome": "Praça Central de Cajamarca (1532)",
+      "ficha": "Stone courtyard square of Cajamarca surrounded by trapezoidal Inca stone buildings under overcast high-altitude Andean skies."
+    },
+    {
+      "id": "s3",
+      "nome": "Crescente Fértil Antigo (8000 a.C.)",
+      "ficha": "Arid Mesopotamian valley landscape with golden wild wheat fields, mud-brick shelters, and distant barren limestone hills."
+    },
+    {
+      "id": "s4",
+      "nome": "Porto Imperial Chinês (Século XV)",
+      "ficha": "Busy Ming Dynasty harbor dock with massive wooden treasure ships, intricate wooden pagodas, and silk banners."
+    }
+  ],
+  "ja_contado": [
+    "A pergunta do líder papoal Yali expõe a enorme disparidade de riqueza e tecnologia acumulada entre as civilizações humanas. O roteiro rejeita categoricamente qualquer explicação biológica ou racial para o progresso desigual das sociedades. A análise estabelece que o ponto de partida da humanidade era idêntico há 13 mil anos, transferindo o foco do debate para os fatores ambientais e biogeográficos.",
+    "Por volta de 11.000 a.C., todos os continentes partiam de condições técnicas parecidas como caçadores-coletores. Contudo, a extinção da megafauna na América e na Austrália eliminou precocemente grandes mamíferos cruciais para futura tração e transporte. Esse desfecho ecológico inicial desequilibrou profundamente as ferramentas disponíveis para o nascimento das futuras civilizações.",
+    "A transição da caça para o cultivo de cereais permitiu densidades demográficas incomparavelmente maiores e a criação de estoques duradouros de grãos secos. Ao liberar parcelas inteiras da população da tarefa diária de obter comida, esse excedente alimentar sustentou os primeiros especialistas em tecnologia, metalurgia, burocracia e guerra. Essa nova engrenagem social fincou as bases para a emergência das cidades e das estruturas políticas complexas que moldaram o mundo moderno.",
+    "A agricultura despontou rapidamente em certas regiões porque a natureza distribuiu de forma desigual plantas silvestres nutritivas e de fácil manejo, como o trigo e a cevada na Eurásia. Em contraste, populações na América e na Oceania enfrentaram espécies como o teosinto e o taro, que exigiam milênios de modificação ou estragavam com facilidade. Essa disparidade botânica nativa garantiu uma vantagem civilizatória monumental aos primeiros sem depender de talentos individuais.",
+    "A seção 5 demonstra como o princípio de Anna Karenina regeu a domesticação animal, exigindo um conjunto estrito de traços biológicos para que uma espécie pudesse ser aproveitada pelo ser humano. Mostra-se que a quase totalidade das poucas espécies domesticáveis da Terra estava concentrada na Eurásia, enquanto outros continentes ficaram presos a animais indomáveis como as cebras. Com isso, comprova-se que a ausência de cavalarias e arados fora da Eurásia foi resultado direto de barreiras ecológicas, e não de limitações culturais.",
+    "A orientação horizontal do continente eurasiano permitiu a rápida difusão de plantios e rebanhos pela mesma faixa climática e de iluminação. Nas Américas e na África, o eixo vertical impôs barreiras ecológicas severas que atrasaram o intercâmbio de inovações vitais por milênios. Assim, a própria geometria continental moldou o ritmo do avanço tecnológico e demográfico entre os hemisférios.",
+    "A convivência prolongada com animais domésticos em vilas e cidades densas transformou a Eurásia em uma incubadora de epidemias mortais, criando uma forte imunidade coletiva ao longo dos séculos. Populações isoladas nas Américas e na Oceania, que não domesticaram grandes rebanhos de curral, careciam inteiramente de defesas biológicas contra esses germes. Quando os continentes colidiram, foram os vírus e as bactérias invisíveis, e não o confronto militar isolado, que dizimaram grande parte das civilizações nativas.",
+    "A seção 8 detalha como a escrita e a burocracia surgiram exclusivamente em sociedades com grandes excedentes agrícolas para gerenciar estoques e cobrança de impostos. Mostra-se que a invenção autônoma do registro escrito foi um feito raríssimo, propagado para outras regiões principalmente por cópia e adaptação através de redes de comércio. Isso evidencia que o desenvolvimento da tecnologia da informação dependeu diretamente da densidade populacional e do acúmulo econômico dos estados centralizados.",
+    "A tecnologia humana progride como um processo cumulativo acelerado por densas redes populacionais e trocas culturais constantes. O trágico caso da Tasmânia demonstra que o isolamento geográfico extremo pode levar uma sociedade a perder ferramentas e técnicas já dominadas. Com isso, fica evidente que o poder técnico de uma civilização depende de sua conectividade geográfica, e não da genialidade genética de seus indivíduos.",
+    "O confronto direto em Cajamarca exemplifica como milênios de assimetria geográfica e biológica culminaram na rápida conquista das Américas. A combinação letal de armas de aço, cavalaria, escrita e doenças prévias dizimou a capacidade de resistência do Império Inca. O evento demonstra que a colisão entre continentes foi decidida pelas vantagens materiais acumuladas, e não por capacidades individuais.",
+    "A seção 11 analisa o papel dos limites ecológicos no desenvolvimento da Austrália e da África. Mostra como a aridez australiana impediu a agricultura, enquanto a expansão Bantu reorganizou o continente africano com metalurgia e plantas tropicais. Por fim, evidencia como o clima mediterrâneo do sul da África facilitou a colonização europeia, reforçando que os padrões biogeográficos operam uniformemente em todo o planeta.",
+    "A fragmentação geográfica da Europa gerou uma competição ininterrupta entre estados que impulsionou o avanço tecnológico e naval. A China, embora altamente desenvolvida, teve sua expansão paralisada pela centralização política em uma vasta planície unificada. Isso demonstra que as estruturas geográficas moldam não apenas a produção de recursos, mas a própria organização do poder e da inovação no mundo."
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "autor": "Jared Diamond",
+  "ano": "1997",
+  "ficcao": false,
+  "dominio_publico": false,
+  "tese": "As diferenças de poder e tecnologia entre as sociedades humanas não surgiram de superioridade genética ou intelectual, mas de desigualdades ambientais e geográficas — como a disponibilidade de plantas e animais domesticáveis e a orientação dos continentes — que aceleraram a agricultura, o crescimento populacional, as tecnologias e a imunidade a germes.",
+  "ficha": {
+    "autor_bio": "Jared Diamond é um polímata norte-americano, cientista, historiador e professor de geografia na UCLA. Com formação original em bioquímica e fisiologia, destacou-se pela capacidade de cruzar biologia evolutiva, ecologia, antropologia e história ambiental.",
+    "lancamento": "1997, publicado originalmente pela W. W. Norton & Company nos Estados Unidos.",
+    "no_brasil": "Publicado no Brasil pela Editora Record (primeira edição em 2001; nova edição em 2017).",
+    "impacto": "Vencedor do Prêmio Pulitzer em 1998 e do Prêmio Aventis de melhor livro científico. Traduzido para 33 idiomas, transformou-se em um dos livros de divulgação científica mais vendidos do mundo e foi adaptado para um documentário da National Geographic Society em 2005.",
+    "quem_recomenda": [
+      "National Geographic Society",
+      "PBS (Public Broadcasting Service)"
+    ],
+    "curiosidades": [
+      "O título alternativo planejado pelo autor era 'Uma breve história sobre todos nos últimos 13.000 anos'.",
+      "O gatilho para a escrita do livro foi uma conversa real de Diamond com Yali, um político da Papua-Nova Guiné, na praia em 1972.",
+      "O autor formula o 'Princípio de Anna Karenina' para explicar por que a maioria dos grandes mamíferos selvagens nunca pôde ser domesticada."
+    ]
+  },
+  "mapa": [
+    {
+      "titulo": "A Pergunta de Yali",
+      "essencia": "A disparidade de riqueza e tecnologia entre continentes não decorre de capacidade genética humana, mas sim do ponto de partida biogeográfico das populações após a última Era do Gelo.",
+      "pontos": [
+        "O encontro na praia da Papua-Nova Guiné e o questionamento sobre a origem da produção material",
+        "A rejeição categórica de explicações raciais ou de inteligência inata para o progresso das civilizações",
+        "A virada metodológica: analisar a evolução das sociedades humanas nos últimos 13 mil anos como um experimento natural"
+      ],
+      "exemplo": "A conversa na praia onde Yali pergunta por que os europeus acumularam tantos bens de consumo enquanto os nativos da ilha tinham tão pouco.",
+      "por_que_importa": "Desmonta preconceitos raciais e força a análise de fatores estruturais e ambientais na história humana."
+    },
+    {
+      "titulo": "A Linha de Partida Global",
+      "essencia": "Até 11.000 a.C., todos os continentes abrigavam sociedades caçadoras-coletoras com níveis tecnológicos equivalentes, mas com dotações ecológicas brutalmente desiguais.",
+      "pontos": [
+        "A colonização inicial dos continentes pelos seres humanos modernos",
+        "A megafauna das Américas e da Austrália exterminada logo após a chegada humana",
+        "A perda precoce de grandes mamíferos na América do Norte e Austrália privou essas regiões de futuros animais de tração"
+      ],
+      "exemplo": "O desaparecimento dos cavalos e camelo-americanos no final do Pleistoceno, deixando os futuros habitantes das Américas sem grandes animais domesticáveis.",
+      "por_que_importa": "Mostra como eventos ocorridos há mais de dez mil anos condicionaram as ferramentas disponíveis para as futuras civilizações."
+    },
+    {
+      "titulo": "O Poder do Excedente Agrícola",
+      "essencia": "A transição da caça para a agricultura foi o motor primário da civilização, permitindo estocar alimentos e sustentar especialistas que não plantavam.",
+      "pontos": [
+        "A produção de alimentos gera densidade demográfica ordens de grandeza maior que a caça",
+        "O estoque de grãos secos permite a criação de excedente alimentar duradouro",
+        "O excedente possibilita a emergência de burocratas, inventores, soldados profissionais e reis"
+      ],
+      "exemplo": "Um agricultor cultivando cereais armazenáveis alimentando dezenas de especialistas, enquanto o caçador precisa dedicar todo o seu dia para conseguir alimento imediato.",
+      "por_que_importa": "Explica como o controle do alimento criou as bases para a complexidade política e a divisão do trabalho nas sociedades modernas."
+    },
+    {
+      "titulo": "A Loteria dos Grãos",
+      "essencia": "Certas regiões do planeta receberam uma variedade imensamente superior de plantas selvagens ricas em nutrientes e fáceis de cultivar.",
+      "pontos": [
+        "A Crescente Fértil abrigava trigo e cevada, grãos ricos em proteína e fáceis de semear",
+        "Cereais e leguminosas da Eurásia eram ideais para armazenamento e cultivo em larga escala",
+        "Outras regiões dependiam de raízes ou frutos de baixo teor proteico e de difícil conservação"
+      ],
+      "exemplo": "A comparação entre o valor nutritivo do trigo do Oriente Médio e a dificuldade de cultivo inicial do milho silvestre (teosinto) nas Américas.",
+      "por_que_importa": "Demonstra que a agricultura bem-sucedida dependeu da disponibilidade inicial da flora nativa, não da engenhosidade dos agricultores."
+    },
+    {
+      "titulo": "O Princípio de Anna Karenina e os Animais",
+      "essencia": "Para um animal ser domesticado, precisa preencher dezenas de critérios biológicos; a falha em um único critério inviabiliza o processo.",
+      "pontos": [
+        "Das 148 espécies de grandes mamíferos terrestres, apenas 14 foram domesticadas na história",
+        "Treze dessas catorze espécies eram nativas exclusivamente da Eurásia",
+        "Critérios eliminatórios: dieta eficiente, crescimento rápido, reprodução em cativeiro, temperamento dócil e estrutura social hierárquica"
+      ],
+      "exemplo": "As cebras africanas, que apesar de parecidas com cavalos, possuem temperamento agressivo e mordida inquebrável, tornando sua domesticação impossível.",
+      "por_que_importa": "Revela a razão biológica pela qual certos continentes nunca desenvolveram cavalaria ou transporte de tração animal."
+    },
+    {
+      "titulo": "Eixos Continentes: Leste-Oeste versus Norte-Sul",
+      "essencia": "A orientação geográfica do continente eurasiano no sentido leste-oeste facilitou a expansão rápida de culturas, animais e ideias pela mesma faixa de latitude.",
+      "pontos": [
+        "Mesma latitude significa clima, temperatura, ciclo de iluminação e vegetação semelhantes",
+        "Sementes e gado da Crescente Fértil propagaram-se rapidamente da Espanha à Índia",
+        "Nas Américas e na África, o eixo norte-sul impôs barreiras de biomas e climas tropicais que travaram as invenções"
+      ],
+      "exemplo": "O cultivo do trigo caminhando rapidamente pela Eurásia na mesma latitude, enquanto o milho demorou milênios para subir do México até a América do Norte.",
+      "por_que_importa": "Ilustra como a geometria do planeta impacta diretamente a velocidade de difusão de tecnologias e inovações."
+    },
+    {
+      "titulo": "Os Germes Mortais da Conquista",
+      "essencia": "A convivência milenar dos eurasianos com animais de curral gerou doenças epidêmicas letais e, ao mesmo tempo, deu a eles imunidade genética.",
+      "pontos": [
+        "Varíola, sarampo e gripe evoluíram a partir de vírus presentes no gado, porcos e aves domésticas",
+        "Cidades densas na Eurásia funcionaram como incubadoras de imunidade populacional contínua",
+        "Populações isoladas das Américas e da Oceania não tinham defesas biológicas contra esses germes"
+      ],
+      "exemplo": "Os vírus europeus dizimando até 90% das populações nativas americanas antes mesmo de qualquer confronto militar direto.",
+      "por_que_importa": "Esclarece por que o fator biológico imperceptível destruiu civilizações inteiras mais rápido do que qualquer exército."
+    },
+    {
+      "titulo": "A Invenção da Escrita e da Burocracia",
+      "essencia": "A escrita surgiu para atender às necessidades administrativas de armazenamento de alimentos e cobrança de impostos em estados centralizados.",
+      "pontos": [
+        "A escrita independente surgiu em raríssimos centros de produção agrícola abundante",
+        "A difusão do alfabeto ocorreu por cópia da ideia ou adaptação de modelos vizinhos",
+        "Sociedades isoladas sem rotas comerciais fluidas raramente desenvolveram registros manuscritos"
+      ],
+      "exemplo": "As tábuas de argila da Mesopotâmia usadas inicialmente para contabilizar sacos de grãos e cabeças de gado cobradas pelo Estado.",
+      "por_que_importa": "Mostra que a tecnologia da informação histórica dependeu do acúmulo econômico e da necessidade de controle social."
+    },
+    {
+      "titulo": "A Tecnologia como Bola de Neve",
+      "essencia": "A invenção tecnológica é um processo cumulativo impulsionado pela densidade populacional, pela competição e pela facilidade de trocas culturais.",
+      "pontos": [
+        "A maioria das inovações é fruto do aprimoramento contínuo de ideias importadas, não de gênios isolados",
+        "Grandes populações conectadas geram mais inventores e mantêm tecnologias vivas sem perdas",
+        "O isolamento geográfico de uma sociedade pode levá-la a perder tecnologias cruciais já conquistadas"
+      ],
+      "exemplo": "Os habitantes da Tasmânia, que após ficarem isolados do continente australiano, perderam a capacidade de produzir ferramentas de osso e roupas de frio.",
+      "por_que_importa": "Explica que a força tecnológica de uma sociedade depende do tamanho da sua rede de conexões e trocas."
+    },
+    {
+      "titulo": "O Encontro em Cajamarca",
+      "essencia": "O confronto direto entre espanhóis e incas expôs dramaticamente o efeito acumulado de milênios de vantagens biológicas, materiais e institucionais.",
+      "pontos": [
+        "Pizarro liderou um grupo reduzido equipado com armaduras de aço, espadas, cavalos e armas de fogo",
+        "A tradição escrita europeia permitiu o conhecimento prévio de estratégias de conquista",
+        "A divisão do império Inca enfraquecido por epidemias prévias facilitou a captura do imperador Atahualpa"
+      ],
+      "exemplo": "O embate de 1532 na praça de Cajamarca, onde poucas dezenas de cavaleiros armados com aço derrotaram milhares de guerreiros incas.",
+      "por_que_importa": "Demonstra o ponto de culminação onde armas, germes e aço decidiram o destino de dois continentes em poucas horas."
+    },
+    {
+      "titulo": "A Divisão da África e da Austrália",
+      "essencia": "A história da ocupação humana no hemisfério sul reflete como os limites ecológicos impediram a expansão de certas sociedades enquanto favoreceram outras.",
+      "pontos": [
+        "A Austrália permaneceu sem agricultura devido à aridez extrema e ausência de plantas e mamíferos domesticáveis",
+        "A expansão Bantu na África ocorreu graças à adoção de agricultura adaptada ao clima tropical e uso do ferro",
+        "O extremo sul africano foi facilmente ocupado por colonos devido à similaridade de clima com o Mediterrâneo"
+      ],
+      "exemplo": "A expansão dos agricultores Bantu varrendo os caçadores-coletores Khoisan da maior parte da África subsaariana.",
+      "por_que_importa": "Comprova que os mesmos padrões biogeográficos funcionaram de forma idêntica em diferentes continentes."
+    },
+    {
+      "titulo": "Por que a Europa e não a China?",
+      "essencia": "A fragmentação geográfica da Europa garantiu a competição constante entre estados, impedindo que um único governante sufocasse a inovação.",
+      "pontos": [
+        "A China, unificada por planícies e grandes rios, podia ser paralisada pela decisão de um único imperador",
+        "A Europa, dividida por cordilheiras e penínsulas, fomentava reinos concorrentes dispostos a financiar novas ideias",
+        "A competição balkanizada forçou a adoção rápida de tecnologias bélicas, navais e científicas"
+      ],
+      "exemplo": "O banimento chinês da frota oceânica de Zheng He que encerrou as navegações do país, enquanto Colombo pôde recorrer a vários reinos europeus até achar financiamento.",
+      "por_que_importa": "Oferece um modelo geográfico para entender a virada de poder político e econômico entre impérios na modernidade."
+    }
+  ],
+  "licoes": [
+    "As condições ambientais e geográficas do ponto de partida determinam as oportunidades e os limites iniciais do desenvolvimento de qualquer sociedade.",
+    "A inovação tecnológica é um processo cumulativo e de difusão: sociedades conectadas a redes amplas de trocas progridem exponencialmente mais rápido do que grupos isolados.",
+    "A produção e o estoque de excedente alimentar são os pré-requisitos fundamentais para qualquer estrutura social complexa, especializada e burocrática.",
+    "A fragmentação e a competição entre organizações impedem a paralisia decisória, estimulando a experimentação e a adoção contínua de novas ideias.",
+    "Fatores invisíveis e biológicos, como imunidade e ecologia local, costumam ter um impacto decisivo mais profundo na história do que táticas de confronto direto."
+  ],
+  "historias": [
+    {
+      "artigo_wikipedia_en": "Battle_of_Cajamarca",
+      "conexao": "O confronto épico em 1532 entre a expedição espanhola e o Império Inca é a ilustração central usada no livro para demonstrar o impacto direto das armas de aço, cavalos, registros escritos e doenças na conquista colonial."
+    },
+    {
+      "artigo_wikipedia_en": "Treasure_voyages",
+      "conexao": "As expedições da frota chinesa comandada por Zheng He no século XV exemplificam a tese do livro sobre como a unificação política sob uma única geografia pode paralisar a inovação de uma grande civilização quando o imperador proibiu a navegação."
+    },
+    {
+      "artigo_wikipedia_en": "Bantu_expansion",
+      "conexao": "A migração dos povos Bantu ao longo de milênios pela África demonstra o argumento de Diamond de que o domínio de culturas agrícolas e da metalurgia sobrepõe-se e substitui gradualmente as populações caçadoras-coletoras."
+    }
+  ],
+  "fontes_livro": [
+    "https://pt.wikipedia.org/wiki/Armas,_Germes_e_A%C3%A7o_-_Os_Destinos_das_Sociedades_Humanas",
+    "https://en.wikipedia.org/wiki/Guns,_Germs,_and_Steel",
+    "https://pt.wikipedia.org/wiki/Jared_Diamond",
+    "https://en.wikipedia.org/wiki/Jared_Diamond"
+  ]
+}
