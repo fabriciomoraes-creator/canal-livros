@@ -1529,7 +1529,7 @@
     ],
     "escolhido": 0,
     "limite": "2026-12-23T20:00:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "slug": "armas-germes-e-aco",
     "roteiro_tentativa": "2026-12-24T23:58:16.710228-03:00",
     "inicio": "2026-12-25T12:50:53.317164-03:00",
@@ -1602,7 +1602,20 @@
         }
       ],
       "comentario": "Se você pudesse ter nascido em qualquer região do planeta há 10 mil anos, qual geografia escolheria para garantir o futuro da sua tribo? A resposta da ciência pode te surpreender. Comente aqui qual foi a maior revelação deste livro para você!"
-    }
+    },
+    "youtube": "RLPaLlvXF94",
+    "link_na_descricao": true,
+    "shorts_ids": [
+      "uG3DD_8JaqA",
+      "lkGJQYshqf8",
+      "51wLriSKu5M"
+    ],
+    "shorts": [
+      "uG3DD_8JaqA",
+      "lkGJQYshqf8",
+      "51wLriSKu5M"
+    ],
+    "publica_em": "2026-12-26T08:25:55.690710-03:00"
   },
   {
     "id": "2026-12-28",
