@@ -1529,7 +1529,7 @@
     ],
     "escolhido": 0,
     "limite": "2026-12-23T20:00:00-03:00",
-    "status": "aguardando_aprovacao",
+    "status": "aprovado",
     "slug": "armas-germes-e-aco",
     "roteiro_tentativa": "2026-12-24T23:58:16.710228-03:00",
     "inicio": "2026-12-25T12:50:53.317164-03:00",
