@@ -1603,5 +1603,37 @@
       ],
       "comentario": "Se você pudesse ter nascido em qualquer região do planeta há 10 mil anos, qual geografia escolheria para garantir o futuro da sua tribo? A resposta da ciência pode te surpreender. Comente aqui qual foi a maior revelação deste livro para você!"
     }
+  },
+  {
+    "id": "2026-12-28",
+    "data_video": "2026-12-28",
+    "tema": "Liderança e gestão para executivos",
+    "publico": "líderes, gestores e executivos",
+    "opcoes": [
+      {
+        "titulo": "Comece pelo Porquê",
+        "autor": "Simon Sinek",
+        "por_que": "Termo extremamente pesquisado no YouTube por gestores que buscam alinhar propósito e cultura organizacional.",
+        "historia_real": "A corrida espacial da NASA nos anos 60 e o famoso discurso de John F. Kennedy que uniu toda a organização em torno de um único propósito.",
+        "da_fila": false
+      },
+      {
+        "titulo": "Empresas Feitas para Vencer",
+        "autor": "Jim Collins",
+        "por_que": "Um clássico absoluto da gestão, altamente buscado por executivos que querem entender a transição de empresas boas para excelentes.",
+        "historia_real": "A reviravolta histórica da Gillette sob a liderança de Coleman Mockler, superando tentativas de compra e transformando a empresa em uma gigante global.",
+        "da_fila": false
+      },
+      {
+        "titulo": "O Gestor Eficaz",
+        "autor": "Peter Drucker",
+        "por_que": "Considerado a bíblia da administração moderna, possui altíssimo volume de busca por conceitos de produtividade e tomada de decisão.",
+        "historia_real": "A reestruturação militar dos EUA liderada pelo General George C. Marshall durante a Segunda Guerra Mundial, focando nas forças dos seus comandantes.",
+        "da_fila": false
+      }
+    ],
+    "escolhido": null,
+    "limite": "2026-12-26T20:00:00-03:00",
+    "status": "opcoes_enviadas"
   }
 ]
