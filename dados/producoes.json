@@ -1650,8 +1650,9 @@
     "status": "produzindo",
     "slug": "o-gestor-eficaz",
     "roteiro_tentativa": "2026-12-27T23:45:29.783334-03:00",
-    "inicio": "2026-12-28T16:15:09.151558-03:00",
-    "falhou": false
+    "inicio": "2026-12-28T16:15:45.813110-03:00",
+    "falhou": true,
+    "shopee": {}
   },
   {
     "id": "2026-12-30",
