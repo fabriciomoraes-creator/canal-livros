@@ -1,0 +1,80 @@
+{
+  "personagens": [
+    {
+      "id": "p1",
+      "nome": "Executivo Tradicional",
+      "papel": "Protagonista conceitual representando o líder sobrecarregado que aprende a eficácia",
+      "ficha": "Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap.",
+      "seed": 58360888
+    },
+    {
+      "id": "p2",
+      "nome": "Alfred Sloan",
+      "papel": "Lendário presidente da General Motors retratado de perfil ou silhueta",
+      "ficha": "Elderly distinguished man in his late 60s, slender build, slicked-back silver hair, sharp angular jawline, severe focused gaze, wearing a dark navy tailored wool double-breasted 1940s suit, stiff white collared shirt, dark silk tie, seen mostly in profile or from behind.",
+      "seed": 1075387686
+    },
+    {
+      "id": "p3",
+      "nome": "Abraham Lincoln",
+      "papel": "Presidente histórico dos Estados Unidos nos exemplos sobre liderança por forças",
+      "ficha": "Tall, gaunt 50s historic statesman, deep-set weary eyes, prominent cheekbones, signature dark chin beard without mustache, unkempt dark hair, wearing a slightly weathered black Victorian frock coat, dark vest, and loose black bow tie.",
+      "seed": 1159205022
+    },
+    {
+      "id": "p4",
+      "nome": "Ulysses S. Grant",
+      "papel": "General da União na Guerra Civil Americana",
+      "ficha": "Stocky man in his early 40s, weathered suntanned skin, short trimmed brown beard and mustache, determined steely gaze, wearing a dusty Union Army dark blue wool officer's uniform coat with unbuttoned collar, brass buttons, and a slouch felt campaign hat pulled low.",
+      "seed": 1823837684
+    },
+    {
+      "id": "p5",
+      "nome": "Contador do Hospital",
+      "papel": "Trabalhador do conhecimento que redireciona seu foco para a contribuição externa",
+      "ficha": "Early 30s Hispanic man, neatly combed slick black hair, wire-rimmed round spectacles, thoughtful and attentive demeanor, wearing a light blue oxford shirt with rolled-up sleeves, dark grey trousers, suspended braces, and holding a thick paper binder.",
+      "seed": 1286042986
+    }
+  ],
+  "cenarios": [
+    {
+      "id": "s1",
+      "nome": "Gabinete Corporativo Clássico",
+      "ficha": "High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels."
+    },
+    {
+      "id": "s2",
+      "nome": "Sala de Reunião da Diretoria",
+      "ficha": "Grand corporate boardroom from the 1950s, immense polished mahogany oval conference table surrounded by leather swivel chairs, green felt blotters, glass water carafes, dim ambient ceiling cove lighting, smoke-tinted air, wall-mounted wooden presentation boards."
+    },
+    {
+      "id": "s3",
+      "nome": "Chão de Fábrica Industrial",
+      "ficha": "Cavernous 1960s manufacturing plant floor, giant metal conveyor belts, heavy stamping machinery, exposed steel ceiling girders with dramatic dusty light shafts pouring from industrial skylights, distant workers in blue canvas overalls."
+    },
+    {
+      "id": "s4",
+      "nome": "Tenda de Campanha Militar (1864)",
+      "ficha": "Dimly lit American Civil War military canvas tent, heavy fabric walls fluttering slightly, wooden folding table strewn with hand-drawn topographical maps and field telegraph tape, brass oil hurricane lanterns casting deep flickering shadows on rough wooden crates."
+    },
+    {
+      "id": "s5",
+      "nome": "Ala Administrativa do Hospital",
+      "ficha": "1960s hospital basement administrative office, pale mint green tile walls, humming fluorescent tube fixtures, metal filing cabinets lining the corridor, wooden desks covered in physical medical logs and ledger paper sheets."
+    }
+  ],
+  "ja_contado": [
+    "A primeira seção estabelece a distinção fundamental entre o trabalho braçal e o trabalho do conhecimento, demonstrando que esforço e inteligência não garantem impacto por si sós. Apresenta o dilema do profissional talentoso que permanece ineficaz ao polir tarefas irrelevantes em vez de mirar resultados concretos. Conclui definindo a eficácia como uma disciplina rigorosa e aprendível, alicerce necessário para qualquer impacto genuíno.",
+    "A rotina executiva tende a aprisionar o gestor em emergências operacionais e demandas alheias. O foco excessivo no ambiente interno consome energia sem produzir resultados concretos, que só existem no mercado externo. Para escapar dessa armadilha, o profissional precisa aprender a blindar conscientemente seu tempo antes de tentar qualquer melhoria de desempenho.",
+    "A seção desmonta a ilusão de que a memória humana é confiável para avaliar a própria produtividade, demonstrando a necessidade de um registro em tempo real. O exemplo do executivo iludido com sua dedicação estratégica comprova que a maior parte das horas costuma ser drenada por protocolos vazios. Estabelece-se, assim, que o tempo é o recurso mais escasso e perecível de qualquer líder, exigindo medição implacável antes de qualquer tentativa de controle.",
+    "O gestor analisa seus registros para expurgar tarefas inúteis que não deixariam saudades se fossem extintas. A drenagem gerada por excesso de pessoal e reuniões estéreis é desmascarada como sinal de desorganização estrutural. Ao podar o supérfluo e consertar processos na raiz, o executivo recupera o tempo indispensável para o impacto real.",
+    "A fragmentação das horas de trabalho destrói a profundidade e a clareza necessárias para tarefas intelectuais exigentes. O gestor aprende a blindar blocos contínuos de várias horas para mergulhar em projetos capitais sem nenhuma distração. Ao confinar as demandas rotineiras em janelas curtas e específicas, o profissional recupera a capacidade de pensar com foco estratégico.",
+    "A seção 6 desconstrói a armadilha do foco estrito no próprio cargo e redireciona o profissional para o impacto externo na organização. Por meio do caso emblemático do contador hospitalar, demonstra-se que a utilidade real da informação supera o mero rigor técnico formal. Estabelece-se que assumir a responsabilidade pelo resultado global transforma qualquer executor em um verdadeiro líder.",
+    "A seção desconstrói a cortesia superficial nas corporações e estabelece o foco na contribuição como o único alicerce legítimo para as relações humanas. Demonstra-se que a comunicação eficaz depende de adaptar as informações às necessidades práticas do receptor, exemplificado pela cooperação entre equipes técnicas e comerciais. Conclui-se que o verdadeiro desenvolvimento profissional nasce de padrões elevados de entrega mútua, e não da preservação covarde do conforto pessoal.",
+    "A oitava seção demonstra que a eficácia depende de construir sobre os pontos fortes das pessoas, tolerando imperfeições individuais. Por meio do exemplo de Abraham Lincoln e Ulysses S. Grant, o texto revela que a busca por profissionais sem defeitos gera apenas mediocridade. O verdadeiro líder foca em maximizar o talento excepcional para gerar resultados concretos.",
+    "A nona seção ensina que a eficácia exige gerenciar ativamente a relação com os superiores, adaptando o formato das propostas ao estilo cognitivo do chefe. O executivo deve servir como um facilitador das decisões estratégicas da liderança, cobrindo suas lacunas e potencializando seus pontos fortes. Além disso, o profissional precisa diagnosticar suas próprias rotinas produtivas para atuar no auge do seu ritmo pessoal.",
+    "A décima seção demonstra que a eficácia exige concentrar energias em uma única prioridade por vez e abandonar iniciativas obsoletas. A coragem de definir o que não será feito protege o tempo da organização contra as pressões da rotina. Focar os melhores recursos no amanhã garante inovação e velocidade real de execução.",
+    "A décima primeira seção estabelece a estrutura conceitual da decisão racional, diferenciando problemas genéricos de crises pontuais. O texto detalha a exigência de determinar as condições de contorno e converter julgamentos em planos de ação operacionais. Demonstra-se que decisões de alto impacto fundam princípios duradouros, eliminando a repetição crônica de erros operacionais.",
+    "A eficácia não é um talento nato, mas uma disciplina sistemática composta por hábitos praticáveis. Ao dominar a gestão do tempo, focar em contribuições reais, potencializar pontos fortes e tomar decisões embasadas pelo debate corajoso, qualquer profissional pode gerar um impacto extraordinário. O resultado do trabalho do conhecimento depende exclusivamente da determinação em transformar métodos em execução diária."
+  ]
+}

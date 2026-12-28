@@ -1,0 +1,184 @@
+{
+  "autor": "Peter Drucker",
+  "ano": "1966",
+  "ficcao": false,
+  "dominio_publico": false,
+  "tese": "A eficácia não é um talento inato nem depende de inteligência ou brilhantismo natural, mas sim de uma disciplina de hábitos e práticas sistemáticas que qualquer profissional pode e deve aprender para gerar impacto concreto.",
+  "ficha": {
+    "autor_bio": "Nascido em Viena em 1909 e radicado nos Estados Unidos, Peter F. Drucker é universalmente reconhecido como o pai da administração moderna. Escritor, professor e consultor de grandes corporações e governos, cunhou o conceito de trabalhador do conhecimento e moldou a compreensão contemporânea sobre liderança e organizações.",
+    "lancamento": "1966, publicado nos Estados Unidos com o título original 'The Effective Executive' pela editora Harper & Row.",
+    "no_brasil": "Publicado no Brasil sob o título 'O Gestor Eficaz' por editoras como LTC e Zahar.",
+    "impacto": "Obra basilar da literatura gerencial mundial, redefiniu o papel do executivo corporativo e inspirou gerações de líderes empresariais em todo o mundo ocidental e asiático.",
+    "quem_recomenda": [
+      "Bill Gates",
+      "Andrew Grove",
+      "Jack Welch"
+    ],
+    "curiosidades": [
+      "Drucker formulou muitas de suas conclusões após acompanhar de perto o funcionamento da General Motors presidida por Alfred Sloan nos anos 1940.",
+      "O livro consolidou a ideia de que o executivo moderno não é medido por horas trabalhadas ou esforço muscular, mas pela qualidade de seus julgamentos e decisões.",
+      "Drucker afirmava que a citação histórica sobre soldados terem direito a um comando competente resume o dever ético de todo administrador."
+    ]
+  },
+  "mapa": [
+    {
+      "titulo": "A Promessa da Eficácia",
+      "essencia": "A inteligência, a imaginação e o conhecimento são recursos essenciais, mas tornam-se inúteis sem o hábito deliberado de transformá-los em resultados.",
+      "pontos": [
+        "Diferença crucial entre eficiência (fazer certo as coisas) e eficácia (fazer as coisas certas).",
+        "A ascensão do trabalhador do conhecimento, cuja produção é intangível e não mensurável por esforço braçal.",
+        "A eficácia é uma competência aprendida, constituída por práticas repetidas e autodisciplina."
+      ],
+      "exemplo": "O cientista genial ou o pesquisador altamente qualificado que passa anos trabalhando em teorias brilhantes, mas nunca conclui um relatório ou entrega um produto utilizável pela organização.",
+      "por_que_importa": "Esforço intenso e acúmulo de diplomas não garantem valor gerado se a energia for gasta nas tarefas erradas."
+    },
+    {
+      "titulo": "A Prisão do Executivo",
+      "essencia": "O ambiente corporativo aprisiona o gestor em demandas externas e emergências banais se ele não tomar controle ativo da sua própria rotina.",
+      "pontos": [
+        "O tempo do executivo tende a pertencer a todos, menos a ele mesmo.",
+        "A rotina diária força o foco em operações internas imediatas em vez de oportunidades externas.",
+        "A organização só existe para produzir resultados do lado de fora, no mercado e na sociedade."
+      ],
+      "exemplo": "O diretor de uma fábrica que passa o dia inteiro apagando pequenos focos de incêndio operacional entre funcionários e termina o expediente sem planejar a estratégia de entrega aos clientes.",
+      "por_que_importa": "Sem defesa consciente do próprio calendário, o gestor se torna mero refém das urgências criadas por outras pessoas."
+    },
+    {
+      "titulo": "O Registro Real do Tempo",
+      "essencia": "A maioria das pessoas tem uma ilusão completa sobre o uso de suas horas; a gestão eficaz começa medindo o tempo factual e contínuo.",
+      "pontos": [
+        "A memória humana distorce brutalmente o tempo gasto em cada tarefa.",
+        "Manter um registro em tempo real das atividades diárias durante semanas consecutivas.",
+        "Diagnosticar desperdícios crônicos disfarçados de trabalho necessário."
+      ],
+      "exemplo": "O executivo convicto de que gasta metade da sua semana em estratégia descobre, após anotar minuto a minuto, que passou quase todo o período preso em almoços sociais protocolares e conversas de corredor.",
+      "por_que_importa": "Nenhum recurso é mais escasso e perecível do que o tempo; o que não pode ser medido não pode ser protegido."
+    },
+    {
+      "titulo": "Cortando as Drenagens de Tempo",
+      "essencia": "A poda radical de atividades estéreis e a correção de falhas estruturais devolvem espaço para o trabalho relevante.",
+      "pontos": [
+        "Eliminar atividades que nada acrescentariam se fossem simplesmente extintas.",
+        "Detectar desperdícios decorrentes de excesso de pessoal ou desorganização de processos.",
+        "Erradicar reuniões desnecessárias que apenas mascaram a falta de clareza gerencial."
+      ],
+      "exemplo": "Reuniões semanais de alinhamento com dezenas de gerentes onde ninguém decide nada concreto, consumindo centenas de horas acumuladas de trabalho especializado.",
+      "por_que_importa": "Executivos atarefados costumam estar ocupados demais fazendo coisas que jamais deveriam estar sendo feitas."
+    },
+    {
+      "titulo": "Consolidando Blocos Contínuos",
+      "essencia": "Tarefas cruciais e complexas exigem grandes blocos ininterruptos de foco, tornando fragmentos curtos de tempo quase inúteis.",
+      "pontos": [
+        "Dividir tarefas intelectuais profundas em intervalos de quinze minutos destrói a qualidade.",
+        "Bloquear janelas de meio período sem distrações para escrita, planejamento ou análise crítica.",
+        "Agrupar demandas operacionais menores em horários específicos do dia."
+      ],
+      "exemplo": "Redigir um plano de expansão ou analisar um balanço financeiro complexo é impossível se a cada dez minutos o executivo atende um telefonema ou recebe alguém na porta da sala.",
+      "por_que_importa": "Resultados de alto nível demandam imersão prolongada; a dispersão é inimiga da profundidade intelectual."
+    },
+    {
+      "titulo": "O Foco na Contribuição",
+      "essencia": "O gestor eficaz abandona a visão estreita do próprio cargo e se pergunta constantemente qual contribuição concreta deve prestar ao todo.",
+      "pontos": [
+        "Mudar o foco de 'o que meu superior quer que eu faça' para 'qual valor preciso gerar'.",
+        "Assumir responsabilidade direta pelo resultado final da organização.",
+        "Orientar as comunicações e relações de trabalho para a utilidade externa do produto."
+      ],
+      "exemplo": "O contador de um hospital que deixa de apenas compilar tabelas fiscais incompreensíveis e passa a fornecer dados analíticos claros que ajudam médicos e diretores a comprar equipamentos mais seguros.",
+      "por_que_importa": "Quem trabalha olhando apenas para baixo ou para a rotina de sua mesa permanece subordinado; quem olha para fora lidera."
+    },
+    {
+      "titulo": "Relações Pautadas pelo Impacto",
+      "essencia": "As relações humanas corporativas devem apoiar-se na busca comum por entregas significativas, não na mera simpatia ou diplomacia superficial.",
+      "pontos": [
+        "Comunicação funcional focada nas necessidades do receptor dos dados.",
+        "Trabalho conjunto impulsionado pela utilidade mútua dos resultados.",
+        "Desenvolvimento contínuo de subordinados desafiando-os a elevar o patamar de entrega."
+      ],
+      "exemplo": "Reuniões entre departamentos de marketing e desenvolvimento onde o debate técnico se concentra não na vaidade dos setores, mas na clareza com que o usuário final utilizará o produto.",
+      "por_que_importa": "Boas maneiras sem foco em resultado geram apenas burocracia confortável e paralisia operacional."
+    },
+    {
+      "titulo": "Construir sobre os Pontos Fortes",
+      "essencia": "A eficácia reside em maximizar aquilo que as pessoas têm de excelente, tornando suas fraquezas individuais irrelevantes para o resultado.",
+      "pontos": [
+        "Nenhum ser humano é equilibrado e completo em todas as habilidades.",
+        "Evitar a armadilha de buscar candidatos 'sem defeitos', que quase sempre são medianos.",
+        "Alocar talentos com base no que conseguem fazer com brilhantismo, tolerando imperfeições colaterais."
+      ],
+      "exemplo": "Abraham Lincoln escolhendo Ulysses S. Grant para comandar as tropas da União na Guerra Civil americana, ignorando reclamações sobre seu temperamento ou hábitos, porque ele era o único general capaz de vencer batalhas.",
+      "por_que_importa": "Organizações eficazes não procuram santos perfeitos, mas constroem estruturas onde capacidades extraordinárias se somam."
+    },
+    {
+      "titulo": "Gerenciando Superiores e a Si Mesmo",
+      "essencia": "O executivo deve potencializar os pontos fortes do próprio chefe e adaptar sua atuação ao seu próprio ritmo pessoal de excelência.",
+      "pontos": [
+        "Identificar como o superior absorve informação: lendo relatórios minuciosos ou ouvindo exposições orais.",
+        "Alimentar o chefe com insumos que facilitem seus acertos estratégicos.",
+        "Conhecer seus próprios métodos produtivos: compreender se trabalha melhor de manhã, à noite, em equipe ou isolado."
+      ],
+      "exemplo": "Um subordinado que insiste em apresentar slides visuais longos para um diretor sênior cujo método de absorção e julgamento exige relatórios escritos sintéticos antes da reunião.",
+      "por_que_importa": "O avanço de uma ideia depende de compreender as forças e particularidades cognitivas de quem tem autoridade para aprová-la."
+    },
+    {
+      "titulo": "Primeiro o Mais Importante",
+      "essencia": "Fazer uma coisa de cada vez com total dedicação e ter a coragem de liquidar tarefas obsoletas do passado.",
+      "pontos": [
+        "A regra de ouro da concentração: prioridades claras e foco unívoco.",
+        "Descarte sistemático: auditar projetos em andamento e encerrar o que já não gera valor.",
+        "Definir prioridades exige coragem moral para escolher o que não será feito."
+      ],
+      "exemplo": "Uma empresa que insiste em manter viva uma linha de produtos lucrativa há dez anos, consumindo os melhores cérebros de engenharia, em vez de liberá-los para projetar a tecnologia do futuro.",
+      "por_que_importa": "Quem tenta fazer tudo simultaneamente fracassa em tudo; a concentração é a chave da maestria e da velocidade real."
+    },
+    {
+      "titulo": "Elementos da Decisão Racional",
+      "essencia": "Decisões executivas verdadeiras são raras, de alto impacto conceitual e não devem ser confundidas com a mera resolução de problemas diários.",
+      "pontos": [
+        "Classificar se o problema é genérico (exigindo regra ou princípio novo) ou estritamente excepcional.",
+        "Determinar com precisão as condições de contorno e limites que a decisão precisa atender.",
+        "Transformar o julgamento em plano de ação concreto, com responsáveis e prazos claros."
+      ],
+      "exemplo": "A crise de contaminação por remédios que exige não uma desculpa pontual a clientes, mas o redesenho completo de embalagens com lacres invioláveis para toda a indústria.",
+      "por_que_importa": "Decidir bem significa estabelecer políticas e princípios duradouros, evitando o cansaço de ter de resolver o mesmo problema cem vezes."
+    },
+    {
+      "titulo": "O Conflito Construtivo na Decisão",
+      "essencia": "Uma boa decisão nasce do confronto fundamentado de opiniões divergentes, e jamais do consenso precipitado ou da conformidade cega.",
+      "pontos": [
+        "Buscar a discordância deliberada antes de escolher um caminho.",
+        "Compreender as razões lógicas por trás da perspectiva contrária de quem se opõe.",
+        "Saber quando agir e quando a melhor escolha é não intervir."
+      ],
+      "exemplo": "Alfred Sloan interrompendo uma reunião da diretoria da General Motors em que todos concordavam plenamente com uma proposta, adiando a decisão até que alguém apresentasse contra-argumentos sérios para testar a robustez do plano.",
+      "por_que_importa": "O consenso sem debate profundo não passa de ignorância compartilhada que pavimenta grandes desastres estratégicos."
+    }
+  ],
+  "licoes": [
+    "Controle e consolidação do tempo: meça suas horas com registros reais, elimine desperdícios estéreis e reserve blocos ininterruptos para trabalho profundo.",
+    "Orientação para a contribuição externa: substitua a preocupação exclusiva com esforço e rotinas internas pela responsabilidade pelo impacto final que a empresa entrega ao mundo.",
+    "Edificação sobre pontos fortes: aloque pessoas pelos seus talentos extraordinários e torne suas fraquezas irrelevantes em vez de buscar perfis medianamente perfeitos.",
+    "Concentração e abandono deliberado: faça uma coisa de cada vez e tenha a disciplina de enterrar projetos obsoletos do passado para liberar recursos ao futuro.",
+    "Decisões fundamentadas na divergência: tome decisões estratégicas baseando-se no confronto rigoroso de opiniões opostas e na clareza das condições de contorno, nunca no consenso fácil."
+  ],
+  "historias": [
+    {
+      "artigo_wikipedia_en": "Alfred P. Sloan",
+      "conexao": "Drucker estudou detalhadamente a gestão de Sloan na General Motors, observando de perto como o líder recusava decisões unânimes e insistia no debate vigoroso de pontos de vista contrários antes de aprovar diretrizes capitais."
+    },
+    {
+      "artigo_wikipedia_en": "Ulysses S. Grant",
+      "conexao": "O presidente Abraham Lincoln nomeou Grant para liderar as forças militares da Guerra Civil focando exclusivamente no seu ponto forte de conquistar vitórias campais, desconsiderando queixas de terceiros sobre seus hábitos pessoais."
+    },
+    {
+      "artigo_wikipedia_en": "George Marshall",
+      "conexao": "O general Marshall exemplificou a gestão de talentos humanos na Segunda Guerra Mundial e na formulação do Plano Marshall ao exigir competência funcional estrita e alocar líderes pelos seus resultados objetivos, e não por relações sociais."
+    }
+  ],
+  "fontes_livro": [
+    "https://pt.wikipedia.org/wiki/Princ%C3%ADpio_de_Peter",
+    "https://en.wikipedia.org/wiki/Peter_principle",
+    "https://pt.wikipedia.org/wiki/Peter_Drucker",
+    "https://en.wikipedia.org/wiki/Peter_Drucker"
+  ]
+}
