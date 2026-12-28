@@ -1647,9 +1647,11 @@
     ],
     "escolhido": 2,
     "limite": "2026-12-26T20:00:00-03:00",
-    "status": "escolhido",
+    "status": "produzindo",
     "slug": "o-gestor-eficaz",
-    "roteiro_tentativa": "2026-12-27T23:45:29.783334-03:00"
+    "roteiro_tentativa": "2026-12-27T23:45:29.783334-03:00",
+    "inicio": "2026-12-28T16:15:09.151558-03:00",
+    "falhou": false
   },
   {
     "id": "2026-12-30",
