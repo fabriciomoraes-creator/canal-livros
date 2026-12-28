@@ -1650,8 +1650,8 @@
     "status": "produzindo",
     "slug": "o-gestor-eficaz",
     "roteiro_tentativa": "2026-12-27T23:45:29.783334-03:00",
-    "inicio": "2026-12-28T16:15:45.813110-03:00",
-    "falhou": true,
+    "inicio": "2026-12-28T16:46:34.752444-03:00",
+    "falhou": false,
     "shopee": {}
   },
   {
@@ -1682,8 +1682,9 @@
         "da_fila": false
       }
     ],
-    "escolhido": null,
+    "escolhido": 2,
     "limite": "2026-12-28T20:00:00-03:00",
-    "status": "opcoes_enviadas"
+    "status": "escolhido",
+    "slug": "ansiedade-como-enfrentar-o-mal-do-seculo"
   }
 ]
