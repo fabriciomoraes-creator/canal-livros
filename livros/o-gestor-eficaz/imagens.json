@@ -1,0 +1,922 @@
+{
+  "c76": {
+    "tipo": "foto",
+    "arquivo": "File:Alfred P Sloan 1922 grayscale (cropped).png",
+    "autor": "Pirie MacDonald",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Alfred_P_Sloan_1922_grayscale_(cropped).png",
+    "extras": []
+  },
+  "c77": {
+    "tipo": "foto",
+    "arquivo": "File:MITSloanE62.jpg",
+    "autor": "Vitor Pamplona",
+    "licenca": "CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:MITSloanE62.jpg",
+    "extras": []
+  },
+  "c78": {
+    "tipo": "foto",
+    "arquivo": "File:Alfred Sloan.jpg",
+    "autor": "Unknown author",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Alfred_Sloan.jpg",
+    "extras": []
+  },
+  "c80": {
+    "tipo": "foto",
+    "arquivo": "File:Alfred P Sloan Bachrach portrait (cropped)(2).png",
+    "autor": "Louis Fabian Bachrach, Jr.",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Alfred_P_Sloan_Bachrach_portrait_(cropped)(2).png",
+    "extras": []
+  },
+  "c86": {
+    "tipo": "foto",
+    "arquivo": "File:Alfred Sloan.jpg",
+    "autor": "Unknown author",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Alfred_Sloan.jpg",
+    "extras": []
+  },
+  "c87": {
+    "tipo": "foto",
+    "arquivo": "File:Alfred Sloan.jpg",
+    "autor": "Unknown author",
+    "licenca": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Alfred_Sloan.jpg",
+    "extras": []
+  },
+  "c91": {
+    "tipo": "foto",
+    "arquivo": "File:MITSloanE62.jpg",
+    "autor": "Vitor Pamplona",
+    "licenca": "CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:MITSloanE62.jpg",
+    "extras": []
+  },
+  "c96": {
+    "tipo": "foto",
+    "arquivo": "File:MITSloanE62.jpg",
+    "autor": "Vitor Pamplona",
+    "licenca": "CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:MITSloanE62.jpg",
+    "extras": []
+  },
+  "c01": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Wide angle shot of the mid-20th century corporate executive office, late at night, hazy city skyline outside, amber light from a single brass lamp illuminating stacked manila folders on a massive walnut desk, long cinematic shadows. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c01_2.jpg",
+      "c01_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c02": {
+    "tipo": "ia",
+    "seed": 383408061,
+    "prompt": "Wide cinematic shot across the cavernous manufacturing plant floor, giant overhead steel girders, dust motes dancing in dramatic vertical light beams, distant laborers moving between heavy stamping presses. setting: Cavernous 1960s manufacturing plant floor, giant metal conveyor belts, heavy stamping machinery, exposed steel ceiling girders with dramatic dusty light shafts pouring from industrial skylights, distant workers in blue canvas overalls. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c02_2.jpg",
+      "c02_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c03": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Interior shot of the corporate boardroom, long polished mahogany table covered in pristine white papers, glass water carafes reflecting muted cove lighting, moody atmospheric office setting. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: Grand corporate boardroom from the 1950s, immense polished mahogany oval conference table surrounded by leather swivel chairs, green felt blotters, glass water carafes, dim ambient ceiling cove lighting, smoke-tinted air, wall-mounted wooden presentation boards. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c03_2.jpg",
+      "c03_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c04": {
+    "tipo": "ia",
+    "seed": 667978908,
+    "prompt": "Low-lit corner of a research department office, overflowing wooden bookcases, chalkboard covered in complex mathematical formulas and chalk dust, dim desk lamp glowing. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c04_2.jpg",
+      "c04_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c05": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Medium close-up of the executive in his mid-40s seated upright at his desk, determined gaze, adjusting the burgundy tie as morning dawn light starts entering the corporate window. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c05_2.jpg",
+      "c05_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c06": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Eye-level medium shot of character p1 seated behind his cluttered dark walnut desk in s1, rubbing his temples with an exhausted expression as a heavy black rotary phone rings beside tall disordered stacks of manila paper folders, warm brass lamp casting deep shadows. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c06_2.jpg",
+      "c06_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c07": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Low-angle tracking shot of character p1 walking briskly through the doorway of s1 into a busy mid-century hallway, besieged from both sides by assistants extending urgent physical envelopes and ledger files. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c07_2.jpg",
+      "c07_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c08": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Wide panoramic shot of s2, where two middle-aged executives in grey suits argue heatedly across the massive polished oval conference table, gesturing at green felt blotters while character p1 sits at the head, listening wearily. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: Grand corporate boardroom from the 1950s, immense polished mahogany oval conference table surrounded by leather swivel chairs, green felt blotters, glass water carafes, dim ambient ceiling cove lighting, smoke-tinted air, wall-mounted wooden presentation boards. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c08_2.jpg",
+      "c08_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c09": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Dramatic wide shot inside s3, giant metal conveyor belts and heavy stamping machines churning with mechanical power, dusty shafts of morning sunlight cutting through high industrial skylights onto blue-collar workers. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: Cavernous 1960s manufacturing plant floor, giant metal conveyor belts, heavy stamping machinery, exposed steel ceiling girders with dramatic dusty light shafts pouring from industrial skylights, distant workers in blue canvas overalls. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c09_2.jpg",
+      "c09_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c10": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Wide atmospheric shot of character p1 alone inside the dimly lit office of s1 after dusk, desk lamp throwing harsh amber light over crumpled paper balls and unread delivery schedule folders. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c10_2.jpg",
+      "c10_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c11": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Low-angle silhouette shot of character p1 standing tall against the expansive office window of s1, his hands tucked behind his tailored charcoal wool vest, looking determined into the dawn light. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c11_2.jpg",
+      "c11_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c12": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "A low-angle shot inside a mid-century corporate office as the golden twilight illuminates dust motes over a massive dark walnut desk stacked with manila folders, executive p1 sitting exhausted with loosened tie. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c12_2.jpg",
+      "c12_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c13": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "A silhouette shot of executive p1 standing against the grand window of his office, hands plunged deep in trouser pockets while city streetlights flicker awake outside. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c13_2.jpg",
+      "c13_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c14": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "A medium shot of executive p1 seated under the brass desk lamp diligently writing with a black fountain pen inside a small worn pocket notebook. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c14_2.jpg",
+      "c14_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c15": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "A wide shot of a cavernous 1950s boardroom, where executive p1 sits isolated at the far end of an immense polished oval mahogany table surrounded by empty chairs and half-filled water tumblers. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: Grand corporate boardroom from the 1950s, immense polished mahogany oval conference table surrounded by leather swivel chairs, green felt blotters, glass water carafes, dim ambient ceiling cove lighting, smoke-tinted air, wall-mounted wooden presentation boards. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c15_2.jpg",
+      "c15_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c16": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "A high-angle tracking shot of executive p1 walking briskly down an empty, dim corridor lined with steel filing cabinets, clutching a thick stack of printed records. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c16_2.jpg",
+      "c16_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c17": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "A dramatic low-angle composition showing executive p1 standing tall behind the mahogany desk, holding his closed notebook firmly in both hands while morning sun breaks through the tall glass windows. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c17_2.jpg",
+      "c17_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c18": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Over the shoulder view of p1 sitting at a massive dark walnut desk in s1, looking down at a detailed handwritten logbook full of crossed-out lines under the warm glow of a brass desk lamp. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c18_2.jpg",
+      "c18_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c19": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Medium close-up shot of p1 in s1 dropping a thick stack of printed paperwork cleanly into a metal wastebasket beside the desk. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c19_2.jpg",
+      "c19_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c20": {
+    "tipo": "ia",
+    "seed": 1702639319,
+    "prompt": "Wide tracking shot inside s2, where a dozen executives in tailored mid-century wool suits sit around the immense polished mahogany oval table, whispering and shuffling papers. setting: Grand corporate boardroom from the 1950s, immense polished mahogany oval conference table surrounded by leather swivel chairs, green felt blotters, glass water carafes, dim ambient ceiling cove lighting, smoke-tinted air, wall-mounted wooden presentation boards. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c20_2.jpg",
+      "c20_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c21": {
+    "tipo": "ia",
+    "seed": 776268970,
+    "prompt": "Eye-level medium shot inside s2 showing several suited executives sitting back in their swivel leather chairs with glazed, bored expressions as one distant figure speaks without notes. setting: Grand corporate boardroom from the 1950s, immense polished mahogany oval conference table surrounded by leather swivel chairs, green felt blotters, glass water carafes, dim ambient ceiling cove lighting, smoke-tinted air, wall-mounted wooden presentation boards. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c21_2.jpg",
+      "c21_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c22": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Medium shot of p1 in s1 firmly closing a heavy leather binder, pushing aside stacked folders to clear a wide, pristine wooden workspace on the walnut desk. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c22_2.jpg",
+      "c22_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c23": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "A medium shot inside s1, where p1 sits behind a massive walnut desk covered with thick open ledger binders and spreadsheets, rubbing his temples in frustration as a heavy wooden door stands ajar in the background under soft amber lamplight. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c23_2.jpg",
+      "c23_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c24": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "A wide cinematic shot of s1 bathed in misty morning light, showing p1 standing by the panoramic window, his back turned to a cluttered desk with a ringing heavy black rotary telephone. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c24_2.jpg",
+      "c24_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c25": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Inside s1, p1 firmly closes the heavy wooden office door and turns a polished brass lock, establishing absolute solitude in the warm room. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c25_2.jpg",
+      "c25_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c26": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "A wide angle shot of s1 in late afternoon, warm sunset light slanting across the desk where p1 systematically sorts small envelopes and note cards into a neat wooden tray. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c26_2.jpg",
+      "c26_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c27": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "A serene medium shot in s1 as dusk settles, p1 sitting composed at the polished desk with only a clean strategic document illuminated under the brass lamp, writing smoothly without hesitation. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c27_2.jpg",
+      "c27_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c28": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Medium shot of p1 sitting behind a cluttered desk in s1, rubbing his temples with both hands in exhaustion, surrounded by towering stacks of folders under dim amber lamplight. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c28_2.jpg",
+      "c28_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c29": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Wide shot of p1 standing upright beside the panoramic glass window in s1, looking outward with resolute determination as morning light cuts across the wooden office floor. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c29_2.jpg",
+      "c29_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c30": {
+    "tipo": "ia",
+    "seed": 1286042986,
+    "prompt": "Medium tracking shot in s5 showing p5 walking along the mint green corridor with a thick binder under his arm, fluorescent tube fixtures humming overhead. Contador do Hospital: Early 30s Hispanic man, neatly combed slick black hair, wire-rimmed round spectacles, thoughtful and attentive demeanor, wearing a light blue oxford shirt with rolled-up sleeves, dark grey trousers, suspended braces, and holding a thick paper binder. setting: 1960s hospital basement administrative office, pale mint green tile walls, humming fluorescent tube fixtures, metal filing cabinets lining the corridor, wooden desks covered in physical medical logs and ledger paper sheets. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c30_2.jpg",
+      "c30_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c31": {
+    "tipo": "ia",
+    "seed": 1286042986,
+    "prompt": "Medium shot of p5 in s5 leaning over a low wooden desk, spreading out simplified comparative diagrams for a doctor in white hospital coat. Contador do Hospital: Early 30s Hispanic man, neatly combed slick black hair, wire-rimmed round spectacles, thoughtful and attentive demeanor, wearing a light blue oxford shirt with rolled-up sleeves, dark grey trousers, suspended braces, and holding a thick paper binder. setting: 1960s hospital basement administrative office, pale mint green tile walls, humming fluorescent tube fixtures, metal filing cabinets lining the corridor, wooden desks covered in physical medical logs and ledger paper sheets. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c31_2.jpg",
+      "c31_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c32": {
+    "tipo": "ia",
+    "seed": 1286042986,
+    "prompt": "Wide shot in s2 of corporate board members and doctors gathered around the mahogany table looking closely at clear presentation boards prepared by p5. Contador do Hospital: Early 30s Hispanic man, neatly combed slick black hair, wire-rimmed round spectacles, thoughtful and attentive demeanor, wearing a light blue oxford shirt with rolled-up sleeves, dark grey trousers, suspended braces, and holding a thick paper binder. setting: Grand corporate boardroom from the 1950s, immense polished mahogany oval conference table surrounded by leather swivel chairs, green felt blotters, glass water carafes, dim ambient ceiling cove lighting, smoke-tinted air, wall-mounted wooden presentation boards. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c32_2.jpg",
+      "c32_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c33": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Low-angle medium shot of p1 in s1 reviewing finalized summary reports with clean margins, placing them decisively into an open leather briefcase. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c33_2.jpg",
+      "c33_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c34": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Mid-shot of p1 standing near the edge of s2, arms folded tightly, observing two corporate colleagues shaking hands with exaggerated stiff smiles while unfocused papers lay scattered on the dark table. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: Grand corporate boardroom from the 1950s, immense polished mahogany oval conference table surrounded by leather swivel chairs, green felt blotters, glass water carafes, dim ambient ceiling cove lighting, smoke-tinted air, wall-mounted wooden presentation boards. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c34_2.jpg",
+      "c34_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c35": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Medium shot of p1 seated firmly at the large dark walnut desk in s1, tapping his vintage gold wristwatch with a stern, analytical expression under the amber glow of the brass lamp. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c35_2.jpg",
+      "c35_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c36": {
+    "tipo": "ia",
+    "seed": 1286042986,
+    "prompt": "p5 leaning over a wooden desk in s5, pointing with his index finger at an open medical ledger, explaining complex figures to an unseen colleague with quiet conviction. Contador do Hospital: Early 30s Hispanic man, neatly combed slick black hair, wire-rimmed round spectacles, thoughtful and attentive demeanor, wearing a light blue oxford shirt with rolled-up sleeves, dark grey trousers, suspended braces, and holding a thick paper binder. setting: 1960s hospital basement administrative office, pale mint green tile walls, humming fluorescent tube fixtures, metal filing cabinets lining the corridor, wooden desks covered in physical medical logs and ledger paper sheets. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c36_2.jpg",
+      "c36_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c37": {
+    "tipo": "ia",
+    "seed": 18008787,
+    "prompt": "Extreme wide shot of s2 during a heated debate, two silhouettes on opposing sides of the long mahogany table gesturing sharply over blueprint sketches and product mockups. setting: Grand corporate boardroom from the 1950s, immense polished mahogany oval conference table surrounded by leather swivel chairs, green felt blotters, glass water carafes, dim ambient ceiling cove lighting, smoke-tinted air, wall-mounted wooden presentation boards. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c37_2.jpg",
+      "c37_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c38": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "p1 standing tall in s1 beside an open doorway, gesturing firmly with an open palm toward an executive subordinate, demanding higher standards with quiet authority. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c38_2.jpg",
+      "c38_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c39": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "p1 turning his back on s2, walking away through the open doorway into a sunlit corridor, leaving behind the empty boardroom chairs and lingering smoke. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: Grand corporate boardroom from the 1950s, immense polished mahogany oval conference table surrounded by leather swivel chairs, green felt blotters, glass water carafes, dim ambient ceiling cove lighting, smoke-tinted air, wall-mounted wooden presentation boards. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c39_2.jpg",
+      "c39_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c40": {
+    "tipo": "ia",
+    "seed": 1159205022,
+    "prompt": "Historic 1860s military tent interior, Abraham p3 standing over wooden table with campaign maps, warm oil lamp illumination, dramatic shadows, cinematic framing. Abraham Lincoln: Tall, gaunt 50s historic statesman, deep-set weary eyes, prominent cheekbones, signature dark chin beard without mustache, unkempt dark hair, wearing a slightly weathered black Victorian frock coat, dark vest, and loose black bow tie. setting: Dimly lit American Civil War military canvas tent, heavy fabric walls fluttering slightly, wooden folding table strewn with hand-drawn topographical maps and field telegraph tape, brass oil hurricane lanterns casting deep flickering shadows on rough wooden crates. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c40_2.jpg",
+      "c40_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c41": {
+    "tipo": "ia",
+    "seed": 1823837684,
+    "prompt": "Ulysses p4 sitting on a rustic wooden stool inside a damp military tent, wearing a dark wool officer coat, determined expression, low angle shot. Ulysses S. Grant: Stocky man in his early 40s, weathered suntanned skin, short trimmed brown beard and mustache, determined steely gaze, wearing a dusty Union Army dark blue wool officer's uniform coat with unbuttoned collar, brass buttons, and a slouch felt campaign hat pulled low. setting: Dimly lit American Civil War military canvas tent, heavy fabric walls fluttering slightly, wooden folding table strewn with hand-drawn topographical maps and field telegraph tape, brass oil hurricane lanterns casting deep flickering shadows on rough wooden crates. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c41_2.jpg",
+      "c41_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c42": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Executive p1 standing in a grand corporate office s1, looking through floor-to-ceiling glass windows at a hazy industrial skyline, daylight casting long shadows. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c42_2.jpg",
+      "c42_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c43": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Executive p1 sitting at a massive dark walnut wooden desk s1, surrounded by stacked manila folders, writing notes with a fountain pen. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c43_2.jpg",
+      "c43_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c44": {
+    "tipo": "ia",
+    "seed": 200247533,
+    "prompt": "Grand corporate boardroom s2 with polished mahogany oval conference table, empty leather swivel chairs, dramatic side lighting from tall windows. setting: Grand corporate boardroom from the 1950s, immense polished mahogany oval conference table surrounded by leather swivel chairs, green felt blotters, glass water carafes, dim ambient ceiling cove lighting, smoke-tinted air, wall-mounted wooden presentation boards. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c44_2.jpg",
+      "c44_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c45": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Medium shot of p1 wearing a charcoal mid-century suit, standing nervously beside a slide projector in s2, pointing at a wall light projection while holding a heavy paper folder. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: Grand corporate boardroom from the 1950s, immense polished mahogany oval conference table surrounded by leather swivel chairs, green felt blotters, glass water carafes, dim ambient ceiling cove lighting, smoke-tinted air, wall-mounted wooden presentation boards. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c45_2.jpg",
+      "c45_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c46": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Close-up of p1's anxious eyes and faint crow's feet as he talks rapidly, framed against the warm amber lighting of s2. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: Grand corporate boardroom from the 1950s, immense polished mahogany oval conference table surrounded by leather swivel chairs, green felt blotters, glass water carafes, dim ambient ceiling cove lighting, smoke-tinted air, wall-mounted wooden presentation boards. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c46_2.jpg",
+      "c46_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c47": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Low angle shot from the end of the mahogany table, looking past an elderly senior director tapping a graphite pencil on a blank paper pad, ignoring the illuminated presentation board in s2. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: Grand corporate boardroom from the 1950s, immense polished mahogany oval conference table surrounded by leather swivel chairs, green felt blotters, glass water carafes, dim ambient ceiling cove lighting, smoke-tinted air, wall-mounted wooden presentation boards. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c47_2.jpg",
+      "c47_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c48": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Wide shot of p1 sitting at a side desk inside s1, carefully drafting a concise one-page memorandum with a fountain pen under a warm brass desk lamp. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c48_2.jpg",
+      "c48_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c49": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Macro detail shot of a fountain pen nib writing sharp Portuguese text on crisp cream paper resting on a dark walnut surface in s1. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c49_2.jpg",
+      "c49_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c50": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Over the shoulder shot of p1 reviewing two neatly organized paper dossiers with red summary tabs resting on top of a polished desk in s1. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c50_2.jpg",
+      "c50_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c51": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Medium wide shot of p1 walking along the quiet corridor outside s5 early in the morning, holding a single well-organized binder while staff move in the background. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c51_2.jpg",
+      "c51_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c52": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Close-up profile of p1 looking thoughtfully out of a high-floor window in s1 during dawn light, holding a steamy cup of coffee. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c52_2.jpg",
+      "c52_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c53": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Low angle shot of p1 sitting alone at a wide mahogany desk in s1 surrounded by organized ledgers, absorbed in deep analytical work. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c53_2.jpg",
+      "c53_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c54": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Extreme wide shot of s2 where a single high-level meeting is finishing smoothly, with leather chairs neatly positioned and clear glass carafes reflecting warm cove lighting. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: Grand corporate boardroom from the 1950s, immense polished mahogany oval conference table surrounded by leather swivel chairs, green felt blotters, glass water carafes, dim ambient ceiling cove lighting, smoke-tinted air, wall-mounted wooden presentation boards. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c54_2.jpg",
+      "c54_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c55": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Close-up of a signed two-page paper memorandum on a dark walnut table with a clean green checkmark in fountain pen ink. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: Grand corporate boardroom from the 1950s, immense polished mahogany oval conference table surrounded by leather swivel chairs, green felt blotters, glass water carafes, dim ambient ceiling cove lighting, smoke-tinted air, wall-mounted wooden presentation boards. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c55_2.jpg",
+      "c55_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c56": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Medium shot of p1 standing near the wide panoramic window of s1, looking out at the city skyline with a calm and confident expression. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: Grand corporate boardroom from the 1950s, immense polished mahogany oval conference table surrounded by leather swivel chairs, green felt blotters, glass water carafes, dim ambient ceiling cove lighting, smoke-tinted air, wall-mounted wooden presentation boards. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c56_2.jpg",
+      "c56_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c57": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Wide shot of character p1 sitting behind a massive dark walnut desk in scenario s1, holding a dark receiver to his ear while reviewing paper documents, illuminated by an amber desk lamp. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c57_2.jpg",
+      "c57_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c58": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Medium shot of character p1 standing near the floor-to-ceiling glass windows of scenario s1, holding a single document in his hands, looking out at the hazy skyline in quiet reflection. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c58_2.jpg",
+      "c58_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c59": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Wide shot of the dimly lit board room in scenario s2, where character p1 stands near presentation boards, marking a large wooden board with heavy dark lines. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: Grand corporate boardroom from the 1950s, immense polished mahogany oval conference table surrounded by leather swivel chairs, green felt blotters, glass water carafes, dim ambient ceiling cove lighting, smoke-tinted air, wall-mounted wooden presentation boards. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c59_2.jpg",
+      "c59_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c60": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Profile view of character p1 sitting in scenario s1, staring intently at two distinct stacks of files, slowly pushing one stack aside. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c60_2.jpg",
+      "c60_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c61": {
+    "tipo": "ia",
+    "seed": 1134607375,
+    "prompt": "Wide angle shot of the manufacturing floor in scenario s3, showing heavy stamping machinery, conveyer belts, and dramatic sunbeams cutting through industrial dust. setting: Cavernous 1960s manufacturing plant floor, giant metal conveyor belts, heavy stamping machinery, exposed steel ceiling girders with dramatic dusty light shafts pouring from industrial skylights, distant workers in blue canvas overalls. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c61_2.jpg",
+      "c61_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c62": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Medium low-angle shot of character p1 visiting the plant floor in scenario s3, speaking with determination to an engineer in a dusty work environment. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: Cavernous 1960s manufacturing plant floor, giant metal conveyor belts, heavy stamping machinery, exposed steel ceiling girders with dramatic dusty light shafts pouring from industrial skylights, distant workers in blue canvas overalls. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c62_2.jpg",
+      "c62_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c63": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Medium shot of p1 sitting at a dark walnut table in s2, surrounded by scattered paper documents and empty coffee cups, looking intently at a memo with a serious stressed expression, warm ambient lighting. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: Grand corporate boardroom from the 1950s, immense polished mahogany oval conference table surrounded by leather swivel chairs, green felt blotters, glass water carafes, dim ambient ceiling cove lighting, smoke-tinted air, wall-mounted wooden presentation boards. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c63_2.jpg",
+      "c63_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c64": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Over the shoulder shot of p1 standing in s1 in front of a wall-mounted chalkboard, drawing a clear structural diagram under the dim light of a brass desk lamp. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c64_2.jpg",
+      "c64_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c65": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Wide shot of s2 with p1 standing at the head of the oval conference table, addressing seated executives in dark suits while pointing at a large presentation board. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: Grand corporate boardroom from the 1950s, immense polished mahogany oval conference table surrounded by leather swivel chairs, green felt blotters, glass water carafes, dim ambient ceiling cove lighting, smoke-tinted air, wall-mounted wooden presentation boards. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c65_2.jpg",
+      "c65_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c66": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Medium shot of p1 in s1 handing an official signed folder across his walnut desk to a manager, both exchanging a resolute nod. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c66_2.jpg",
+      "c66_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c67": {
+    "tipo": "ia",
+    "seed": 1941744887,
+    "prompt": "Wide shot of s3 with industrial machinery stamping metal components, distant workers in canvas overalls moving near conveyor belts under dusty sunlight shafts. setting: Cavernous 1960s manufacturing plant floor, giant metal conveyor belts, heavy stamping machinery, exposed steel ceiling girders with dramatic dusty light shafts pouring from industrial skylights, distant workers in blue canvas overalls. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c67_2.jpg",
+      "c67_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c68": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Wide shot of p1 sitting comfortably in a leather armchair inside s1, reviewing a single clean document with a calm, satisfied expression. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c68_2.jpg",
+      "c68_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c69": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Wide angle shot of a 1950s mahogany boardroom with mid-century executives in dark suits sitting around the table, nodding in quiet agreement under warm ambient cove light. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: Grand corporate boardroom from the 1950s, immense polished mahogany oval conference table surrounded by leather swivel chairs, green felt blotters, glass water carafes, dim ambient ceiling cove lighting, smoke-tinted air, wall-mounted wooden presentation boards. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c69_2.jpg",
+      "c69_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c70": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Low angle medium shot of p1 standing in his executive office, looking intensely out of floor-to-ceiling panoramic windows at a hazy industrial city, hand resting on a dark walnut desk. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c70_2.jpg",
+      "c70_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c71": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Two businessmen sitting opposite each other at a boardroom table in sharp debate, one pointing calmly to a document, side view framing. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: Grand corporate boardroom from the 1950s, immense polished mahogany oval conference table surrounded by leather swivel chairs, green felt blotters, glass water carafes, dim ambient ceiling cove lighting, smoke-tinted air, wall-mounted wooden presentation boards. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c71_2.jpg",
+      "c71_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c72": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Extreme wide shot of p1 sitting motionless in a leather armchair in a shadowy office, looking out at the foggy skyline as rain streaks the outer glass. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c72_2.jpg",
+      "c72_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c73": {
+    "tipo": "ia",
+    "seed": 1075387686,
+    "prompt": "Side profile of p2 standing at the head of a grand 1940s corporate boardroom table, dark double-breasted suit sharp, gesturing with calm authority to the seated board members. Alfred Sloan: Elderly distinguished man in his late 60s, slender build, slicked-back silver hair, sharp angular jawline, severe focused gaze, wearing a dark navy tailored wool double-breasted 1940s suit, stiff white collared shirt, dark silk tie, seen mostly in profile or from behind. setting: Grand corporate boardroom from the 1950s, immense polished mahogany oval conference table surrounded by leather swivel chairs, green felt blotters, glass water carafes, dim ambient ceiling cove lighting, smoke-tinted air, wall-mounted wooden presentation boards. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c73_2.jpg",
+      "c73_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c74": {
+    "tipo": "ia",
+    "seed": 1075387686,
+    "prompt": "Wide shot of the boardroom early the following week, papers scattered across green felt blotters as executives point to different maps and ledgers in intense discussion. Alfred Sloan: Elderly distinguished man in his late 60s, slender build, slicked-back silver hair, sharp angular jawline, severe focused gaze, wearing a dark navy tailored wool double-breasted 1940s suit, stiff white collared shirt, dark silk tie, seen mostly in profile or from behind. setting: Grand corporate boardroom from the 1950s, immense polished mahogany oval conference table surrounded by leather swivel chairs, green felt blotters, glass water carafes, dim ambient ceiling cove lighting, smoke-tinted air, wall-mounted wooden presentation boards. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c74_2.jpg",
+      "c74_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c75": {
+    "tipo": "ia",
+    "seed": 58360888,
+    "prompt": "Slow push-in shot on p1 standing tall in the center of the executive office, bathed in clear light pouring through the window, looking forward with quiet composure. Executivo Tradicional: Mid-40s Caucasian man, short thinning light brown hair parted on the side, clean-shaven, tired expressive eyes with faint crow's feet, wearing a charcoal wool three-piece mid-century suit, crisp white dress shirt, patterned burgundy skinny tie, and a vintage gold mechanical wristwatch with a worn brown leather strap. setting: High-floor mid-20th century corporate executive office, floor-to-ceiling panoramic glass windows with a hazy industrial city skyline outside, massive dark walnut wooden desk cluttered with stacked manila folders and a heavy rotary phone, leather armchair, warm brass desk lamp casting amber light onto polished mahogany panels. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "extras": [
+      "c75_2.jpg",
+      "c75_3.jpg"
+    ],
+    "revisado": true
+  },
+  "c79": {
+    "tipo": "ia",
+    "seed": 411427381,
+    "prompt": "Low angle shot of a turn-of-the-century machine shop, iron lathes casting sparks, belting shafts overhead, smoke and industrial sunlight filtering through high windows. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c81": {
+    "tipo": "ia",
+    "seed": 943041345,
+    "prompt": "Extreme close-up of shiny steel roller bearings being assembled into a vintage wheel hub, grease glistening under warm factory lights. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c82": {
+    "tipo": "ia",
+    "seed": 714438932,
+    "prompt": "Wide angle view of a massive 1920s assembly line, workers meticulously fitting parts onto car frames, rhythmic scale of industrial production. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c83": {
+    "tipo": "ia",
+    "seed": 1000914247,
+    "prompt": "High angle shot of five 1920s cars lined up in a shiny showroom, ranging from a simple Chevrolet to an ornate Cadillac, shimmering lights reflecting on polished lacquer. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c84": {
+    "tipo": "ia",
+    "seed": 1956551423,
+    "prompt": "Over the shoulder shot of a middle-aged man signing a finance contract at a wooden desk inside a car dealership, a sleek Buick visible through the glass window. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c85": {
+    "tipo": "ia",
+    "seed": 90118293,
+    "prompt": "Detail shot of a designer drafting a futuristic 1930s car fender curve on a large drawing board with calipers and pencils, bright overhead lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c88": {
+    "tipo": "ia",
+    "seed": 1172962635,
+    "prompt": "Dark medium shot of military trucks rolling off an industrial assembly line in Germany during the late 1930s, heavy contrast and cold blue color grading. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c89": {
+    "tipo": "ia",
+    "seed": 962313080,
+    "prompt": "Wide shot of a brightly lit postwar suburban neighborhood, a shiny modern car parked in front of a neat house, sunny optimistic morning light. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c90": {
+    "tipo": "ia",
+    "seed": 256812880,
+    "prompt": "Low angle shot of the towering skyscraper 30 Rockefeller Plaza against a crisp blue sky, polished stone architecture, impressive geometric framing. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c92": {
+    "tipo": "ia",
+    "seed": 244959336,
+    "prompt": "Close-up of two executives analyzing complex financial charts with fountain pens, focused expressions, harsh desk lamp light creating deep shadows. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c93": {
+    "tipo": "ia",
+    "seed": 1032260021,
+    "prompt": "Wide shot of a massive auto show floor in the 1950s, spotlighting newly designed chrome vehicles with tailfins, crowd admiring in background. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c94": {
+    "tipo": "ia",
+    "seed": 295477847,
+    "prompt": "Close-up of a boardroom table, two executives engaged in a heated debate, gestures with hands, intense shadows, professional documentary tone. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c95": {
+    "tipo": "ia",
+    "seed": 1898880585,
+    "prompt": "Two men in executive suits sitting at a quiet restaurant table near a window, discussing papers over coffee, soft daylight, respectful atmosphere. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "c97": {
+    "tipo": "ia",
+    "seed": 727897908,
+    "prompt": "Macro close-up of an vintage brass fountain pen resting on a dark leather notebook next to glasses, dramatic warm lighting. cinematic film still, shot on 35mm film, anamorphic lens, dramatic chiaroscuro lighting, muted teal and amber color grade, volumetric light, shallow depth of field, film grain, photorealistic, highly detailed, 16:9 composition, no text, no letters, no watermark",
+    "revisado": true
+  },
+  "a1": {
+    "tipo": "ia"
+  },
+  "a2": {
+    "tipo": "foto",
+    "arquivo": "File:Drucker5789.jpg",
+    "autor": "Jeff McNeill",
+    "licenca": "CC BY-SA 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Drucker5789.jpg"
+  },
+  "a3": {
+    "tipo": "ia"
+  },
+  "a4": {
+    "tipo": "ia"
+  },
+  "a5": {
+    "tipo": "ia"
+  },
+  "a6": {
+    "tipo": "ia"
+  }
+}
