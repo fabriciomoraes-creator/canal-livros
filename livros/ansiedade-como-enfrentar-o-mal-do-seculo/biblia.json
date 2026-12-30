@@ -1,0 +1,71 @@
+{
+  "personagens": [
+    {
+      "id": "p1",
+      "nome": "Marcos, o profissional sobrecarregado",
+      "papel": "Executivo jovem retratando os efeitos físicos da hiperatividade mental e o sequestro da consciência",
+      "ficha": "Brazilian man in his mid-30s, olive skin, short tousled dark brown hair, neat five-o'clock shadow, fatigued hazel eyes with subtle dark circles, dressed in a wrinkled charcoal grey suit jacket over an unbuttoned crisp white dress shirt with no tie, wearing a matte black leather strap minimalist wristwatch on his left wrist",
+      "seed": 1604248794
+    },
+    {
+      "id": "p2",
+      "nome": "Helena, a estudante sob pressão",
+      "papel": "Jovem universitária representando o bloqueio mental por pânico nas janelas da memória",
+      "ficha": "Young Brazilian woman in her early 20s, Afro-Brazilian with glowing warm brown skin, shoulder-length tight curly black hair tied back in a messy high ponytail with curly tendrils framing her face, wide expressive dark eyes showing strain, wearing an oversized mustard yellow chunky knit sweater, faded light-wash blue jeans, and small silver hoop earrings",
+      "seed": 1456986372
+    },
+    {
+      "id": "p3",
+      "nome": "Sofia, a criança digitalmente hiperestimulada",
+      "papel": "Menina representando a intoxicação informacional precoce e a perda da contemplação",
+      "ficha": "Brazilian girl around 9 years old, light tan skin, long straight chestnut brown hair with blunt bangs, alert restless dark brown eyes, wearing a teal cotton crewneck sweatshirt with rolled-up cuffs, dark navy blue track pants, and small beaded red bracelet on her right wrist",
+      "seed": 271257486
+    },
+    {
+      "id": "p4",
+      "nome": "Lucas, o pensador reflexivo",
+      "papel": "Homem maduro personificando o Eu consciente que aprende a desacelerar e desafiar pensamentos invasivos",
+      "ficha": "Brazilian man in his late 40s, mixed race pardo skin, salt-and-pepper short wavy hair with grey temples, clean-shaven, calm and perceptive deep-set brown eyes, wearing round tortoiseshell-framed reading glasses, an olive green linen casual button-down shirt with rolled sleeves, and beige cotton chinos",
+      "seed": 343326735
+    }
+  ],
+  "cenarios": [
+    {
+      "id": "s1",
+      "nome": "Apartamento Urbano Moderno",
+      "ficha": "Contemporary high-rise city apartment interior in São Paulo, minimalist modern aesthetic, large floor-to-ceiling glass windows overlooking a sprawling hazy cityscape, low platform bed with tangled linen sheets, cluttered wooden bedside table with glowing electronics, moody natural morning light cutting through sheer grey curtains"
+    },
+    {
+      "id": "s2",
+      "nome": "Escritório Corporativo Contemporâneo",
+      "ficha": "Spacious glass-walled modern open-plan corporate office, polished concrete floors, steel and dark walnut desks, rows of dual monitor computer setups casting cool blue luminescence, distant blurred office workers, dramatic late afternoon golden hour lighting contrasting with stark interior fluorescent tube glow"
+    },
+    {
+      "id": "s3",
+      "nome": "Anfiteatro Acadêmico de Provas",
+      "ficha": "Steep-tiered university examination lecture hall, long rows of pale oak desks with rigid metal frame chairs, institutional white walls with harsh overhead recessed fluorescent lighting casting crisp shadows, intense quiet atmospheric tension with scattered paper test booklets and wooden pencils"
+    },
+    {
+      "id": "s4",
+      "nome": "O Palco Mental e Arquivo da Memória",
+      "ficha": "Surreal cinematic visual metaphor of the human psyche, a dimly lit theatrical wooden stage surrounded by vast infinite darkness, towering monolithic translucent glass archives and tall shelving glowing with faint amber and cold blue volumetric light rays cutting through atmospheric haze and floating dust motes"
+    },
+    {
+      "id": "s5",
+      "nome": "Varanda com Jardim e Natureza",
+      "ficha": "Spacious tranquil urban balcony garden at sunset, lush potted tropical monstera plants and ferns, warm weathered cedarwood decking, soft amber evening sunlight, gentle breeze rustling leaves, distant blurred city skyline under a calming violet and orange sky"
+    }
+  ],
+  "ja_contado": [
+    "O primeiro capítulo estabelece que o esgotamento contemporâneo não é fruto de fraqueza física, mas de uma sobrecarga cognitiva crônica. A proliferação de dados na era digital acelera involuntariamente os pensamentos e afeta todas as faixas etárias. Reconhecer a intoxicação informacional é o ponto de partida indispensável para recuperar a saúde mental.",
+    "A mente humana opera como uma estrutura multifocal que produz pensamentos e reações de maneira autônoma através de matrizes inconscientes de memória. Diante de qualquer estímulo repentino, como um barulho inesperado na madrugada, o cérebro projeta cenários de perigo sem a autorização da consciência. Reconhecer que nem todo pensamento gerado internamente é uma verdade absoluta liberta o indivíduo da submissão aos próprios impulsos automáticos.",
+    "A terceira seção desvenda as raízes da Síndrome do Pensamento Acelerado, mostrando sua distinção da ansiedade clássica traumática. Por meio do exemplo de uma criança hiperexcitada por telas digitais, revela-se como o volume insustentável de estímulos diários destrói a serenidade contemplativa. O trecho evidencia que o esgotamento atual decorre diretamente da intoxicação informacional ininterrupta.",
+    "A quarta seção detalha como a Síndrome do Pensamento Acelerado esgota a energia cerebral e se manifesta em dores de cabeça tensionais e dores musculares. Demonstra que falhas de memória imediata e irritabilidade decorrem da saturação do sistema cognitivo. Conclui que esses lapsos rotineiros são alertas de hiperatividade mental e não sintomas de degeneração neurológica.",
+    "A quinta seção explora a perda de governança da consciência sobre o palco dos pensamentos, transformando o indivíduo em refém de ideias invasivas. Através do drama corporativo vividos por Marcos, o texto demonstra como pequenos gatilhos desencadeiam crises de sofrimento antecipado. Por fim, reforça a urgência de a consciência reassumir o comando ativo do intelecto para restaurar a paz mental.",
+    "A sexta seção expõe o funcionamento das janelas da memória, demonstrando como o medo tranca a razão e libera apenas lembranças dolorosas. O exemplo da estudante que sofre um branco na prova ilustra biologicamente o bloqueio do pânico. Compreender esse processo é o primeiro passo para não permitir que o estresse destrua a inteligência sob pressão.",
+    "A sétima seção revela o protocolo prático para a consciência assumir o comando da psique e desacelerar o fluxo obsessivo. Detalha a importância de duvidar, criticar e determinar novos caminhos cognitivos nos primeiros segundos de uma perturbação. Mostra como o confronto direto com pensamentos pessimistas preserva a estabilidade emocional e impede o esgotamento biológico.",
+    "A oitava seção aborda a necessidade vital de erguer filtros emocionais imediatos contra a negatividade e as provocações do cotidiano. Por meio da recusa consciente em absorver o estresse alheio e das escolhas no trânsito, o texto exemplifica como evitar reações automáticas desproporcionais. Conclui que proteger o território das emoções é indispensável para preservar a energia mental e a estabilidade biológica.",
+    "A nona seção detalha a importância vital de desconectar-se dos fluxos digitais e introduzir pausas contemplativas na rotina. Através da mudança de atitude de um executivo durante o almoço, o texto prova como a desacelerar renova a energia psíquica. Conclui que a verdadeira produtividade depende da capacidade de silenciar a mente e viver no presente.",
+    "Ao assumir o controle ativo do pensamento, o ser humano interrompe a hiperatividade mental e restaura a saúde da psique. A desacelerar a mente resgata o foco, a capacidade contemplativa e o potencial criativo sufocado pela rotina. Governar os próprios pensamentos é o único caminho para construir uma vida consciente, livre e plenamente realizada."
+  ]
+}

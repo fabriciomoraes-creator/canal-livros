@@ -1,0 +1,159 @@
+{
+  "autor": "Augusto Cury",
+  "ano": "2013",
+  "ficcao": false,
+  "dominio_publico": false,
+  "tese": "A ansiedade contemporânea decorre da hiperestimulação mental crônica gerada pelo excesso de dados e pela velocidade dos pensamentos, exigindo que a consciência assuma o comando ativo da própria mente para desacelerar o fluxo cognitivo e preservar a estabilidade biológica e emocional.",
+  "ficha": {
+    "autor_bio": "Augusto Jorge Cury é médico psiquiatra, escritor e professor brasileiro, criador da Teoria da Inteligência Multifocal. Ao longo de décadas de prática clínica e conferências, consolidou-se como um dos autores de maior circulação editorial no Brasil no início do século XXI.",
+    "lancamento": "Lançado no Brasil em dezembro de 2013.",
+    "no_brasil": "Publicado em dezembro de 2013 pela Editora Saraiva (Selo Benvirá).",
+    "impacto": "Manteve-se por cerca de 180 semanas na lista de livros mais vendidos da revista Veja, consolidando a presença global das obras do autor, traduzidas e publicadas em mais de 70 países com dezenas de milhões de exemplares comercializados.",
+    "quem_recomenda": [
+      "Escola da Inteligência (programa socioemocional aplicado na educação básica brasileira)",
+      "Projeto Freemind (iniciativa de conscientização em saúde mental e prevenção ao uso de drogas)"
+    ],
+    "curiosidades": [
+      "Augusto Cury acumulou milhares de páginas manuscritas antes de conseguir publicar suas primeiras obras, enfrentando frequentes recusas editoriais antes do sucesso comercial.",
+      "O autor rejeita enfaticamente o rótulo editorial de 'autoajuda', definindo seus livros como difusão de conceitos sobre o funcionamento da mente humana.",
+      "Após o grande sucesso de vendas de 'Ansiedade', Paulo Coelho desafiou publicamente Cury a apresentar comprovantes de tiragem, disputa recusada pelo psiquiatra."
+    ]
+  },
+  "mapa": [
+    {
+      "titulo": "O Mal Oculto do Nosso Século",
+      "essencia": "A verdadeira epidemia contemporânea não é um defeito de caráter ou pura fraqueza biológica, mas a sobrecarga cognitiva crônica decorrente do estilo de vida moderno.",
+      "pontos": [
+        "A proliferação do estresse na era digital",
+        "A aceleração involuntária das rotinas diárias",
+        "A exaustão mental generalizada em diferentes faixas etárias"
+      ],
+      "exemplo": "Uma pessoa que acorda após oito horas de sono profundo, mas ainda assim sente o corpo pesado e a cabeça entorpecida, incapaz de recarregar a própria energia.",
+      "por_que_importa": "Revela que o cansaço do indivíduo moderno é primariamente mental e informacional, e não apenas físico."
+    },
+    {
+      "titulo": "A Anatomia da Mente Multifocal",
+      "essencia": "A mente humana funciona por meio de mecanismos automáticos e conscientes que constroem cadeias ininterruptas de pensamento a partir da memória.",
+      "pontos": [
+        "A dinâmica da formação dos pensamentos",
+        "O papel inconsciente das matrizes de memória",
+        "A constante produção de imagens e ideias autônomas"
+      ],
+      "exemplo": "A reação involuntária de apreensão que surge milissegundos após ouvir uma campainha tocar inesperadamente no meio da noite.",
+      "por_que_importa": "Compreender que o cérebro fabrica pensamentos involuntários é o primeiro passo para não se tornar refém de cada ideia que surge na mente."
+    },
+    {
+      "titulo": "O Nascimento da Síndrome do Pensamento Acelerado",
+      "essencia": "Diferente dos transtornos puramente clínicos herdados, a Síndrome do Pensamento Acelerado decorre da intoxicação informacional contínua.",
+      "pontos": [
+        "Diferenciação entre ansiedade clássica e Síndrome do Pensamento Acelerado (SPA)",
+        "O volume insustentável de estímulos diários",
+        "A perda gradual da serenidade contemplativa"
+      ],
+      "exemplo": "Uma criança conectada a múltiplas telas simultâneas que não consegue ouvir uma história inteira sem demonstrar inquietação física e tédio extremo.",
+      "por_que_importa": "Mostra que a ansiedade atinge inclusive quem não passou por traumas, nascendo do hábito de consumir informação sem descanso."
+    },
+    {
+      "titulo": "Os Sintomas Silenciosos no Corpo e na Psique",
+      "essencia": "A aceleração do raciocínio esgota a bioenergia do cérebro e gera sinais físicos dolorosos e confusão cognitiva recorrente.",
+      "pontos": [
+        "Dores musculares e cefaleias tensionais crônicas",
+        "Déficits de memória imediata e lapsos frequentes",
+        "Irritabilidade, impaciência e sono superficial não restaurador"
+      ],
+      "exemplo": "O esquecimento instantâneo do local onde foram deixadas as chaves logo após estacionar, acompanhado de uma tensão constante nos ombros.",
+      "por_que_importa": "Ajuda a identificar que problemas de memória cotidiana muitas vezes decorrem de hiperatividade mental, e não de doenças degenerativas."
+    },
+    {
+      "titulo": "O Sequestro do Palco dos Pensamentos",
+      "essencia": "O 'Eu' consciente muitas vezes perde a governança sobre o que entra e permanece no palco mental, virando mero espectador do caos interno.",
+      "pontos": [
+        "O Eu como centro diretor da mente humana",
+        "A perda da liderança interna para pensamentos invasivos",
+        "A passividade da consciência diante do medo infundado"
+      ],
+      "exemplo": "Um profissional bem-sucedido que, diante de um pequeno imprevisto corporativo, é arrastado por fantasias catastróficas de falência e desonra.",
+      "por_que_importa": "Ensina que a consciência deve atuar como gestora ativa do intelecto, e não como vítima inerte de ideias intrusivas."
+    },
+    {
+      "titulo": "As Armadilhas da Janela da Memória",
+      "essencia": "A memória opera por janelas que se abrem conforme o estado emocional, fixando a mente em medos antigos ou em possibilidades construtivas.",
+      "pontos": [
+        "O conceito de arquivos mentais e acesso à informação",
+        "O bloqueio provocado por memórias de apreensão e insegurança",
+        "A incapacidade de raciocinar com clareza em momentos de pânico"
+      ],
+      "exemplo": "Um estudante dedicado que sofre um 'branco' durante uma prova decisiva porque o medo fechou as portas de acesso ao conteúdo estudado.",
+      "por_que_importa": "Explica biologicamente como o pânico bloqueia o talento e paralisa o julgamento lógico sob pressão."
+    },
+    {
+      "titulo": "A Técnica Fundamental do Desafio Mental",
+      "essencia": "Para conter pensamentos doentios, é imperativo confrontar ativamente cada perturbação com ceticismo, crítica e determinação consciente.",
+      "pontos": [
+        "Duvidar sistematicamente das certezas angustiantes",
+        "Criticar os pensamentos pessimistas e perturbadores",
+        "Determinar novos caminhos cognitivos com firmeza emocional"
+      ],
+      "exemplo": "Perguntar a si mesmo 'por que estou presumindo o pior?' no exato instante em que o medo de uma rejeição pessoal começar a tomar conta.",
+      "por_que_importa": "Oferece um protocolo prático de diálogo interno para interromper ciclos obsessivos antes que causem exaustão."
+    },
+    {
+      "titulo": "A Defesa Imediata das Emoções",
+      "essencia": "A mente não pode ser um depósito desprotegido para os problemas dos outros ou para o lixo emocional do cotidiano.",
+      "pontos": [
+        "A preservação do equilíbrio interior em ambientes hostis",
+        "A recusa consciente em comprar preocupações inúteis",
+        "O filtro proativo contra fofocas, ofensas e rumores"
+      ],
+      "exemplo": "Um motorista que ouve insultos no trânsito e decide respirar e seguir em silêncio, recusando-se a levar a agressão alheia para casa.",
+      "por_que_importa": "Evita o desgaste de reações automáticas desproporcionais a pequenas provocações sociais."
+    },
+    {
+      "titulo": "O Resgate do Tempo e a Desaceleração",
+      "essencia": "Viver com saúde requer a coragem de introduzir pausas deliberadas, desacelerar o ritmo cotidiano e recuperar o silêncio reflexivo.",
+      "pontos": [
+        "A disciplina de se desconectar dos fluxos digitais",
+        "A criação de intervalos de contemplação durante a rotina",
+        "O valor do lazer desinteressado para a renovação da energia psíquica"
+      ],
+      "exemplo": "Um executivo que desliga todas as notificações de celular durante o almoço para contemplar a luz do dia pela janela.",
+      "por_que_importa": "Quebra a ilusão de que a produtividade é medida pelo volume ininterrupto de atividade nervosa."
+    },
+    {
+      "titulo": "Construindo Mentes Livres e Criativas",
+      "essencia": "Ao libertar a mente do turbilhão de pensamentos repetitivos, o ser humano expande sua inteligência, sua sensibilidade e sua capacidade de autorrealização.",
+      "pontos": [
+        "A transição da hiperatividade reativa para o pensamento reflexivo",
+        "O renascimento da originalidade e do encantamento pela existência",
+        "A consolidação do Eu como autor da própria trajetória"
+      ],
+      "exemplo": "Uma pessoa que, antes consumida pela pressa diária, volta a encontrar inspiração para escrever, pintar ou ouvir com calma as histórias de quem ama.",
+      "por_que_importa": "Demonstra que a erradicação da ansiedade acelerada é o alicerce essencial para expressar todo o potencial criativo e viver plenamente."
+    }
+  ],
+  "licoes": [
+    "Assuma a liderança da mente questionando imediatamente cada pensamento pessimista, em vez de aceitá-lo como fato.",
+    "Compreenda que o cansaço físico diário muitas vezes é resultado do excesso de pensamentos e dados consumidos, não apenas de esforço corporal.",
+    "Crie pequenos oásis diários de silêncio e contemplação, desconectando-se deliberadamente do bombardeio de telas e notificações.",
+    "Evite agir por impulso quando sentir inquietação, esperando que a mente recupere a clareza para tomar decisões importantes.",
+    "Proteja suas emoções recusando-se a absorver o estresse, as ofensas e a negatividade alheia no ambiente de convivência."
+  ],
+  "historias": [
+    {
+      "artigo_wikipedia_en": "Blaise Pascal",
+      "conexao": "O filósofo e matemático francês observou profundamente como a incapacidade humana de permanecer tranquilamente em um quarto vazio leva à busca incessante por distrações e agitação mental."
+    },
+    {
+      "artigo_wikipedia_en": "Charles Darwin",
+      "conexao": "O célebre naturalista britânico sofreu durante décadas com dores estomacais, tremores e exaustão associados à intensa ansiedade e ao turbilhão obsessivo de pensamentos durante a formulação de sua teoria científica."
+    },
+    {
+      "artigo_wikipedia_en": "Howard Hughes",
+      "conexao": "O magnata e aviador norte-americano exemplificou o colapso extremo da gestão mental ao sucumbir a rituais obsessivos e ao isolamento, prisioneiro de cadeias cognitivas incontroláveis."
+    }
+  ],
+  "fontes_livro": [
+    "https://pt.wikipedia.org/wiki/Augusto_Cury",
+    "https://en.wikipedia.org/wiki/Augusto_Cury"
+  ]
+}
