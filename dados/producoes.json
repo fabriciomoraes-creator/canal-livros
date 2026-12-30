@@ -1773,7 +1773,7 @@
     ],
     "escolhido": 2,
     "limite": "2026-12-28T20:00:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "slug": "ansiedade-como-enfrentar-o-mal-do-seculo",
     "roteiro_tentativa": "2026-12-30T00:33:50.914771-03:00",
     "inicio": "2026-12-30T07:51:37.144908-03:00",
@@ -1861,7 +1861,20 @@
         }
       ],
       "comentario": "Qual foi o momento do vídeo que mais descreveu a forma como a sua mente funciona no dia a dia? Você já sentiu a sensação de acorda exausto mesmo após dormir a noite toda?"
-    }
+    },
+    "youtube": "56562Iqih6Y",
+    "link_na_descricao": true,
+    "shorts_ids": [
+      "_0peRZrI-bQ",
+      "YVLlDRrXYzM",
+      "Fw0ZIuGuEf0"
+    ],
+    "shorts": [
+      "_0peRZrI-bQ",
+      "YVLlDRrXYzM",
+      "Fw0ZIuGuEf0"
+    ],
+    "publica_em": "2026-12-30T12:35:09.902396-03:00"
   },
   {
     "id": "2027-01-01",
