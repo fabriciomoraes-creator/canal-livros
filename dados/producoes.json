@@ -1774,6 +1774,39 @@
     "escolhido": 2,
     "limite": "2026-12-28T20:00:00-03:00",
     "status": "escolhido",
-    "slug": "ansiedade-como-enfrentar-o-mal-do-seculo"
+    "slug": "ansiedade-como-enfrentar-o-mal-do-seculo",
+    "roteiro_tentativa": "2026-12-30T00:33:50.914771-03:00"
+  },
+  {
+    "id": "2027-01-01",
+    "data_video": "2027-01-01",
+    "tema": "História, estratégia e grandes ideias",
+    "publico": "curiosos por história e estratégia",
+    "opcoes": [
+      {
+        "titulo": "1499: O Brasil antes de Cabral",
+        "autor": "Reinaldo José Lopes",
+        "por_que": "Livro extremamente buscado sobre a história pré-colonial do Brasil, excelente para busca orgânica.",
+        "historia_real": "A chegada dos primeiros grupos humanos à América e a formação de complexas redes de comércio na Amazônia pré-colombiana.",
+        "da_fila": false
+      },
+      {
+        "titulo": "1808",
+        "autor": "Laurentino Gomes",
+        "por_que": "Um dos maiores fenômenos de vendas do Brasil, altamente pesquisado por estudantes e entusiastas de história.",
+        "historia_real": "A fuga estratégica e dramática da família real portuguesa para o Brasil sob a ameaça das tropas de Napoleão Bonaparte.",
+        "da_fila": false
+      },
+      {
+        "titulo": "Rápido e Devagar: Duas Formas de Pensar",
+        "autor": "Daniel Kahneman",
+        "por_que": "Best-seller global de psicologia e estratégia mental, com alto volume de buscas por resumos.",
+        "historia_real": "A Crise dos Mísseis de Cuba em 1962, onde decisões impulsivas quase levaram a uma guerra nuclear por falhas no julgamento intuitivo.",
+        "da_fila": false
+      }
+    ],
+    "escolhido": null,
+    "limite": "2026-12-30T20:00:00-03:00",
+    "status": "opcoes_enviadas"
   }
 ]
