@@ -1,0 +1,978 @@
+{
+  "1": [
+    {
+      "secao": 1,
+      "narracao": "Abril de 1500. As caravelas portuguesas avistam a costa sul da Bahia. Para os navegantes europeus, aquela terra parecia um jardim intocado, uma floresta virgem à espera de um dono. Eles registraram em cartas um paraíso primitivo, habitado por almas simples, sem fé, sem lei e sem rei.",
+      "visual": "Extreme wide shot of vast pristine tropical coastline of Bahia in late 15th century s5, dense green Atlantic rainforest meeting white sand shores, clear turquoise ocean swells under dramatic overcast twilight, distant silhouettes of Portuguese caravels on the far horizon line",
+      "visuais": [
+        "Low-angle shot from the wet sand looking up at giant carved wooden dugout canoes resting on the beach, dramatic ocean spray breaking against the timber hulls",
+        "Over the shoulder shot from the edge of the dense jungle canopy looking out toward the endless Atlantic ocean, dramatic storm clouds gathering on the horizon"
+      ],
+      "ambiente": "",
+      "personagens": [],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "O mito do vazio"
+    },
+    {
+      "secao": 1,
+      "narracao": "Nascia ali uma das maiores ilusões da história ocidental: o mito do vazio demográfico. A ideia confortável de que o continente era um imenso descampado silencioso, onde grupos dispersos apenas sopravivem da caça do dia, vagando sem rumo pela mata sem deixar marcas profundas na paisagem ao seu redor.",
+      "visual": "Medium shot of p2 standing alert at the edge of the Atlantic forest s5, athletic indigenous warrior with geometric urucum red and genipapo black stripes, clutching a heavy dark wood bow, eyes fixed on the distant ocean",
+      "visuais": [
+        "Macro close-up of p2 weathered hands gripping a polished dark hardwood bow, bone pendant resting against his painted chest in the sea breeze",
+        "Profile close-up of p2 intense dark eyes under his straight-cut fringe and feather ornaments, jaw set, bathed in the golden light of the setting sun"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p2"
+      ],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "O mito do vazio"
+    },
+    {
+      "secao": 1,
+      "narracao": "A realidade soterrada pelos séculos era o oposto exato. Quando Cabral aportou, o território que hoje chamamos de Brasil abrigava milhões de pessoas. Em muitas regiões, a densidade populacional superava com folga a de grandes centros de Portugal, Espanha ou da Inglaterra no mesmo período.",
+      "visual": "Wide panoramic high-angle view of prehistoric Amazonian settlement s1, massive circular ring of sprawling thatched longhouses enclosing a bustling central dirt plaza alive with hundreds of villagers under warm late-afternoon sun",
+      "visuais": [
+        "Medium tracking shot moving through the central swept-dirt plaza of s1, communal clay ovens smoking gently beside woven basketry and pottery vessels",
+        "Low-angle shot of the towering defensive wooden stockade walls and deep earthen ditches surrounding the perimeter of the circular village s1"
+      ],
+      "ambiente": "fumaca",
+      "personagens": [],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "O mito do vazio"
+    },
+    {
+      "secao": 1,
+      "narracao": "Enquanto Lisboa mal ultrapassava dezenas de milhares de almas espremidas em ruelas insalubres, as margens dos grandes rios e o litoral brasileiro sustentavam redes dinâmicas de aldeias interligadas. Eram sociedades sofisticadas, com chefias hereditárias, alianças diplomáticas complexas e domínio absoluto de recursos ecológicos vitais.",
+      "visual": "Medium shot of p4 kneeling beside a lush garden plot near the thatched structures of s1, golden-tan skin, woven plant fiber apron, using a carved wooden digging stick to tend manioc tubers in dark rich soil",
+      "visuais": [
+        "Close-up of p4 hands carefully holding a freshly unearthed dark root tuber, surrounded by rich anthropogenic black earth and green palm foliage",
+        "Over the shoulder shot behind p4 looking toward the wide communal settlement s1, children playing in the central plaza and smoke rising from family hearths"
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p4"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "O mito do vazio"
+    },
+    {
+      "secao": 1,
+      "narracao": "Hoje, as pás da arqueologia moderna e os sensores aéreos arrancam a floresta do silêncio forçado. Em valas esquecidas e camadas profundas de terra preta, pesquisadores encontram os vestígios materiais de uma civilização tropical grandiosa, sepultada sob séculos de epidemias, violência e narrativas convenientes dos conquistadores.",
+      "visual": "Medium shot of p1 inside an archaeological excavation trench in the Amazon forest s1, olive skin, dusty khaki field shirt, inspecting layered stratigraphy of dark earth with a vintage brass magnifying loupe",
+      "visuais": [
+        "Extreme macro close-up of p1 hand using a soft horsehair brush to sweep away fine dark soil from an ornate painted ceramic vessel fragment",
+        "Low-angle shot looking up at p1 standing at the bottom of a deep excavation trench, sunlight filtering dramatically through the high jungle canopy above"
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "O mito do vazio"
+    },
+    {
+      "secao": 1,
+      "narracao": "Entender o Brasil pré-cabralino não é mero exercício de nostalgia acadêmica. É desmontar a mentira da certidão de nascimento oficial. O país não começou em uma missa rezada na praia. Ele já possuía milênios de engenharia, pensamento e vida muito antes do primeiro mastro cortar o horizonte.",
+      "visual": "Wide cinematic shot of p3 standing atop the monumental shell mound s2, elderly shaman in brilliant macaw feather mantle, weathered face looking out toward the crashing Atlantic surf under morning mist",
+      "visuais": [
+        "Dramatic close-up of p3 weathered face, intense dark eyes reflecting the crashing white foam of the ocean, polished jaguar tooth necklace swaying in the gale",
+        "Extreme low-angle wide shot looking up at the towering white shell mound s2 against a stormy coastal sky, waves crashing violently against the rocky base"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p3"
+      ],
+      "cenario": "s2",
+      "_ia": "gemini",
+      "capitulo": "O mito do vazio"
+    }
+  ],
+  "2": [
+    {
+      "secao": 2,
+      "narracao": "Milhares de anos antes das caravelas, pés descalços já cortavam a terra vermelha. Pequenos grupos de caçadores avançavam por vales desconhecidos, enfrentando tempestades repentinas e animais gigantescos. Cada curva de rio exigia coragem absoluta. Eles não eram andarilhos perdidos no ermo, mas desbravadores atentos, mapeando com passos firmes as entranhas de um território imenso e desafiador.",
+      "visual": "Extreme wide shot of a small band of prehistoric hunter-gatherers walking in single file across an ancient savanna plateau, distant jagged red cliffs, dramatic stormy sky at dusk, cinematic atmosphere",
+      "visuais": [
+        "Medium shot of an indigenous tracker leading the group, clutching a carved wooden spear, looking intently into the dense scrubland, wind blowing through rough hair",
+        "Low-angle close-up of worn bare feet stepping onto cracked ochre-colored earth and river gravel, kicked-up dust settling against low scrub vegetation"
+      ],
+      "ambiente": "poeira",
+      "personagens": [],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "A chegada ancestral"
+    },
+    {
+      "secao": 2,
+      "narracao": "A ocupação da América do Sul não aconteceu por uma única estrada retilínea. As correntes humanas desceram pelo continente bifurcando-se em rotas engenhosas: alguns bandos seguiram a espinha dorsal dos Andes e a costa pacífica, enquanto outros penetraram as bacias fluviais do interior, cruzando cerrados, matas fechadas e platôs rochosos em ondas sucessivas de povoamento.",
+      "visual": "Wide cinematic shot overlooking a vast river canyon, ancient travelers descending a steep rocky ridge toward lush tropical vegetation, early morning mist clinging to the valley",
+      "visuais": [
+        "Over the shoulder shot of an ancestral scout looking down at a wide branching river system cutting through deep green forest, warm dawn light breaking across the water",
+        "Detailed macro shot of an ancient hand holding a sharpened quartz blade against a piece of sturdy twisted liana, cutting through trail brush"
+      ],
+      "ambiente": "",
+      "personagens": [],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "A chegada ancestral"
+    },
+    {
+      "secao": 2,
+      "narracao": "Sobreviver exigia transformar cada paisagem em lar temporário. No cerrado árido ou na umidade opressiva da floresta, esses povos aprenderam a ler as estações, identificar raízes nutritivas e caçar presas ariscas com pontas de pedra lascada e osso. O conhecimento empírico do terreno garantia abrigo seguro sob as intempéries tropicais mais impiedosas.",
+      "visual": "Medium shot inside a deep sandstone rock overhang, ancient hunters processing game around a small ground fire, smoke curling upward toward ancient painted rock walls",
+      "visuais": [
+        "Close-up of weathered hands rhythmically striking a raw chert cobble with a river stone, detaching sharp flint flakes with practiced precision",
+        "Over the shoulder shot looking past rough leather wraps drying on wooden racks toward torrential rain pouring down outside the natural stone shelter"
+      ],
+      "ambiente": "fumaca",
+      "personagens": [],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "A chegada ancestral"
+    },
+    {
+      "secao": 2,
+      "narracao": "Em Serranópolis, no interior de Goiás, o chão preservou esse eco milenar. Camada por camada de sedimentos revelaram fogueiras ancestrais acesas há mais de dez mil anos, repletas de restos de frutos nativos e ossos calcinados. Sob os paredões de pedra, famílias inteiras dormiam protegidas, deixando marcas definitivas de sua rotina cotidiana.",
+      "visual": "Medium shot of p1 crouching in an archaeological excavation trench beneath s3, holding a delicate brush to expose ancient charcoal and burnt animal bones in layered soil",
+      "visuais": [
+        "Low-angle wide shot of p1 pointing a flashlight toward towering sandstone cliffs covered in faded red pictograms, morning light filtering through twisted branches",
+        "Macro close-up shot of p1 using a vintage brass magnifying loupe to inspect micro-flakes of struck quartz embedded in ancient hearth ash"
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "A chegada ancestral"
+    },
+    {
+      "secao": 2,
+      "narracao": "O carbono e as lascas de quartzo desmontam a ilusão de que o território era um vazio silenciado à espera de civilização. Muito antes das primeiras cidades do Oriente Médio ou das pirâmides egípcias, grupos humanos dominavam as terras brasileiras com inteligência e inventividade. Entender essas raízes transforma o Brasil em um épico humano de persistência incomparável.",
+      "visual": "Wide shot of ancient hunters and modern researchers conceptually sharing the timeless space of s3, golden sunlight illuminating ancient ochre paintings on rock",
+      "visuais": [
+        "Silhouette shot of a lone prehistoric traveler standing atop a massive rocky promontory overlooking an endless expanse of virgin canopy at sunset",
+        "Close-up of deep red ochre rock art depicting stylized figures dancing together, natural rock texture weathered by wind and thousands of years"
+      ],
+      "ambiente": "",
+      "personagens": [],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "A chegada ancestral"
+    }
+  ],
+  "3": [
+    {
+      "secao": 3,
+      "narracao": "Durante séculos contaram que a Amazônia era um tapete verde intocado pelo homem. Um deserto biológico onde pequenos grupos vagavam sem deixar rastro. Mas basta cravar uma pá no chão da mata para a ilusão colonial desmoronar. O solo debaixo das raízes guarda um segredo que revoluciona tudo o que sabemos sobre a selva.",
+      "visual": "Extreme close-up of a field spade cutting into dark rich Amazonian soil under dense rainforest canopy, exposing fragments of prehistoric pottery and charcoal, golden dust particles suspended in morning light.",
+      "visuais": [
+        "Low-angle shot of character p1 examining a spade full of pitch-black earth, lush green forest foliage towering in the background under soft canopy light.",
+        "Macro detail of character p1 wearing brass magnifying loupe on a cord around his neck, examining crumbling dark soil particles held in his weathered fingers."
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "Engenheiros da floresta"
+    },
+    {
+      "secao": 3,
+      "narracao": "Naturalmente, a terra amazônica é ácida, frágil e pobre em nutrientes. As chuvas pesadas lavam qualquer tentativa de agricultura prolongada. Como então civilizações inteiras floresceram ali por milênios? A resposta não estava na sorte, mas na pura biotecnologia pré-histórica. Eles não se adaptaram à terra: eles criaram a terra.",
+      "visual": "Wide cinematic shot of ancient Amazonian clearing under humid afternoon sky, where character p4 works alongside tribal villagers near earthen mounds and smoking charcoal beds.",
+      "visuais": [
+        "Medium shot of character p4 using a carved wooden digging stick to turn dark composted soil intermixed with broken ceramic shards near a cleared garden plot.",
+        "Close-up of character p4 hands pressing rich black humus around tender green cassava shoots, sunbeams filtering through dense palm leaves."
+      ],
+      "ambiente": "fumaca",
+      "personagens": [
+        "p4"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "Engenheiros da floresta"
+    },
+    {
+      "secao": 3,
+      "narracao": "É a chamada terra preta de índio. Um solo negro, espesso e incrivelmente fértil que não existe na natureza sem o trabalho humano. Durante gerações, essas comunidades misturaram restos de caça, espinhas de peixe, cacos de cerâmica e carvão vegetal em queima lenta. O carvão agia como uma esponja mineral permanente, retendo nutrientes sem lavar.",
+      "visual": "Low-angle profile shot of an excavated archaeological soil trench, revealing a deep two-meter layer of charcoal-black earth studded with ceramic shards beneath topsoil.",
+      "visuais": [
+        "Medium shot of character p1 kneeling inside a trench wall, measuring the deep stratigraphy of dark anthropomorphic earth with a tape measure.",
+        "Macro close-up shot of hands holding a broken prehistoric painted ceramic piece caked with micro-particles of charred organic soil."
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "Engenheiros da floresta"
+    },
+    {
+      "secao": 3,
+      "narracao": "Com esse solo miraculoso, o povoamento explodiu. Eles domesticaram a mandioca brava, desenvolvendo prensas e processos refinados para extrair o veneno letal e transformá-la em farinha abundante. Em volta das aldeias, selecionaram castanheiras, pupunheiras, cacau e açaí, plantando espécies úteis em padrões tão precisos que a própria floresta virou um pomar gigantesco.",
+      "visual": "Wide panoramic shot of ancient agroforestry grove, indigenous harvesters gathering massive bundles of wild cassava roots and clusters of peach palms.",
+      "visuais": [
+        "Medium shot of character p4 standing beside an enormous wicker tipiti press dripping toxic bitter manioc juice onto woven mats outdoors.",
+        "Low-angle view looking straight up into the towering forest canopy, where massive fruit-bearing Brazil nut trees and açai palms stand in orchestrated rows."
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p4"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "Engenheiros da floresta"
+    },
+    {
+      "secao": 3,
+      "narracao": "Não era extrativismo ingênuo nem destruição predatória. Era domesticação da paisagem em escala continental. O pajé e os sábios conheciam o ciclo químico de cada folha, direcionando sementes e nutrientes. Quando os satélites modernos mapeiam a Amazônia hoje, revelam que a maior concentração de árvores nobres coincide com os antigos assentamentos pré-coloniais.",
+      "visual": "Medium shot of character p3 wearing magnificent macaw feather mantle, standing beside an ancient towering medicinal tree, gently touching its textured bark with sacred reverence.",
+      "visuais": [
+        "Eye-level shot of character p3 pointing across an immense forest ridge toward distant cultivated palm stands as the setting sun glows orange.",
+        "Extreme close-up of character p3 intense weathered eyes reflecting the warm late-afternoon sun rays filtering across the jungle canopy."
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p3"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "Engenheiros da floresta"
+    },
+    {
+      "secao": 3,
+      "narracao": "Isso muda tudo. A Amazônia nunca foi um santuário intocado à espera do progresso ocidental. Ela é um monumento vivo de tecnologia ecológica, moldado por mãos ancestrais que produziram fartura sem aniquilar o bioma. Compreender essa engenharia milenar é a chave definitiva para manter a floresta viva nos dias de hoje.",
+      "visual": "Extreme wide aerial view of pristine Amazon rainforest canopy, shifting mist rising over giant rivers, showing ancient subtle concentric circles of forest management.",
+      "visuais": [
+        "Medium shot of character p1 standing at an archaeological overlook above the jungle at sunset, writing notes while gazing at the endless living canopy.",
+        "Close-up of character p1 holding a sample jar containing dark fertile prehistoric earth, set against the vast backdrop of untamed green forest."
+      ],
+      "ambiente": "fumaca",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "Engenheiros da floresta"
+    }
+  ],
+  "4": [
+    {
+      "secao": 4,
+      "narracao": "Durante séculos, repetiu-se a mentira de que a selva amazônica era um inferno verde intransponível, hostil demais para sustentar cidades. Mas o chão conta outra história. Quando sobrevoamos as fronteiras do Acre sob o sol nascente, a terra revela cicatrizes perfeitas: valas gigantescas com formato de círculos, quadrados e octógonos escavados com precisão matemática.",
+      "visual": "Extreme wide aerial high-angle view of massive ancient geometric earthwork trench carved into the clay soil of the Amazon basin, dense jungle framing the circular berm, dramatic early morning shadows",
+      "visuais": [
+        "Eye-level shot looking down a steep earthen trench carved meters deep into red tropical clay, ancient sunken rampart surrounded by towering wild bamboo and ferns",
+        "Close-up macro shot of thick dark Amazonian topsoil cut by a wooden tool edge, roots and ancient compressed earth visible in sharp focus under morning light"
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s4",
+      "_ia": "gemini",
+      "capitulo": "Cidades perdidas na mata"
+    },
+    {
+      "secao": 4,
+      "narracao": "Esses monumentos de terra, conhecidos como geoglifos, não eram obras do acaso nem aberrações isoladas. Foram erguidos por milhares de mãos que removeram toneladas de argila sem ferramentas de metal, criando fossos defensivos com até quatro metros de profundidade. Eram centros cerimoniais grandiosos e pontos de encontro coletivo que desafiavam o relevo da floresta tropical.",
+      "visual": "Low-angle tracking shot along the bottom of a massive geometric trench, showing steep red clay walls flanked by thick tropical foliage under dramatic raking sunlight",
+      "visuais": [
+        "Over-the-shoulder shot of p4 standing beside an enormous circular earthen embankment, resting hand on a carved wooden digging stick while looking across the sweeping geometric perimeter",
+        "Close-up detail of hands holding ancestral wooden spade digging into compact red clay, fragments of ancient pottery mixed within the soil matrix"
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p4"
+      ],
+      "cenario": "s4",
+      "_ia": "gemini",
+      "capitulo": "Cidades perdidas na mata"
+    },
+    {
+      "secao": 4,
+      "narracao": "Mais a leste, na região do Alto Xingu, o que os pesquisadores encontraram foi um verdadeiro urbanismo verde. Não eram megacidades de pedra como as dos Andes, mas redes integradas de aldeias circulares fortificadas por paliçadas de madeira e trincheiras defensivas, dispostas ao redor de praças públicas imensas onde a vida comunitária fervilhava.",
+      "visual": "Wide panoramic view of expansive circular indigenous settlement with massive thatched longhouses surrounding a wide swept-dirt central plaza, tall wooden stockade wall encircling the perimeter, s1",
+      "visuais": [
+        "Medium shot of p3 standing at the edge of the sweeping central dirt plaza, wearing a mantle of brilliant macaw feathers, watching village activity under warm late-afternoon sunlight, s1",
+        "Low-angle view looking upward at the heavy timber wooden stockade and deep earthen defensive ditch protecting the settlement entrance, s1"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p3"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "Cidades perdidas na mata"
+    },
+    {
+      "secao": 4,
+      "narracao": "Esses assentamentos não viviam isolados na selva. Estradas retas e niveladas, com até cinquenta metros de largura, rasgavam a mata para conectar aldeias satélites a centros cerimoniais maiores. Havia pontes sobre rios, açudes artificiais para criação de peixes e pomares planejados. Um tecido urbano descentralizado e sustentável que desafiava qualquer noção colonial de primitivismo.",
+      "visual": "Wide high-angle shot looking down an ancient wide sunken road flanked by managed fruit palm orchards, cutting a ruler-straight path through dense tropical forest foliage",
+      "visuais": [
+        "Eye-level shot of ancient raised dirt causeway crossing over a wide tranquil wetland lagoon, engineered earthwork visible above dark river water",
+        "Medium tracking shot following indigenous footsteps walking along a wide, manicured forest avenue connecting two distant circular settlements"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p4"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "Cidades perdidas na mata"
+    },
+    {
+      "secao": 4,
+      "narracao": "A escala dessas chefias amazônicas assombrou os primeiros cronistas europeus que desceram o rio Amazonas. Relatos antigos falavam de centenas de quilômetros de margens tomadas por aldeias contínuas, onde um guerreiro mal perdia a próxima paliçada de vista. Durante séculos, esses textos foram tratados como delírio, mas a pá da arqueologia moderna provou que eram verdadeiros.",
+      "visual": "Medium close-up shot of p1 crouching in a field excavation trench, carefully brushing red dust off a massive prehistoric painted ceramic sherd using a soft bristle brush",
+      "visuais": [
+        "Over-the-shoulder shot of p1 holding a brass loupe up to inspect intricate geometric painted patterns on an ancient Amazonian vessel rim, field notebook lying open nearby",
+        "Wide shot of p1 standing in the center of an excavated geometric earthwork trench, looking up toward the vast jungle canopy under golden afternoon light, s4"
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s4",
+      "_ia": "gemini",
+      "capitulo": "Cidades perdidas na mata"
+    },
+    {
+      "secao": 4,
+      "narracao": "Compreender essas cidades na mata derruba o mito de que grandes civilizações exigiam pedra talhada, palácios monumentais e destruição ambiental. O Brasil ancestral ergueu impérios de terra, madeira e floresta viva, provando que a Amazônia já foi lar de milhões de engenheiros e urbanistas que sabiam povoar sem destruir.",
+      "visual": "Wide cinematic shot of s1 at golden hour, smoke rising softly from communal longhouses into the warm tropical twilight, fruit orchards stretching toward the horizon",
+      "visuais": [
+        "Low-angle silhouette of p3 standing on top of an earthen rampart, looking out across the vast managed forest canopy as the sun dips below the horizon, s1",
+        "Macro close-up shot of hands sifting through fertile black terra preta soil mixed with microscopic charcoal and weathered ancient pottery fragments, s1"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p3"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "Cidades perdidas na mata"
+    }
+  ],
+  "5": [
+    {
+      "secao": 5,
+      "narracao": "O vento forte agita as ondas do oceano Atlântico. Sobre as cristas espumosas da água salgada, dezenas de homens remam em perfeita sincronia, deslizando em pirogas imensas talhadas num único tronco de árvore maciça. Eles não temem o mar aberto; dominam as correntes com precisão implacável.",
+      "visual": "Wide cinematic shot of indigenous warriors rowing massive dugout canoes through powerful crashing ocean waves off a lush tropical coastline, dramatic twilight sky, golden salt spray catching the light",
+      "visuais": [
+        "Medium over-the-shoulder shot from behind warrior [p2], his muscular painted back flexing as his wooden paddle digs fiercely into turquoise seafoam",
+        "Extreme close-up macro detail of carved wooden oars slicing churning seawater, water droplets frozen mid-air against deep emerald green ocean"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p2"
+      ],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "Os senhores do litoral"
+    },
+    {
+      "secao": 5,
+      "narracao": "Na proa da embarcação principal, o guerreiro observa a linha interminável de mata verde que toca a areia clara. Carrega no peito marcas de tintura fresca e o peso de uma marcha ancestral. Seus antepassados deixaram o coração das bacias fluviais para conquistar, em poucos séculos, milhares de quilômetros de litoral.",
+      "visual": "Low angle medium shot of warrior [p2] standing tall at the prow of a carved dugout canoe, searching the horizon with intense focused gaze, coastal wind whipping his feathered ornaments",
+      "visuais": [
+        "Close-up of the weathered determined face of warrior [p2], sharp bone pendant resting on his chest, urucum red and genipapo black patterns stark against his skin",
+        "Wide scenic shot of pristine white sandy beach framed by towering Atlantic rainforest trees meeting the tide, under sweeping cinematic sunset clouds"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p2"
+      ],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "Os senhores do litoral"
+    },
+    {
+      "secao": 5,
+      "narracao": "Essa expansão foi um dos movimentos migratórios mais velozes e impactantes da história pré-colombiana. Partindo das cabeceiras dos grandes rios do interior, grupos de tronco tupi-guarani avançaram pelas bacias hidrográficas, empurrando ou assimilando populações antigas que viviam na costa há milênios.",
+      "visual": "Aerial wide shot looking down at dense Brazilian river network flowing into coastal estuaries, ancient dugout canoes leaving long white wakes on calm dark river waters",
+      "visuais": [
+        "Eye-level shot of ancient forest trail emerging onto coastal dunes, footsteps in soft sand trailing toward distant wooden palisades",
+        "Macro detail of hands adjusting tightly bound woven cotton armbands and cordage around an archer's wrist before embarking"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p2"
+      ],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "Os senhores do litoral"
+    },
+    {
+      "secao": 5,
+      "narracao": "O motor dessa marcha implacável não era a escassez de recursos, mas a cosmologia e a honra militar. A busca espiritual pela mítica terra sem males, livre de doenças e da morte, combinava-se a uma guerra endêmica contínua, onde capturar inimigos e vingar antepassados trazia prestígio supremo.",
+      "visual": "Night scene lit by flickering bonfire flames inside a coastal village, shaman [p3] chanting with arms outstretched, fiery sparks drifting into the dark tropical night",
+      "visuais": [
+        "Close-up of shaman [p3] adorned in brilliant red and yellow macaw feathers, his wrinkled face illuminated by warm firelight as he holds sacred herbs over glowing embers",
+        "Silhouette shot of indigenous war party gathered silently around smoking ritual fire, holding heavy hardwood war clubs upright against star-filled sky"
+      ],
+      "ambiente": "fumaca",
+      "personagens": [
+        "p3"
+      ],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "Os senhores do litoral"
+    },
+    {
+      "secao": 5,
+      "narracao": "Sua tecnologia náutica garantia vantagem militar decisiva. Construídas a partir de gigantescas árvores da floresta tropical, suas canoas de guerra transportavam dezenas de arqueiros com agilidade assombrosa, permitindo ataques-surpresa tanto nos labirintos de manguezais quanto em baías abertas ao longo de toda a costa.",
+      "visual": "Dynamic tracking shot of several giant indigenous dugout canoes gliding along the edge of mangrove roots and coastal forest, warriors poised with drawn longbows",
+      "visuais": [
+        "Close-up of seasoned indigenous hands carving the curved wooden gunwale of a giant fallen cedar tree trunk using polished stone adzes and fire",
+        "Low angle shot from waterline showing wooden prow cutting cleanly through glassy tidal estuary, reflections of dense coastal foliage rippling behind"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p2"
+      ],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "Os senhores do litoral"
+    },
+    {
+      "secao": 5,
+      "narracao": "Em um intervalo relativamente curto de gerações, esses povos unificaram culturalmente uma faixa colossal de terra. Do atual estado do Ceará até o extremo sul do litoral brasileiro, falava-se praticamente o mesmo idioma, compartilhavam-se os mesmos rituais e replicava-se a mesma arquitetura de grandes aldeias fortificadas.",
+      "visual": "Wide panoramic vista of vast coastal village with immense thatched longhouses and sturdy defensive wooden stockade walls, overlooking a sheltered blue ocean cove",
+      "visuais": [
+        "Medium shot of indigenous woman [p4] shaping fine ceramic pottery decorated with intricate red and black spiral line work beside a drying rack",
+        "Extreme wide landscape of rolling green Atlantic rainforest hills meeting rocky headlands and turquoise breakers, completely devoid of European structures"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p4"
+      ],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "Os senhores do litoral"
+    },
+    {
+      "secao": 5,
+      "narracao": "Essa extraordinária hegemonia explica o primeiro capítulo dos relatos coloniais. Quando as caravelas europeias finalmente cruzaram o horizonte atlântico, os navegantes não encontraram uma colcha de retalhos caótica de línguas desconhecidas, mas sim os senhores incontestáveis do litoral, donos de uma única e poderosa civilização costeira.",
+      "visual": "Eye-level cinematic shot of modern archaeologist [p1] standing on coastal bluff overlooking pristine Atlantic waves, holding brass field loupe while examining pottery shards",
+      "visuais": [
+        "Close-up of archaeologist [p1] holding a fragmented piece of pre-colonial decorated ceramic rim against ocean wind, sharp texture visible in sunlight",
+        "Dramatic extreme wide silhouette of solitary warrior [p2] standing on high coastal promontory at dawn, ocean horizon completely empty and untamed behind him"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p1",
+        "p2"
+      ],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "Os senhores do litoral"
+    }
+  ],
+  "6": [
+    {
+      "secao": 6,
+      "narracao": "Milhares de anos antes da chegada dos navegantes europeus ou mesmo da expansão tupi, uma civilização ergueu verdadeiras montanhas brancas à beira do oceano. Sob a maresia implacável, homens e mulheres acumulavam milhões de conchas, ossos de baleia e sedimentos em montes colossais que desafiavam a fúria das marés atlânticas.",
+      "visual": "A towering white prehistoric mound composed of countless bleached oyster and clam shells rising majestically over a stormy Atlantic shoreline, dark dramatic ocean waves crashing against wet sand in the foreground, moody early morning light, wide epic cinematic angle",
+      "visuais": [
+        "Medium shot of ancient coastal hunter-gatherers carrying woven wicker baskets laden with freshly harvested marine shells up a steep white shell slope, sea mist swirling around their sturdy figures, dramatic lighting",
+        "Macro detail shot of weathered white oyster shells, intact fish vertebrae, and giant bleached whale rib bones tightly compacted in stratified layers of earth and calcified shell grit"
+      ],
+      "ambiente": "chuva",
+      "personagens": [],
+      "cenario": "s2",
+      "_ia": "gemini",
+      "capitulo": "Monumentos de concha"
+    },
+    {
+      "secao": 6,
+      "narracao": "Esses gigantescos montes artificiais são os sambaquis. Longe de serem simples depósitos de lixo alimentar, essas colinas de mais de trinta metros de altura serviam como marcos territoriais visíveis a quilômetros de distância no mar e cemitérios sagrados onde repousavam gerações inteiras de líderes, pescadores e famílias ancestrais.",
+      "visual": "Extreme wide shot of an immense prehistoric sambaqui hill dominating the coastal horizon, visible from far across a tranquil coastal lagoon with lush Atlantic rainforest in the background, golden dawn rays piercing the mist",
+      "visuais": [
+        "Low-angle shot looking up the monumental height of the shell mound, showing distinct dark bands of sediment and pale calcified layers, demonstrating deliberate intentional engineering over centuries",
+        "Close-up of an ancestral burial site uncovered within the shell matrix, a skeleton reverently adorned with polished marine snail shell necklaces and smoothly ground stone beads, soft cinematic side-lighting"
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s2",
+      "_ia": "gemini",
+      "capitulo": "Monumentos de concha"
+    },
+    {
+      "secao": 6,
+      "narracao": "A abundância inacreditável de peixes, moluscos e mamíferos marinhos nas baías do sul e sudeste permitiu que essas comunidades vivessem de forma totalmente sedentária. Eles quebraram o dogma tradicional da antropologia: construíram uma sociedade estável, populosa e densa sem precisar cultivar um único grão de milho ou raiz de mandioca.",
+      "visual": "Wide panoramic shot of an ancient coastal estuary teeming with marine life, indigenous fishermen skillfully casting fiber nets and wooden harpoons from shallow dugout canoes in calm tidal waters, vibrant tropical vegetation surrounding the bay",
+      "visuais": [
+        "Close-up of skilled hands filleting a large ocean fish on a flat granite stone using a sharp bifacial stone knife, surrounded by piles of open oysters and woven baskets filled with blue crabs",
+        "Medium shot of a coastal settlement situated near the base of the giant shell mound, communal hearths smoking gently, children playing with carved bone toys beside sturdy wooden shelters thatched with palm leaves"
+      ],
+      "ambiente": "fumaca",
+      "personagens": [],
+      "cenario": "s2",
+      "_ia": "gemini",
+      "capitulo": "Monumentos de concha"
+    },
+    {
+      "secao": 6,
+      "narracao": "O arqueólogo contemporâneo, ao escavar essas camadas profundas com lentes e pincéis, encontra esculturas primorosas conhecidas como zoólitos. São estatuetas esculpidas em rocha duríssima que retratam tubarões, baleias, aves e peixes com precisão anatômica inacreditável, provando um refinamento artístico e uma hierarquia social que exigiam artesãos dedicados em tempo integral.",
+      "visual": "Brazilian man in his late 40s, olive skin, short salt-and-pepper hair, trimmed stubble, wearing a dusty khaki field shirt, canvas cargo pants, wearing heavy leather field boots and a vintage brass magnifying loupe on a cord around his neck (p1), kneeling carefully beside an excavation trench, gently brushing sand from a dark polished stone sculpture",
+      "visuais": [
+        "Macro extreme close-up of a carved stone zoölite depicting a stylized shark, perfectly smoothed basalt surface with intricate polished grooves and an ancient ritual depression carved into its belly, soft excavation lights illuminating the craftsmanship",
+        "Over the shoulder shot of p1 holding the polished stone animal sculpture in his weathered hands, examining its symmetry with intense academic focus against the backdrop of towering shell mound strata"
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s2",
+      "_ia": "gemini",
+      "capitulo": "Monumentos de concha"
+    },
+    {
+      "secao": 6,
+      "narracao": "Compreender os sambaquis nos força a enxergar que a monumentalidade não pertencia apenas aos impérios que ergueram pirâmides no Egito ou templos nos Andes. Na costa brasileira, a engenharia coletiva transformou conchas marinhas em monumentos perenes de memória e poder, comprovando que civilizações complexas já prosperavam aqui milênios antes do primeiro contato colonial.",
+      "visual": "Dramatic twilight silhouette of the monumental sambaqui hill against a burning orange and purple Atlantic sunset, rolling ocean tides reflecting the fading sky, timeless and eternal landscape",
+      "visuais": [
+        "Medium shot of an ancient coastal elder standing atop the summit of the shell mound at dusk, looking out over the endless ocean horizon as sea breezes whip his garments, embodying generational continuity",
+        "Cinematic wide pull-back shot showing modern archaeological markers and flags dotting the base of the colossal prehistoric shell monument, connecting thousands of years of human occupation with present discovery"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s2",
+      "_ia": "gemini",
+      "capitulo": "Monumentos de concha"
+    }
+  ],
+  "7": [
+    {
+      "secao": 7,
+      "narracao": "Longe das praias e do rugido do Atlântico, o vento sopra quente sobre os platôs vermelhos do Brasil central. No coração do Cerrado, troncos retorcidos e gramíneas secas não escondiam um deserto desolado, mas abrigavam povoados populosos. Muito antes das caravelas, os povos do tronco Macro-Jê erguiam assentamentos estratégicos que desafiavam a aridez implacável dos planaltos.",
+      "visual": "Extreme wide shot of the vast Brazilian Cerrado plateau, red sandstone bluffs in the background, stunted twisted trees, golden savannah grasses rippling in the dry wind under harsh noon sun",
+      "visuais": [
+        "Low angle tracking shot through brittle savannah brush revealing a massive fortified village with wooden palisades in the distance",
+        "Close-up of baked dry red earth cracking under the intense sun, a single native seed resting on the fissure"
+      ],
+      "ambiente": "poeira",
+      "personagens": [],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "O Cerrado e o interior profundo"
+    },
+    {
+      "secao": 7,
+      "narracao": "Para prosperar onde a seca dura meses a fio, esses habitantes desenvolveram uma intimidade refinada com os ciclos naturais. Eles não temiam o fogo; dominavam as chamas. O manejo do fogo era uma tecnologia sofisticada de caça e renovação, que induzia brotos frescos, atraía antas e veados e mantinha as clareiras prontas para o cultivo de tubérculos resistentes.",
+      "visual": "Medium shot of indigenous hunters in the distance setting controlled brushfires along dry Cerrado grass, wall of orange flames rising against the horizon",
+      "visuais": [
+        "Macro close-up shot of embers glowing on a dry branch as smoke billows into the golden sky",
+        "Over the shoulder shot of a hunter with bow and arrows observing wildlife moving towards the newly burned fertile glade"
+      ],
+      "ambiente": "brasas",
+      "personagens": [],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "O Cerrado e o interior profundo"
+    },
+    {
+      "secao": 7,
+      "narracao": "Diferente das aldeias móveis descritas pelos primeiros cronistas desatentos, esses grupos construíam complexos circulares perfeitamente planejados. Grandes praças centrais concentravam rituais, corridas de toras e assembleias políticas, rodeadas por valas defensivas profundas. Essas trincheiras de terra protegiam os celeiros coletivos e garantiam a segurança contra investidas inimigas que cruzavam os chapadões.",
+      "visual": "High angle wide shot looking down on a massive circular prehistoric village layout in the Cerrado with deep defensive trenches cut into red dirt",
+      "visuais": [
+        "Over the shoulder view of deep earthen defensive ditches surrounding high wooden palisade gates, harsh sunlight casting long shadows",
+        "Close-up of weathered wooden timber posts bound tightly with native lianas forming an impenetrable stockade"
+      ],
+      "ambiente": "poeira",
+      "personagens": [],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "O Cerrado e o interior profundo"
+    },
+    {
+      "secao": 7,
+      "narracao": "O interior profundo jamais esteve isolado. Trilhas ancestrais serpenteavam milhares de quilômetros, ligando as montanhas de pedra aos mangues da costa. Penas raras de arara, lâminas polidas de rocha vulcânica e sal marinho viajavam de mão em mão num comércio vibrante. O guerreiro costeiro e os clãs do planalto trocavam excedentes e tecnologias vitais muito antes das fronteiras modernas.",
+      "visual": "Medium low angle shot of p2 and an interior plateau hunter trading polished greenstone axe heads and red macaw feathers on a dusty mountain pass",
+      "visuais": [
+        "Close-up of hands exchanging heavy polished nephrite stone pendants for woven cotton cord and sea snail shells",
+        "Wide shot of a narrow prehistoric foot trail winding along a steep sandstone ridge towards distant blue hills"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p2"
+      ],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "O Cerrado e o interior profundo"
+    },
+    {
+      "secao": 7,
+      "narracao": "Sob os abrigos de pedra milenares, pinturas em ocre e carvão registram essa soberania esquecida. Quando examinamos os vestígios nos chapadões, cai por terra o estereótipo de que o interior brasileiro era um sertão inóspito esperando colonizadores. O Cerrado era um mosaico vivo de engenharia ecológica, cidades abertas e alianças que pulsava com densidade e maestria humana.",
+      "visual": "Medium shot of p1 kneeling in a dusty rock shelter, using a magnifying loupe to examine ancestral red ochre paintings on the rugged sandstone wall",
+      "visuais": [
+        "Macro close-up of intricate ancient geometric and animal rock art etched into the porous red rock face",
+        "Extreme wide silhouette of the rock overhang at dusk with p1 framed against the vast expanse of the twilight plateau"
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "O Cerrado e o interior profundo"
+    }
+  ],
+  "8": [
+    {
+      "secao": 8,
+      "narracao": "Sob o sol escaldante do cerrado, raízes grossas e venenosas escondem um segredo letal. A agricultora esfrega a polpa áspera contra uma placa de pedra porosa. O suor mistura-se com o pó da casca esmagada. Aquela planta selvagem e indomável carrega ácido cianídrico puro, capaz de matar um homem em minutos. Mas a engenharia ancestral encontrou o caminho exato para transformar o perigo em sustento.",
+      "visual": "Close-up of Indigenous woman's hands grating toxic wild cassava roots against a rough porous stone slab under harsh sunlight",
+      "visuais": [
+        "Low angle shot of Indigenous woman working intensely with wild roots in a prehistoric forest clearing",
+        "Macro detail of white starchy cassava pulp and dripping toxic liquid falling onto the dark soil"
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p4"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "Economia de troca e rota dos alimentos"
+    },
+    {
+      "secao": 8,
+      "narracao": "A domesticação da mandioca brava exigiu um dos processos químicos mais complexos da agricultura antiga. Sem ferramentas de metal, os povos originários criaram o tipiti, um tubo longo e flexível trançado com fibras vegetais. Ao ser pendurado e puxado com força, o trançado espreme todo o caldo venenoso para fora da massa. O que sobra é ralado, cozido e transformado em farinha nutritiva, garantindo alimento duradouro para grandes populações.",
+      "visual": "Medium shot of woven plant fiber tubular press hanging from a wooden beam with liquid dripping from the bottom",
+      "visuais": [
+        "Over the shoulder view of hands working a long flexible fiber cylinder in a communal longhouse",
+        "Extreme close-up of woven straw pattern stretching tightly under heavy mechanical pressure"
+      ],
+      "ambiente": "fumaca",
+      "personagens": [
+        "p4"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "Economia de troca e rota dos alimentos"
+    },
+    {
+      "secao": 8,
+      "narracao": "A fartura gerada nos campos não servia apenas para consumo imediato. O milho dourado, os grãos graúdos de amendoim e as plumas de algodão transformaram-se nas verdadeiras moedas de troca do continente. Sementes selecionadas ao longo de gerações viajavam por centenas de quilômetros, conectando florestas tropicais, planaltos áridos e o litoral em uma vasta rede econômica integrada.",
+      "visual": "Close-up of sun-dried corn cobs and raw cotton fibers piled neatly inside a woven basket",
+      "visuais": [
+        "Wide shot of a bustling trading post area in a prehistoric village with sacks of seeds and woven textiles",
+        "Low angle view of hands exchanging polished stone beads and harvested peanuts in a market setting"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p2"
+      ],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "Economia de troca e rota dos alimentos"
+    },
+    {
+      "secao": 8,
+      "narracao": "Por caminhos ocultos na mata e rotas fluviais navegadas por canoas pesadas, artefatos raros cruzavam o território brasileiro de ponta a ponta. Plumas de aves amazônicas chegavam ao litoral sul, enquanto conchas marinhas eram encontradas no interior profundo. Essa economia de troca revela que o Brasil pré-colonial possuía rotas comerciais complexas, impulsionadas pelo conhecimento botânico e pela especialização agrícola.",
+      "visual": "Wide shot of heavy wooden dugout canoes loaded with trade goods navigating a winding tropical river at dawn",
+      "visuais": [
+        "Close-up of colorful exotic bird feathers and polished marine shells arranged together on a woven mat",
+        "Overhead shot of an ancient forest trail cutting through dense green vegetation under morning mist"
+      ],
+      "ambiente": "chuva",
+      "personagens": [
+        "p2",
+        "p3"
+      ],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "Economia de troca e rota dos alimentos"
+    }
+  ],
+  "9": [
+    {
+      "secao": 9,
+      "narracao": "A madeira oca da taba vibra com o som grave dos tambores de guerra. Na praça central, dezenas de homens pintam o corpo com traços geométricos em vermelho vivo e preto profundo. Não há espaço para o medo quando o destino de uma aldeia inteira depende da honra em jogo. Cada guerreiro carrega arcos de madeira pesada e flechas emplumadas, preparando-se para um confronto onde a morte em combate é o ápice da existência.",
+      "visual": "Close-up of a Tupinambá warrior applying red urucum paint to his chest, dramatic low-angle torchlight, sweat gleaming on skin",
+      "visuais": [
+        "Medium shot of warriors gathered in a large Amazonian circular village plaza, beating heavy wooden drums at dusk",
+        "Macro detail of carved hardwood bows and bundles of feathered war arrows resting against a thatched hut wall"
+      ],
+      "ambiente": "brasas",
+      "personagens": [
+        "p2"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "Guerra, rito e prestígio"
+    },
+    {
+      "secao": 9,
+      "narracao": "Para os povos originários do Brasil pré-colonial, a guerra não buscava a conquista de territórios ou a acumulação de riquezas materiais. O conflito era uma engrenagem social complexa movida pelo prestígio, pela retaliação a antigas ofensas e pela captura de prisioneiros. A violência ritualizada mantinha o equilíbrio político entre etnias vizinhas, funcionando como um código estrito de honra onde a linhagem e a memória dos ancestrais exigiam constante reparação de sangue.",
+      "visual": "Over the shoulder shot of an elder pointing toward distant forest horizons, discussing tribal boundaries over a hearth fire",
+      "visuais": [
+        "Wide cinematic view of an indigenous war party moving in single file through dense, shadowy jungle undergrowth",
+        "Close-up of weathered hands holding a polished bone weapon ornament, showing intense concentration and resolve"
+      ],
+      "ambiente": "fumaca",
+      "personagens": [
+        "p3"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "Guerra, rito e prestígio"
+    },
+    {
+      "secao": 9,
+      "narracao": "Quando um prisioneiro era capturado em combate, iniciava-se um longo período de convivência dentro da aldeia inimiga. Ele recebia tratamento honroso, casava-se com mulheres da comunidade e participava do cotidiano, mas sabia o desfecho inevitável. Esse cativeiro prolongado não era crueldade gratuita, mas um rito de incorporação: ao absorver a dignidade e a força do rival, o grupo vencedor afirmava sua própria superioridade espiritual e cultural.",
+      "visual": "Medium shot of a captive warrior sitting calmly among villagers, weaving a fiber basket under the shade of a palm roof",
+      "visuais": [
+        "Close-up of an indigenous woman sharing fermented manioc drink from a clay bowl with the captive in a gesture of reluctant respect",
+        "Low-angle shot of the captive standing proudly in the center of the plaza, head held high against a dramatic twilight sky"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p2",
+        "p4"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "Guerra, rito e prestígio"
+    },
+    {
+      "secao": 9,
+      "narracao": "Isso importa porque a complexa teia de rivalidades, alianças temporárias e confederações étnicas moldou profundamente o tabuleiro político que os europeus encontraram ao desembarcar. Sem compreender essa lógica milenar de guerras e pactos, os cronistas portugueses e franceses tentaram impor sua própria visão, mas acabaram manobrados por lideranças indígenas que usavam os recém-chegados como aliados formidáveis em seus próprios acertos de contas ancestrais.",
+      "visual": "Macro detail of ancient stone weapons and beads resting on damp tropical soil, touched by the first rays of morning light",
+      "visuais": [
+        "Wide aerial shot of vast river networks and branching forests where rival indigenous territories once intersected",
+        "Silhouette of an indigenous scout standing atop a high rock formation, surveying the changing horizon at dawn"
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "Guerra, rito e prestígio"
+    }
+  ],
+  "10": [
+    {
+      "secao": 10,
+      "narracao": "Na penumbra de uma gruta profunda, o fumo denso de folhas secas sobe lentamente em direção ao teto de pedra. Um homem idoso fecha os olhos e murmura cantos graves, invocando os espíritos guardiões que habitam o interior das árvores e as profundezas dos rios da floresta.",
+      "visual": "Low angle medium shot of elderly indigenous shaman p3 sitting by a smoking hearth inside s3, head tilted back with closed eyes, smoke rising around his macaw feather mantle in dim warm light",
+      "visuais": [
+        "Close up on the weathered face of elderly indigenous shaman p3, deep wrinkles, intense emotion, illuminated by orange firelight against shadow",
+        "Detail shot of ancestral stone hearth in s3, glowing embers, white smoke swirling upwards toward carved sandstone overhang"
+      ],
+      "ambiente": "fumaca",
+      "personagens": [
+        "p3"
+      ],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "Mundos invisíveis e crenças"
+    },
+    {
+      "secao": 10,
+      "narracao": "Para os povos do Brasil pré-colonial, a natureza não era um recurso inerte a ser dominado, mas uma rede viva de alianças e forças espirituais. O xamã atuava como um diplomata entre a comunidade humana e o mundo invisível, usando plantas sagradas e trances induzidos para negociar a caça, prever o tempo e restaurar o equilíbrio do território.",
+      "visual": "Wide cinematic shot of s1 under dramatic late-afternoon sky, elderly indigenous shaman p3 walking alone across the sweeping swept-dirt plaza toward a massive longhouse",
+      "visuais": [
+        "Over the shoulder shot behind elderly indigenous shaman p3 looking out over the misty jungle canopy from the edge of s1",
+        "Macro detail of shamanic necklaces worn by p3, polished jaguar teeth and river shells hanging against painted skin"
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p3"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "Mundos invisíveis e crenças"
+    },
+    {
+      "secao": 10,
+      "narracao": "À luz de archotes bruxuleantes, pigmentos vermelhos de urucum e pretos de moscovita são aplicados com precisão sobre o paredão rochoso. Artistas ancestrais cobriam a pedra com figuras humanas, constelações e cenas ritmadas que registravam visões sagradas e eventos cósmicos destinados a durar milênios.",
+      "visual": "Medium shot of archaeologist p1 holding a brass magnifying loupe near a rock face in s3, inspecting vibrant red ochre geometric paintings under warm golden sunlight",
+      "visuais": [
+        "Close up of prehistoric rock art paintings of stick figures and wild animals carved on the ochre cliff of s3, illuminated by soft natural light",
+        "Extreme close up on hands of archaeologist p1 pointing subtle details of ancient pigments on the sandstone wall"
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "Mundos invisíveis e crenças"
+    },
+    {
+      "secao": 10,
+      "narracao": "A arte rupestre e os mitos de origem não eram simples decoração ou entretenimento, mas bibliotecas visuais e orais de altíssima complexidade. Histórias sobre a criação da terra, o surgimento do fogo e a rota das estrelas eram transmitidas de geração em geração, moldando a identidade e o saber científico de cada povo.",
+      "visual": "Wide angle shot of s3 showing the towering sandstone cliff overhang above an ancient stone hearth, surrounded by twisted cerrado trees under midday sun",
+      "visuais": [
+        "Medium shot of archaeologist p1 taking notes in a leather journal while standing beside the painted stone wall of s3",
+        "Silhouette shot of a person walking along the base of the massive cliff in s3 under harsh golden sunlight"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "Mundos invisíveis e crenças"
+    },
+    {
+      "secao": 10,
+      "narracao": "Em paredões rochosos por todo o interior do país, como os do Parque Nacional da Serra da Capivara, essas pinturas revelam rituais dinâmicos, animais extintos e representações astrológicas. O livro demonstra que a vida intelectual pré-cabralina era tão profunda e organizada quanto suas engenhosas transformações na paisagem.",
+      "visual": "Extreme wide shot of s3 showing the vast central plateau landscape, sandstone cliffs breaking through dense green cerrado vegetation",
+      "visuais": [
+        "Close up profile shot of archaeologist p1 looking up with reverence at towering rock art in s3",
+        "Macro shot of ancient mineral pigment textures preserved on the dry ochre stone surface in s3"
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "Mundos invisíveis e crenças"
+    },
+    {
+      "secao": 10,
+      "narracao": "Compreender esses mundos invisíveis desconstrói a ideia de que a história intelectual do território começou apenas com a escrita europeia. Antes do primeiro contato, o Brasil já era um continente de grandes pensadores, cosmologias sofisticadas e memórias vivas grafadas na pedra e no espírito.",
+      "visual": "Silhouette shot of elderly indigenous shaman p3 standing on top of s2 at dusk, dark sky meeting crashing ocean waves beneath dramatic clouds",
+      "visuais": [
+        "Medium shot of elderly indigenous shaman p3 gazing into the horizon on the coast of s5 as evening light fades",
+        "Wide shot of s5 at twilight, ocean spray rising against dense rainforest trees under deep blue sky"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p3"
+      ],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "Mundos invisíveis e crenças"
+    }
+  ],
+  "11": [
+    {
+      "secao": 11,
+      "narracao": "Nas primeiras horas de mil quatrocentos e noventa e nove, uma brisa fria sopra sobre as falésias da costa atlântica. O guerreiro olha o horizonte oceânico com uma estranha inquietação. Nada rompeu a linha d'água ainda, mas o ar carrega uma tensão invisível. Milhões de pessoas vivem neste continente sem saber que o tempo do isolamento milenar está prestes a se esgotar para sempre.",
+      "visual": "Over the shoulder shot of p2 standing high on a red cliff overlooking s5, morning mist rolling over turquoise waves, vast pristine coastline, dramatic sky",
+      "visuais": [
+        "Low angle medium shot of p2 looking intently at the empty ocean horizon, wind blowing feather ornaments and hair, intense serious expression, morning light",
+        "Extreme close-up on the weathered bone pendant and red urucum body paint on the chest of p2, sea spray droplets shining on copper skin"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p2"
+      ],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "O limiar da grande ruptura"
+    },
+    {
+      "secao": 11,
+      "narracao": "Às vésperas de mil e quinhentos, o território brasileiro não era um ermo primitivo, mas uma arena em constante reconfiguração política. Grandes blocos linguísticos e culturais disputavam territórios com exércitos de centenas de canoas, construindo fronteiras flexíveis por meio de diplomacia, casamentos e confrontos ferozes. Havia um delicado e complexo equilíbrio de forças que sustentava uma densidade demográfica impressionante de norte a sul.",
+      "visual": "Wide panoramic shot of s1 with dozens of indigenous villagers in communal plazas, wooden stockades, smoke rising from cooking fires, vibrant bustling prehistoric settlement",
+      "visuais": [
+        "Medium tracking shot of indigenous elders and warriors gathered around an open earthwork map, gesturing in council, atmospheric late afternoon glow",
+        "Close-up of p4 grinding manioc flour in a large ceramic vessel while other women weave cotton cloth in the background, bustling communal life in s1"
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p4"
+      ],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "O limiar da grande ruptura"
+    },
+    {
+      "secao": 11,
+      "narracao": "No interior profundo, pajés e líderes espirituais começavam a interpretar sinais inquietantes nos ciclos das águas e no voo das aves. Não eram apenas pressentimentos míticos: o velho mundo já começava a emitir ecos silenciosos e mortais através das correntes comerciais caribenhas e andinas. Antes que qualquer caravela aportasse em praias tropicais, sussurros de desastres distantes já viajavam pelas trilhas de terra batida.",
+      "visual": "Medium shot of p3 seated beside a glowing fire in s3, hands raised toward ancient rock paintings on the stone wall, firelight flickering on feather mantle and jaguar teeth",
+      "visuais": [
+        "Close-up of the weathered face of p3, deeply wrinkled skin, dark eyes reflecting glowing embers, lips murmuring an incantation, dramatic shadows",
+        "Extreme close-up of ancestral ochre handprints and animal pictograms on the sandstone wall of s3, illuminated by dancing orange campfire flames"
+      ],
+      "ambiente": "brasas",
+      "personagens": [
+        "p3"
+      ],
+      "cenario": "s3",
+      "_ia": "gemini",
+      "capitulo": "O limiar da grande ruptura"
+    },
+    {
+      "secao": 11,
+      "narracao": "O impacto invisível chegou muito antes dos homens brancos de ferro e espada. Mercadorias trocadas entre nações ribeirinhas transportavam germes e vírus desconhecidos. A varíola, o sarampo e a gripe podiam cruzar centenas de quilômetros de floresta pelas rotas comerciais, dizimando aldeias inteiras antes que qualquer habitante local visse o primeiro europeu. Uma hecatombe biológica silenciosa já avançava pelos rios.",
+      "visual": "Atmospheric wide shot of an empty indigenous river outpost in s1, canoes half-submersed in water, abandoned earthen pottery on riverbanks, heavy jungle mist rising",
+      "visuais": [
+        "Medium shot of an abandoned ceramic pot lying broken on damp earth, tangled roots growing over carved decorative motifs, misty morning light",
+        "Macro shot of cracked, abandoned river trade canoe resting against river mud, dry river grasses tangled in paddles, ominous still atmosphere"
+      ],
+      "ambiente": "fumaca",
+      "personagens": [],
+      "cenario": "s1",
+      "_ia": "gemini",
+      "capitulo": "O limiar da grande ruptura"
+    },
+    {
+      "secao": 11,
+      "narracao": "Essa extrema vulnerabilidade biológica revelou a tragédia que selaria o destino das grandes sociedades florestais. Os povos originários tinham construído cidades agrícolas, redes monumentais de geoglifos e sistemas refinados de convívio ecológico, mas não possuíam anticorpos para os patógenos da Eurásia. Em poucas décadas, o colapso populacional transformaria assentamentos vibrantes em aparentes vazios demográficos que a colonização erroneamente chamou de natureza virgem.",
+      "visual": "Wide aerial high angle shot of s4, showing massive geometric circular and square trenches being overgrown by fast-growing tropical trees, moody overcast lighting",
+      "visuais": [
+        "Low angle shot inside a massive earthen trench of s4, thick moss and ferns carpeting ancient cleared embankments, dramatic sun rays cutting through jungle canopy",
+        "Extreme close-up on dark fertile terra preta soil held in an indigenous hand, flecks of crushed charcoal and broken ceramic sherds visible in the palm"
+      ],
+      "ambiente": "chuva",
+      "personagens": [],
+      "cenario": "s4",
+      "_ia": "gemini",
+      "capitulo": "O limiar da grande ruptura"
+    },
+    {
+      "secao": 11,
+      "narracao": "Nos laboratórios e sítios de escavação atuais, essa história esquecida finalmente ganha voz científica. O arqueólogo limpa com cuidado os vestígios milenares que desafiam a narrativa colonialista de um país nascido do nada. Reconhecer essa complexidade pré-cabralina não é mero revisionismo, mas uma reparação histórica indispensável para compreender a matriz civilizatória que deu forma e alma ao Brasil.",
+      "visual": "Medium shot of p1 crouching in an excavation pit, carefully dusting off an intricate polychrome ceramic sherd with a fine brush, intense focused expression",
+      "visuais": [
+        "Over the shoulder shot of p1 examining a polished stone tool through a vintage brass loupe, field notebooks and measuring tapes scattered on canvas nearby",
+        "Extreme close-up of the ancient geometric red and black ceramic patterns emerging from the dark earth beneath the soft bristles of the brush"
+      ],
+      "ambiente": "poeira",
+      "personagens": [
+        "p1"
+      ],
+      "cenario": "s2",
+      "_ia": "gemini",
+      "capitulo": "O limiar da grande ruptura"
+    },
+    {
+      "secao": 11,
+      "narracao": "O Brasil antes de Cabral não foi um prelúdio primitivo, mas um capítulo grandioso da criatividade humana. Povos engenheiros domesticaram biomas inteiros, moldaram a Amazônia, ergueram montanhas monumentais no litoral e teceram rotas continentais de conhecimento e cultura. Essa civilização monumental desmoronou sob o impacto devastador das epidemias e da conquista colonial. Resgatar sua memória viva é o único caminho para conhecer quem verdadeiramente fomos, e quem podemos nos tornar.",
+      "visual": "Dramatic cinematic wide shot of s5 at sunset, ancient wooden canoes resting on the beach while dense Atlantic forest glows under golden orange light, timeless sea crashing",
+      "visuais": [
+        "Medium slow tracking shot moving through the towering shell mound of s2, smooth stone whale-tail zoolite gleaming in the evening breeze, ocean waves behind",
+        "Epic wide low angle silhouette shot of p2 and p3 standing atop the cliff overlooking the vast coastline, dramatic golden hour sky, honoring ancestral memory"
+      ],
+      "ambiente": "",
+      "personagens": [
+        "p2",
+        "p3"
+      ],
+      "cenario": "s5",
+      "_ia": "gemini",
+      "capitulo": "O limiar da grande ruptura"
+    }
+  ]
+}

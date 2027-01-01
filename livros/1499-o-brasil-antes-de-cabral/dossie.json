@@ -1,0 +1,165 @@
+{
+  "autor": "Reinaldo José Lopes",
+  "ano": "2014",
+  "ficcao": false,
+  "dominio_publico": false,
+  "tese": "O Brasil antes da chegada de Pedro Álvares Cabral não era um território vazio habitado por selvagens passivos, mas um mundo complexo, densamente povoado por milhões de pessoas, com impérios agrícolas, redes complexas de comércio e uma rica diversidade cultural.",
+  "ficha": {
+    "autor_bio": "Reinaldo José Lopes é jornalista científico e escritor brasileiro, especializado em arqueologia, genética e história antiga. Com passagem por grandes redações, dedica-se a traduzir descobertas científicas recentes sobre o passado pré-colonial para o grande público.",
+    "lancamento": "Lançado no Brasil em 2014 pela editora Zahar.",
+    "no_brasil": "Zahar, 2014.",
+    "impacto": "Aclamado por popularizar novas descobertas da arqueologia e da antropologia sobre os povos originários do Brasil.",
+    "quem_recomenda": [],
+    "curiosidades": [
+      "A população indígena do Brasil em 1499 era possivelmente maior do que a de Portugal na mesma época.",
+      "Grandes áreas da floresta amazônica foram moldadas e adubadas por mãos humanas séculos antes da chegada europeia."
+    ]
+  },
+  "mapa": [
+    {
+      "titulo": "O mito do vazio",
+      "essencia": "Desconstruir a ideia de que o Brasil era uma terra intocada e despovoada antes de 1500.",
+      "pontos": [
+        "A visão colonial de terra sem lei e sem rei",
+        "A densidade demográfica real das Américas",
+        "O papel da arqueologia moderna na revelação do passado"
+      ],
+      "exemplo": "A comparação entre o número de habitantes da península ibérica e os milhões de indígenas espalhados pelo território brasileiro.",
+      "por_que_importa": "Muda a perspectiva sobre a fundação do país, reconhecendo uma história milenar pré-existente."
+    },
+    {
+      "titulo": "A chegada ancestral",
+      "essencia": "Como os primeiros seres humanos cruzaram o continente e povoaram os trópicos.",
+      "pontos": [
+        "As rotas migratórias pela América do Sul",
+        "A adaptação aos biomas extremos",
+        "Os vestígios mais antigos encontrados em solo brasileiro"
+      ],
+      "exemplo": "O sítio arqueológico de Serranópolis e os rastros de fogueiras milenares em abrigos sob rocha.",
+      "por_que_importa": "Mostra a resiliência e a engenhosidade dos primeiros exploradores do território."
+    },
+    {
+      "titulo": "Engenheiros da floresta",
+      "essencia": "A Amazônia nunca foi uma selva virgem, mas sim um vasto jardim gerido por povos antigos.",
+      "pontos": [
+        "A criação da terra preta de índio",
+        "O cultivo sistemático de fruteiras e mandioca",
+        "A manipulação do ecossistema em larga escala"
+      ],
+      "exemplo": "Camadas de solo extremamente fértil criadas artificialmente por séculos de adubação orgânica humana na floresta.",
+      "por_que_importa": "Reescreve a relação entre o ser humano e a natureza na maior floresta tropical do mundo."
+    },
+    {
+      "titulo": "Cidades perdidas na mata",
+      "essencia": "A existência de grandes assentamentos urbanos e estruturas complexas na bacia amazônica.",
+      "pontos": [
+        "Geoglifos e valas defensivas no Acre",
+        "Aldeias circulares interligadas por estradas",
+        "A escala populacional das chiefdoms amazônicas"
+      ],
+      "exemplo": "As marcas geométricas gigantescas descobertas no solo do Acre após o desmatamento parcial.",
+      "por_que_importa": "Comprova que sociedades complexas floresceram longe das tradicionais civilizações andinas."
+    },
+    {
+      "titulo": "Os senhores do litoral",
+      "essencia": "A dinâmica dos povos tupi-guaranis e sua expansão avassaladora pela costa brasileira.",
+      "pontos": [
+        "A rápida expansão territorial dos Tupi",
+        "A guerra endêmica e a busca pela terra sem mal",
+        "A superioridade tecnológica em canoas e navegação fluvial"
+      ],
+      "exemplo": "O domínio quase total do litoral atlântico por um único tronco linguístico em poucas gerações.",
+      "por_que_importa": "Explica por que os portugueses encontraram essencialmente falantes de tupi ao desembarcar na costa."
+    },
+    {
+      "titulo": "Monumentos de concha",
+      "essencia": "Os sambaquis como testemunhas de civilizações costeiras altamente prósperas.",
+      "pontos": [
+        "A abundância marinha que sustentava populações fixas",
+        "A construção de enormes montes artificiais de conchas e ossos",
+        "A organização social dos construtores de sambaquis"
+      ],
+      "exemplo": "Sambaquis monumentais ao longo do litoral sul e sudeste, funcionando como cemitérios e marcos territoriais.",
+      "por_que_importa": "Revela sociedades litorâneas complexas que prosperaram sem depender da agricultura intensiva."
+    },
+    {
+      "titulo": "O Cerrado e o interior profundo",
+      "essencia": "A ocupação dos planaltos centrais e a diversidade dos povos do interior.",
+      "pontos": [
+        "Os povos do tronco Macro-Jê",
+        "A adaptação ao clima sazonal do Cerrado",
+        "As redes de troca entre o litoral e o interior"
+      ],
+      "exemplo": "Aldeias fortificadas e o manejo do fogo para caça e agricultura nos chapadões centrais.",
+      "por_que_importa": "Demonstra que o Brasil central era intensamente habitado e integrado, e não um vazio inóspito."
+    },
+    {
+      "titulo": "Economia de troca e rota dos alimentos",
+      "essencia": "Como a agricultura transformou plantas silvestres em colheitas vitais para o continente.",
+      "pontos": [
+        "A domesticação da mandioca brava e o seu processamento complexo",
+        "O milho, o amendoim e o algodão como moedas de troca",
+        "A circulação de artefatos por milhares de quilômetros"
+      ],
+      "exemplo": "O uso de raladores de pedra e técnicas engenhosas para eliminar o veneno da mandioca antes do consumo.",
+      "por_que_importa": "Evidencia o alto grau de conhecimento científico e botânico acumulado pelos povos originários."
+    },
+    {
+      "titulo": "Guerra, rito e prestígio",
+      "essencia": "A lógica da violência e da diplomacia entre as diferentes etnias indígenas.",
+      "pontos": [
+        "O conceito de guerra ritual e captura de prisioneiros",
+        "A busca por vingança e status social",
+        "Alianças políticas e confederações temporárias"
+      ],
+      "exemplo": "Rituais de aprisionamento e sacrifício que integravam a teia de relações políticas entre aldeias rivais.",
+      "por_que_importa": "Ajuda a compreender os conflitos e alianças que os europeus encontraram e manipularam depois."
+    },
+    {
+      "titulo": "Mundos invisíveis e crenças",
+      "essencia": "A espiritualidade, os mitos de origem e a visão de cosmo dos povos pré-coloniais.",
+      "pontos": [
+        "Xamanismo e a conexão com os espíritos da floresta",
+        "A arte rupestre como registro sagrado",
+        "A transmissão oral de histórias milenares"
+      ],
+      "exemplo": "Pinturas rupestres em paredões rochosos que retratam rituais, animais e constelações.",
+      "por_que_importa": "Ilumina a rica vida intelectual e simbólica das populações antes do contato euro-africano."
+    },
+    {
+      "titulo": "O limiar da grande ruptura",
+      "essencia": "O cenário do Brasil às vésperas de 1500, pronto para o impacto global.",
+      "pontos": [
+        "O equilíbrio de forças entre os grandes grupos indígenas",
+        "Sinais premonitórios e o início de epidemias por contato indireto",
+        "A fragilidade demográfica que viria a seguir"
+      ],
+      "exemplo": "Doenças europeias que começaram a se espalhar pelas rotas comerciais antes mesmo de os nativos verem um homem branco.",
+      "por_que_importa": "Resume o momento histórico dramático que antecedeu a colonização e a transformação radical do país."
+    }
+  ],
+  "licoes": [
+    "A história do Brasil começa milênios antes da chegada dos portugueses.",
+    "A Amazônia foi moldada pela ação humana sustentável durante séculos.",
+    "A diversidade linguística e cultural indígena era comparável à de continentes inteiros.",
+    "A agricultura pré-colonial desenvolveu técnicas alimentares altamente sofisticadas.",
+    "O passado arqueológico revela um continente dinâmico, povoado e interconectado."
+  ],
+  "historias": [
+    {
+      "artigo_wikipedia_en": "Pre-Columbian Amazonia",
+      "conexao": "Ilustra diretamente a tese do livro de que a floresta amazônica abrigava civilizações complexas e cidades densas muito antes de 1500."
+    },
+    {
+      "artigo_wikipedia_en": "Sambaqui",
+      "conexao": "Comprova a existência de sociedades litorâneas complexas e duradouras no Brasil que ergueram monumentos de conchas e ossos."
+    },
+    {
+      "artigo_wikipedia_en": "Tupi people",
+      "conexao": "Demonstra a impressionante expansão territorial e a hegemonia cultural de um grupo indígena que dominou a costa brasileira antes da chegada europeia."
+    }
+  ],
+  "fontes_livro": [
+    "https://pt.wikipedia.org/wiki/Jos%C3%A9_Reinaldo_Tavares"
+  ]
+}

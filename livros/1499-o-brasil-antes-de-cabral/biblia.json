@@ -1,0 +1,77 @@
+{
+  "personagens": [
+    {
+      "id": "p1",
+      "nome": "Arqueólogo Moderno",
+      "papel": "Pesquisador contemporâneo que investiga as evidências materiais pré-coloniais",
+      "ficha": "Brazilian man in his late 40s, olive skin, short salt-and-pepper hair, trimmed stubble, wearing a dusty khaki field shirt, canvas cargo pants, wearing heavy leather field boots and a vintage brass magnifying loupe on a cord around his neck",
+      "seed": 1853797512
+    },
+    {
+      "id": "p2",
+      "nome": "Guerreiro Tupi",
+      "papel": "Guerreiro e navegador da costa atlântica pré-cabralina",
+      "ficha": "Athletic indigenous Tupinambá warrior in his late 20s, copper skin, black hair cut straight in front with a feathered tonsure, dark body paint in geometric urucum red and genipapo black stripes, wearing a polished white bone pendant around his neck and woven cotton armbands",
+      "seed": 817367602
+    },
+    {
+      "id": "p3",
+      "nome": "Pajé Xamã",
+      "papel": "Guardião espiritual e botânico das tradições ancestrais",
+      "ficha": "Elderly indigenous shaman in his late 60s, deeply wrinkled weathered skin, intense dark eyes, gray hair tied back with fiber string, wearing a mantle of brilliant red and yellow macaw feathers, multiple necklaces of polished jaguar teeth and river shells",
+      "seed": 909412377
+    },
+    {
+      "id": "p4",
+      "nome": "Agricultora da Floresta",
+      "papel": "Manejadora ancestral de plantas e produtora de cerâmica",
+      "ficha": "Indigenous woman in her mid 30s, strong build, golden-tan skin, long lustrous black hair braided down one side with wild cotton cord, subtle red clay paint lines across cheekbones, wearing a knee-length woven plant fiber apron and holding a carved wooden digging stick",
+      "seed": 1849528170
+    }
+  ],
+  "cenarios": [
+    {
+      "id": "s1",
+      "nome": "Aldeia Circular Amazônica",
+      "papel": "Grande assentamento pré-colonial fortificado com valas e paliçadas",
+      "ficha": "Expansive prehistoric Amazonian settlement, massive circular arrangement of large thatched communal longhouses surrounding a wide swept-dirt plaza, defensive earthen ditches and wooden stockade walls, lush managed canopy of fruit-bearing palms in background, warm humid late-afternoon sunlight"
+    },
+    {
+      "id": "s2",
+      "nome": "Monumento Sambaqui Litorâneo",
+      "papel": "Colina artificial de conchas e cemitério monumental à beira-mar",
+      "ficha": "Towering prehistoric shell mound rising dozens of meters above a pristine Atlantic beach, compacted layers of white oyster shells and whale bones gleaming under morning mist, crashing ocean waves, windswept resting places marked with smooth stone sculptures"
+    },
+    {
+      "id": "s3",
+      "nome": "Abrigo Rochoso do Cerrado",
+      "papel": "Paredão de pedra com pinturas rupestres e fogueiras antigas",
+      "ficha": "Massive sandstone cliff overhang in the Brazilian central plateau, rugged ochre and red rock face covered in ancient rock art paintings of stick figures and wild animals, natural rock shelter floor with ancestral stone hearths, surrounded by twisted cerrado trees under harsh golden midday light"
+    },
+    {
+      "id": "s4",
+      "nome": "Trincheiras e Geoglifos do Acre",
+      "papel": "Estruturas de terra geométricas e estradas pré-históricas",
+      "ficha": "Monumental geometric earthworks carved deep into tropical clay soil, enormous circular and square trenches with raised earthen berms, straight ancient sunken roads cutting across dense green jungle vegetation, dramatic low-angle morning sun casting deep shadows across the trenches"
+    },
+    {
+      "id": "s5",
+      "nome": "Costa Atlântica Selvagem em 1499",
+      "papel": "Litoral intocado com canoas e mata atlântica nativa",
+      "ficha": "Vast pristine tropical coastline of Bahia in late 15th century, dense green Atlantic rainforest meeting white sand shores, clear turquoise sea, giant wooden dugout canoes pulled onto the tide line, driftwood and sea spray under heavy dramatic twilight clouds"
+    }
+  ],
+  "ja_contado": [
+    "A narrativa confronta o mito colonial de que o território brasileiro era um vazio despovoado e primitivo antes de 1500. Apresenta estimativas demográficas que comprovam a existência de milhões de habitantes organizados em redes complexas de aldeias. Por meio da arqueologia contemporânea, redefine a origem do país como um capítulo milenar de ocupação e transformação do território.",
+    "A seção 2 explora a chegada ancestral e as rotas de migração que povoaram o território brasileiro milhares de anos antes da era moderna. Destaca a incrível capacidade de adaptação aos biomas tropicais e as evidências arqueológicas irrefutáveis de Serranópolis. Conclui provando a antiguidade e engenhosidade dos primeiros povoadores que moldaram a paisagem.",
+    "A seção 3 revela a Amazônia pré-colonial como um imenso jardim planejado e enriquecido pela engenhosidade de povos ancestrais. Detalha a criação intencional da fertilíssima terra preta de índio e o cultivo avançado de mandioca e fruteiras nativas. Demonstra como o conhecimento ecológico profundo desses povos reescreve o debate sobre conservação e presença humana na floresta tropical.",
+    "A quarta seção desmantela o preconceito de que a Amazônia era um deserto verde inabitável, revelando a escala monumental dos geoglifos do Acre e das redes urbanas do Xingu. Mostra como sociedades complexas construíram estradas largas, canais de piscicultura e aldeias fortificadas interconectadas sem recorrer à pedra andina. O episódio consolida a visão de uma bacia amazônica densamente habitada e sofisticadamente urbanizada séculos antes da invasão europeia.",
+    "A seção 5 narra a veloz e avassaladora expansão dos povos de tronco tupi-guarani pelo litoral atlântico brasileiro. Movidos pela busca espiritual da terra sem males e pela guerra de prestígio, eles utilizaram sua superioridade em navegação e canoas para dominar a costa de norte a sul. Essa hegemonia territorial e linguística explica por que os primeiros europeus encontraram uma costa amplamente unificada culturalmente pelos povos tupi.",
+    "A seção 6 revela a sofisticação das antigas civilizações dos sambaquis no litoral sul e sudeste do Brasil. Demonstra como a fartura de recursos marinhos sustentou comunidades densas e sedentárias que dispensaram a agricultura intensiva. Por fim, evidencia o poder monumental e a habilidade artística dessas sociedades por meio de imensos túmulos coletivos e zoólitos primorosos.",
+    "A sétima seção revela a intensa ocupação humana dos planaltos centrais e a sofisticação dos povos do tronco Macro-Jê no Cerrado pré-colonial. Detalha como o manejo do fogo, as aldeias fortificadas e a adaptação à seca sustentaram sociedades densas e organizadas no interior profundo. Por fim, evidencia as rotas comerciais de longa distância que integravam o sertão ao litoral, desmistificando a ideia de um interior vazio e inóspito.",
+    "A oitava seção revela a sofisticada domesticação da mandioca brava e o uso de técnicas químicas ancestrais para remover toxinas. Demonstra como o milho, o amendoim e o algodão funcionavam como moedas em vastas rotas comerciais terrestres e fluviais. Por fim, evidencia o alto grau de conhecimento científico e botânico acumulado pelos povos originários.",
+    "",
+    "A décima seção explora a cosmovisão e a espiritualidade dos povos pré-coloniais através do xamanismo e da arte rupestre. Mostra como registros em paredões rochosos e a tradição oral preservavam conhecimentos astronômicos, históricos e mitológicos. Revela a riqueza intelectual e o pensamento simbólico sofisticado que organizavam a vida social antes da chegada dos europeus.",
+    "A última seção retrata o drama pré-cabralino imediato, com o equilíbrio entre nações indígenas sob a ameaça oculta de epidemias e rupturas. Demonstra como o contágio indireto pelas rotas comerciais iniciou o despovoamento antes mesmo do desembarque português. O fechamento consolida o resgate histórico de um Brasil ancestral sofisticado, densamente povoado e culturalmente grandioso."
+  ]
+}
