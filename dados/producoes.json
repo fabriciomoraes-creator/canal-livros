@@ -1995,5 +1995,37 @@
       ],
       "comentario": "Você já imaginava que a Amazônia abrigou redes de cidades interligadas e estradas de 50 metros de largura muito antes dos europeus chegarem? Qual dessas descobertas arqueológicas mais mudou sua visão sobre a história do nosso país?"
     }
+  },
+  {
+    "id": "2027-01-04",
+    "data_video": "2027-01-04",
+    "tema": "Liderança e gestão para executivos",
+    "publico": "líderes, gestores e executivos",
+    "opcoes": [
+      {
+        "titulo": "Comece pelo Porquê",
+        "autor": "Simon Sinek",
+        "por_que": "É um dos termos mais buscados por gestores no Brasil e ensina a inspirar equipes através de um propósito claro.",
+        "historia_real": "A disputa entre os Irmãos Wright e Samuel Langley na corrida pela criação do primeiro avião tripulado e motorizado.",
+        "da_fila": false
+      },
+      {
+        "titulo": "Como Fazer Amigos e Influenciar Pessoas",
+        "autor": "Dale Carnegie",
+        "por_que": "Clássico atemporal com altíssimo volume de buscas contínuas, indispensável para executivos lidarem com relações humanas.",
+        "historia_real": "A gestão de crise de Abraham Lincoln durante a Guerra de Secessão ao lidar com a fúria e os erros de seus próprios generais.",
+        "da_fila": false
+      },
+      {
+        "titulo": "Rápido e Devagar: Duas Formas de Pensar",
+        "autor": "Daniel Kahneman",
+        "por_que": "Best-seller de economia comportamental muito procurado por tomadores de decisão para evitar armadilhas cognitivas e vieses.",
+        "historia_real": "A tragédia do voo Air France 447, ilustrando como o excesso de estresse e o viés cognitivo colapsam o processo de tomada de decisão sob pressão.",
+        "da_fila": false
+      }
+    ],
+    "escolhido": null,
+    "limite": "2027-01-02T20:00:00-03:00",
+    "status": "opcoes_enviadas"
   }
 ]
