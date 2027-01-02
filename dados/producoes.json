@@ -1906,7 +1906,7 @@
     ],
     "escolhido": 0,
     "limite": "2026-12-30T20:00:00-03:00",
-    "status": "aprovado",
+    "status": "publicado",
     "slug": "1499-o-brasil-antes-de-cabral",
     "roteiro_tentativa": "2027-01-01T00:42:34.762721-03:00",
     "inicio": "2027-01-01T13:49:59.933937-03:00",
@@ -1994,7 +1994,20 @@
         }
       ],
       "comentario": "Você já imaginava que a Amazônia abrigou redes de cidades interligadas e estradas de 50 metros de largura muito antes dos europeus chegarem? Qual dessas descobertas arqueológicas mais mudou sua visão sobre a história do nosso país?"
-    }
+    },
+    "youtube": "la09S-qWXOo",
+    "link_na_descricao": true,
+    "shorts_ids": [
+      "7eWGsnYvkXg",
+      "RWgqzebjb7M",
+      "PBzAtoyQPM0"
+    ],
+    "shorts": [
+      "7eWGsnYvkXg",
+      "RWgqzebjb7M",
+      "PBzAtoyQPM0"
+    ],
+    "publica_em": "2027-01-02T09:59:53.989680-03:00"
   },
   {
     "id": "2027-01-04",
